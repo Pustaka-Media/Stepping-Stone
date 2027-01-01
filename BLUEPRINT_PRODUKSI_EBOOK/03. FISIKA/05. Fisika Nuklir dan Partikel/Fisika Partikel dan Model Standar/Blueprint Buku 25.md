@@ -1,5979 +1,3826 @@
 <h1>Partikel Fundamental: Fermion, Boson, dan Keluarga Quark</h1>
 
+<p><strong>Bidang:</strong> 03. FISIKA | <strong>Cabang:</strong> Fisika Nuklir dan Partikel | <strong>Rumpun:</strong> Fisika Partikel dan Model Standar | <strong>Identitas:</strong> Buku 25 (ID #217)</p>
+<p><strong>Sasaran Pembaca:</strong> Mahasiswa fisika tingkat lanjut, fisika nuklir/partikel, dan pembaca sains kuantitatif yang telah memahami mekanika kuantum dasar serta relativitas khusus.</p>
+<p><strong>Konvensi Satuan:</strong> Satuan alam (natural units) &hbar; = c = 1 digunakan secara luas bersama eV, MeV, GeV, dan TeV untuk energi/massa serta fm untuk jarak (1 GeV<sup>&minus;1</sup> &asymp; 0.197 fm).</p>
+<p><strong>Batas Cakupan:</strong> Enam quark (u, d, c, s, t, b) dan enam lepton (e, &mu;, &tau;, &nu;<sub>e</sub>, &nu;<sub>&mu;</sub>, &nu;<sub>&tau;</sub>); boson gauge (&gamma;, W<sup>&plusmn;</sup>, Z<sup>0</sup>, gluon); boson Higgs; struktur keluarga generasi; bilangan kuantum; hukum kekekalan; hadron; dan kinematika dasar. Buku ini <strong>TIDAK</strong> membahas formalisme Teori Medan Kuantum (QFT/TQM) secara teknis mendalam karena menjadi ruang lingkup cabang Fisika Kuantum.</p>
+<p><strong>Daftar Pustaka Utama:</strong></p>
+<ul>
+  <li>Griffiths, D. J. (2008). <em>Introduction to Elementary Particles</em> (2nd rev. ed.). Wiley-VCH. ISBN 978-3-527-40601-2.</li>
+  <li>Navas, S., et al. (Particle Data Group) (2024). <em>Review of Particle Physics</em>. Physical Review D, 110(3), 030001. DOI: 10.1103/PhysRevD.110.030001.</li>
+  <li>Krane, K. S. (1988). <em>Introductory Nuclear Physics</em>. John Wiley &amp; Sons. ISBN 978-0-471-80553-3.</li>
+</ul>
+
 <h2>Daftar Bab Buku 25</h2>
-
-<p><strong>Batas Cakupan:</strong> Enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); boson gauge (gamma, W, Z, gluon); Higgs boson; keluarga generasi. TIDAK membahas TQM detail (di cabang Fisika Kuantum)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</h2></summary>
+<summary><h2>Bab 1: Sejarah Penemuan Partikel dan Lahirnya Model Standar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menelusuri tonggak eksperimen dari penemuan elektron dan inti atom hingga penyusunan Model Standar sebagai kerangka terpadu partikel elementer.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Dari Elektron hingga Nukleon: Era Klasik Atomik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan penemuan elektron, proton, dan neutron sebagai blok penyusun materi biasa.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark.</p>
+  <p>Menjelaskan penemuan elektron, proton, dan neutron sebagai blok penyusun materi biasa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Rasio muatan-massa elektron oleh Thomson (1897).</li>
+    <li>Hamburan alfa Rutherford (1911) menyingkap inti padat bermuatan positif.</li>
+    <li>Penemuan neutron oleh Chadwick (1932) memecahkan teka-teki massa inti.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>e/m<sub>e</sub> [C/kg], m<sub>p</sub> &asymp; 938.27 MeV/c<sup>2</sup>, m<sub>n</sub> &asymp; 939.57 MeV/c<sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan eksperimen tetes minyak Millikan dan defleksi magnetik untuk memisahkan muatan serta massa. Sumber: Griffiths, D. J. (2008, Introduction to Elementary Particles, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung selisih energi massa (m<sub>n</sub> &minus; m<sub>p</sub>)c<sup>2</sup> (hasil: ~1.29 MeV). Latihan: mengapa elektron bebas tidak dapat terkurung stabil di dalam inti?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model kuantum atom hidrogen rinci berada di cabang Fisika Atom dan Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Prasyarat: fisika modern pengantar. Mengantar ke Subbab 1.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap proton dan neutron tidak memiliki struktur internal lebih kecil.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Penemuan Antiparticle, Neutrino, dan Meson Kosmik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan lahirnya konsep antimateri, partikel hantu neutrino, serta meson dari sinar kosmik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan lahirnya konsep antimateri, partikel hantu neutrino, serta meson dari sinar kosmik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Positron (e<sup>+</sup>) ditemukan Anderson (1932) selaras prediksi persamaan Dirac.</li>
+    <li>Hipotesis neutrino Pauli (1930) menyelamatkan kekekalan energi peluruhan beta.</li>
+    <li>Penemuan muon (1937) dan pion (1947) memicu kebingungan 'kebun binatang partikel'.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>e<sup>+</sup>, &nu;<sub>e</sub>, &mu;<sup>&plusmn;</sup>, &pi;<sup>&plusmn;,0</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Analisis spektrum energi kontinu elektron peluruhan beta dibanding prediksi dua benda. Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung energi kinetik maksimum foton anihilasi pasangan e<sup>+</sup>e<sup>&minus;</sup> saat diam (hasil: dua foton masing-masing 511 keV). Latihan: jelaskan mengapa pion semula salah diidentifikasi sebagai muon.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami penurunan kovaransi persamaan Dirac empat komponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan pembahasan lepton dan hadron pada Bab 2–4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyebut neutrino tidak berinteraksi sama sekali padahal masih berinteraksi lemah.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Ledakan Kebun Binatang Hadron dan Partikel Aneh</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas penemuan kaon dan hiperon berumur panjang yang memicu bilangan kuantum keanehan (strangeness).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membahas penemuan kaon dan hiperon berumur panjang yang memicu bilangan kuantum keanehan (strangeness).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Partikel seperti K<sup>0</sup> dan &Lambda;<sup>0</sup> diproduksi cepat (10<sup>&minus;23</sup> s) via interaksi kuat.</li>
+    <li>Namun meluruh lambat (10<sup>&minus;10</sup> s) melalui interaksi lemah.</li>
+    <li>Gell-Mann dan Nishijima mengusulkan kekekalan bilangan strangeness S pada gaya kuat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>S (strangeness), waktu hidup kuat (~10<sup>&minus;23</sup> s) vs lemah (~10<sup>&minus;10</sup> s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan aturan produksi asosiasi &pi;<sup>&minus;</sup> + p &rarr; K<sup>0</sup> + &Lambda;<sup>0</sup> dengan &Delta;S = 0. Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Verifikasi kekekalan S pada reaksi &pi;<sup>&minus;</sup> + p &rarr; K<sup>+</sup> + &Sigma;<sup>&minus;</sup> (S<sub>total</sub> = 0 &rarr; (+1)+(&minus;1) = 0). Latihan: bandingkan dengan peluruhan &Lambda;<sup>0</sup> &rarr; p + &pi;<sup>&minus;</sup> (&Delta;S = +1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Multiplet SU(3) diulas lebih mendalam pada Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: partikel Fundamental: Fermion, Boson, dan Keluarga Quark untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menghubungkan era sinar kosmik menuju akselerator energi tinggi.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap waktu hidup 10<sup>&minus;10</sup> detik terlalu cepat untuk terdeteksi ruang gelembung.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Quark, Hamburan Inelastik Dalam, dan Konfirmasi Eksperimental</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan peralihan quark dari skema matematis Gell-Mann–Zweig menjadi entitas fisik teramati di SLAC.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan peralihan quark dari skema matematis Gell-Mann–Zweig menjadi entitas fisik teramati di SLAC.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Eksperimen DIS (1968–1972) menembakkan elektron berenergi GeV ke proton.</li>
+    <li>Pola hamburan sudut besar menunjukkan tiga pusat titik keras (parton).</li>
+    <li>Revolusi November 1974 (penemuan J/&psi;) mengonfirmasi quark charm (c).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>x Bjorken, Q<sup>2</sup> transfer momentum empat, fungsi struktur proton.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan penskalaan Bjorken F<sub>2</sub>(x, Q<sup>2</sup>) &rarr; F<sub>2</sub>(x) pada energi tinggi terhadap faktor bentuk elastik. Sumber: Navas et al., PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa rasio hamburan elektron-proton pada sudut besar jauh melampaui prediksi proton homogen. Latihan: sebutkan alasan penemuan J/&psi; meyakinkan komunitas tentang quark nyata.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Evolusi persamaan DGLAP tidak diturunkan penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Fondasi bagi seluruh pembahasan quark Bab 6–9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan parton hanya dengan quark tanpa menyertakan gluon pembawa setengah momentum proton.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Lengkap Model Standar dan Skala Energi Terkini</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum arsitektur final Model Standar: 12 fermion materi, 4 jenis boson gauge, dan 1 boson Higgs.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum arsitektur final Model Standar: 12 fermion materi, 4 jenis boson gauge, dan 1 boson Higgs.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga generasi quark dan lepton yang berlipat ganda hanya dalam massa.</li>
+    <li>Penemuan boson W/Z (1983), quark top (1995), neutrino tau (2000), dan Higgs (2012).</li>
+    <li>Keterbatasan konseptual seperti tidak adanya gravitasi kuantum dan materi gelap.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grup simetri SU(3)<sub>C</sub> &times; SU(2)<sub>L</sub> &times; U(1)<sub>Y</sub>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Klasifikasikan setiap partikel fundamental menurut spin, muatan listrik, warna, dan generasi. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung total jenis medan fundamental Model Standar (tanpa menghitung antipartikel dan variasi warna secara terpisah). Latihan: sebutkan dua fenomena kosmologi yang belum dijelaskan Model Standar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perumusan Lagrangian QFT penuh (ranah Fisika Kuantum).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan menjadi peta induk Bab 2–20.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan proton, neutron, atau foton ke dalam satu kategori yang sama sebagai fermion dasar.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h2></summary>
+<summary><h2>Bab 2: Satuan Alam, Relativitas Khusus, dan Kinematika Partikel</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah; Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mempersiapkan perangkat kuantitatif wajib: sistem satuan &hbar;=c=1, vektor empat momentum, massa invarian, energi ambang produksi, dan diagram Feynman dasar.</p>
 
   <details>
-  <summary><h3>A. Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konversi Satuan Alam dan Besaran Energi-Jarak</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyederhanakan persamaan relativistik dengan menetapkan &hbar; = c = 1.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enam quark (u — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyederhanakan persamaan relativistik dengan menetapkan &hbar; = c = 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian enam quark (u dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Dimensi energi, massa, dan momentum seluruhnya dinyatakan dalam eV/MeV/GeV.</li>
+    <li>Panjang dan waktu memiliki dimensi [E<sup>&minus;1</sup>].</li>
+    <li>Faktor konversi kunci: &hbar;c &asymp; 197.327 MeV&middot;fm.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>&hbar;c = 197.3 MeV&middot;fm, (&hbar;c)<sup>2</sup> = 0.3894 mb&middot;GeV<sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konversikan penampang lintan &sigma; dalam GeV<sup>&minus;2</sup> menjadi milibarn (mb) memakai faktor 0.3894. Sumber: Griffiths (2008, Bab 3, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung jari-jari Compton tereduksi proton (&hbar;/m<sub>p</sub>c) dalam femtometer (hasil: ~0.21 fm). Latihan: ubah energi 125 GeV menjadi panjang gelombang ekivalen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya konvensi praktis; tidak mengulang teori relativitas dari awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok hubungan dasar enam quark (u pada subbab ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (enam quark (u; enam lepton (e) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Wajib dikuasai sebelum seluruh perhitungan Bab 3–19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), kekeliruan khas pembaca adalah tertukar antara enam quark (u dan enam lepton (e, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengembalikan faktor &hbar; atau c saat membandingkan hasil terhadap alat ukur SI.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah</h3></summary>
+  <summary><h3>B. Vektor Empat Momentum dan Massa Invarian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan invariansi Lorentz hasil kali dalam p<sup>&mu;</sup>p<sub>&mu;</sub> = E<sup>2</sup> &minus; |p|<sup>2</sup>c<sup>2</sup>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan invariansi Lorentz hasil kali dalam p<sup>&mu;</sup>p<sub>&mu;</sub> = E<sup>2</sup> &minus; |p|<sup>2</sup>c<sup>2</sup>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme enam quark (u dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok nu) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Massa invarian sistem multi-partikel M<sup>2</sup> = (&Sigma;E<sub>i</sub>)<sup>2</sup> &minus; |&Sigma;p<sub>i</sub>|<sup>2</sup>.</li>
+    <li>Massa invarian bernilai sama di semua kerangka inersia laboratorium maupun pusat massa.</li>
+    <li>Dasar pencarian resonansi boson Z dan Higgs lewat puncak spektrum massa invarian.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>p<sup>&mu;</sup> = (E, p<sub>x</sub>, p<sub>y</sub>, p<sub>z</sub>), s = (p<sub>1</sub>+p<sub>2</sub>)<sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung massa invarian sistem dua foton dari peluruhan &pi;<sup>0</sup> atau H &rarr; &gamma;&gamma;: M = &radic;[2E<sub>1</sub>E<sub>2</sub>(1&minus;cos&theta;)]. Sumber: Griffiths (2008, Bab 3, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua foton berenergi 60 GeV dan 65 GeV terdeteksi membentuk sudut 180&deg;. Hitung M (hasil: ~124.9 GeV, sesuai massa Higgs). Latihan: tunjukkan M = 0 untuk foton tunggal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Variabel Mandelstam t dan u hanya diulas sekilas di Subbab 2.C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai untuk menganalisis peluruhan boson W, Z, dan Higgs di Bab 15–16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), kekeliruan khas pembaca adalah tertukar antara enam quark (u dan enam lepton (e, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjumlahkan massa diam partikel anak alih-alih vektor empat momentum totalnya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>C. Tumbukan Target Diam versus Penumbuk (Collider)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan alasan fisika mengapa LHC menggunakan berkas berlawanan arah ketimbang target diam.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Menunjukkan alasan fisika mengapa LHC menggunakan berkas berlawanan arah ketimbang target diam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung enam quark (u pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pada target diam, energi pusat massa &radic;s tumbuh hanya sebanding &radic;(2m<sub>t</sub>E<sub>beam</sub>).</li>
+    <li>Pada collider simetris, seluruh energi berkas tersedia: &radic;s = 2E<sub>beam</sub>.</li>
+    <li>Kenaikan energi efektif memungkinkan penciptaan partikel masif seperti top quark dan Higgs.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>&radic;s [GeV/TeV], energi ambang E<sub>th</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan &radic;s untuk proton 7 TeV pada target diam proton vs collider 7+7 TeV. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung E<sub>beam</sub> target diam yang dibutuhkan untuk menyamai collider LHC 13.6 TeV (hasil: ~9.8&times;10<sup>7</sup> GeV!). Latihan: sebutkan kerugian collider terkait luminositas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optik magnet suprakonduktor LHC di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Meneruskan Bab 2.B ke peluruhan dua benda Subbab 2.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira energi total yang dapat diubah menjadi massa baru di target diam sama dengan E<sub>beam</sub>.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>D. Kinematika Peluruhan Dua Benda dan Tiga Benda</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan energi serta momentum tetap partikel anak pada peluruhan A &rarr; B + C.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan energi serta momentum tetap partikel anak pada peluruhan A &rarr; B + C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enam quark (u dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pada kerangka diam induk A, momentum anak |p<sub>B</sub>| = |p<sub>C</sub>| bernilai tunggal diskret.</li>
+    <li>Energi anak E<sub>B</sub> = (m<sub>A</sub><sup>2</sup> + m<sub>B</sub><sup>2</sup> &minus; m<sub>C</sub><sup>2</sup>)/(2m<sub>A</sub>).</li>
+    <li>Sebaliknya peluruhan tiga benda (mis. beta) menghasilkan spektrum energi kontinu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>m<sub>A</sub> &gt; m<sub>B</sub> + m<sub>C</sub>, diagram Dalitz 3-benda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Turunkan E<sub>B</sub> memakai kekekalan empat momentum p<sub>C</sub><sup>2</sup> = (p<sub>A</sub>&minus;p<sub>B</sub>)<sup>2</sup>. Sumber: Griffiths (2008, Bab 3, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung energi muon dari peluruhan &pi;<sup>+</sup> &rarr; &mu;<sup>+</sup> + &nu;<sub>&mu;</sub> (m<sub>&pi;</sub>=139.6 MeV, m<sub>&mu;</sub>=105.7 MeV, m<sub>&nu;</sub>&asymp;0; hasil: E<sub>&mu;</sub> &asymp; 109.8 MeV). Latihan: mengapa spektrum elektron peluruhan beta kontinu?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami dinamika matriks elemen tiga benda lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Terpakai pada fisika pion, muon, dan tau di Bab 5 serta Bab 12.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membagi energi massa induk m<sub>A</sub>/2 untuk anak yang bermassa berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>E. Diagram Feynman sebagai Peta Proses Interaksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan bacaan kualitatif garis eksternal, garis internal (propagator), dan simpul (vertex).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkenalkan bacaan kualitatif garis eksternal, garis internal (propagator), dan simpul (vertex).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai enam quark (u dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Garis lurus berpanah mewakili fermion (panah mundur berarti antifermion).</li>
+    <li>Garis gelombang (&gamma;), putus-putus (W/Z/H), dan keriting (gluon) mewakili boson.</li>
+    <li>Setiap simpul wajib mematuhi kekekalan muatan, momentum, dan bilangan lepton/baryon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Simpul (vertex), konstanta kopling g, diagram pohon (tree-level).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun urutan pembacaan proses: tentukan partikel masuk/keluar, hubungkan lewat propagator valid sesuai jenis gaya. Sumber: Griffiths (2008, Bab 2, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Gambarkan secara teks simpul dasar untuk e<sup>&minus;</sup>e<sup>+</sup> &rarr; &mu;<sup>&minus;</sup>&mu;<sup>+</sup> via foton virtual dan peluruhan beta neutron d &rarr; u + W<sup>&minus;</sup>. Latihan: sebutkan syarat diagram orde terendah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan integral loop QFT dan renormalisasi tidak dibahas (cabang Fisika Kuantum).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) untuk dipakai pada bab berikutnya, "Keterkaitan keluarga generasi dengan bahasan lain di buku ini". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 2 dan dipakai sebagai bahasa visual seluruh sisa buku.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membaca garis diagram Feynman sebagai lintasan klasik partikel di dalam ruang-waktu nyata.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Keterkaitan keluarga generasi dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 3: Fermion versus Boson: Spin dan Statistik Kuantum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar keluarga generasi; Mekanisme keluarga generasi langkah demi langkah; Penerapan keluarga generasi pada kasus nyata; Pertanyaan terbuka terkait keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan keluarga generasi dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedah klasifikasi paling fundamental di alam semesta berdasarkan momentum sudut intrinsik (spin) dan perilaku kolektif banyak partikel.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar keluarga generasi</h3></summary>
+  <summary><h3>A. Momentum Sudut Intrinsik (Spin) dan Kuantisasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bilangan kuantum spin s setengah bulat versus bulat sebagai sifat intrinsik tak terubah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bilangan kuantum spin s setengah bulat versus bulat sebagai sifat intrinsik tak terubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar keluarga generasi pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Semua quark dan lepton memiliki spin s = 1/2 (dua proyeksi m<sub>s</sub> = &plusmn;1/2).</li>
+    <li>Boson gauge (&gamma;, W, Z, g) memiliki spin s = 1; boson Higgs memiliki spin s = 0.</li>
+    <li>Spin partikel menentukan respon terhadap medan magnet (momen magnetik) dan simetri tukar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>S = &radic;[s(s+1)]&hbar;, proyeksi S<sub>z</sub> = m<sub>s</sub>&hbar;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan jumlah keadaan polarisasi: partikel bermassa spin-1 memiliki 3 keadaan; foton tak bermassa hanya 2. Sumber: Griffiths (2008, Bab 4, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan keluarga generasi dengan bahasan lain di buku ini diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung besar vektor spin |S| dalam satuan &hbar; untuk elektron (s=1/2) dan boson W<sup>+</sup> (s=1). Latihan: mengapa foton kehilangan proyeksi m<sub>s</sub> = 0?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan keluarga generasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme keluarga generasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan grup Lorentz SU(2)&times;SU(2) tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme keluarga generasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan keluarga generasi dengan bahasan lain di buku ini dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar pemisahan materi (fermion) dan gaya (boson).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membayangkan spin elektron sebagai bola padat berputar pada sumbunya melebihi laju cahaya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme keluarga generasi langkah demi langkah</h3></summary>
+  <summary><h3>B. Prinsip Eksklusi Pauli dan Antimetri Fungsi Gelombang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan konsekuensi tanda minus saat dua fermion identik dipertukarkan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini.</p>
+  <p>Menguraikan konsekuensi tanda minus saat dua fermion identik dipertukarkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme keluarga generasi langkah demi langkah dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>&Psi;(2,1) = &minus;&Psi;(1,2) melarang dua fermion identik menduduki keadaan kuantum persis sama.</li>
+    <li>Menjelaskan kestabilan tabel periodik atom, struktur inti, hingga tekanan degenerasi bintang katai putih.</li>
+    <li>Pada quark identik (mis. &Delta;<sup>++</sup> = uuu), warna menyelamatkan prinsip Pauli.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan keluarga generasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Antisimetri tukar, tekanan degenerasi Fermi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji simetri kombinasi spin-ruang-warna untuk sistem tiga quark identik dalam baryon. Sumber: Krane (1988, Introductory Nuclear Physics, Bab 18, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jelaskan mengapa keadaan uuu dengan spin sejajar 3/2 dan l=0 wajib memiliki bagian warna antisimetris penuh. Latihan: sebutkan dampaknya bila elektron bersifat boson.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan keluarga generasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keluarga generasi") dan subbab berikutnya ("Penerapan keluarga generasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema spin-statistik QFT penuh berada di luar ruang lingkup buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keluarga generasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
+  <p>Mendasari konsep muatan warna quark di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga generasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menyertakan faktor warna saat memeriksa antisimetri hadron baryon.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan keluarga generasi pada kasus nyata</h3></summary>
+  <summary><h3>C. Statistik Fermi-Dirac versus Bose-Einstein</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan distribusi okupansi tingkat energi pada suhu hingga nol mutlak.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan distribusi okupansi tingkat energi pada suhu hingga nol mutlak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan keluarga generasi pada kasus nyata dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Fermion memenuhi n<sub>FD</sub> = 1/[exp((E&minus;&mu;)/k<sub>B</sub>T) + 1] (maksimum 1 partikel/state).</li>
+    <li>Boson memenuhi n<sub>BE</sub> = 1/[exp((E&minus;&mu;)/k<sub>B</sub>T) &minus; 1] (bisa menumpuk tak terbatas).</li>
+    <li>Penumpukan boson mendasari radiasi laser koheren serta kondensat Bose-Einstein.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan keluarga generasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>n<sub>FD</sub>(E), n<sub>BE</sub>(E), energi Fermi E<sub>F</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan batas T &rarr; 0 untuk distribusi FD (fungsi tangga) vs BE (akumulasi keadaan dasar). Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Evaluasi peluang hunian FD tepat pada E = &mu; untuk sembarang suhu T &gt; 0 (hasil: 0.5). Latihan: beri dua contoh fenomena makroskopik boson.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme keluarga generasi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi superkonduktor pasangan Cooper diulas di Fisika Zat Padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keluarga generasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
+  <p>Menghubungkan sifat mikroskopik partikel dengan fisika statistik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga generasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerapkan rumus Boltzmann klasik pada gas elektron padat suhu rendah.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait keluarga generasi</h3></summary>
+  <summary><h3>D. Antipartikel, Kiralitas, dan Helisitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan proyeksi spin terhadap arah gerak (helisitas) dari sifat invarian Lorentz (kiralitas).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan proyeksi spin terhadap arah gerak (helisitas) dari sifat invarian Lorentz (kiralitas).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keluarga generasi dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Helisitas h = (S&middot;p)/|p| bernilai +1/2 (tangan kanan) atau &minus;1/2 (tangan kiri).</li>
+    <li>Untuk partikel tak bermassa, helisitas sama dengan kiralitas dan invarian pengamat.</li>
+    <li>Interaksi lemah bermuatan (W<sup>&plusmn;</sup>) hanya mengikat fermion kiral kiri dan antifermion kiral kanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan keluarga generasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Helisitas h, operator kiralitas P<sub>L,R</sub> = (1 &mp; &gamma;<sub>5</sub>)/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tunjukkan mengapa pengamat lebih cepat dapat membalik helisitas partikel bermassa tetapi tidak partikel tak bermassa. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan keluarga generasi dengan bahasan lain di buku ini yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan penekanan helisitas yang membuat pion bermuatan lebih suka meluruh ke muon (&pi;&rarr;&mu;&nu;) daripada elektron (&pi;&rarr;e&nu;). Latihan: bedakan &nu;<sub>L</sub> dari &nu;&macr;<sub>R</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan keluarga generasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan keluarga generasi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aljebra matriks Dirac 4&times;4 tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keluarga generasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keluarga generasi dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keluarga generasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
+  <p>Menjelaskan pelanggaran paritas gaya lemah pada Bab 14–15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga generasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan helisitas secara mutlak dengan kiralitas untuk quark top atau lepton tau yang sangat masif.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam keluarga generasi</h3></summary>
+  <summary><h3>E. Peran Fundamental: Penyusun Materi vs Pembawa Gaya</h3></summary>
+
+  <p><strong>Catatan:</strong> Menegaskan pembagian kerja antara fermion sebagai zat penyusun dan boson sebagai mediator interaksi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini.</p>
+  <p>Menegaskan pembagian kerja antara fermion sebagai zat penyusun dan boson sebagai mediator interaksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keluarga generasi dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Fermion membentuk proton, neutron, atom, dan seluruh struktur terlihat.</li>
+    <li>Boson gauge dipertukarkan untuk mentransmisikan gaya elektromagnetik, kuat, dan lemah.</li>
+    <li>Boson Higgs bertindak khusus sebagai pemberi massa melalui mekanisme perusakan simetri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada keterkaitan keluarga generasi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>12 fermion (6 quark + 6 lepton), 12 boson gauge, 1 Higgs.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Buat tabel pemetaan massa, spin, dan rentang jangkauan gaya dari keempat mediator gaya. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan keluarga generasi dengan bahasan lain di buku ini diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bandingkan jangkauan gaya foton (m=0 &rarr; &infin;) dengan boson W (m=80.4 GeV &rarr; ~10<sup>&minus;18</sup> m). Latihan: mengapa gravitasi belum masuk daftar terkonfirmasi Model Standar?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan keluarga generasi") dan subbab berikutnya ("Sintesis sementara mengenai keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Spekulasi graviton spin-2 hanya disinggung sebagai catatan luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan keluarga generasi dengan bahasan lain di buku ini dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 3 dan membuka katalog rinci lepton pada Bab 4–5.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian keterkaitan keluarga generasi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai keluarga generasi dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan keluarga generasi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan keluarga generasi dengan bahasan lain di buku ini diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan keluarga generasi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan keluarga generasi dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami higgs boson". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan keluarga generasi dengan bahasan lain di buku ini dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap elektron di dalam atom 'terdiri dari' foton karena adanya interaksi elektromagnetik.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami higgs boson</h2></summary>
+<summary><h2>Bab 4: Keluarga Lepton: Elektron, Muon, dan Tau</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui bukti, data, dan contoh pendukung higgs boson; Batas keabsahan dan kegagalan model higgs boson; Teknik pengukuran yang terkait dengan higgs boson; Perbandingan dengan pendekatan lain dalam higgs boson. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami higgs boson sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mempelajari ketiga lepton bermuatan: sifat universalitas lepton, massa, anomali momen magnetik muon, serta produksi dan peluruhan cepat lepton tau.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung higgs boson</h3></summary>
+  <summary><h3>A. Ciri Umum Lepton dan Ketidakterlibatan pada Gaya Kuat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan batas definisi lepton sebagai fermion yang buta terhadap muatan warna (QCD).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian perbandingan pendekatan dalam memahami higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami higgs boson.</p>
+  <p>Menjelaskan batas definisi lepton sebagai fermion yang buta terhadap muatan warna (QCD).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami higgs boson</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung higgs boson pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Lepton berinteraksi melalui gaya elektromagnetik (jika bermuatan), lemah, dan gravitasi.</li>
+    <li>Ketiadaan muatan warna membuat lepton dapat diamati bebas tanpa kurungan (confinement).</li>
+    <li>Enam lepton terbagi menjadi tiga pasangan doublet (e,&nu;<sub>e</sub>), (&mu;,&nu;<sub>&mu;</sub>), dan (&tau;,&nu;<sub>&tau;</sub>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah higgs boson, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — higgs boson — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami higgs boson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Muatan listrik Q = &minus;1 (e,&mu;,&tau;) atau 0 (&nu;), warna = netral.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks higgs boson.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada higgs boson, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi kekekalan bilangan lepton rasa L<sub>e</sub>, L<sub>&mu;</sub>, L<sub>&tau;</sub> pada reaksi standar tanpa osilasi neutrino. Sumber: Griffiths (2008, Bab 1 &amp; 4, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami higgs boson yang memuat higgs boson: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada higgs boson baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada higgs boson diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada higgs boson, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji apakah reaksi &mu;<sup>&minus;</sup> &rarr; e<sup>&minus;</sup> + &gamma; diizinkan dalam Model Standar minimal (hasil: dilarang karena &Delta;L<sub>&mu;</sub>=&minus;1, &Delta;L<sub>e</sub>=+1). Latihan: bandingkan jumlah interaksi lepton bermuatan vs neutrino.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami higgs boson. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fenomena osilasi neutrino yang melanggar kekekalan rasa dibahas di Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, higgs boson meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami higgs boson. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model higgs boson</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian perbandingan pendekatan dalam memahami higgs boson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai higgs boson — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami higgs boson</li>
-    <li>Pokok kegagalan model higgs boson pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah higgs boson, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — higgs boson — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami higgs boson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks higgs boson.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada higgs boson, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami higgs boson yang memuat higgs boson: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada higgs boson baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada higgs boson diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada higgs boson, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung higgs boson") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan higgs boson</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian perbandingan pendekatan dalam memahami higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami higgs boson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan higgs boson dalam perbandingan pendekatan dalam memahami higgs boson</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: higgs boson dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — higgs boson — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami higgs boson. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada higgs boson bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal higgs boson dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami higgs boson diambil kasus yang memuat higgs boson, lalu higgs boson dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data higgs boson dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga higgs boson harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model higgs boson") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami higgs boson dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memasuki analisis mendalam tiap generasi lepton.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada higgs boson, kekeliruan khas pembaca adalah tertukar antara higgs boson dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengelompokkan muon sebagai sejenis meson karena massanya mirip pion.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam higgs boson</h3></summary>
+  <summary><h3>B. Elektron: Standar Stabilitas dan Momen Magnetik Anomali</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas ketahanan absolut elektron sebagai lepton bermuatan teringan dan uji presisi QED.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian perbandingan pendekatan dalam memahami higgs boson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok higgs boson tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengulas ketahanan absolut elektron sebagai lepton bermuatan teringan dan uji presisi QED.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam higgs boson dalam perbandingan pendekatan dalam memahami higgs boson</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Massa m<sub>e</sub> = 0.51099895 MeV/c<sup>2</sup> dan batas bawah waktu hidup &gt;6.6&times;10<sup>28</sup> tahun.</li>
+    <li>Rasio giromagnetik Dirac g = 2 mendapat koreksi radiatif anomali a<sub>e</sub> = (g&minus;2)/2.</li>
+    <li>Kesesuaian teori QED dan eksperimen mencapai lebih dari 10 angka desimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti higgs boson sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m<sub>e</sub>, g = 2(1 + a<sub>e</sub>), &alpha; &asymp; 1/137.036.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur higgs boson diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi higgs boson pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan suku orde pertama Schwinger a<sub>e</sub> &asymp; &alpha;/(2&pi;) &asymp; 0.0011614 untuk mengecek anomali elektron. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus higgs boson dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada higgs boson, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data higgs boson yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang higgs boson dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung nilai &alpha;/(2&pi;) dari &alpha; = 1/137.036 dan bandingkan dengan nilai terukur ~0.00115965. Latihan: mengapa kekekalan muatan menjamin elektron tidak bisa meluruh ke partikel lebih ringan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan higgs boson") dan subbab berikutnya ("Sintesis sementara mengenai higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan Feynman loop orde tinggi berada di Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil higgs boson sebagai bahan mentahnya.</p>
+  <p>Menjadi tolok ukur bagi generasi kedua (muon) di Subbab 4.C.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira nilai g elektron tepat sama dengan 2 tanpa memperhitungkan awan partikel virtual.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai higgs boson</h3></summary>
+  <summary><h3>C. Muon: Saudara Berat Elektron dan Peluruhan Lemah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis sifat fisika muon sebagai penguji presisi gravitasi/BSM dan partikel sinar kosmik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian perbandingan pendekatan dalam memahami higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami higgs boson.</p>
+  <p>Menganalisis sifat fisika muon sebagai penguji presisi gravitasi/BSM dan partikel sinar kosmik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai higgs boson dalam perbandingan pendekatan dalam memahami higgs boson</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Massa m<sub>&mu;</sub> = 105.66 MeV/c<sup>2</sup> (~207 m<sub>e</sub>) dan waktu hidup &tau;<sub>&mu;</sub> = 2.197 &mu;s.</li>
+    <li>Hampir 100% meluruh lewat &mu;<sup>&minus;</sup> &rarr; e<sup>&minus;</sup> + &nu;&macr;<sub>e</sub> + &nu;<sub>&mu;</sub>.</li>
+    <li>Dilatasi waktu relativistik memungkinkan muon kosmik atmosfer mencapai permukaan bumi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: higgs boson dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>&tau;<sub>&mu;</sub> = 2.197 &mu;s, &gamma; = E/(m<sub>&mu;</sub>c<sup>2</sup>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada higgs boson bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal higgs boson dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung jarak tempuh rata-rata L = &gamma;&beta;c&tau;<sub>&mu;</sub> untuk muon berenergi 10 GeV. Sumber: Griffiths (2008, Bab 3, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami higgs boson diambil kasus yang memuat higgs boson, lalu higgs boson dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data higgs boson dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga higgs boson harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tanpa relativitas, muon bergerak hampir c hanya menempuh ~660 m; dengan E=10 GeV (&gamma;&asymp;95), hitung jarak aktual (hasil: ~62 km). Latihan: sebutkan mengapa eksperimen muon (g&minus;2) menarik bagi fisika baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami higgs boson. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian analisis data eksperimen Fermilab Muon g&minus;2 tidak diulas penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami higgs boson untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang higgs boson". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami higgs boson dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori relativitas Bab 2 dengan pengamatan alam nyata.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan ketiga partikel akhir sehingga salah mengira spektrum elektron muon bersifat monokromatik.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Lepton Tau: Generasi Ketiga dan Kanal Peluruhan Hadronik</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas lepton terberat yang massanya melebihi proton sehingga mampu meluruh ke hadron ringan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membahas lepton terberat yang massanya melebihi proton sehingga mampu meluruh ke hadron ringan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Massa m<sub>&tau;</sub> = 1776.86 MeV/c<sup>2</sup> (~3477 m<sub>e</sub>) dengan waktu hidup amat singkat 2.90&times;10<sup>&minus;13</sup> s.</li>
+    <li>Saluran peluruhan mencakup leptonik (~35%: ke e atau &mu;) dan semi-hadronik (~65%: pion/kaon).</li>
+    <li>Berperan penting dalam identifikasi jalur peluruhan Higgs (H &rarr; &tau;<sup>+</sup>&tau;<sup>&minus;</sup>).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>m<sub>&tau;</sub> = 1.777 GeV, &tau;<sub>&tau;</sub> = 290.3 fs, c&tau; = 87 &mu;m.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan panjang peluruhan rata-rata &gamma;c&tau; untuk menilai bagaimana detektor silikon menemukan vertex sekunder tau. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung jarak terbang rata-rata tau 40 GeV (&gamma; &asymp; 22.5 &rarr; ~1.96 mm). Latihan: mengapa e dan &mu; tidak dapat meluruh menjadi pion sedangkan &tau; dapat?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rekonstruksi jet tau pada algoritma kalorimeter LHC tidak dibahas rinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi trio lepton bermuatan menuju universalitas Subbab 4.E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua lepton hanya bisa meluruh ke lepton lain semata.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Universalitas Lepton dan Rasio Percabangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguji prinsip bahwa foton, Z, dan W berpasangan dengan kekuatan identik ke e, &mu;, dan &tau;.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguji prinsip bahwa foton, Z, dan W berpasangan dengan kekuatan identik ke e, &mu;, dan &tau;.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstanta kopling g<sub>e</sub> = g<sub>&mu;</sub> = g<sub>&tau;</sub> = g<sub>W</sub> dalam Model Standar.</li>
+    <li>Peluruhan W<sup>&minus;</sup> &rarr; l<sup>&minus;</sup>&nu;&macr;<sub>l</sub> memiliki branching ratio hampir sama (~10.8% tiap rasa).</li>
+    <li>Selisih kecil rasio peluruhan &tau; ke e vs &mu; berasal murni dari faktor ruang fase massa.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>BR(Z &rarr; l<sup>+</sup>l<sup>&minus;</sup>) &asymp; 3.37% per rasa, R<sub>&tau;</sub> = &Gamma;(&tau;&rarr;&mu;)/&Gamma;(&tau;&rarr;e).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan laju peluruhan &Gamma;(Z&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>)/&Gamma;(Z&rarr;e<sup>+</sup>e<sup>&minus;</sup>) &asymp; 1 dengan data PDG terkini. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung total fraksi peluruhan leptonik Z<sup>0</sup> untuk ketiga rasa bermuatan (hasil: ~10.1%). Latihan: mengapa uji peluruhan B-meson meneliti kemungkinan pelanggaran universalitas lepton?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Anomali B-meson terbaru di luar Model Standar hanya disebut sebagai konteks terbuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4; mengantar ke misteri neutrino pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjelaskan beda umur hidup muon dan tau sebagai akibat beda gaya lemah alih-alih faktor skala massa m<sup>5</sup>.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang higgs boson</h2></summary>
+<summary><h2>Bab 5: Neutrino, Rasa Lepton, dan Fenomena Osilasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar higgs boson; Bukti, data, dan contoh pendukung higgs boson; Penerapan higgs boson pada kasus nyata; Batas keabsahan dan kegagalan model higgs boson. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang higgs boson sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan ketiga rasa neutrino, bukti massa tak nol melalui osilasi kuanta, teka-teki neutrino matahari, serta sifat Dirac versus Majorana.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar higgs boson</h3></summary>
+  <summary><h3>A. Tiga Rasa Neutrino dan Bukti Lebar Puncak Boson Z</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bukti eksperimental LEP bahwa hanya terdapat tepat tiga keluarga neutrino ringan aktif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian salah tafsir yang lazim tentang higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang higgs boson.</p>
+  <p>Menjelaskan bukti eksperimental LEP bahwa hanya terdapat tepat tiga keluarga neutrino ringan aktif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang higgs boson</li>
-    <li>Pokok hubungan dasar higgs boson pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Setiap lepton bermuatan berpasangan dengan neutrino netral: &nu;<sub>e</sub>, &nu;<sub>&mu;</sub>, &nu;<sub>&tau;</sub>.</li>
+    <li>Lebar peluruhan tak tampak (invisible width) boson Z<sup>0</sup> terukur sebesar ~499 MeV.</li>
+    <li>Nilai tersebut cocok tepat dengan N<sub>&nu;</sub> = 2.984 &plusmn; 0.008 &asymp; 3 generasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: higgs boson dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — higgs boson — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang higgs boson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N<sub>&nu;</sub> = 2.984, &Gamma;(Z&rarr;&nu;&nu;&macr;) &asymp; 167 MeV per rasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada higgs boson bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal higgs boson dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung N<sub>&nu;</sub> = &Gamma;<sub>inv</sub> / &Gamma;<sub>&nu;1,teori</sub>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang higgs boson diambil kasus yang memuat higgs boson, lalu higgs boson dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data higgs boson dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga higgs boson harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika ada generasi keempat bermassa m<sub>&nu;</sub> &lt; m<sub>Z</sub>/2, berapa tambahan lebar puncak Z? (hasil: ~167 MeV). Latihan: mengapa eksperimen LEP tidak bisa melihat neutrino bermassa di atas 46 GeV?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang higgs boson. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas jumlah spesies neutrino kosmologis CMB (N<sub>eff</sub>) hanya disinggung ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, higgs boson meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang higgs boson. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang higgs boson dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani Bab 4 ke sifat massa neutrino Subbab 5.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada higgs boson, kekeliruan khas pembaca adalah tertukar antara higgs boson dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap ketiga neutrino memiliki massa persis nol sebagai hukum mutlak alam.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung higgs boson</h3></summary>
+  <summary><h3>B. Penampang Lintan Lemah dan Tantangan Deteksi Neutrino</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan kecilnya probabilitas interaksi neutrino sehingga memerlukan detektor raksasa bawah tanah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian salah tafsir yang lazim tentang higgs boson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai higgs boson — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan kecilnya probabilitas interaksi neutrino sehingga memerlukan detektor raksasa bawah tanah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang higgs boson</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung higgs boson pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penampang neutrino berenergi MeV hanya ~10<sup>&minus;44</sup> cm<sup>2</sup> (triliun kali lebih kecil dari foton).</li>
+    <li>Rata-rata neutrino dapat menembus lembaran timbal setebal tahun cahaya tanpa terhenti.</li>
+    <li>Detektor seperti Super-Kamiokande memakai puluhan kiloton air murni dan ribuan PMT.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti higgs boson sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — higgs boson — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang higgs boson. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>&sigma;<sub>&nu;</sub> [cm<sup>2</sup>], radiasi Cherenkov, luminositas sumber.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur higgs boson diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi higgs boson pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan panjang bebas rata-rata &lambda; = 1/(n&sigma;) untuk memperkirakan jarak tempuh neutrino di timbal padat. Sumber: Krane (1988, Bab 9, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus higgs boson dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada higgs boson, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data higgs boson yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang higgs boson dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk n &asymp; 3.3&times;10<sup>22</sup> atom/cm<sup>3</sup> dan &sigma; = 10<sup>&minus;43</sup> cm<sup>2</sup>, hitung &lambda; dalam satuan tahun cahaya (hasil: ~0.32 ly). Latihan: sebutkan sinyal cincin Cherenkov pembeda &nu;<sub>e</sub> vs &nu;<sub>&mu;</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar higgs boson") dan subbab berikutnya ("Penerapan higgs boson pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rekayasa penggalian tambang detektor bawah tanah tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan higgs boson pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil higgs boson sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan higgs boson pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian salah tafsir yang lazim tentang higgs boson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok higgs boson tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan higgs boson pada kasus nyata dalam salah tafsir yang lazim tentang higgs boson</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: higgs boson dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada higgs boson bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal higgs boson dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang higgs boson diambil kasus yang memuat higgs boson, lalu higgs boson dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data higgs boson dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga higgs boson harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang higgs boson. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung higgs boson") dan subbab berikutnya ("Batas keabsahan dan kegagalan model higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang higgs boson dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan pembahasan masalah neutrino matahari Subbab 5.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada higgs boson, kekeliruan khas pembaca adalah tertukar antara higgs boson dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyamakan kemampuan deteksi neutrino energi GeV terhadap energi rendah eV.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model higgs boson</h3></summary>
+  <summary><h3>C. Pencampuran Rasa dan Mekanisme Osilasi Neutrino</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana perbedaan eigenstate rasa dan massa menghasilkan perubahan identitas saat terbang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian salah tafsir yang lazim tentang higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang higgs boson.</p>
+  <p>Menjelaskan bagaimana perbedaan eigenstate rasa dan massa menghasilkan perubahan identitas saat terbang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang higgs boson</li>
-    <li>Pokok kegagalan model higgs boson pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Eigenstate rasa (&nu;<sub>e,&mu;,&tau;</sub>) adalah superposisi dari eigenstate massa (&nu;<sub>1,2,3</sub>) via matriks PMNS.</li>
+    <li>Peluang osilasi dua rasa bergantung pada sudut campur &theta;, selisih kuadrat massa &Delta;m<sup>2</sup>, serta rasio L/E.</li>
+    <li>Keteramatan osilasi membuktikan setidaknya dua jenis neutrino bermassa bukan nol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah higgs boson, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(&nu;<sub>&alpha;</sub>&rarr;&nu;<sub>&beta;</sub>) = sin<sup>2</sup>(2&theta;) sin<sup>2</sup>(1.27 &Delta;m<sup>2</sup>[eV<sup>2</sup>] L[km] / E[GeV]).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks higgs boson.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada higgs boson, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Substitusi parameter atmosfer (&Delta;m<sup>2</sup> &asymp; 2.5&times;10<sup>&minus;3</sup> eV<sup>2</sup>) untuk menemukan jarak puncak osilasi. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang higgs boson yang memuat higgs boson: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada higgs boson baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada higgs boson diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada higgs boson, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada E = 1 GeV dan &Delta;m<sup>2</sup> = 2.5&times;10<sup>&minus;3</sup> eV<sup>2</sup>, hitung L pertama saat argumen sinus mencapai &pi;/2 (hasil: ~495 km). Latihan: mengapa osilasi hanya peka terhadap &Delta;m<sup>2</sup>, bukan massa absolut?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang higgs boson. Ruang subbab sebelumnya ("Penerapan higgs boson pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan penuh matriks 3&times;3 PMNS dan fase pelanggaran CP diringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan higgs boson pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai higgs boson</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian salah tafsir yang lazim tentang higgs boson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok higgs boson tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai higgs boson dalam salah tafsir yang lazim tentang higgs boson</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti higgs boson sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur higgs boson diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi higgs boson pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus higgs boson dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada higgs boson, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data higgs boson yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang higgs boson dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model higgs boson") dan subbab berikutnya ("Sintesis sementara mengenai higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil higgs boson sebagai bahan mentahnya.</p>
+  <p>Mengaitkan eksperimen Super-Kamiokande dan SNO ke teori.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada higgs boson rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang higgs boson. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira neutrino yang berosilasi berubah menjadi partikel bermuatan atau memancarkan foton saat terbang.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai higgs boson</h3></summary>
+  <summary><h3>D. Defisit Neutrino Matahari dan Efek Materi MSW</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyelesaikan misteri lama mengapa fluks &nu;<sub>e</sub> terukur hanya sepertiga prediksi model fusi inti matahari.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian salah tafsir yang lazim tentang higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang higgs boson.</p>
+  <p>Menyelesaikan misteri lama mengapa fluks &nu;<sub>e</sub> terukur hanya sepertiga prediksi model fusi inti matahari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai higgs boson dalam salah tafsir yang lazim tentang higgs boson</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Eksperimen Homestake hanya peka terhadap &nu;<sub>e</sub> sehingga luput mendeteksi &nu;<sub>&mu;</sub>/&nu;<sub>&tau;</sub>.</li>
+    <li>Eksperimen SNO (air berat D<sub>2</sub>O) mengukur total seluruh rasa dan memvalidasi model matahari.</li>
+    <li>Interaksi hamburan elektron pada kerapatan tinggi inti matahari memodifikasi osilasi (efek MSW).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti higgs boson sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Reaksi CC (peka &nu;<sub>e</sub>), NC (peka semua rasa), ES.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur higgs boson diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi higgs boson pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan rasio fluks terukur terhadap prediksi: &Phi;<sub>CC</sub>/&Phi;<sub>NC</sub> &asymp; 0.34. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus higgs boson dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada higgs boson, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data higgs boson yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang higgs boson dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jelaskan secara ringkas mengapa &nu;<sub>e</sub> merasakan potensial ekstra di dalam matahari dibanding &nu;<sub>&mu;</sub> dan &nu;<sub>&tau;</sub>. Latihan: sebutkan dampak penemuan ini terhadap validitas model bintang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami dinamika siklus pp dan CNO di mata kuliah Astrofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang higgs boson untuk dipakai pada bab berikutnya, "Teknik analisis terkait boson gauge (gamma, W, Z, gluon)". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil higgs boson sebagai bahan mentahnya.</p>
+  <p>Menerapkan mekanisme Bab 5.C ke sumber astrofisika nyata.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan defisit neutrino matahari berarti reaksi fusi inti matahari telah berhenti.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Skala Massa Kecil, Hierarki, dan Dirac vs Majorana</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas pertanyaan terbuka batas atas massa absolut, urutan normal vs terbalik, serta sifat antipartikel sendiri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengulas pertanyaan terbuka batas atas massa absolut, urutan normal vs terbalik, serta sifat antipartikel sendiri.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas kosmologis dan KATRIN menekan jumlah massa neutrino di bawah ~0.1–0.5 eV.</li>
+    <li>Belum diketahui apakah neutrino memiliki antipartikel terpisah (Dirac) atau sama dengan dirinya (Majorana).</li>
+    <li>Eksperimen peluruhan beta ganda tanpa neutrino (0&nu;&beta;&beta;) menguji hipotesis Majorana.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>0&nu;&beta;&beta;, hierarki normal (m<sub>1</sub>&lt;m<sub>2</sub>&lt;m<sub>3</sub>) vs terbalik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan mekanisme seesaw yang menjelaskan rasio massa ekstrem m<sub>&nu;</sub>/m<sub>t</sub> &lt; 10<sup>&minus;11</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa jika 0&nu;&beta;&beta; teramati, hukum kekekalan bilangan lepton total L akan terlanggar oleh &Delta;L = 2. Latihan: sebutkan satu perbedaan eksperimental utama antara 2&nu;&beta;&beta; dan 0&nu;&beta;&beta;.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas model gravitasi seesaw GUT spekulatif secara rinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok lepton (Bab 4–5) dan beralih ke keluarga quark (Bab 6–10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan massa neutrino diukur langsung menggunakan timbangan jalur magnetik seperti elektron.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Teknik analisis terkait boson gauge (gamma, W, Z, gluon)</h2></summary>
+<summary><h2>Bab 6: Quark Ringan: Up, Down, dan Strange</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini; Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah; Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon); Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait boson gauge (gamma, W, Z, gluon) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mempelajari tiga quark pembentuk materi nuklir dan partikel aneh: muatan pecahan, massa arus vs massa konstituen, isospin, dan triplet SU(3).</p>
 
   <details>
-  <summary><h3>A. Pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Muatan Listrik Pecahan dan Bilangan Baryon Quark</h3></summary>
+
+  <p><strong>Catatan:</strong> Menetapkan bilangan kuantum dasar yang menyusun seluruh proton, neutron, meson, dan hiperon.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian teknik analisis terkait boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon).</p>
+  <p>Menetapkan bilangan kuantum dasar yang menyusun seluruh proton, neutron, meson, dan hiperon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian boson gauge (gamma dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Quark u memiliki Q = +2/3; quark d dan s memiliki Q = &minus;1/3.</li>
+    <li>Setiap quark membawa bilangan baryon B = +1/3 (antiquark &minus;1/3).</li>
+    <li>Kombinasi uud = +1 (proton) dan udd = 0 (neutron), keduanya dengan B = +1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah boson gauge (gamma, W, Z, gluon), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Q<sub>u</sub> = +2/3 e, Q<sub>d,s</sub> = &minus;1/3 e, B = +1/3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks boson gauge (gamma, W, Z, gluon).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa penjumlahan Q, B, dan S pada kombinasi baryon &Lambda;<sup>0</sup> (uds) serta meson K<sup>+</sup> (us&macr;). Sumber: Griffiths (2008, Bab 1 &amp; 5, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait boson gauge (gamma, W, Z, gluon) yang memuat boson gauge (gamma: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada boson gauge (gamma, W, Z, gluon) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada boson gauge (gamma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Buktikan tidak ada kombinasi 3 quark yang dapat menghasilkan muatan +3 atau &minus;2. Latihan: tentukan komposisi quark untuk &Sigma;<sup>+</sup> (Q=+1, S=&minus;1) dan &pi;<sup>&minus;</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait boson gauge (gamma, W, Z, gluon) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Alasan kurungan tidak mengizinkan quark bebas teramati dibahas di Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, boson gauge (gamma, W, Z, gluon) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait boson gauge (gamma, W, Z, gluon). Ke depan, hasilnya diteruskan ke "Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian teknik analisis terkait boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme boson gauge (gamma dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah boson gauge (gamma, W, Z, gluon), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks boson gauge (gamma, W, Z, gluon).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait boson gauge (gamma, W, Z, gluon) yang memuat boson gauge (gamma: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada boson gauge (gamma, W, Z, gluon) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada boson gauge (gamma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait boson gauge (gamma, W, Z, gluon) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membuka bagian utama keluarga quark.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada boson gauge (gamma, W, Z, gluon) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira muatan pecahan quark bertentangan dengan kuantisasi muatan eksperimen tetes minyak (quark selalu terikat menjadi muatan bulat).</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>B. Quark Up dan Down: Massa Arus vs Massa Konstituen</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan paradoks mengapa massa tiga quark telanjang jauh di bawah 2% massa proton.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian teknik analisis terkait boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon).</p>
+  <p>Menjelaskan paradoks mengapa massa tiga quark telanjang jauh di bawah 2% massa proton.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok kegagalan model boson gauge (gamma pada subbab ini</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Massa arus (PDG): m<sub>u</sub> &asymp; 2.16 MeV, m<sub>d</sub> &asymp; 4.67 MeV.</li>
+    <li>Namun massa efektif konstituen di dalam nukleon mendekati ~300–340 MeV.</li>
+    <li>Lebih dari 98% massa proton berasal dari energi ikat dinamis medan gluon dan gerak kinetik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>m<sub>u</sub>, m<sub>d</sub> (MS-bar pada 2 GeV), energi ikat QCD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung rasio (2m<sub>u</sub> + m<sub>d</sub>) / m<sub>p</sub> (~9 MeV / 938 MeV di bawah 1%). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jelaskan secara singkat mengapa mekanisme Higgs bukan sumber utama massa bintang, planet, dan tubuh manusia. Latihan: mengapa neutron sedikit lebih berat daripada proton (m<sub>d</sub> &gt; m<sub>u</sub>)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode kisi Lattice QCD superkomputer tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian teknik analisis terkait boson gauge (gamma, W, Z, gluon). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok boson gauge (gamma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai boson gauge (gamma dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait boson gauge (gamma, W, Z, gluon) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Sintesis sementara mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait boson gauge (gamma, W, Z, gluon) dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan interaksi kuat Bab 11 dengan realitas massa alam.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada boson gauge (gamma, W, Z, gluon), kekeliruan khas pembaca adalah tertukar antara boson gauge (gamma dan gluon), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjumlahkan massa telanjang u+u+d lalu menyimpulkan model quark gagal memprediksi massa proton.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>C. Simetri Isospin pada Nukleon dan Pion</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengelompokkan proton dan neutron sebagai dua keadaan dari satu entitas nukleon akibat m<sub>u</sub> &asymp; m<sub>d</sub>.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian teknik analisis terkait boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengelompokkan proton dan neutron sebagai dua keadaan dari satu entitas nukleon akibat m<sub>u</sub> &asymp; m<sub>d</sub>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai boson gauge (gamma dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gaya kuat tidak membedakan muatan listrik sehingga hampir identik untuk u dan d.</li>
+    <li>Doublet isospin I = 1/2 (p: I<sub>3</sub>=+1/2, n: I<sub>3</sub>=&minus;1/2) dan triplet pion I = 1.</li>
+    <li>Hukum kekekalan isospin berlaku penuh pada gaya kuat namun dilanggar gaya elektromagnetik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah boson gauge (gamma, W, Z, gluon), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>I (isospin total), I<sub>3</sub> = (N<sub>u</sub>&minus;N<sub>d</sub>)/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks boson gauge (gamma, W, Z, gluon).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan hubungan Gell-Mann–Nishijima Q = I<sub>3</sub> + (B+S)/2 untuk memverifikasi muatan. Sumber: Krane (1988, Bab 18, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait boson gauge (gamma, W, Z, gluon) yang memuat boson gauge (gamma: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada boson gauge (gamma, W, Z, gluon) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada boson gauge (gamma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan I<sub>3</sub> untuk &pi;<sup>+</sup> (ud&macr;), &pi;<sup>0</sup>, dan &pi;<sup>&minus;</sup> (du&macr;). Latihan: mengapa selisih massa p-n sebesar 1.29 MeV bukan bukti kegagalan total simetri isospin?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koefisien Clebsch-Gordan lanjutan diringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait boson gauge (gamma, W, Z, gluon) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada keluarga generasi". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi langkah awal menuju simetri SU(3) rasa Bab 12.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap isospin adalah spin nyata di dalam ruang fisik tiga dimensi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Quark Strange dan Penjelasan Peluruhan Lambat Hiperon</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas peran quark generasi kedua teringan dalam menciptakan kaon dan hiperon berumur relatif panjang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengulas peran quark generasi kedua teringan dalam menciptakan kaon dan hiperon berumur relatif panjang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Massa m<sub>s</sub> &asymp; 93.4 MeV/c<sup>2</sup>, jauh lebih berat dibanding u dan d namun jauh lebih ringan dari c.</li>
+    <li>Strangeness ditetapkan S = &minus;1 untuk quark s (dan +1 untuk s&macr;).</li>
+    <li>Karena interaksi kuat melestarikan rasa quark, peluruhan partikel bermuatan s wajib melewati W<sup>&plusmn;</sup>.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>m<sub>s</sub> &asymp; 93 MeV, S(s) = &minus;1, konvensi tanda historis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis perubahan rasa s &rarr; u + W<sup>&minus;</sup> pada peluruhan K<sup>&minus;</sup> &rarr; &mu;<sup>&minus;</sup> + &nu;&macr;<sub>&mu;</sub>. Sumber: Griffiths (2008, Bab 1 &amp; 5, ISBN 978-3-527-40601-2).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan quark penyusun &Xi;<sup>&minus;</sup> (Q=&minus;1, S=&minus;2) dan &Omega;<sup>&minus;</sup> (Q=&minus;1, S=&minus;3). Latihan: mengapa &Omega;<sup>&minus;</sup> (sss) sempat menjadi bukti kemenangan besar model quark?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mendalami dinamika penekanan sudut Cabibbo secara kuantitatif sebelum Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tiga quark ringan penyusun okta/dekuplet hadron.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memberi nilai S = +1 kepada quark s (tanda resminya negatif mengikuti konvensi kaon awal).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan Sifat Trio Quark Ringan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan data massa, muatan, bilangan kuantum, dan kestabilan ketiga quark ringan dalam satu sintesis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatukan data massa, muatan, bilangan kuantum, dan kestabilan ketiga quark ringan dalam satu sintesis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>u dan d membentuk nukleon stabil; s hanya hadir sementara di sinar kosmik atau tumbukan.</li>
+    <li>Perbedaan massa m<sub>s</sub> &minus; m<sub>u,d</sub> ~90 MeV memecah kesimetrian sempurna SU(3) rasa.</li>
+    <li>Peran ketiganya sebagai dasar skema Eightfold Way.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>SU(3)<sub>flavor</sub>, pemecahan massa ~150 MeV antar-lapisan hiperon.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun pola selisih massa rata-rata: &Delta; &rarr; &Sigma;* &rarr; &Xi;* &rarr; &Omega;<sup>&minus;</sup> (~147 MeV per tambahan quark s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Prediksi massa &Omega;<sup>&minus;</sup> dari &Xi;* (1533 MeV) ditambah selisih rata-rata (hasil: ~1680 MeV vs PDG 1672 MeV). Latihan: rangkum perbedaan utama gaya kuat vs lemah pada trio u, d, s.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 6 dan masuk ke quark berat (charm, bottom, top) Bab 7–9.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Jembatan langsung ke prediksi GIM untuk quark charm di Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ketiga quark u, d, s memiliki massa setara secara eksak di alam.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Parameter penentu dan sensitivitasnya pada keluarga generasi</h2></summary>
+<summary><h2>Bab 7: Quark Charm: Prediksi GIM dan Revolusi November</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian keluarga generasi dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung keluarga generasi; Penerapan keluarga generasi pada kasus nyata; Pertanyaan terbuka terkait keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada keluarga generasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas perlunya quark keempat (mekanisme GIM), penemuan bersejarah J/psi (charmonium), meson D, serta peluruhan dominan charm ke strange.</p>
 
   <details>
-  <summary><h3>A. Pengertian keluarga generasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Mekanisme GIM dan Prediksi Keberadaan Quark Charm</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa ketidakhadiran arus netral pengubah rasa (FCNC) menuntut quark pasangan untuk s.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keluarga generasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa ketidakhadiran arus netral pengubah rasa (FCNC) menuntut quark pasangan untuk s.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian keluarga generasi dalam parameter penentu dan sensitivitasnya pada keluarga generasi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Teori tiga quark memprediksi laju peluruhan K<sup>0</sup> &rarr; &mu;<sup>+</sup>&mu;<sup>&minus;</sup> terlalu tinggi jutaan kali.</li>
+    <li>Glashow, Iliopoulos, dan Maiani (1970) menambahkan quark c bermuatan +2/3.</li>
+    <li>Interferensi destruktif dua amplitudo virtual (u dan c) memadamkan FCNC secara alami.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Q<sub>c</sub> = +2/3, C = +1, supresi FCNC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan diagram kotak K<sup>0</sup>&minus;K&macr;<sup>0</sup> sebelum dan sesudah penyisipan propagator quark c. Sumber: Griffiths (2008, Bab 1 &amp; 10, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jelaskan secara kualitatif bagaimana simetri generasi lengkap dua quark (u,d) dan (c,s) menyeimbangkan dua lepton (e,&nu;<sub>e</sub>) dan (&mu;,&nu;<sub>&mu;</sub>). Latihan: mengapa massa charm tak bisa terlalu berat agar supresi GIM bekerja?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Formulasi matriks CKM penuh dibahas khusus di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada keluarga generasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keluarga generasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada keluarga generasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keluarga generasi pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian keluarga generasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan keluarga generasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keluarga generasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keluarga generasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan keluarga generasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keluarga generasi pada kasus nyata dalam parameter penentu dan sensitivitasnya pada keluarga generasi</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keluarga generasi") dan subbab berikutnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 6 ke penemuan besar 1974 Subbab 7.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga generasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira quark charm ditemukan secara acak tanpa dasar prediksi teoretis sebelumnya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait keluarga generasi</h3></summary>
+  <summary><h3>B. Penemuan J/Psi (1974) dan Spektroskopi Charmonium</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan puncak resonansi sangat sempit pada massa 3.097 GeV di BNL dan SLAC.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan puncak resonansi sangat sempit pada massa 3.097 GeV di BNL dan SLAC.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keluarga generasi dalam parameter penentu dan sensitivitasnya pada keluarga generasi</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ditemukan hampir bersamaan oleh grup Ting (J) dan Richter (&psi;) pada November 1974.</li>
+    <li>Tersusun dari pasangan terikat cc&macr; (charmonium) yang berumur jauh lebih panjang dari hadron biasa.</li>
+    <li>Pola tingkat energi mirip atom positronium e<sup>+</sup>e<sup>&minus;</sup> sehingga menguji potensial QCD.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>m<sub>J/&psi;</sub> = 3096.9 MeV, lebar &Gamma; = 92.6 keV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung waktu hidup J/&psi; dari prinsip ketidakpastian &tau; = &hbar;/&Gamma;. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan &hbar; = 6.582&times;10<sup>&minus;22</sup> MeV&middot;s dan &Gamma; = 0.0926 MeV, hitung &tau; (hasil: ~7.1&times;10<sup>&minus;21</sup> s, ~1000 kali lebih lama dari hadron kuat biasa!). Latihan: sebutkan alasan aturan OZI menghambat peluruhan J/&psi; ke tiga pion.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Ruang subbab sebelumnya ("Penerapan keluarga generasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Potensial Cornell rinci dibahas lebih umum pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keluarga generasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada keluarga generasi dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bukti tegas keberadaan quark fisik selain DIS.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap J/&psi; adalah satu partikel tunggal tak terstruktur alih-alih keadaan terikat cc&macr;.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang keluarga generasi</h3></summary>
+  <summary><h3>C. Massa Quark Charm dan Hadron Berpesona (Meson D)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mempelajari sifat meson terbuka bermuatan charm seperti D<sup>+</sup> (cd&macr;), D<sup>0</sup> (cu&macr;), dan D<sub>s</sub><sup>+</sup> (cs&macr;).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mempelajari sifat meson terbuka bermuatan charm seperti D<sup>+</sup> (cd&macr;), D<sup>0</sup> (cu&macr;), dan D<sub>s</sub><sup>+</sup> (cs&macr;).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keluarga generasi dalam parameter penentu dan sensitivitasnya pada keluarga generasi</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Massa quark charm m<sub>c</sub> &asymp; 1.27 GeV/c<sup>2</sup> (~10 kali lebih berat dari s).</li>
+    <li>Karena massa tinggi, produksi hadron D menuntut energi tumbukan di atas ambang ~3.73 GeV.</li>
+    <li>Meson D meluruh melalui gaya lemah dengan waktu hidup ~0.4–1.0 ps.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m<sub>c</sub> = 1.27 GeV, D<sup>0</sup> (1864.8 MeV), D<sup>+</sup> (1869.6 MeV).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa ambang energi e<sup>+</sup>e<sup>&minus;</sup> &rarr; D<sup>+</sup>D<sup>&minus;</sup> (2 &times; 1.870 GeV = 3.74 GeV). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan selisih massa antara &psi;(3770) di atas ambang DD dan J/&psi;(3097) di bawah ambang DD (lebar peluruhan melompat ribuan kali!). Latihan: tentukan komposisi quark baryon &Lambda;<sub>c</sub><sup>+</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada keluarga generasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencampuran D<sup>0</sup>&minus;D&macr;<sup>0</sup> tingkat lanjut di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada keluarga generasi untuk dipakai pada bab berikutnya, "Teknik analisis terkait keluarga generasi". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
+  <p>Menyiapkan analisis jalur peluruhan dominan Subbab 7.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa meson J/&psi; memiliki nilai charm neto C = 0 (charm tersembunyi), berbeda dengan D<sup>+</sup> (C = +1).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Aturan Dominan Peluruhan c &rarr; s + W+</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan alasan hadron ber-charm jauh lebih sering menghasilkan kaon (mengandung s) dibanding pion biasa.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan alasan hadron ber-charm jauh lebih sering menghasilkan kaon (mengandung s) dibanding pion biasa.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transisi lemah antar-generasi sama (c &rarr; s) memiliki elemen matriks CKM |V<sub>cs</sub>| &asymp; 0.973.</li>
+    <li>Transisi menyilang generasi (c &rarr; d) tertekan kuat (|V<sub>cd</sub>| &asymp; 0.225).</li>
+    <li>Ciri khas eksperimental tag-charm ialah munculnya kaon pada titik peluruhan sekunder.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|V<sub>cs</sub>|<sup>2</sup> &asymp; 0.95, |V<sub>cd</sub>|<sup>2</sup> &asymp; 0.05.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung rasio peluang peluruhan c &rarr; s terhadap c &rarr; d dengan asumsi ruang fase serupa: |V<sub>cs</sub>|<sup>2</sup>/|V<sub>cd</sub>|<sup>2</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan perkiraan rasio tersebut (hasil: ~19:1). Latihan: gambarkan diagram quark untuk peluruhan D<sup>0</sup> &rarr; K<sup>&minus;</sup> + &pi;<sup>+</sup>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penurunan koreksi QCD kuat pada peluruhan non-leptonik diringkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Prakondisi menuju pemahaman hierarki CKM Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap quark charm wajib meluruh langsung ke quark u karena lebih ringan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Posisi Charm dalam Evolusi Generasi Kedua</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum lompatan skala massa dan signifikansi eksperimental quark charm bagi fisika partikel modern.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum lompatan skala massa dan signifikansi eksperimental quark charm bagi fisika partikel modern.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Charm menjadi jembatan antara quark ringan (u,d,s) dan quark ultra-berat (b,t).</li>
+    <li>Kecepatan produksi pasangan charm di LHC dimanfaatkan menguji teori QCD energi tinggi.</li>
+    <li>Waktu hidup pikodetik memungkinkan pelacakan menggunakan detektor mikrostrip silikon.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>c&tau;(D<sup>+</sup>) &asymp; 312 &mu;m, c&tau;(D<sup>0</sup>) &asymp; 123 &mu;m.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan jarak terbang rata-rata D<sup>+</sup> pada &gamma; = 20 terhadap resolusi detektor piksel modern (~10–20 &mu;m). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung jarak terbang rata-rata D<sup>+</sup> pada &gamma; = 20 (hasil: ~6.2 mm). Latihan: sebutkan perbedaan cara deteksi partikel s vs c di collider.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 7 dan beralih ke quark bottom (generasi ketiga) di Bab 8.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan metodologi tag-vertex menuju Bab 8.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh partikel charm langsung berhenti di dalam target tanpa terbang beberapa milimeter.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Teknik analisis terkait keluarga generasi</h2></summary>
+<summary><h2>Bab 8: Quark Bottom: Generasi Ketiga, Meson B, dan Pelanggaran CP</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian keluarga generasi dan kedudukannya dalam bab ini; Mekanisme keluarga generasi langkah demi langkah; Penerapan keluarga generasi pada kasus nyata; Batas keabsahan dan kegagalan model keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait keluarga generasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas penemuan keluarga generasi ketiga (quark b), sifat hadron B berumur panjang, teknik b-tagging, serta pelanggaran simetri CP.</p>
 
   <details>
-  <summary><h3>A. Pengertian keluarga generasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penemuan Upsilon (1977) dan Keberadaan Generasi Ketiga</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan penemuan resonansi bottomonium bb&macr; pada massa 9.46 GeV yang mengonfirmasi keluarga ketiga.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian teknik analisis terkait keluarga generasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan penemuan resonansi bottomonium bb&macr; pada massa 9.46 GeV yang mengonfirmasi keluarga ketiga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian keluarga generasi dalam teknik analisis terkait keluarga generasi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Eksperimen Lederman dkk. di Fermilab mengamati puncak tajam &Upsilon;(1S) di kanal &mu;<sup>+</sup>&mu;<sup>&minus;</sup>.</li>
+    <li>Massa quark bottom m<sub>b</sub> &asymp; 4.18 GeV/c<sup>2</sup>, lebih dari tiga kali massa charm.</li>
+    <li>Bersama penemuan lepton &tau;, quark b menuntut adanya pasangan atas bernama top.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Q<sub>b</sub> = &minus;1/3, m<sub>b</sub> &asymp; 4.18 GeV, m<sub>&Upsilon;</sub> = 9.460 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan rasio massa m<sub>&Upsilon;</sub>/m<sub>J/&psi;</sub> (~3.05) dengan perbandingan massa konstituen quark b terhadap c. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebutkan tiga tingkat eksitasi utama bottomonium (&Upsilon;(1S), 2S, 3S) dan mengapa &Upsilon;(4S) langsung meluruh ke B<sup>+</sup>B<sup>&minus;</sup>. Latihan: mengapa Q<sub>b</sub> bernilai &minus;1/3 bukan +2/3?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme keluarga generasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model potensial relativistik keadaan terikat bb&macr; tingkat lanjut tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian teknik analisis terkait keluarga generasi. Ke depan, hasilnya diteruskan ke "Mekanisme keluarga generasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keluarga generasi dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme keluarga generasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian teknik analisis terkait keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keluarga generasi langkah demi langkah dalam teknik analisis terkait keluarga generasi</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian keluarga generasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan keluarga generasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keluarga generasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keluarga generasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keluarga generasi dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pola spektroskopi quarkonium Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap &Upsilon;(4S) merupakan partikel berumur panjang sama seperti &Upsilon;(1S).</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan keluarga generasi pada kasus nyata</h3></summary>
+  <summary><h3>B. Waktu Hidup Panjang Meson B dan Pelanggaran Seleksi Generasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan paradoks mengapa quark yang sangat berat (m<sub>b</sub>=4.2 GeV) justru berumur relatif lama (~1.5 ps).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian teknik analisis terkait keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan paradoks mengapa quark yang sangat berat (m<sub>b</sub>=4.2 GeV) justru berumur relatif lama (~1.5 ps).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan keluarga generasi pada kasus nyata dalam teknik analisis terkait keluarga generasi</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Quark b tak dapat meluruh ke top (m<sub>t</sub>=173 GeV terlalu berat secara energi).</li>
+    <li>Peluruhan wajib melompat ke generasi lebih rendah: b &rarr; c (|V<sub>cb</sub>|&asymp;0.041) atau b &rarr; u (|V<sub>ub</sub>|&asymp;0.0038).</li>
+    <li>Kecilnya kopling lintas generasi menekan laju peluruhan secara dramatis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>&tau;<sub>B</sub> &asymp; 1.52–1.64 ps, c&tau; &asymp; 450–490 &mu;m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan laju peluruhan proporsional terhadap |V<sub>cb</sub>|<sup>2</sup> &middot; m<sub>b</sub><sup>5</sup> vs perkiraan jika tak tertekan CKM. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung rasio |V<sub>cb</sub>|<sup>2</sup>/|V<sub>cs</sub>|<sup>2</sup> (~0.0018), memperlihatkan betapa kuatnya penekanan lompatan generasi! Latihan: gambarkan diagram Feynman peluruhan B<sup>0</sup> &rarr; D<sup>&minus;</sup> + &mu;<sup>+</sup> + &nu;<sub>&mu;</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait keluarga generasi. Ruang subbab sebelumnya ("Mekanisme keluarga generasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami koreksi Heavy Quark Effective Theory (HQET).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keluarga generasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keluarga generasi dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar penemuan b-tagging Subbab 8.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira semakin berat suatu partikel selalu otomatis membuat umurnya semakin pendek tanpa melihat elemen matriks CKM.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model keluarga generasi</h3></summary>
+  <summary><h3>C. Teknik Identifikasi B-Tagging di Detektor Collider</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan pemanfaatan vertex sekunder sepanjang beberapa milimeter untuk mengenali jet dari quark b.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian teknik analisis terkait keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan pemanfaatan vertex sekunder sepanjang beberapa milimeter untuk mengenali jet dari quark b.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait keluarga generasi</li>
-    <li>Pokok kegagalan model keluarga generasi pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hadron B terbang jauh (c&tau; ~480 &mu;m) sebelum meluruh menjadi banyak jejak bermuatan.</li>
+    <li>Rekonstruksi titik potong jejak (secondary vertex) terpisah nyata dari titik tumbukan utama.</li>
+    <li>B-tagging krusial untuk menangkap sinyal H &rarr; bb&macr; dan top quark t &rarr; Wb.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Parameter dampak (impact parameter d<sub>0</sub>), efisiensi tag &epsilon;<sub>b</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung jarak terbang rata-rata B berenergi 50 GeV (&gamma; &asymp; 9.5 &rarr; ~4.6 mm). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan mengapa detektor piksel silikon wajib dipasang sedekat mungkin (beberapa cm) dari pipa berkas proton. Latihan: sebutkan penyebab latar belakang salah tag (mistag) dari jet charm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan keluarga generasi pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma jaringan saraf deep-tagging spesifik eksperimen ATLAS/CMS tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keluarga generasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Langsung terpakai untuk menandai kelahiran quark top Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira quark b langsung terdeteksi secara optik tanpa berubah menjadi hadron B terlebih dahulu.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait keluarga generasi</h3></summary>
+  <summary><h3>D. Osilasi B0-B0bar dan Pelanggaran Simetri CP</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas fenomena osilasi partikel-antipartikel serta ketidaksimetrian kecil materi vs antimateri di pabrik B.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian teknik analisis terkait keluarga generasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengulas fenomena osilasi partikel-antipartikel serta ketidaksimetrian kecil materi vs antimateri di pabrik B.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keluarga generasi dalam teknik analisis terkait keluarga generasi</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Diagram kotak lemah melibatkan quark top virtual mengonversi B<sup>0</sup> (db&macr;) menjadi B&macr;<sup>0</sup> (bd&macr;).</li>
+    <li>Eksperimen BaBar, Belle, dan LHCb mengukur pelanggaran CP pada peluruhan B<sup>0</sup> &rarr; J/&psi; K<sub>S</sub><sup>0</sup>.</li>
+    <li>Fase kompleks matriks CKM secara tepat menjelaskan besar pelanggaran CP teramati.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sudut segitiga unitaritas (&alpha;, &beta;, &gamma;), parameter asimetri sin(2&beta;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Evaluasi asimetri peluruhan A<sub>CP</sub>(t) = [&Gamma;(B&macr;&rarr;f) &minus; &Gamma;(B&rarr;f)] / [&Gamma;(B&macr;&rarr;f) + &Gamma;(B&rarr;f)]. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan mengapa pelanggaran CP dalam Model Standar terbukti nyata di lab namun belum cukup besar menjelaskan dominasi materi alam semesta. Latihan: sebutkan peran quark b pada deteksi asimetri waktu peluruhan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait keluarga generasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keluarga generasi") dan subbab berikutnya ("Sintesis sementara mengenai keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan persamaan gelombang terkopel B<sup>0</sup>&minus;B&macr;<sup>0</sup> penuh tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembahasan matriks CKM lengkap Bab 10.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pelanggaran CP hanya mungkin terjadi pada kaon netral dan tidak pada hadron berat.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai keluarga generasi</h3></summary>
+  <summary><h3>E. Signifikansi Quark Bottom bagi Pencarian Fisika Baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Menempatkan cabang peluruhan Higgs H &rarr; bb&macr; (~58%) dan anomali B sebagai jendela penelitian masa depan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian teknik analisis terkait keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait keluarga generasi.</p>
+  <p>Menempatkan cabang peluruhan Higgs H &rarr; bb&macr; (~58%) dan anomali B sebagai jendela penelitian masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai keluarga generasi dalam teknik analisis terkait keluarga generasi</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Karena kopling Yukawa sebanding massa, Higgs paling sering meluruh menjadi pasangan bb&macr;.</li>
+    <li>Pengamatan kanal H &rarr; bb&macr; di LHC menantang karena latar belakang jet QCD raksasa.</li>
+    <li>Peluruhan langka seperti B<sub>s</sub><sup>0</sup> &rarr; &mu;<sup>+</sup>&mu;<sup>&minus;</sup> sangat peka terhadap partikel baru tak terlihat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>BR(H &rarr; bb&macr;) &asymp; 58.2%, BR(B<sub>s</sub>&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>) &asymp; 3&times;10<sup>&minus;9</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan peluang H &rarr; bb&macr; (~58%) terhadap H &rarr; &gamma;&gamma; (~0.23%). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung rasio lebar peluruhan perkiraan m<sub>b</sub><sup>2</sup> / m<sub>&tau;</sub><sup>2</sup> (dengan koreksi warna 3). Latihan: mengapa saluran H &rarr; bb&macr; lebih sulit diidentifikasi dibanding H &rarr; &gamma;&gamma; meski jauh lebih sering terjadi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait keluarga generasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 8 dan masuk ke quark terberat (top) di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait keluarga generasi untuk dipakai pada bab berikutnya, "Model teoretis untuk boson gauge (gamma, W, Z, gluon)". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait keluarga generasi dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 8 langsung ke fisika Higgs Bab 16.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira saluran peluruhan paling sering selalu merupakan yang pertama kali ditemukan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk boson gauge (gamma, W, Z, gluon)</h2></summary>
+<summary><h2>Bab 9: Quark Top: Partikel Fundamental Terberat di Alam Semesta</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah; Penerapan boson gauge (gamma, W, Z, gluon) pada kasus nyata; Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon); Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk boson gauge (gamma, W, Z, gluon) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan sifat ekstrem quark top: massa setara atom emas, peluruhan sebelum hadronisasi, dominasi jalur t -> Wb, dan kopling Yukawa mendekati satu.</p>
 
   <details>
-  <summary><h3>A. Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah</h3></summary>
+  <summary><h3>A. Penemuan di Tevatron (1995) dan Massa Ekstrem 173 GeV</h3></summary>
+
+  <p><strong>Catatan:</strong> Membahas pencarian 18 tahun setelah quark bottom dan posisi luar biasa top di puncak hierarki massa.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membahas pencarian 18 tahun setelah quark bottom dan posisi luar biasa top di puncak hierarki massa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ditemukan oleh kolaborasi CDF dan D0 di penumbuk proton-antiproton Fermilab.</li>
+    <li>Massa m<sub>t</sub> &asymp; 172.7 GeV/c<sup>2</sup>, setara massa satu inti atom wolfram/emas.</li>
+    <li>Q<sub>t</sub> = +2/3, menjadi pasangan isospin lemah untuk quark bottom (Q=&minus;1/3).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m<sub>t</sub> = 172.69 GeV, lebar peluruhan &Gamma;<sub>t</sub> &asymp; 1.42 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan rasio massa m<sub>t</sub>/m<sub>u</sub> (~80.000 kali!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung energi ambang minimum untuk memproduksi sepasang tt&macr; (hasil: ~345.4 GeV). Latihan: mengapa penumbuk target diam tak mampu menghasilkan top quark?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Ruang subbab berikutnya ("Penerapan boson gauge (gamma, W, Z, gluon) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi definisi massa pole vs MS-bar lanjutan diringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, boson gauge (gamma, W, Z, gluon) meletakkan bekal bagi seluruh rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Ke depan, hasilnya diteruskan ke "Penerapan boson gauge (gamma, W, Z, gluon) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan Bab 8 menuju quark keenam terakhir.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada boson gauge (gamma, W, Z, gluon) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membayangkan partikel terberat memiliki ukuran fisik lebih besar seperti atom emas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan boson gauge (gamma, W, Z, gluon) pada kasus nyata</h3></summary>
+  <summary><h3>B. Peluruhan Sebelum Hadronisasi: Jendela Quark Telanjang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan keunikan mutlak quark top yang meluruh lebih cepat daripada skala waktu ikatan gaya kuat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon).</p>
+  <p>Menjelaskan keunikan mutlak quark top yang meluruh lebih cepat daripada skala waktu ikatan gaya kuat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Waktu hidup top &tau;<sub>t</sub> = &hbar;/&Gamma;<sub>t</sub> &asymp; 5&times;10<sup>&minus;25</sup> s.</li>
+    <li>Skala waktu hadronisasi QCD (~1/&Lambda;<sub>QCD</sub>) sekitar 3&times;10<sup>&minus;24</sup> s.</li>
+    <li>Akibatnya, top tak pernah membentuk meson 'toponium' dan informasi spinnya langsung terbawa ke produk peluruhan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>&tau;<sub>t</sub> &asymp; 0.5&times;10<sup>&minus;24</sup> s, &Lambda;<sub>QCD</sub> &asymp; 200–300 MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung &tau;<sub>t</sub> = &hbar;/&Gamma;<sub>t</sub> dari &Gamma;<sub>t</sub> = 1.42 GeV (hasil: ~4.6&times;10<sup>&minus;25</sup> s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan umur top terhadap waktu yang dibutuhkan cahaya menempuh 1 fm (3.3&times;10<sup>&minus;24</sup> s). Latihan: sebutkan dampak unik absennya hadronisasi terhadap pengukuran spin quark.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami polarisasi spin korelasi penuh tt&macr; di LHC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Menjadi pembeda tajam dari seluruh lima quark lainnya.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada boson gauge (gamma, W, Z, gluon) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencari 'meson T' terikat seperti meson D atau B dalam buku data partikel.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>C. Kanal Dominan t &rarr; W+ + b dan Tanda Eksperimental</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan peluruhan nyata ke boson W on-shell (~100%) dan tanda akhir lepton-jet-neutrino.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan peluruhan nyata ke boson W on-shell (~100%) dan tanda akhir lepton-jet-neutrino.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Karena m<sub>t</sub> &gt; m<sub>W</sub> + m<sub>b</sub> (~84.6 GeV), boson W yang tercipta adalah partikel nyata.</li>
+    <li>Nilai |V<sub>tb</sub>| &asymp; 0.999 memastikan hampir 100% peluruhan menghasilkan satu b-jet dan satu W.</li>
+    <li>Pasangan tt&macr; diklasifikasikan berdasarkan peluruhan W: dilepton, semileptonik, atau al-hadronik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>BR(t &rarr; Wb) &asymp; 99.8%, energi hilang E<sub>T</sub><sup>miss</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung fraksi percabangan tt&macr; ke dilepton (e/&mu; saja): (2/9)<sup>2</sup> &asymp; 5%. Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila W meluruh ke hadron (~67%) dan lepton e/&mu;/&tau; (~33%), hitung fraksi tt&macr; al-hadronik (hasil: ~45%) dan semileptonik (~44%). Latihan: mengapa neutrino dikenali lewat momentum transversal hilang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Penerapan boson gauge (gamma, W, Z, gluon) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rekonstruksi kinematik pemecahan ambigu neutrino tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan boson gauge (gamma, W, Z, gluon) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Menggabungkan b-tagging Bab 8.C dengan fisika boson W Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada boson gauge (gamma, W, Z, gluon) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira W pada peluruhan top quark bersifat virtual seperti pada peluruhan neutron.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>D. Kopling Yukawa Top Mendekati Satu dan Stabilitas Vakum</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan hubungan istimewa antara massa top, mekanisme Higgs, dan kestabilan vakum alam semesta.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan hubungan istimewa antara massa top, mekanisme Higgs, dan kestabilan vakum alam semesta.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kopling Yukawa y<sub>t</sub> = &radic;2 m<sub>t</sub> / v dengan v = 246 GeV.</li>
+    <li>Diperoleh y<sub>t</sub> &asymp; 0.995, memicu pertanyaan apakah top terlibat khusus dalam perusakan simetri.</li>
+    <li>Koreksi loop top dan Higgs menentukan apakah vakum elektrolemah benar-benar stabil atau metastabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>v = 246.2 GeV, y<sub>t</sub> = 0.995.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Substitusi m<sub>t</sub> = 172.7 GeV dan v = 246.2 GeV ke rumus y<sub>t</sub>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan nilai y<sub>t</sub> (~1) terhadap y<sub>e</sub> (m<sub>e</sub>=0.511 MeV &rarr; y<sub>e</sub> &asymp; 2.9&times;10<sup>&minus;6</sup>). Latihan: mengapa rasio ekstrem sebesar 3&times;10<sup>5</sup> disebut teka-teki rasa?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persamaan grup renormalisasi kuartik Higgs &lambda;(&mu;) tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk boson gauge (gamma, W, Z, gluon) dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk boson gauge (gamma, W, Z, gluon) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Jembatan konseptual menuju Bab 16 (Boson Higgs).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada boson gauge (gamma, W, Z, gluon) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap nilai kopling Yukawa wajib sama untuk semua fermion.</p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>E. Ringkasan Enam Quark dalam Tiga Generasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup katalog seluruh quark (u, d, c, s, t, b) beserta pola massa dan peran alamiahnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian model teoretis untuk boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon).</p>
+  <p>Menutup katalog seluruh quark (u, d, c, s, t, b) beserta pola massa dan peran alamiahnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam boson gauge (gamma dalam model teoretis untuk boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tiga quark tipe-atas (Q=+2/3): u, c, t; tiga tipe-bawah (Q=&minus;1/3): d, s, b.</li>
+    <li>Hanya u dan d menyusun materi biasa stabil; empat lainnya hidup amat singkat.</li>
+    <li>Rentang massa membentang lima orde besaran dari 2 MeV hingga 173 GeV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rentang massa 2.16 MeV &le; m<sub>q</sub> &le; 172.7 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun tabel ringkas keenam quark memuat Q, m, I/S/C/B/T, dan tahun penemuan. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bandingkan rasio massa generasi: m<sub>c</sub>/m<sub>u</sub> (~590) vs m<sub>t</sub>/m<sub>c</sub> (~136). Latihan: sebutkan syarat penciptaan quark berat pada alam semesta dini.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya merangkum sifat enam quark Model Standar; model generasi keempat dibahas terpisah di Bab 10.E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk boson gauge (gamma, W, Z, gluon) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk boson gauge (gamma, W, Z, gluon) dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 6–9; siap mempelajari pencampuran CKM di Bab 10.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap materi gelap alam semesta tersusun dari quark berat generasi ketiga.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h2></summary>
+<summary><h2>Bab 10: Keluarga Generasi dan Matriks Pencampuran CKM</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah; Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan struktur tiga generasi paralel, ketidaksejajaran eigenstate rasa dan massa quark, matriks uniter CKM, segitiga unitaritas, serta teka-teki jumlah generasi.</p>
 
   <details>
-  <summary><h3>A. Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Simetri Paralel Tiga Generasi Fermion</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan duplikasi identik sifat muatan dan spin di ketiga kolom tabel Model Standar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan duplikasi identik sifat muatan dan spin di ketiga kolom tabel Model Standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian enam quark (u dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Generasi I: (u, d) dan (e, &nu;<sub>e</sub>) membentuk seluruh atom stabil.</li>
+    <li>Generasi II: (c, s) dan (&mu;, &nu;<sub>&mu;</sub>) salinan lebih berat tak stabil.</li>
+    <li>Generasi III: (t, b) dan (&tau;, &nu;<sub>&tau;</sub>) salinan terberat yang berperan di awal Big Bang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>3 doublet quark + 3 doublet lepton.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa pembatalan anomali kiral segitiga pada setiap generasi secara terpisah: &Sigma; Q<sub>f</sub> = 3(+2/3 &minus; 1/3) + (&minus;1 + 0) = 0. Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Buktikan bahwa jika quark tidak memiliki 3 warna, penjumlahan muatan satu generasi tak akan bernilai nol! Latihan: sebutkan ciri pembeda utama antargenerasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian anomali Adler-Bell-Jackiw di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok hubungan dasar enam quark (u pada subbab ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Merangkum Bab 4–9 menjadi struktur periodik Model Standar.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), kekeliruan khas pembaca adalah tertukar antara enam quark (u dan enam lepton (e, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyangka elektron dan muon memiliki ukuran muatan listrik yang berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah</h3></summary>
+  <summary><h3>B. Konsep Pencampuran Rasa dan Sudut Cabibbo</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperkenalkan alasan interaksi lemah bermuatan dapat melompati batas antar-generasi quark.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkenalkan alasan interaksi lemah bermuatan dapat melompati batas antar-generasi quark.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme enam quark (u dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok nu) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Eigenstate lemah (d&prime;, s&prime;) bukan eigenstate massa murni (d, s).</li>
+    <li>Untuk dua generasi, rotasi dinyatakan sudut tunggal Cabibbo &theta;<sub>C</sub> &asymp; 13.0&deg;.</li>
+    <li>Menjelaskan mengapa peluruhan K<sup>+</sup> &rarr; &mu;<sup>+</sup>&nu; lebih lambat dibanding &pi;<sup>+</sup> &rarr; &mu;<sup>+</sup>&nu;.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (enam quark (u; enam lepton (e) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>d&prime; = d cos&theta;<sub>C</sub> + s sin&theta;<sub>C</sub>, sin&theta;<sub>C</sub> &asymp; 0.225.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung rasio amplitudo tertekan vs diizinkan: tan<sup>2</sup>&theta;<sub>C</sub> &asymp; 0.053. Sumber: Griffiths (2008, Bab 10, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Substitusi &theta;<sub>C</sub> = 13.0&deg; untuk memperoleh cos&theta;<sub>C</sub> (~0.974) dan sin&theta;<sub>C</sub> (~0.225). Latihan: mengapa foton dan gluon tidak menyebabkan pencampuran rasa?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perluasan tiga generasi dibahas langsung di Subbab 10.C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan fenomena GIM Bab 7 dan B Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), kekeliruan khas pembaca adalah tertukar antara enam quark (u dan enam lepton (e, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap pelanggaran rasa oleh W<sup>&plusmn;</sup> berarti gaya kuat juga dapat mengubah quark d menjadi s.</p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>C. Matriks Uniter CKM 3x3 dan Parametrisasi Wolfenstein</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengurai sembilan amplitudo transisi quark serta hierarki diagonal yang kuat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Mengurai sembilan amplitudo transisi quark serta hierarki diagonal yang kuat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung enam quark (u pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>V<sub>CKM</sub> menghubungkan (u, c, t) terhadap (d, s, b) dengan sifat V<sup>&dagger;</sup>V = I.</li>
+    <li>Terdapat 3 sudut pencampuran nyata dan 1 fase kompleks &delta; sumber pelanggaran CP.</li>
+    <li>Besarnya elemen diagonal mendekati 1; makin jauh dari diagonal makin kecil (~&lambda;, &lambda;<sup>2</sup>, &lambda;<sup>3</sup>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>|V<sub>ud</sub>|&asymp;0.974, |V<sub>us</sub>|&asymp;0.225, |V<sub>ub</sub>|&asymp;0.0038, &lambda;&asymp;0.225.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa syarat unitaritas baris pertama: |V<sub>ud</sub>|<sup>2</sup> + |V<sub>us</sub>|<sup>2</sup> + |V<sub>ub</sub>|<sup>2</sup> = 1. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Masukkan angka PDG ke uji unitaritas baris pertama dan verifikasi deviasinya terhadap 1. Latihan: mengapa dua generasi tidak cukup menyediakan fase kompleks pelanggar CP?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Derivasi penuh parametrisasi Chau-Keung tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Menjadi alat kuantitatif pelanggaran CP Bab 10.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira matriks CKM berbentuk diagonal identitas persis seperti pasangan lepton tanpa osilasi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>D. Segitiga Unitaritas dan Uji Presisi Pelanggaran CP</h3></summary>
+
+  <p><strong>Catatan:</strong> Memvisualisasikan hubungan ortogonalitas kolom d dan b sebagai segitiga di bidang kompleks.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memvisualisasikan hubungan ortogonalitas kolom d dan b sebagai segitiga di bidang kompleks.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait enam quark (u dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Persamaan V<sub>ud</sub>V<sub>ub</sub>* + V<sub>cd</sub>V<sub>cb</sub>* + V<sub>td</sub>V<sub>tb</sub>* = 0 membentuk segitiga tertutup.</li>
+    <li>Luas segitiga sebanding dengan invarian Jarlskog J (ukuran universal pelanggaran CP).</li>
+    <li>Pengukuran sudut &alpha;, &beta;, &gamma; dari berbagai eksperimen wajib bertemu di satu titik puncak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>J &asymp; 3.1&times;10<sup>&minus;5</sup>, puncak (&rho;&macr;, &eta;&macr;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tafsirkan ketidaktertutupan segitiga unitaritas sebagai indikasi kuat adanya fisika di luar Model Standar. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan makna fisis jika tinggi segitiga &eta;&macr; bernilai nol (hasil: pelanggaran CP menghilang). Latihan: sebutkan perbedaan nilai campur CKM (kecil) vs PMNS neutrino (besar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup metode statistik global fitting CKMFitter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan kembali teori Kobayashi-Maskawa dengan data Bab 8.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira nilai |V<sub>ub</sub>| yang sangat kecil membuat pelanggaran CP sama sekali tak terukur.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>E. Misteri Mengapa Hanya Tiga Generasi?</h3></summary>
+
+  <p><strong>Catatan:</strong> Meninjau bukti eksperimental dan kendala kosmologis terkait kemungkinan adanya generasi keempat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Meninjau bukti eksperimental dan kendala kosmologis terkait kemungkinan adanya generasi keempat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai enam quark (u dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Data lebar Z<sup>0</sup> menolak generasi keempat dengan neutrino ringan.</li>
+    <li>Pengukuran produksi dan peluruhan boson Higgs di LHC menekan kuat quark generasi keempat klasik.</li>
+    <li>Ketiadaan penjelasan teoretis jumlah tiga tetap menjadi salah satu teka-teki terbesar fisika.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>N<sub>gen</sub> = 3, batas produksi H &rarr; gg.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jelaskan dampak quark generasi keempat superberat pada loop produksi gluon-fusion Higgs (naik ~9 kali!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Susun daftar 2 bukti utama penolakan generasi keempat tipe Model Standar klasik. Latihan: sebutkan alasan mengapa dua generasi awal sudah tampak cukup untuk kehidupan stabil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup blok katalog fermion (Bab 4–10) dan beralih ke gaya kuat serta boson gauge (Bab 11–16).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) untuk dipakai pada bab berikutnya, "Keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membuka jembatan ke interaksi warna QCD di Bab 11.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan jumlah tiga generasi sudah terbukti secara deduktif dari teori Model Standar.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan Pencampuran Quark (CKM) dan Lepton (PMNS)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan struktur sudut campur kecil pada sektor quark terhadap sudut campur besar pada sektor neutrino.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan struktur sudut campur kecil pada sektor quark terhadap sudut campur besar pada sektor neutrino.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>CKM bersifat hampir diagonal (&theta;<sub>12</sub> &asymp; 13&deg;, &theta;<sub>23</sub> &asymp; 2.4&deg;, &theta;<sub>13</sub> &asymp; 0.2&deg;).</li>
+    <li>PMNS memiliki sudut campur sangat besar (&theta;<sub>12</sub> &asymp; 33&deg;, &theta;<sub>23</sub> &asymp; 45&deg;, &theta;<sub>13</sub> &asymp; 8.5&deg;).</li>
+    <li>Perbedaan tajam kedua matriks tersebut masih menjadi misteri asal-usul rasa (flavor puzzle).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>V<sub>CKM</sub> (hampir diagonal) vs U<sub>PMNS</sub> (sudut besar).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan nilai sin<sup>2</sup>&theta;<sub>13</sub> untuk kedua matriks (CKM ~10<sup>&minus;5</sup> vs PMNS ~0.022). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun tabel perbandingan tiga sudut pencampuran CKM dan PMNS. Latihan: sebutkan mengapa eksperimen DUNE/Hyper-K memburu fase pelanggaran CP di sektor PMNS.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas model simetri rasa diskret seperti A<sub>4</sub> atau S<sub>3</sub>.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 5.C dengan Bab 10.C sebagai sintesis seluruh fermion.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut campur besar PMNS hanya akibat kesalahan pengukuran eksperimen neutrino.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 11: Muatan Warna, Gluon, dan Kromodinamika Kuantum (QCD)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Salah tafsir yang lazim mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas muatan warna merah-hijau-biru, delapan gluon tak bermassa, interaksi mandiri gluon, kebebasan asimtotik, dan kurungan warna (confinement).</p>
 
   <details>
-  <summary><h3>A. Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Tiga Muatan Warna dan Bukti Rasio R di e+e-</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan bukti eksperimental bahwa setiap rasa quark hadir dalam tepat N<sub>c</sub> = 3 keadaan warna.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan bukti eksperimental bahwa setiap rasa quark hadir dalam tepat N<sub>c</sub> = 3 keadaan warna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian enam quark (u dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Warna (R, G, B) adalah derajat kebebasan internal grup simetri SU(3)<sub>C</sub>, bukan warna optik.</li>
+    <li>Rasio produksi hadron R = &sigma;(e<sup>+</sup>e<sup>&minus;</sup>&rarr;hadrons)/&sigma;(e<sup>+</sup>e<sup>&minus;</sup>&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>) = N<sub>c</sub> &Sigma; Q<sub>q</sub><sup>2</sup>.</li>
+    <li>Pengukuran eksperimental cocok tepat dengan N<sub>c</sub> = 3 di seluruh rentang energi ambang quark.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (enam quark (u; enam lepton (e) diurai lebih dulu, sebab kekeliruan pada keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>N<sub>c</sub> = 3, R = 3 &Sigma; Q<sub>f</sub><sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung nilai teoritis R pada energi 2 GeV (u,d,s aktif) dan 5 GeV (u,d,s,c aktif). Sumber: Griffiths (2008, Bab 8, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk u,d,s: &Sigma;Q<sup>2</sup> = 4/9 + 1/9 + 1/9 = 2/3 &rarr; R = 2; tambah charm (+4/9) &rarr; R = 10/3 &asymp; 3.33. Latihan: hitung R bila quark top aktif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail matriks Gell-Mann 8 generator SU(3) hanya dibahas konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) meletakkan bekal bagi seluruh rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model enam quark (u pada subbab ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai enam quark (u dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (enam quark (u; enam lepton (e) diurai lebih dulu, sebab kekeliruan pada keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Meneruskan solusi Pauli Bab 3.B ke mediator gaya kuat Subbab 11.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap muatan warna quark berkaitan dengan warna cahaya tampak yang dipancarkan hadron.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>B. Delapan Gluon dan Sifat Interaksi Mandiri</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan mengapa gaya kuat dimediasi oleh 8 gluon bermuatan warna-antiwarna (bukan 9).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enam quark (u — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan mengapa gaya kuat dimediasi oleh 8 gluon bermuatan warna-antiwarna (bukan 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enam quark (u dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Produk 3 &otimes; 3&macr; terurai menjadi oktet (8 gluon bermuatan warna) dan singlet netral warna.</li>
+    <li>Karena gluon membawa muatan warna sendiri, gluon dapat saling berinteraksi (simpul 3g dan 4g).</li>
+    <li>Berbeda tajam dengan foton yang netral listrik sehingga tak saling berhamburan langsung di orde pohon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>8 gluon, m<sub>g</sub> = 0, s = 1, &alpha;<sub>s</sub>(M<sub>Z</sub>) &asymp; 0.118.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan simpul QED (e<sup>&minus;</sup>e<sup>+</sup>&gamma;) dengan tiga jenis simpul dasar QCD (qqg, ggg, gggg). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jelaskan secara singkat mengapa tidak ada 'gluon kesembilan' singlet warna yang menjangkau jarak makroskopik. Latihan: gambarkan akibat simpul ggg terhadap kerapatan garis medan kuat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami aturan Feynman faktor warna (color factors) lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pembahasan running coupling Subbab 11.C.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap gluon netral warna sama seperti foton dalam interaksi elektromagnetik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>C. Running Coupling dan Kebebasan Asimtotik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan alasan gaya kuat melemah pada jarak amat pendek (energi tinggi) tetapi menguat pada jarak besar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan alasan gaya kuat melemah pada jarak amat pendek (energi tinggi) tetapi menguat pada jarak besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enam quark (u dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Loop pasangan quark-antiquark melakukan penyaringan (screening), sedangkan loop gluon melakukan anti-screening.</li>
+    <li>Dominasi gluon pada N<sub>f</sub> &le; 16 membuat &alpha;<sub>s</sub>(Q<sup>2</sup>) mengecil logaritmik seiring Q naik.</li>
+    <li>Konfirmasi eksperimental: &alpha;<sub>s</sub>(M<sub>Z</sub>) &asymp; 0.118 namun melonjak &gt;0.5 pada skala ~1 GeV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>&alpha;<sub>s</sub>(Q<sup>2</sup>) &asymp; 12&pi;/[(33&minus;2N<sub>f</sub>) ln(Q<sup>2</sup>/&Lambda;<sub>QCD</sub><sup>2</sup>)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung nilai pendekatan &alpha;<sub>s</sub> pada Q = 91 GeV dengan N<sub>f</sub>=5 dan &Lambda;<sub>QCD</sub>=210 MeV. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bandingkan nilai &alpha;<sub>s</sub>(10 GeV) terhadap &alpha;<sub>s</sub>(1 TeV). Latihan: mengapa teori perturbasi gagal pada energi rendah di dalam inti atom?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fungsi beta QCD orde dua/tiga di luar ruang lingkup buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan keberhasilan model parton DIS Bab 1.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan konstanta kopling gaya kuat bernilai tetap konstan di seluruh skala energi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>D. Kurungan Warna (Confinement) dan Jet Hadron</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa quark dan gluon terkurung menjadi singlet warna serta melahirkan pancaran jet di collider.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enam quark (u — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa quark dan gluon terkurung menjadi singlet warna serta melahirkan pancaran jet di collider.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai enam quark (u dalam keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Energi ikat potensial quark meningkat linear terhadap jarak: V(r) &asymp; &minus;4&alpha;<sub>s</sub>/(3r) + kr.</li>
+    <li>Pemutusan tabung fluks (string breaking) saat energi melebihi 2m<sub>q</sub> menciptakan pasangan qq&macr; baru.</li>
+    <li>Oleh sebab itu, quark yang terlempar keluar di LHC teramati sebagai kerucut jet hadron kolimasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tegangan tali k &asymp; 0.9 GeV/fm, jet anti-k<sub>T</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perkirakan jarak saat energi tabung fluks mencapai 1 GeV (hasil: ~1.1 fm). Sumber: Griffiths (2008, Bab 8, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan secara kualitatif mengapa upaya menarik keluar satu quark u dari proton justru menghasilkan proton dan pion baru. Latihan: sebutkan perbedaan tanda visual jet gluon vs jet quark.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi parton shower PYTHIA tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Studi kasus: keluarga generasi pada sistem nyata". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pondasi struktur hadron Bab 12.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap quark dapat diisolasi tunggal di dalam botol vakum laboratorium.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Plasma Quark-Gluon pada Tumbukan Ion Berat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas fase materi ekstrem di mana kurungan warna sementara mencair pada suhu triliunan kelvin.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengulas fase materi ekstrem di mana kurungan warna sementara mencair pada suhu triliunan kelvin.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada energi kepadatan &gt;1 GeV/fm<sup>3</sup> atau suhu &gt;150 MeV, hadron melebur menjadi QGP.</li>
+    <li>Dipantau di fasilitas RHIC dan LHC lewat tumbukan Pb-Pb atau Au-Au.</li>
+    <li>Sifat alirannya menyerupai fluida nyaris sempurna (viskositas geser per entropi amat rendah).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T<sub>c</sub> &asymp; 155–160 MeV (~1.8&times;10<sup>12</sup> K), jet quenching.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi gejala jet quenching (pelemahan jet tinggi melintasi plasma panas). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Konversikan energi suhu T<sub>c</sub> = 155 MeV ke kelvin memakai k<sub>B</sub> = 8.617&times;10<sup>&minus;5</sup> eV/K (hasil: ~1.8&times;10<sup>12</sup> K). Latihan: kapan QGP mengisi seluruh alam semesta muda?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Model hidrodinamika relativistik penuh QGP berada di Fisika Nuklir Energi Tinggi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 dan masuk ke hadronisasi Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap QGP berperilaku sebagai gas ideal tak berinteraksi bebas pada suhu transisi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Studi kasus: keluarga generasi pada sistem nyata</h2></summary>
+<summary><h2>Bab 12: Hadron: Baryon, Meson, dan Keadaan Eksotik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar keluarga generasi; Penerapan keluarga generasi pada kasus nyata; Pertanyaan terbuka terkait keluarga generasi; Sejarah singkat pemahaman tentang keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: keluarga generasi pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas taksonomi partikel komposit netral warna: meson (qqbar), baryon (qqq), oktet/dekuplet Eightfold Way, serta bukti modern tetraquark dan pentaquark.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar keluarga generasi</h3></summary>
+  <summary><h3>A. Aturan Netral Warna dan Pembentukan Meson serta Baryon</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan kombinasi aljabar warna yang menghasilkan keadaan singlet yang dapat diamati di alam.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian studi kasus: keluarga generasi pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan kombinasi aljabar warna yang menghasilkan keadaan singlet yang dapat diamati di alam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: keluarga generasi pada sistem nyata</li>
-    <li>Pokok hubungan dasar keluarga generasi pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Meson menggabungkan satu warna dengan antiwarnanya: (RR&macr;+GG&macr;+BB&macr;)/&radic;3.</li>
+    <li>Baryon menggabungkan tiga warna berbeda (R, G, B) dalam superposisi antisimetris penuh.</li>
+    <li>Meson memiliki spin bulat (boson); baryon memiliki spin setengah bulat (fermion).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: keluarga generasi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>qq&macr; (B=0), qqq (B=1), q&macr;q&macr;q&macr; (B=&minus;1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tentukan spin total mungkin untuk keadaan dasar (l=0) meson qq&macr; (s=0 pseudoskalar, s=1 vektor). Sumber: Krane (1988, Bab 18, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keluarga generasi pada sistem nyata diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebutkan pasangan meson pseudoskalar dan vektor untuk kombinasi ud&macr; (&pi;<sup>+</sup> dan &rho;<sup>+</sup>). Latihan: mengapa kombinasi dua quark qq tidak membentuk partikel bebas?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: keluarga generasi pada sistem nyata. Ruang subbab berikutnya ("Penerapan keluarga generasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Eksitasi orbital l &ge; 1 dibahas singkat sebagai resonansi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian studi kasus: keluarga generasi pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan keluarga generasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: keluarga generasi pada sistem nyata dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meneruskan Bab 11 ke pengelompokan multiplet Subbab 12.B–C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampurkan hadron komposit (pion) dengan boson gauge fundamental.</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan keluarga generasi pada kasus nyata</h3></summary>
+  <summary><h3>B. Oktet dan Dekuplet Baryon (Eightfold Way)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan pengelompokan baryon berdasar isospin I<sub>3</sub> dan keanehan S untuk quark u, d, s.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian studi kasus: keluarga generasi pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memetakan pengelompokan baryon berdasar isospin I<sub>3</sub> dan keanehan S untuk quark u, d, s.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan keluarga generasi pada kasus nyata dalam studi kasus: keluarga generasi pada sistem nyata</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Oktet baryon spin-1/2: p, n, &Lambda;<sup>0</sup>, &Sigma;<sup>+,0,&minus;</sup>, &Xi;<sup>0,&minus;</sup>.</li>
+    <li>Dekuplet baryon spin-3/2: empat &Delta;, tiga &Sigma;*, dua &Xi;*, dan satu &Omega;<sup>&minus;</sup>.</li>
+    <li>Prediksi keberadaan &Omega;<sup>&minus;</sup> (sss) tahun 1964 menjadi kemenangan gemilang model simetri SU(3).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada studi kasus: keluarga generasi pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Spin-1/2 (8 anggota), Spin-3/2 (10 anggota), 3&otimes;3&otimes;3 = 10&oplus;8&oplus;8&oplus;1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Verifikasi posisi (I<sub>3</sub>, S) untuk masing-masing anggota dekuplet spin-3/2. Sumber: Griffiths (2008, Bab 1 &amp; 5, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keluarga generasi pada sistem nyata diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung selisih massa rata-rata bertingkat: &Sigma;*(1385) &minus; &Delta;(1232) = 153 MeV dan &Xi;*(1533) &minus; &Sigma;*(1385) = 148 MeV. Latihan: mengapa proton tidak masuk dalam dekuplet?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: keluarga generasi pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keluarga generasi") dan subbab berikutnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas baryon ganda charm (&Xi;<sub>cc</sub>) secara mendetail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: keluarga generasi pada sistem nyata dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan simetri Bab 6.E ke spektroskopi nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap anggota multiplet yang sama wajib memiliki muatan listrik yang sama.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait keluarga generasi</h3></summary>
+  <summary><h3>C. Nonet Meson Pseudoskalar dan Vektor</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengklasifikasikan meson ringan utama seperti pion, kaon, eta, rho, omega, K*, dan phi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian studi kasus: keluarga generasi pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengklasifikasikan meson ringan utama seperti pion, kaon, eta, rho, omega, K*, dan phi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keluarga generasi dalam studi kasus: keluarga generasi pada sistem nyata</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Meson pseudoskalar (J<sup>P</sup>=0<sup>&minus;</sup>): &pi;<sup>+,0,&minus;</sup>, K<sup>&plusmn;,0</sup>, K&macr;<sup>0</sup>, &eta;, &eta;&prime;.</li>
+    <li>Meson vektor (J<sup>P</sup>=1<sup>&minus;</sup>): &rho;, K*, &omega;, &phi; (ss&macr;).</li>
+    <li>Pion adalah partikel termurah/teringan di antara semua hadron (m &asymp; 135–140 MeV) sebagai boson pseudo-Goldstone.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: keluarga generasi pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>J<sup>PC</sup>, &pi;<sup>0</sup> &asymp; (uu&macr;&minus;dd&macr;)/&radic;2, &phi; &asymp; ss&macr;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung perkiraan rasio lebar peluruhan &Gamma;(&rho;&rarr;&pi;&pi;) ~149 MeV vs &Gamma;(&pi;<sup>0</sup>&rarr;&gamma;&gamma;) ~7.8 eV (gaya kuat vs elektromagnetik). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keluarga generasi pada sistem nyata diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengapa massa &rho; (775 MeV) jauh lebih besar daripada &pi; (140 MeV) meski komposisi quarknya sama persis? Latihan: jelaskan peluruhan dominan &phi; &rarr; KK&macr; dibanding &pi;&pi;&pi;.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: keluarga generasi pada sistem nyata. Ruang subbab sebelumnya ("Penerapan keluarga generasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mekanisme anomali U(1)<sub>A</sub> pada massa &eta;&prime; di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keluarga generasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: keluarga generasi pada sistem nyata dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian studi kasus: keluarga generasi pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: keluarga generasi pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keluarga generasi dalam studi kasus: keluarga generasi pada sistem nyata</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: keluarga generasi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: keluarga generasi pada sistem nyata diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: keluarga generasi pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keluarga generasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: keluarga generasi pada sistem nyata dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian studi kasus: keluarga generasi pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: keluarga generasi pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keluarga generasi dalam studi kasus: keluarga generasi pada sistem nyata</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: keluarga generasi pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: keluarga generasi pada sistem nyata yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: keluarga generasi pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: keluarga generasi pada sistem nyata untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang keluarga generasi". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan partikel pembawa gaya nuklir residual di inti atom.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga generasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap &pi;<sup>+</sup> dan &pi;<sup>0</sup> memiliki komposisi quark yang sama persis.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Quarkonium dan Efek Aturan OZI</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan keadaan terikat cc&macr; dan bb&macr; beserta peluruhan cepat vs lambat terhadap ambang hadron terbuka.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan keadaan terikat cc&macr; dan bb&macr; beserta peluruhan cepat vs lambat terhadap ambang hadron terbuka.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan OZI menekan diagram di mana garis quark awal/akhir terputus oleh gluon perantara saja.</li>
+    <li>Di bawah ambang D-meson, J/&psi; harus meluruh lewat 3 gluon sehingga lebar &Gamma; sangat sempit.</li>
+    <li>Di atas ambang DD, &psi;(3770) langsung terbelah jadi D+D&macr; dalam hitungan 10<sup>&minus;23</sup> s.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan Okubo-Zweig-Iizuka (OZI), &psi;(3770), &Upsilon;(4S).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan rasio lebar peluruhan &Gamma;(&psi;(3770))/&Gamma;(J/&psi;) (~290 kali!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa aturan OZI juga menekan peluruhan &phi;(ss&macr;) menjadi tiga pion. Latihan: sebutkan perbedaan struktur energi ikat positronium vs charmonium.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail potensial spin-orbit hiperhalus tidak diturunkan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan bahasan Bab 7.B dan Bab 8.A.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira aturan OZI melarang peluruhan secara mutlak (sebenarnya hanya menekan kuat probabilitasnya).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Hadron Eksotik: Tetraquark, Pentaquark, dan Glueball</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan penemuan modern partikel netral warna di luar pola klasik qqbar dan qqq.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan penemuan modern partikel netral warna di luar pola klasik qqbar dan qqq.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tetraquark (qqq&macr;q&macr;): kandidat kuat seperti X(3872) dan T<sub>cc</sub><sup>+</sup>.</li>
+    <li>Pentaquark (qqqqq&macr;): seri P<sub>c</sub><sup>+</sup> ditemukan LHCb di kanal J/&psi; p (2015, 2019).</li>
+    <li>Glueball (hanya gluon terikat) tetap menjadi kandidat pencarian utama di masa mendatang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P<sub>c</sub>(4457)<sup>+</sup>, X(3872), molekul hadron vs keadaan kompak.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah komposisi ccu&macr;d&macr; (T<sub>cc</sub><sup>+</sup>) memiliki total warna netral dan muatan bulat +1. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa penemuan hadron eksotik tetap konsisten dengan aturan kurungan warna QCD. Latihan: sebutkan cara membedakan molekul D*D&macr; dari tetraquark kompak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada klasifikasi warna hadron eksotik; dinamika QCD non-perturbasi mendalam berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan beralih ke foton serta QED di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka hukum QCD melarang keberadaan partikel lebih dari tiga quark.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Sejarah perkembangan pemahaman tentang keluarga generasi</h2></summary>
+<summary><h2>Bab 13: Foton dan Interaksi Elektromagnetik (QED)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme keluarga generasi langkah demi langkah; Bukti, data, dan contoh pendukung keluarga generasi; Batas keabsahan dan kegagalan model keluarga generasi; Salah tafsir yang lazim mengenai keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang keluarga generasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas sifat foton sebagai boson gauge U(1) tak bermassa, kekuatan kopling &alpha;, polarisasi, proses QED fundamental, serta running coupling QED.</p>
 
   <details>
-  <summary><h3>A. Mekanisme keluarga generasi langkah demi langkah</h3></summary>
+  <summary><h3>A. Sifat Fundamental Foton dan Batas Massa Eksperimental</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan peran foton sebagai mediator tunggal gaya elektromagnetik dengan dua polarisasi transversal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan peran foton sebagai mediator tunggal gaya elektromagnetik dengan dua polarisasi transversal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme keluarga generasi langkah demi langkah dalam sejarah perkembangan pemahaman tentang keluarga generasi</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Foton memiliki spin s=1, muatan Q=0, dan tidak memiliki massa diam (m<sub>&gamma;</sub> = 0).</li>
+    <li>Batas atas eksperimental terkini m<sub>&gamma;</sub> &lt; 10<sup>&minus;18</sup> eV dari medan magnet tata surya.</li>
+    <li>Ketiadaan massa menjamin jangkauan gaya Coulomb bersifat tak terhingga (1/r<sup>2</sup>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m<sub>&gamma;</sub> = 0, s = 1, 2 polarisasi transversal (&plusmn;1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perkirakan jangkauan maksimum Yukawa R = &hbar;/(m<sub>&gamma;</sub>c) bila m<sub>&gamma;</sub> = 10<sup>&minus;18</sup> eV (hasil: &gt;2&times;10<sup>8</sup> km!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengapa partikel foton adalah antipartikel bagi dirinya sendiri? Latihan: sebutkan implikasi jika foton memiliki massa kecil terhadap hukum Gauss listrik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Formalisme kuantisasi medan elektromagnetik tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memulai blok boson gauge (Bab 13–15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga generasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (U-235 + neutron termal melepas 200 MeV dan 2-3 neutron); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap cahaya memiliki massa diam kecil karena membelok di dekat matahari (pembelokan disebabkan kelengkungan ruang-waktu).</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung keluarga generasi</h3></summary>
+  <summary><h3>B. Simpul Dasar QED dan Konstanta Struktur Halus</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan satu-satunya simpul dasar QED (f-f-&gamma;) dan kekuatan interaksi terukur &alpha;.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan satu-satunya simpul dasar QED (f-f-&gamma;) dan kekuatan interaksi terukur &alpha;.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang keluarga generasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keluarga generasi pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Foton hanya berpasangan dengan partikel bermuatan listrik (semua quark, e, &mu;, &tau;, W<sup>&plusmn;</sup>).</li>
+    <li>Probabilitas tiap simpul sebanding &radic;&alpha;, sehingga penampang lintan dasar proporsional &alpha;<sup>2</sup>.</li>
+    <li>Kekekalan muatan listrik, paritas (P), konjugasi muatan (C), dan rasa selalu terpenuhi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>&alpha; = e<sup>2</sup>/(4&pi;&epsilon;<sub>0</sub>&hbar;c) &asymp; 1/137.036.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan kekuatan gaya pada skala energi 100 GeV antara &alpha;<sub>em</sub> (~1/128) dan &alpha;<sub>s</sub> (~0.118). Sumber: Griffiths (2008, Bab 7, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada diagram e<sup>&minus;</sup>e<sup>+</sup> &rarr; &mu;<sup>&minus;</sup>&mu;<sup>+</sup> terdapat 2 simpul QED. Hitung faktor skala amplitudo dan probabilitas (&alpha;<sup>2</sup> &asymp; 5.3&times;10<sup>&minus;5</sup>). Latihan: mengapa foton tak berpasangan langsung dengan neutrino atau gluon?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme keluarga generasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan jejak matriks gamma QED dibahas di Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keluarga generasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang keluarga generasi</li>
-    <li>Pokok kegagalan model keluarga generasi pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keluarga generasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keluarga generasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keluarga generasi dalam sejarah perkembangan pemahaman tentang keluarga generasi</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keluarga generasi") dan subbab berikutnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar proses hamburan Subbab 13.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga generasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung penampang lintan hanya dari jumlah garis tanpa menghitung orde pangkat konstanta kopling.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait keluarga generasi</h3></summary>
+  <summary><h3>C. Proses QED Dasar: Compton, Pasangan, dan Anihilasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghubungkan diagram Feynman tingkat pohon terhadap interaksi teramati di detektor.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan diagram Feynman tingkat pohon terhadap interaksi teramati di detektor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait keluarga generasi dalam sejarah perkembangan pemahaman tentang keluarga generasi</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hamburan Compton (e<sup>&minus;</sup>&gamma; &rarr; e<sup>&minus;</sup>&gamma;) dan hamburan Bhabha (e<sup>+</sup>e<sup>&minus;</sup> &rarr; e<sup>+</sup>e<sup>&minus;</sup>).</li>
+    <li>Produksi pasangan e<sup>+</sup>e<sup>&minus;</sup> hanya terjadi di dekat medan inti agar momentum kekal.</li>
+    <li>Bremsstrahlung membatasi energi akselerator cincin elektron (radiasi sinkrotron).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>&sigma;(e<sup>+</sup>e<sup>&minus;</sup>&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>) = 4&pi;&alpha;<sup>2</sup>/(3s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung penampang lintan total e<sup>+</sup>e<sup>&minus;</sup>&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup> pada &radic;s = 10 GeV memakai faktor (&hbar;c)<sup>2</sup> = 0.3894 mb&middot;GeV<sup>2</sup>. Sumber: Griffiths (2008, Bab 7, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Buktikan secara momentum mengapa satu foton tunggal tak dapat berubah menjadi pasangan e<sup>+</sup>e<sup>&minus;</sup> di ruang hampa. Latihan: sebutkan manfaat hamburan Bhabha sebagai monitor luminositas collider.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keluarga generasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keluarga generasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami koreksi radiatif bremsstrahlung lunak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan teori dengan alat ukur kalorimeter elektromagnetik.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peran inti atom penyerap momentum pental pada produksi pasangan.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam keluarga generasi</h3></summary>
+  <summary><h3>D. Running Coupling QED dan Polarisasi Vakum</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan kebalikan perilaku terhadap QCD: &alpha; justru sedikit menguat di energi sangat tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang keluarga generasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan kebalikan perilaku terhadap QCD: &alpha; justru sedikit menguat di energi sangat tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keluarga generasi dalam sejarah perkembangan pemahaman tentang keluarga generasi</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pasangan virtual e<sup>+</sup>e<sup>&minus;</sup> menyaring muatan telanjang elektron pada jarak jauh.</li>
+    <li>Menembus awan polarisasi mendekati elektron membuat muatan efektif teramati makin besar.</li>
+    <li>Pada skala massa Z<sup>0</sup> (91 GeV), 1/&alpha;(M<sub>Z</sub>) bergeser dari 137.04 menjadi ~127.9.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>&alpha;(M<sub>Z</sub>) &asymp; 1/127.9, screening listrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan tren arah perubahan &alpha;<sub>em</sub>(Q) vs &alpha;<sub>s</sub>(Q) pada rentang Q dari 1 MeV ke 1 TeV. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jelaskan secara kualitatif mengapa efek penyaringan QED berlawanan dengan anti-penyaringan dominan gluon di QCD. Latihan: berapa persen perubahan &alpha; dari skala atom ke skala massa Z?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang keluarga generasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penghitungan integral loop polarisasi vakum di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang keluarga generasi untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang keluarga generasi dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan gagasan penyatuan kopling elektrolemah Bab 14.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap konstanta 1/137 tetap berlaku eksak di dalam tumbukan energi TeV di LHC.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peran Foton Virtual versus Foton Nyata</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan foton eksternal on-shell (E<sup>2</sup> = p<sup>2</sup>) dari propagator internal off-shell.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan foton eksternal on-shell (E<sup>2</sup> = p<sup>2</sup>) dari propagator internal off-shell.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Foton nyata selalu bermassa invarian nol dan tak pernah teramati melambat di vakum.</li>
+    <li>Foton virtual perantara gaya boleh memiliki q<sup>2</sup> &ne; 0 sementara waktu selama diizinkan ketidakpastian Heisenberg.</li>
+    <li>Energi q<sup>2</sup> negatif (spacelike) pada hamburan Coulomb; q<sup>2</sup> positif (timelike) pada anihilasi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>q<sup>2</sup> = (p<sub>1</sub>&minus;p<sub>3</sub>)<sup>2</sup>, propagator ~1/q<sup>2</sup>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan tanda q<sup>2</sup> pada reaksi e<sup>&minus;</sup>p &rarr; e<sup>&minus;</sup>p (t-channel) vs e<sup>+</sup>e<sup>&minus;</sup> &rarr; &mu;<sup>+</sup>&mu;<sup>&minus;</sup> (s-channel). Sumber: Griffiths (2008, Bab 6–7, ISBN 978-3-527-40601-2).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa semakin besar momentum transfer |q<sup>2</sup>|, makin rendah probabilitas hamburan Rutherford (~1/q<sup>4</sup>). Latihan: beri alasan foton virtual tidak dapat dihitung langsung memakai detektor optik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membedakan foton virtual dari nyata secara konseptual; integral propagator QFT penuh dibahas di cabang Fisika Kuantum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan membuka gaya lemah pada Bab 14–15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghindari salah tafsir bahwa gaya Coulomb statis berarti elektron 'menembakkan' foton nyata terus-menerus.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</h2></summary>
+<summary><h2>Bab 14: Hukum Kekekalan, Simetri Diskret, dan Interaksi Lemah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar boson gauge (gamma, W, Z, gluon); Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah; Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas hukum kekekalan pasti vs hampiran, simetri C/P/T, pelanggaran paritas maksimal gaya lemah, serta struktur doublet kiral kiri.</p>
 
   <details>
-  <summary><h3>A. Pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Hukum Kekekalan Pasti versus Hampiran dalam Model Standar</h3></summary>
+
+  <p><strong>Catatan:</strong> Memilah mana besaran yang wajib kekal di semua interaksi terhadap yang dapat dilanggar gaya tertentu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok boson gauge (gamma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilah mana besaran yang wajib kekal di semua interaksi terhadap yang dapat dilanggar gaya tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian boson gauge (gamma dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pasti: energi, momentum, momentum sudut, muatan listrik, warna, dan B&minus;L.</li>
+    <li>Hampiran: isospin (dilanggar EM/lemah), strangeness/charm (dilanggar lemah), dan paritas (dilanggar lemah).</li>
+    <li>Kekekalan rasa lepton dilanggar oleh osilasi neutrino.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah boson gauge (gamma, W, Z, gluon), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>B, L, I, S, C, Q, J.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks boson gauge (gamma, W, Z, gluon).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa daftar aturan seleksi pada keempat interaksi (kuat, EM, lemah, gravitasi). Sumber: Krane (1988, Bab 18, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) yang memuat boson gauge (gamma: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada boson gauge (gamma, W, Z, gluon) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada boson gauge (gamma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan interaksi mana yang bertanggung jawab untuk: (a) &Delta;<sup>+</sup>&rarr;p+&pi;<sup>0</sup>; (b) &pi;<sup>0</sup>&rarr;&gamma;&gamma;; (c) &pi;<sup>+</sup>&rarr;&mu;<sup>+</sup>+&nu;<sub>&mu;</sub>. Latihan: sebutkan syarat larangan proton meluruh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami anomali B+L skala sphaleron alam semesta dini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, boson gauge (gamma, W, Z, gluon) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok hubungan dasar boson gauge (gamma pada subbab ini</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian boson gauge (gamma, W, Z, gluon) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Menjadi alat diagnostik utama memeriksa reaksi partikel.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada boson gauge (gamma, W, Z, gluon) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerapkan hukum kekekalan keanehan pada peluruhan beta atau kaon lemah.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah</h3></summary>
+  <summary><h3>B. Simetri Diskret: Paritas (P), Konjugasi Muatan (C), dan Waktu (T)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendefinisikan pembalikan koordinat ruang, pertukaran partikel-antipartikel, serta pembalikan arah waktu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan pembalikan koordinat ruang, pertukaran partikel-antipartikel, serta pembalikan arah waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme boson gauge (gamma dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Operasi P membalik vektor posisi r &rarr; &minus;r (vektor polar berubah tanda, spin tetap).</li>
+    <li>Operasi C mengubah seluruh muatan internal tanpa mengubah energi atau spin.</li>
+    <li>Teorema CPT menjamin seluruh teori medan lokal Lorentz-invarian bersifat kekal di bawah gabungan CPT.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah boson gauge (gamma, W, Z, gluon), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(r)=&minus;r, P(S)=+S, C(&gamma;) = &minus;&gamma;, CPT invarian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks boson gauge (gamma, W, Z, gluon).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa nilai paritas intrinsik sistem fermion-antifermion P = (&minus;1)<sup>l+1</sup>. Sumber: Griffiths (2008, Bab 4, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) yang memuat boson gauge (gamma: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada boson gauge (gamma, W, Z, gluon) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada boson gauge (gamma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan paritas intrinsik dan C-paritas pion netral &pi;<sup>0</sup> (l=0, s=0 &rarr; P=&minus;1, C=+1). Latihan: mengapa peluruhan &pi;<sup>0</sup> &rarr; 3&gamma; dilarang keras oleh simetri C?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian formal teorema CPT tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendasari eksperimen Wu Subbab 14.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada boson gauge (gamma, W, Z, gluon) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira operasi cermin P membalik arah putar momentum sudut/spin sama seperti vektor kecepatan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>C. Pelanggaran Paritas Maksimal pada Eksperimen Wu (1957)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan pembuktian mengejutkan bahwa gaya lemah membedakan arah cermin kiri dan kanan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan pembuktian mengejutkan bahwa gaya lemah membedakan arah cermin kiri dan kanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok kegagalan model boson gauge (gamma pada subbab ini</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Lee dan Yang (1956) menemukan paritas belum pernah diuji pada interaksi lemah.</li>
+    <li>Wu dkk. mendinginkan inti <sup>60</sup>Co terpolarisasi dan mengamati elektron keluar dominan berlawanan arah spin.</li>
+    <li>Implikasi: hanya fermion kiral kiri dan antifermion kiral kanan berpasangan dengan boson W<sup>&plusmn;</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Asimetri distribusi sudut I(&theta;) &prop; 1 + &alpha;cos&theta;, struktur V&minus;A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Analisis bayangan cermin elektron berkecepatan v melawan spin S: cermin menghasilkan helisitas terbalik yang tak ada pada neutrino! Sumber: Krane (1988, Bab 9, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jelaskan mengapa operasi gabungan CP sempat diduga tetap kekal setelah P dan C terbukti dilanggar maksimal. Latihan: sebutkan ciri khas helisitas neutrino hasil peluruhan beta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail teknik pendinginan adiabatik demagnetisasi <sup>60</sup>Co tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai boson gauge (gamma dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Menyiapkan analisis pelanggaran CP Subbab 14.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada boson gauge (gamma, W, Z, gluon) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap gaya elektromagnetik atau gaya kuat juga melanggar paritas pada skala atom.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>D. Pelanggaran CP dan Kebutuhan Sakharov untuk Alam Semesta</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan penemuan ketidaksimetrian gabungan CP pada kaon netral (1964) dan meson B (2001).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan penemuan ketidaksimetrian gabungan CP pada kaon netral (1964) dan meson B (2001).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam boson gauge (gamma dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Cronin dan Fitch mengamati K<sub>L</sub><sup>0</sup> (CP=&minus;1) meluruh menjadi dua pion (CP=+1).</li>
+    <li>Pelanggaran CP merupakan salah satu dari tiga syarat Sakharov untuk melahirkan dominasi materi atas antimateri.</li>
+    <li>Besarnya pelanggaran CP CKM masih sekitar 10 orde terlalu kecil untuk menjelaskan rasio baryon/foton.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>K<sub>S</sub><sup>0</sup>, K<sub>L</sub><sup>0</sup>, &epsilon;<sub>K</sub> &asymp; 2.2&times;10<sup>&minus;3</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi nilai CP untuk sistem &pi;<sup>+</sup>&pi;<sup>&minus;</sup> (+1) vs &pi;<sup>+</sup>&pi;<sup>&minus;</sup>&pi;<sup>0</sup> (&minus;1). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebutkan ketiga kondisi Sakharov untuk baryogenesis. Latihan: mengapa pelanggaran CP otomatis menyiratkan pelanggaran T agar teorema CPT tetap terjaga?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami model leptogenesis energi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada boson gauge (gamma, W, Z, gluon) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar higgs boson". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Melengkapi bahasan Bab 8.D dan Bab 10.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penemuan pelanggaran CP di laboratorium sudah memecahkan penuh misteri hilangnya antimateri kosmik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Struktur Doublet Kiral Kiri dan Singlet Kanan</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum arsitektur asimetris interaksi lemah SU(2)<sub>L</sub> &times; U(1)<sub>Y</sub> bagi seluruh fermion.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum arsitektur asimetris interaksi lemah SU(2)<sub>L</sub> &times; U(1)<sub>Y</sub> bagi seluruh fermion.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fermion kiral kiri dikelompokkan dalam doublet isospin lemah T = 1/2.</li>
+    <li>Fermion kiral kanan berupa singlet isospin lemah T = 0 sehingga tak merasakan boson W.</li>
+    <li>Hubungan muatan listrik: Q = T<sub>3</sub> + Y/2 (hipermuatan lemah Y).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T<sub>3</sub> = &plusmn;1/2, hipermuatan Y.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung nilai hipermuatan Y untuk doublet quark kiri (Q=+2/3,&minus;1/3 &rarr; Y=+1/3) dan lepton kiri (Y=&minus;1). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Buktikan nilai Y untuk elektron kanan e<sub>R</sub> (T<sub>3</sub>=0, Q=&minus;1 &rarr; Y=&minus;2). Latihan: mengapa neutrino kanan &nu;<sub>R</sub> tidak berinteraksi dengan foton, gluon, W, maupun Z?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 14 dan langsung mengantar ke boson W dan Z di Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dasar penjelas mengapa massa fermion harus berasal dari mekanisme Higgs Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan bilangan isospin lemah T<sub>3</sub> dengan isospin kuat I<sub>3</sub> proton-neutron.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar higgs boson</h2></summary>
+<summary><h2>Bab 15: Boson Gauge Lemah: W+, W-, dan Z0</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian higgs boson dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung higgs boson; Salah tafsir yang lazim mengenai higgs boson; Sejarah singkat pemahaman tentang higgs boson. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar higgs boson sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas penemuan boson masif W dan Z di CERN (1983), sifat massa dan lebar peluruhan, arus bermuatan vs netral, serta unifikasi elektrolemah.</p>
 
   <details>
-  <summary><h3>A. Pengertian higgs boson dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penemuan W dan Z di SPS CERN (1983)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan pembuktian puncak resonansi boson pembawa gaya lemah oleh tim UA1 dan UA2.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian pertanyaan terbuka seputar higgs boson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai higgs boson — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan pembuktian puncak resonansi boson pembawa gaya lemah oleh tim UA1 dan UA2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian higgs boson dalam pertanyaan terbuka seputar higgs boson</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konversi akselerator SPS menjadi collider p-p&macr; pada &radic;s = 540 GeV.</li>
+    <li>Tanda W<sup>&plusmn;</sup>: satu elektron/muon berenergi transversal tinggi plus energi hilang besar.</li>
+    <li>Tanda Z<sup>0</sup>: pasangan e<sup>+</sup>e<sup>&minus;</sup> atau &mu;<sup>+</sup>&mu;<sup>&minus;</sup> berlawanan dengan massa invarian 91 GeV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti higgs boson sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — higgs boson — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar higgs boson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>m<sub>W</sub> = 80.37 GeV, m<sub>Z</sub> = 91.19 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur higgs boson diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi higgs boson pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung energi transversal Jacobian peak ~m<sub>W</sub>/2 (&asymp;40 GeV) untuk elektron hasil peluruhan W saat diam. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus higgs boson dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada higgs boson, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data higgs boson yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang higgs boson dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan rasio massa m<sub>W</sub>/m<sub>Z</sub> (~0.8815) dengan kosinus sudut Weinberg. Latihan: mengapa pencarian W lebih menantang dibanding Z secara kinematika massa invarian?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar higgs boson. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup arsitektur detektor kawat UA1 historis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, higgs boson meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar higgs boson. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil higgs boson sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung higgs boson</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian pertanyaan terbuka seputar higgs boson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai higgs boson — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar higgs boson</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung higgs boson pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti higgs boson sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur higgs boson diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi higgs boson pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus higgs boson dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada higgs boson, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data higgs boson yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang higgs boson dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian higgs boson dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian higgs boson dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil higgs boson sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai higgs boson</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian pertanyaan terbuka seputar higgs boson. Pada akhir subbab, pembaca sanggup membedakan higgs boson dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar higgs boson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai higgs boson dalam pertanyaan terbuka seputar higgs boson</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah higgs boson, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (higgs boson) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar higgs boson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks higgs boson.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada higgs boson, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar higgs boson yang memuat higgs boson: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada higgs boson baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada higgs boson diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada higgs boson, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung higgs boson") dan subbab berikutnya ("Sejarah singkat pemahaman tentang higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Meneruskan struktur Bab 14 ke partikel mediator masif nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada higgs boson ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap jangkauan sangat pendek gaya lemah berarti gaya lemah pada energi tinggi selalu lemah dibanding EM.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang higgs boson</h3></summary>
+  <summary><h3>B. Arus Bermuatan (W) versus Arus Netral (Z)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan mekanisme interaksi pengubah rasa (W<sup>&plusmn;</sup>) terhadap interaksi pelestari rasa (Z<sup>0</sup>).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian pertanyaan terbuka seputar higgs boson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok higgs boson tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan mekanisme interaksi pengubah rasa (W<sup>&plusmn;</sup>) terhadap interaksi pelestari rasa (Z<sup>0</sup>).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang higgs boson dalam pertanyaan terbuka seputar higgs boson</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>W<sup>&plusmn;</sup> menghubungkan anggota pasangan doublet sama (mis. e &harr; &nu;<sub>e</sub> atau u &harr; d&prime;).</li>
+    <li>Z<sup>0</sup> hanya menyambungkan fermion dengan dirinya sendiri (q &rarr; q, l &rarr; l, &nu; &rarr; &nu;).</li>
+    <li>Faktor utama keberadaan arus netral Z adalah prediksi besar teori Glashow-Weinberg-Salam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: higgs boson dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — higgs boson — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar higgs boson. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>q &rarr; q&prime; + W (ubah rasa), q &rarr; q + Z (tetap rasa).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada higgs boson bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal higgs boson dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan rasio kopling vektor g<sub>V</sub> dan aksial g<sub>A</sub> untuk Z pada fermion bermuatan vs neutrino. Sumber: Griffiths (2008, Bab 10, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar higgs boson diambil kasus yang memuat higgs boson, lalu higgs boson dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data higgs boson dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga higgs boson harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengapa Z<sup>0</sup> berinteraksi berbeda dengan e<sub>L</sub> dan e<sub>R</sub> sedangkan foton berinteraksi simetris penuh? Latihan: tuliskan satu contoh reaksi arus netral neutrino di detektor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar higgs boson dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai higgs boson") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan detail koreksi loop presisi elektrolemah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan higgs boson", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar higgs boson dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan higgs boson</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan higgs boson secara tepat dalam rangkaian pertanyaan terbuka seputar higgs boson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai higgs boson — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan higgs boson dalam pertanyaan terbuka seputar higgs boson</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: higgs boson dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — higgs boson — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar higgs boson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada higgs boson bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal higgs boson dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar higgs boson diambil kasus yang memuat higgs boson, lalu higgs boson dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data higgs boson dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga higgs boson harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar higgs boson. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang higgs boson") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang higgs boson" sebagai bekal masuk; tanpa bekal itu, higgs boson kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar higgs boson untuk dipakai pada bab berikutnya, "Enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar higgs boson dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan analisis peluruhan Subbab 15.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada higgs boson, kekeliruan khas pembaca adalah tertukar antara higgs boson dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira arus netral Z<sup>0</sup> dapat langsung mengubah quark strange menjadi quark down.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Lebar Peluruhan dan Rasio Percabangan Boson W dan Z</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung persentase peluruhan W dan Z ke lepton versus pasangan quark (dengan faktor 3 warna).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung persentase peluruhan W dan Z ke lepton versus pasangan quark (dengan faktor 3 warna).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>W<sup>&minus;</sup> memiliki 3 kanal lepton (e,&mu;,&tau;) dan 2 kanal quark aktif (ud&macr;, cs&macr;) &times; 3 warna = 9 kanal setara.</li>
+    <li>Prediksi kasar BR(W&rarr;e&nu;) &asymp; 1/9 &asymp; 11.1% (terukur PDG 10.7%).</li>
+    <li>Z<sup>0</sup> memiliki kanal &nu;&nu;&macr; (~20%), l<sup>+</sup>l<sup>&minus;</sup> (~10%), dan qq&macr; (~70%).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>&Gamma;<sub>W</sub> = 2.085 GeV, &Gamma;<sub>Z</sub> = 2.495 GeV.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung waktu hidup boson Z<sup>0</sup> (&tau; = &hbar;/&Gamma;<sub>Z</sub> &asymp; 2.6&times;10<sup>&minus;25</sup> s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa quark top tidak pernah muncul sebagai produk peluruhan W<sup>+</sup> atau Z<sup>0</sup>. Latihan: hitung total fraksi peluruhan hadronik W<sup>+</sup> (2&times;3 / 9 = ~67%).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Koreksi QCD ~1 + &alpha;<sub>s</sub>/&pi; untuk kanal hadronik disinggung sekilas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan bukti tiga generasi neutrino Bab 5.A.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan faktor warna 3 saat menghitung percabangan boson lemah ke pasangan quark.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Konstanta Fermi dan Hubungan dengan Boson W</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana interaksi titik empat-fermion Fermi kuno merupakan aproksimasi energi rendah pertukaran W.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana interaksi titik empat-fermion Fermi kuno merupakan aproksimasi energi rendah pertukaran W.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada momentum transfer q<sup>2</sup> &ll; m<sub>W</sub><sup>2</sup>, propagator 1/(q<sup>2</sup> &minus; m<sub>W</sub><sup>2</sup>) menjadi konstan &minus;1/m<sub>W</sub><sup>2</sup>.</li>
+    <li>Hubungan langsung: G<sub>F</sub>/&radic;2 = g<sub>W</sub><sup>2</sup> / (8 m<sub>W</sub><sup>2</sup>).</li>
+    <li>Karena m<sub>W</sub> amat besar, gaya lemah tampak amat 'lemah' di energi nuklir MeV.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>G<sub>F</sub> = 1.166&times;10<sup>&minus;5</sup> GeV<sup>&minus;2</sup>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusi g<sub>W</sub> &asymp; 0.653 dan m<sub>W</sub> = 80.37 GeV untuk memverifikasi nilai G<sub>F</sub>. Sumber: Griffiths (2008, Bab 10, ISBN 978-3-527-40601-2).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa kopling lemah intrinsik g<sub>W</sub> (~0.65) sebenarnya lebih besar dari kopling listrik e (~0.30)! Latihan: hitung perkiraan energi saat gaya lemah sekuat gaya elektromagnetik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Renormalisasi nilai &Delta;r pada relasi presisi tidak diturunkan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani fisika nuklir klasik ke teori gauge modern.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gaya lemah memiliki konstanta kopling fundamental jauh lebih kecil daripada gaya listrik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Unifikasi Elektrolemah dan Sudut Pencampuran Weinberg</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan bagaimana foton dan Z<sup>0</sup> lahir sebagai kombinasi linear dari boson B dan W<sup>3</sup>.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menguraikan bagaimana foton dan Z<sup>0</sup> lahir sebagai kombinasi linear dari boson B dan W<sup>3</sup>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Grup simetri elektrolemah SU(2)<sub>L</sub> &times; U(1)<sub>Y</sub> memiliki dua kopling g dan g&prime;.</li>
+    <li>Sudut Weinberg &theta;<sub>W</sub> menghubungkan e = g sin&theta;<sub>W</sub> = g&prime; cos&theta;<sub>W</sub>.</li>
+    <li>Perusakan simetri melahirkan relasi pohon m<sub>W</sub> = m<sub>Z</sub> cos&theta;<sub>W</sub>.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin<sup>2</sup>&theta;<sub>W</sub> &asymp; 0.231, &rho; = m<sub>W</sub><sup>2</sup>/(m<sub>Z</sub><sup>2</sup>cos<sup>2</sup>&theta;<sub>W</sub>) &asymp; 1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi rasio m<sub>W</sub>/m<sub>Z</sub> (80.37/91.19 = 0.8814) terhadap &radic;(1&minus;0.231) (&asymp;0.877). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung nilai kopling g dan g&prime; jika e = 0.313 dan sin&theta;<sub>W</sub> = 0.481. Latihan: sebutkan mengapa foton tetap tak bermassa setelah pencampuran tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 15 dan menjadi pembuka langsung bagi Mekanisme Higgs di Bab 16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penurunan penuh potensial medan kompleks diulas di Fisika Kuantum.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap elektromagnetik dan gaya lemah sudah disatukan menjadi satu kopling tunggal (masih terdapat dua kopling g dan g&prime;).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h2></summary>
+<summary><h2>Bab 16: Boson Higgs dan Mekanisme Pemberian Massa</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan perusakan simetri spontan secara konseptual, potensial topi Meksiko, penemuan Higgs di LHC (2012), kopling sebanding massa, dan saluran peluruhan utama.</p>
 
   <details>
-  <summary><h3>A. Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Masalah Massa Boson Gauge dan Perusakan Simetri Spontan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan mengapa suku massa langsung m<sup>2</sup>W<sup>&mu;</sup>W<sub>&mu;</sub> merusak invariansi gauge elektrolemah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan mengapa suku massa langsung m<sup>2</sup>W<sup>&mu;</sup>W<sub>&mu;</sub> merusak invariansi gauge elektrolemah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian enam quark (u dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Simetri gauge lokal secara naif menuntut seluruh boson gauge tidak bermassa seperti foton.</li>
+    <li>Mekanisme Brout-Englert-Higgs memecah simetri pada keadaan dasar (vakum) tanpa merusak persamaan.</li>
+    <li>Tiga derajat kebebasan Goldstone terserap menjadi polarisasi longitudinal W<sup>+</sup>, W<sup>&minus;</sup>, dan Z<sup>0</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Potensial V(&phi;) = &mu;<sup>2</sup>|&phi;|<sup>2</sup> + &lambda;|&phi;|<sup>4</sup> (&mu;<sup>2</sup> &lt; 0), v = 246 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tentukan nilai minimum potensial V(&phi;) terhadap |&phi;| (hasil: |&phi;|<sub>min</sub> = v/&radic;2). Sumber: Griffiths (2008, Bab 10, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung massa boson Higgs dari kelengkungan potensial m<sub>H</sub> = &radic;(2&lambda;)v untuk m<sub>H</sub>=125 GeV (hasil: &lambda; &asymp; 0.129). Latihan: gunakan analogi pensil seimbang untuk menjelaskan perusakan simetri spontan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Derivasi penuh kovarian QFT berada di cabang Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) meletakkan bekal bagi seluruh rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok hubungan dasar enam quark (u pada subbab ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Menyelesaikan teka-teki asal massa pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyatakan seluruh massa materi alam semesta berasal dari boson Higgs (98% massa proton berasal dari energi ikat QCD).</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>B. Penemuan Boson Higgs (2012) di ATLAS dan CMS</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas pencarian dekade-panjang dan puncak resonansi 125 GeV pada kanal bersih &gamma;&gamma; serta 4 lepton.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengulas pencarian dekade-panjang dan puncak resonansi 125 GeV pada kanal bersih &gamma;&gamma; serta 4 lepton.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait enam quark (u dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Diumumkan 4 Juli 2012 di CERN pada signifikansi statistik melampaui 5&sigma;.</li>
+    <li>Kanal H &rarr; &gamma;&gamma; dan H &rarr; ZZ* &rarr; 4l memberi resolusi puncak massa amat tajam.</li>
+    <li>Pengukuran distribusi sudut mengonfirmasi sifat skalar murni J<sup>P</sup> = 0<sup>+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>m<sub>H</sub> = 125.25 GeV, J<sup>PC</sup> = 0<sup>++</sup>, &Gamma;<sub>H</sub> &asymp; 4.1 MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung waktu hidup amat singkat Higgs &tau;<sub>H</sub> = &hbar;/&Gamma;<sub>H</sub> (~1.6&times;10<sup>&minus;22</sup> s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jelaskan mengapa Higgs tidak dapat meluruh ke pasangan foton secara langsung di orde pohon (harus lewat loop W atau top). Latihan: sebutkan mengapa kanal H&rarr;ZZ*&rarr;4l disebut saluran emas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail algoritma pemicu (trigger) L1/HLT LHC tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enam quark (u dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (enam quark (u; enam lepton (e) diurai lebih dulu, sebab kekeliruan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enam quark (u — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan enam quark (u dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konfirmasi akhir seluruh daftar partikel Model Standar Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), kekeliruan khas pembaca adalah tertukar antara enam quark (u dan enam lepton (e, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap Higgs ditemukan dengan melihat jejak langsung boson tersebut pada detektor silikon.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>C. Kopling Higgs ke Fermion dan Boson Masif</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi hukum fundamental bahwa kekuatan pasangan Higgs berbanding lurus dengan massa partikel.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memverifikasi hukum fundamental bahwa kekuatan pasangan Higgs berbanding lurus dengan massa partikel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enam quark (u dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Untuk fermion: kopling g<sub>Hff</sub> = m<sub>f</sub> / v.</li>
+    <li>Untuk boson vektor: kopling g<sub>HVV</sub> = 2 m<sub>V</sub><sup>2</sup> / v.</li>
+    <li>Plot data LHC terhadap massa membentang rapi di garis lurus dari muon hingga quark top.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>g<sub>Hff</sub> &prop; m<sub>f</sub>, g<sub>HVV</sub> &prop; m<sub>V</sub><sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan rasio laju peluruhan H &rarr; bb&macr; vs H &rarr; &tau;<sup>+</sup>&tau;<sup>&minus;</sup> menggunakan faktor 3(m<sub>b</sub>/m<sub>&tau;</sub>)<sup>2</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung rasio 3 &times; (4.18 / 1.777)<sup>2</sup> (hasil: ~16.6, mendekati data percabangan aktual 58% / 6.3% setelah koreksi QCD!). Latihan: mengapa Higgs tidak berpasangan dengan foton atau gluon secara langsung?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran kopling diri trilinear &lambda;<sub>HHH</sub> adalah target HL-LHC masa depan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan kembali Bab 8.E dan Bab 9.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Higgs berinteraksi sama kuat dengan elektron seperti dengan quark bottom.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>D. Mekanisme Produksi dan Kanal Peluruhan Utama di LHC</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan jalur dominan penciptaan Higgs (gluon-fusion, VBF, VH, ttH) serta percabangan peluruhannya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Memetakan jalur dominan penciptaan Higgs (gluon-fusion, VBF, VH, ttH) serta percabangan peluruhannya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai enam quark (u dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Gluon-gluon fusion (ggF) via segitiga top virtual menyumbang ~87% produksi Higgs di LHC.</li>
+    <li>Vector Boson Fusion (VBF) menyumbang ~7% dengan ciri dua jet maju terpisah lebar.</li>
+    <li>Kanal peluruhan utama: bb&macr; (~58%), WW* (~21%), gg (~8%), &tau;&tau; (~6%), ZZ* (~2.6%), &gamma;&gamma; (~0.23%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ggF, VBF, BR(H&rarr;bb&macr;) = 58.2%, BR(H&rarr;&gamma;&gamma;) = 0.227%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan probabilitas menemukan puncak sinyal vs rasio latar belakang QCD pada ggF vs VBF. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung jumlah perkiraan peristiwa H&rarr;&gamma;&gamma; dari 1 juta boson Higgs yang diproduksi (hasil: ~2270 peristiwa). Latihan: mengapa produksi di collider elektron-positron (e<sup>+</sup>e<sup>&minus;</sup>&rarr;ZH) jauh lebih bersih daripada di LHC?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami koreksi QCD NNLO penampang produksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) untuk dipakai pada bab berikutnya, "Boson gauge (gamma, W, Z, gluon)". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terkait langsung dengan teknik eksperimen Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka Higgs terutama diproduksi langsung dari tumbukan quark up dan down di dalam proton.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Masalah Hierarki dan Stabilitas Potensial Higgs</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa massa Higgs 125 GeV secara teoretis terasa 'terlalu ringan' tanpa simetri pelindung.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa massa Higgs 125 GeV secara teoretis terasa 'terlalu ringan' tanpa simetri pelindung.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Koreksi radiatif loop quark top mendorong massa skalar Higgs naik ke skala Planck (10<sup>19</sup> GeV).</li>
+    <li>Diperlukan pembatalan halus (fine-tuning) yang janggal atau partikel baru (mis. supersimetri).</li>
+    <li>Hubungan m<sub>H</sub> = 125 GeV dan m<sub>t</sub> = 173 GeV menempatkan vakum semesta di batas metastabil.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skala Planck M<sub>Pl</sub> &asymp; 1.2&times;10<sup>19</sup> GeV, fine-tuning.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan rasio kuadrat skala energi (M<sub>Pl</sub>/v)<sup>2</sup> (&asymp; 2&times;10<sup>33</sup>). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan secara ringkas mengapa fermion dan foton terlindungi dari masalah hierarki kuadratik ini sedangkan skalar Higgs tidak. Latihan: sebutkan satu tujuan fisika pembangunan collider masa depan (FCC/ILC).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Model spekulatif supersimetri dan dimensi ekstra dibahas ringkas di Bab 20.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok boson (Bab 13–16) dan masuk ke deteksi serta sintesis Bab 17–20.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan penemuan Higgs telah menutup seluruh pertanyaan fisika partikel fundamental.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Kopling Diri Higgs dan Bentuk Potensial Elektrolemah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan pengukuran produksi pasangan Higgs (HH) untuk menguji langsung kelengkungan potensial topi Meksiko.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan pengukuran produksi pasangan Higgs (HH) untuk menguji langsung kelengkungan potensial topi Meksiko.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model Standar memprediksi kopling diri trilinear &lambda;<sub>HHH</sub> = m<sub>H</sub><sup>2</sup>/(2v<sup>2</sup>) &asymp; 0.129.</li>
+    <li>Penampang produksi HH di LHC sangat kecil (~30 fb), menuntut data besar HL-LHC.</li>
+    <li>Pengukuran ini krusial untuk mengetahui apakah transisi fase elektrolemah di Big Bang bersifat orde satu.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>&lambda;<sub>HHH</sub>, &sigma;(pp&rarr;HH) &asymp; 31 fb pada 13 TeV.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung rasio peluang produksi Higgs tunggal (~50 pb) terhadap pasangan Higgs (~31 fb). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hasil: rasio sekitar 1600:1, memperlihatkan tantangan besar pencarian HH. Latihan: jelaskan mengapa transisi orde satu penting bagi skenario baryogenesis elektrolemah.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas metode pembelajaran mesin untuk memisahkan latar belakang tt&macr; pada kanal bb&gamma;&gamma;.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi analisis kopling Bab 16.C menuju pertanyaan terbuka Bab 20.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pengukuran massa m<sub>H</sub> = 125 GeV sudah otomatis mengonfirmasi bentuk global potensial V(&phi;).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Boson gauge (gamma, W, Z, gluon)</h2></summary>
+<summary><h2>Bab 17: Akselerator Partikel dan Sumber Tumbukan Energi Tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah; Bukti, data, dan contoh pendukung boson gauge (gamma, W, Z, gluon); Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon); Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan boson gauge (gamma, W, Z, gluon) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan fisika percepatan medan RF, fokus magnetik kuadrupol, sinkrotron proton vs elektron, serta konsep luminositas dan laju peristiwa.</p>
 
   <details>
-  <summary><h3>A. Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah</h3></summary>
+  <summary><h3>A. Prinsip Akselerator Linear (Linac) dan Rongga RF</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan percepatan partikel bermuatan melalui medan listrik bolak-balik sinkron di tabung vakum.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian boson gauge (gamma, W, Z, gluon). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok boson gauge (gamma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan percepatan partikel bermuatan melalui medan listrik bolak-balik sinkron di tabung vakum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme boson gauge (gamma dalam boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tabung drift linac memanjangkan jarak seiring kecepatan mendekati c agar partikel selalu menerima dorongan sefase.</li>
+    <li>Rongga resonansi RF suprakonduktor menghasilkan gradien percepatan puluhan MV/m.</li>
+    <li>Linac elektron tidak menderita rugi radiasi sinkrotron besar dibanding cincin melingkar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gradien percepatan [MV/m], frekuensi RF [MHz/GHz].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung tegangan total yang diperlukan untuk mempercepat elektron hingga 50 GeV jika gradien rata-rata 25 MV/m (hasil: panjang ~2 km). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jelaskan mengapa elektron sudah bergerak &gt;99.99% c pada energi 50 MeV sementara proton baru mencapai 31%. Latihan: sebutkan keunggulan linac sebagai injektor awal ke cincin besar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam boson gauge (gamma, W, Z, gluon). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami desain kriostat helium cair.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, boson gauge (gamma, W, Z, gluon) meletakkan bekal bagi seluruh rangkaian boson gauge (gamma, W, Z, gluon). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan boson gauge (gamma, W, Z, gluon) dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar pemahaman alat eksperimen penemu partikel Bab 1–16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada boson gauge (gamma, W, Z, gluon), kekeliruan khas pembaca adalah tertukar antara boson gauge (gamma dan gluon), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira medan magnet statis dapat mempercepat energi kinetik partikel bermuatan (gaya Lorentz magnetik tidak melakukan kerja).</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>B. Sinkrotron, Magnet Dipol, dan Fokus Kuadrupol</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan kombinasi pembelokan lintasan melingkar oleh dipol dan pemfokusan kuat oleh kuadrupol.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian boson gauge (gamma, W, Z, gluon). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok boson gauge (gamma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan kombinasi pembelokan lintasan melingkar oleh dipol dan pemfokusan kuat oleh kuadrupol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung boson gauge (gamma pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hubungan kaku magnetik B&middot;R = p / (0.3 q) dengan p dalam GeV/c, B dalam T, R dalam m.</li>
+    <li>Fokus bolak-balik (alternating gradient) menjaga berkas padat berdiameter mikrometer.</li>
+    <li>Penguatan medan magnet B tersinkronisasi naik seiring meningkatnya momentum berkas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>p [GeV/c] &asymp; 0.3 &middot; B [T] &middot; R [m].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung medan dipol maksimum yang dibutuhkan LHC (jari-jari efektif ~2800 m) untuk membelokkan proton 6.8 TeV (hasil: ~8.1 T). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika magnet biasa dibatasi 2 T, hitung jari-jari cincin yang diperlukan untuk proton 6.8 TeV (hasil: ~11.3 km!). Latihan: mengapa magnet suprakonduktor wajib digunakan pada energy frontier?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dinamika osilasi betatron ruang fase tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme boson gauge (gamma, W, Z, gluon) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan boson gauge (gamma, W, Z, gluon) dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam boson gauge (gamma, W, Z, gluon).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait boson gauge (gamma dalam boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: boson gauge (gamma, W, Z, gluon) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada boson gauge (gamma, W, Z, gluon) bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal boson gauge (gamma, W, Z, gluon) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi boson gauge (gamma, W, Z, gluon) diambil kasus yang memuat boson gauge (gamma, lalu boson gauge (gamma, W, Z, gluon) dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data boson gauge (gamma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga boson gauge (gamma, W, Z, gluon) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini boson gauge (gamma, W, Z, gluon) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan boson gauge (gamma, W, Z, gluon) dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang boson gauge (gamma dalam boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — boson gauge (gamma; gluon) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam boson gauge (gamma, W, Z, gluon). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian boson gauge (gamma, W, Z, gluon). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai boson gauge (gamma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan boson gauge (gamma dalam boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah boson gauge (gamma, W, Z, gluon), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (boson gauge (gamma; gluon)) diurai lebih dulu, sebab kekeliruan pada boson gauge (gamma, W, Z, gluon) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks boson gauge (gamma, W, Z, gluon).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang boson gauge (gamma, W, Z, gluon) yang memuat boson gauge (gamma: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada boson gauge (gamma, W, Z, gluon) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada boson gauge (gamma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada boson gauge (gamma, W, Z, gluon), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)") dan subbab berikutnya ("Sintesis sementara mengenai boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai boson gauge (gamma, W, Z, gluon)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Meneruskan Bab 17.A ke perbandingan rugi energi Subbab 17.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada boson gauge (gamma, W, Z, gluon) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai rumus momentum klasik p = mv untuk menghitung jari-jari kelengkungan berkas energi TeV.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai boson gauge (gamma, W, Z, gluon)</h3></summary>
+  <summary><h3>C. Radiasi Sinkrotron: Batas Cincin Elektron vs Proton</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan ketergantungan drastis rugi daya radiasi terhadap kebalikan pangkat empat massa (&Delta;E &prop; (E/m)<sup>4</sup>/R).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan boson gauge (gamma, W, Z, gluon) secara tepat dalam rangkaian boson gauge (gamma, W, Z, gluon). Pada akhir subbab, pembaca sanggup membedakan boson gauge (gamma dari gluon) dan memilih pendekatan yang tepat untuk masing-masing di dalam boson gauge (gamma, W, Z, gluon).</p>
+  <p>Menunjukkan ketergantungan drastis rugi daya radiasi terhadap kebalikan pangkat empat massa (&Delta;E &prop; (E/m)<sup>4</sup>/R).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai boson gauge (gamma dalam boson gauge (gamma, W, Z, gluon)</li>
-    <li>Pokok gluon) pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Partikel ringan yang dibelokkan memancarkan foton sinkrotron terus-menerus.</li>
+    <li>Untuk energi dan jari-jari sama, elektron kehilangan energi (1836)<sup>4</sup> &asymp; 10<sup>13</sup> kali lebih besar dibanding proton.</li>
+    <li>Alasan LEP berhenti di ~209 GeV sedangkan terowongan yang sama dipakai LHC hingga 13.6 TeV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti boson gauge (gamma, W, Z, gluon) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — boson gauge (gamma; gluon) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di boson gauge (gamma, W, Z, gluon), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>&Delta;E<sub>putaran</sub> = (e<sup>2</sup>/3&epsilon;<sub>0</sub>R)(E/mc<sup>2</sup>)<sup>4</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur boson gauge (gamma, W, Z, gluon) diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi boson gauge (gamma, W, Z, gluon) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung rasio (m<sub>p</sub>/m<sub>e</sub>)<sup>4</sup> (~1.13&times;10<sup>13</sup>). Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus boson gauge (gamma dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada boson gauge (gamma, W, Z, gluon), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data boson gauge (gamma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang boson gauge (gamma, W, Z, gluon) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengapa collider muon (m<sub>&mu;</sub> &asymp; 207 m<sub>e</sub>) sangat diimpikan para fisikawan untuk menembus energi multi-TeV leptonik? Latihan: sebutkan kendala utama umur pendek muon dalam collider tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam boson gauge (gamma, W, Z, gluon). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup aplikasi sumber cahaya sinkrotron biologi/material.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan boson gauge (gamma, W, Z, gluon)" sebagai bekal masuk; tanpa bekal itu, boson gauge (gamma, W, Z, gluon) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal boson gauge (gamma, W, Z, gluon) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil boson gauge (gamma, W, Z, gluon) sebagai bahan mentahnya.</p>
+  <p>Menjelaskan pilihan teknologi di balik penemuan W/Z/Higgs.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap elektron dan proton mengalami kehilangan radiasi yang sama saat dibelokkan magnet yang sama.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Luminositas, Penampang Lintan, dan Laju Peristiwa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung frekuensi produksi partikel langka sebagai hasil kali luminositas dan penampang lintan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung frekuensi produksi partikel langka sebagai hasil kali luminositas dan penampang lintan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan dasar dN/dt = L &middot; &sigma;.</li>
+    <li>Luminositas terintegrasi &int;L dt diukur dalam inverse femtobarn (fb<sup>&minus;1</sup>); 1 fb<sup>&minus;1</sup> = 10<sup>39</sup> cm<sup>&minus;2</sup>.</li>
+    <li>Menurunkan ukuran berkas (fokus kuat) meningkatkan luminositas secara dramatis.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>L [cm<sup>&minus;2</sup>s<sup>&minus;1</sup>], &sigma; [pb/fb], N = &sigma; &int;L dt.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung jumlah Higgs diproduksi (&sigma; &asymp; 50 pb) dalam set data LHC sebesar 140 fb<sup>&minus;1</sup> (hasil: ~7 juta boson Higgs!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berapa lama waktu jalan yang dibutuhkan pada L = 2&times;10<sup>34</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup> untuk mengumpulkan 100 fb<sup>&minus;1</sup>? (hasil: ~5&times;10<sup>6</sup> detik &asymp; 58 hari operasi murni). Latihan: sebutkan konsekuensi pile-up tumbukan ganda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Geometri sudut silang berkas (crossing angle) tidak dirinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penghubung langsung menuju teknik deteksi Subbab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan energi tumbukan (TeV) dengan luminositas (fb<sup>&minus;1</sup>) sebagai besaran yang sama.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Fasilitas Riset Masa Depan</h3></summary>
+
+  <p><strong>Catatan:</strong> Meninjau konsep peningkatan High-Luminosity LHC, pabrik Higgs e+e-, serta rencana collider 100 TeV.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meninjau konsep peningkatan High-Luminosity LHC, pabrik Higgs e+e-, serta rencana collider 100 TeV.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>HL-LHC menargetkan peningkatan data ~10 kali lipat untuk menguji kopling langka Higgs.</li>
+    <li>Pabrik Higgs (ILC, CEPC, FCC-ee) menyediakan lingkungan tumbukan lepton bersih untuk presisi tinggi.</li>
+    <li>Collider proton generasi lanjut (FCC-hh) membidik skala energi hingga 100 TeV.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>HL-LHC (~3000 fb<sup>&minus;1</sup>), &radic;s = 240–250 GeV (ZH).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan presisi pengukuran kopling Higgs antara lingkungan hadronik LHC dan leptonik FCC-ee. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun dua keuntungan ilmiah utama menggabungkan data collider hadron dan lepton. Latihan: sebutkan satu tantangan rekayasa magnet 16 T untuk cincin 100 km.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mendalami dinamika pendanaan antar-pemerintah internasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dan masuk ke detektor berlapis Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap menaikkan energi saja cukup tanpa menaikkan luminositas untuk menangkap proses amat langka.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h2></summary>
+<summary><h2>Bab 18: Detektor Partikel Modern dan Rekonstruksi Jejak</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah; Penerapan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedah arsitektur lapisan detektor konsentrik (pelacak silikon, kalorimeter EM/hadron, ruang muon) serta strategi identifikasi masing-masing partikel.</p>
 
   <details>
-  <summary><h3>A. Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Arsitektur Silinder Berlapis Detektor Multi-Guna</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan urutan radial lapisan detektor ATLAS/CMS yang mengelilingi titik tumbukan secara hermetik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Menjelaskan urutan radial lapisan detektor ATLAS/CMS yang mengelilingi titik tumbukan secara hermetik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian enam quark (u dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Lapisan terdalam: tracker piksel dan strip silikon beresolusi mikrometer di dalam medan solenoid.</li>
+    <li>Tengah: kalorimeter elektromagnetik (ECAL) diikuti kalorimeter hadronik (HCAL).</li>
+    <li>Terluar: spektrometer muon raksasa di balik besi pengembali fluks magnet.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Medan solenoid 2–4 T, cakupan pseudorapiditas &eta;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kaitkan setiap lapisan detektor dengan jenis interaksi energi (ionisasi, pancuran EM, pancuran hadron). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan mengapa lapisan ruang muon selalu diletakkan di bagian paling luar detektor. Latihan: mengapa celah sudut di dekat pipa berkas menyulitkan pengukuran energi hilang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sistem pendinginan elektronik front-end tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok hubungan dasar enam quark (u pada subbab ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (enam quark (u; enam lepton (e) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Meneruskan Bab 17 ke cara kerja fisik tiap jenis sub-detektor.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira detektor dapat 'memotret' semua partikel dengan satu jenis sensor tunggal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah</h3></summary>
+  <summary><h3>B. Pelacak Silikon dan Pengukuran Momentum Bermuatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguraikan bagaimana kelengkungan lintasan dalam medan magnet menentukan muatan serta momentum transversal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan bagaimana kelengkungan lintasan dalam medan magnet menentukan muatan serta momentum transversal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme enam quark (u dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok nu) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Partikel bermuatan mengionisasi silikon menciptakan pulsa listrik pada koordinat tepat.</li>
+    <li>Hubungan momentum transversal: p<sub>T</sub> [GeV/c] = 0.3 B[T] R[m].</li>
+    <li>Arah belokan langsung membedakan muatan positif dan negatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>p<sub>T</sub>, sagitta lintasan s, resolusi &sigma;(p<sub>T</sub>)/p<sub>T</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung radius kelengkungan muon 100 GeV di medan B = 4 T (hasil: ~83 m; lengkungan amat tipis!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jelaskan mengapa ketidakpastian momentum makin memburuk pada p<sub>T</sub> sangat tinggi (sagitta mendekati ukuran piksel). Latihan: sebutkan manfaat resolusi 10 &mu;m untuk vertex sekunder Bab 8.C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Penerapan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma Kalman filter pelacakan jejak di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan data lintasan untuk dicocokkan ke kalorimeter Subbab 18.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira jejak lurus sempurna milik partikel netral padahal bisa berasal dari partikel bermuatan berenergi amat tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Penerapan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada kasus nyata</h3></summary>
+  <summary><h3>C. Kalorimeter Elektromagnetik (ECAL) dan Hadronik (HCAL)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan penyerapan total energi foton/elektron melalui pancuran pasangan dan jet melalui pancuran nuklir.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan penyerapan total energi foton/elektron melalui pancuran pasangan dan jet melalui pancuran nuklir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan enam quark (u dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Pokok nu) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>ECAL memakai kristal rapat seperti PbWO<sub>4</sub> dengan panjang radiasi X<sub>0</sub> pendek (~0.89 cm).</li>
+    <li>HCAL memakai lapisan baja/kuningan-sintilator dengan panjang interaksi &lambda;<sub>I</sub> (~17 cm) lebih besar.</li>
+    <li>Resolusi energi kalorimeter membaik pada energi makin tinggi (&sigma;<sub>E</sub>/E &prop; 1/&radic;E).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Panjang radiasi X<sub>0</sub>, panjang interaksi &lambda;<sub>I</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan tebal ECAL (~25 X<sub>0</sub> &asymp; 22 cm PbWO<sub>4</sub>) terhadap tebal HCAL (~7–10 &lambda;<sub>I</sub> &asymp; 1–1.5 m baja). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung perkiraan resolusi relatif ECAL pada E = 100 GeV bila suku stokastik 0.03/&radic;E (hasil: 0.3%). Latihan: mengapa foton dan elektron tampak mirip di ECAL namun beda di tracker?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fisika fluktuasi pancuran hadron penuh di luar ruang lingkup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi alat kunci mengukur energi jet quark dan foton Higgs.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai panjang radiasi X<sub>0</sub> untuk memperkirakan ketebalan penyerap pion atau proton.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>D. Ruang Muon dan Identifikasi Energi Hilang (MET)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa muon menembus seluruh kalorimeter dan bagaimana neutrino disimpulkan dari ketimpangan momentum.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa muon menembus seluruh kalorimeter dan bagaimana neutrino disimpulkan dari ketimpangan momentum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enam quark (u dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Karena massa muon 207&times; elektron, rugi bremsstrahlung di kalorimeter tertekan (207)<sup>2</sup> kali.</li>
+    <li>Muon hanya kehilangan energi lewat ionisasi minimum (MIP) sehingga mencapai spektrometer terluar.</li>
+    <li>Jumlah vektor momentum transversal wajib nol; selisih minusnya dinamakan E<sub>T</sub><sup>miss</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>MIP (Minimum Ionizing Particle), E<sub>T</sub><sup>miss</sup> = |&minus;&Sigma; p<sub>T,terukur</sub>|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung E<sub>T</sub><sup>miss</sup> jika satu jet 80 GeV terdeteksi ke arah +x dan satu muon 30 GeV ke arah &minus;x. Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hasil: E<sub>T</sub><sup>miss</sup> = 50 GeV ke arah &minus;x. Latihan: mengapa pada collider hadron hanya momentum transversal (bukan total 3-D) yang dipakai menghitung energi hilang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Penerapan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik penolakan latar belakang kosmetik muon kosmik tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan enam quark (u dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Menyatukan semua teknik deteksi ke peta identitas Subbab 18.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyatakan seluruh nilai E<sub>T</sub><sup>miss</sup> besar pasti berasal dari partikel materi gelap atau neutrino tanpa memeriksa celah detektor.</p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>E. Sidik Jari Partikel: Matriks Identifikasi Lengkap</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum tanda unik setiap partikel tahan hidup (e, &mu;, &gamma;, pion, netral hadron, &nu;) di keempat lapisan detektor.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum tanda unik setiap partikel tahan hidup (e, &mu;, &gamma;, pion, netral hadron, &nu;) di keempat lapisan detektor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enam quark (u dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Elektron: jejak tracker + serapan penuh ECAL.</li>
+    <li>Foton: tanpa jejak tracker + serapan penuh ECAL.</li>
+    <li>Hadron bermuatan: jejak tracker + ECAL/HCAL; hadron netral: tanpa jejak + HCAL; muon: semua lapisan; neutrino: E<sub>T</sub><sup>miss</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tabel kombinasi 4 lapisan (Tracker, ECAL, HCAL, Muon).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji alur keputusan identifikasi untuk peristiwa H &rarr; ZZ* &rarr; e<sup>+</sup>e<sup>&minus;</sup>&mu;<sup>+</sup>&mu;<sup>&minus;</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebutkan tanda lengkap yang membedakan jet b-quark dari jet foton di detektor. Latihan: mengapa partikel seperti quark top atau W<sup>+</sup> tak pernah masuk ke matriks ini secara langsung?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 18 dan masuk ke tabel lengkap serta keterbatasan Bab 19–20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) untuk dipakai pada bab berikutnya, "Model teoretis untuk keluarga generasi". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaitkan seluruh partikel teoretis ke realitas instrumen laboratorium.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan tanda elektron terhadap positron (sama di ECAL tetapi arah lengkungan tracker berlawanan).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Model teoretis untuk keluarga generasi</h2></summary>
+<summary><h2>Bab 19: Tabel Ringkas dan Pola Besar Model Standar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui bukti, data, dan contoh pendukung keluarga generasi; Penerapan keluarga generasi pada kasus nyata; Batas keabsahan dan kegagalan model keluarga generasi; Sejarah singkat pemahaman tentang keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk keluarga generasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyajikan sintesis kuantitatif seluruh 17 partikel fundamental beserta perbandingan keempat gaya alam dan uji presisi terkini.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung keluarga generasi</h3></summary>
+  <summary><h3>A. Katalog Kuantitatif Lengkap 12 Fermion</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan massa, muatan listrik, warna, isospin lemah, generasi, dan umur hidup seluruh quark serta lepton.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian model teoretis untuk keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatukan massa, muatan listrik, warna, isospin lemah, generasi, dan umur hidup seluruh quark serta lepton.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk keluarga generasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keluarga generasi pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Quark u, d, c, s, t, b dengan muatan +2/3 dan &minus;1/3.</li>
+    <li>Lepton e, &mu;, &tau; dan tiga neutrino ringan.</li>
+    <li>Pemisahan jelas antara fermion stabil (u, d, e, &nu;) vs peluruh cepat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Data PDG 2024, skala eV hingga 173 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung rentang orde besaran massa di seluruh katalog fermion dari neutrino (~0.1 eV) hingga top (1.73&times;10<sup>11</sup> eV) (~12 orde besaran!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Verifikasi jumlah derajat kebebasan warna&times;generasi untuk fermion kiral kiri. Latihan: urutkan enam quark dan tiga lepton bermuatan dari paling ringan hingga terberat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk keluarga generasi. Ruang subbab berikutnya ("Penerapan keluarga generasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data ketidakpastian rinci eksperimen tunggal dirujuk ke PDG daring.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian model teoretis untuk keluarga generasi. Ke depan, hasilnya diteruskan ke "Penerapan keluarga generasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk keluarga generasi dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan keluarga generasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian model teoretis untuk keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keluarga generasi pada kasus nyata dalam model teoretis untuk keluarga generasi</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keluarga generasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Rujukan ringkas untuk seluruh Bab 4–10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keluarga generasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyebutkan massa quark u/d bebas tanpa mencantumkan skala energi renormalisasi 2 GeV.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model keluarga generasi</h3></summary>
+  <summary><h3>B. Katalog Lengkap Boson Gauge dan Skalar Higgs</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum foton, delapan gluon, W<sup>&plusmn;</sup>, Z<sup>0</sup>, serta Higgs dalam satu kerangka parameter terpadu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian model teoretis untuk keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum foton, delapan gluon, W<sup>&plusmn;</sup>, Z<sup>0</sup>, serta Higgs dalam satu kerangka parameter terpadu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk keluarga generasi</li>
-    <li>Pokok kegagalan model keluarga generasi pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Spin, massa, lebar peluruhan, muatan listrik, muatan warna, dan jangkauan efektif.</li>
+    <li>Perbandingan derajat kebebasan polarisasi: tak bermassa (2) vs bermassa spin-1 (3) vs skalar (1).</li>
+    <li>Total parameter bebas Model Standar (sekitar 19 parameter tanpa massa neutrino).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keluarga generasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>19 parameter bebas (+7 jika massa neutrino Dirac).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keluarga generasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keluarga generasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Identifikasi kelompok parameter bebas utama: 3 kopling gauge, 2 parameter Higgs, 9 massa fermion, 4 parameter CKM, dan &theta;<sub>QCD</sub>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk keluarga generasi yang memuat keluarga generasi: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada keluarga generasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keluarga generasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keluarga generasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bandingkan sifat fisik foton dan gluon (sama-sama tak bermassa spin-1 namun satu bebas dan satu terkurung). Latihan: mengapa parameter bebas Model Standar menunjukkan teori ini mungkin masih belum final?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk keluarga generasi. Ruang subbab sebelumnya ("Penerapan keluarga generasi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan rumus koreksi radiatif 2-loop di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keluarga generasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian model teoretis untuk keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keluarga generasi dalam model teoretis untuk keluarga generasi</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk keluarga generasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keluarga generasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk keluarga generasi dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian model teoretis untuk keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keluarga generasi dalam model teoretis untuk keluarga generasi</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk keluarga generasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk keluarga generasi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk keluarga generasi dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Rujukan ringkas bagi Bab 11–16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung jumlah partikel fundamental dengan mengabaikan fakta ada 8 gluon berbeda.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Perbandingan Keempat Gaya Fundamental Alam</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyatukan kekuatan relatif, rentang jangkauan, pembawa gaya, serta peran kosmologis masing-masing gaya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatukan kekuatan relatif, rentang jangkauan, pembawa gaya, serta peran kosmologis masing-masing gaya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kuat (QCD): mengikat quark dalam hadron dan nukleon dalam inti.</li>
+    <li>Elektromagnetik (QED): membentuk atom, molekul, kimia, dan cahaya.</li>
+    <li>Lemah: memicu fusi matahari dan peluruhan beta; Gravitasi: menguasai skala bintang dan galaksi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gaya kuat &gt; EM &gt; Lemah &gt;&gt; Gravitasi pada skala energi inti.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan rasio gaya gravitasi vs listrik antara dua proton: G m<sub>p</sub><sup>2</sup> / (k e<sup>2</sup>) (&asymp; 8&times;10<sup>&minus;37</sup>!). Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung perbandingan tersebut secara numerik memakai konstanta SI. Latihan: mengapa gravitasi tetap mendominasi gerak planet meski 36 orde lebih lemah dari listrik?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mendalami relativitas umum Einstein.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan mikrofisika partikel ke makrofisika alam semesta.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan urutan kekuatan gaya tetap sama di semua skala energi (pada skala Planck seluruh gaya diduga menyatu).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Uji Presisi Elektrolemah Global dan Konsistensi Teori</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperlihatkan kesepakatan luar biasa antara prediksi teoretis dan puluhan besaran terukur di LEP/Tevatron/LHC.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperlihatkan kesepakatan luar biasa antara prediksi teoretis dan puluhan besaran terukur di LEP/Tevatron/LHC.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan segitiga presisi antara massa m<sub>W</sub>, m<sub>t</sub>, dan m<sub>H</sub> melalui loop kuantum.</li>
+    <li>Sebelum 2012, pengukuran presisi m<sub>W</sub> dan m<sub>t</sub> telah memperkirakan m<sub>H</sub> ringan (~100–160 GeV).</li>
+    <li>Pengukuran m<sub>H</sub> = 125.25 GeV menutup tes konsistensi dengan sangat baik.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji &chi;<sup>2</sup> global, parameter obligat S, T, U.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jelaskan secara kualitatif bagaimana pergeseran 50 MeV pada m<sub>W</sub> dapat mengindikasikan partikel virtual baru. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berikan alasan mengapa pengukuran sangat presisi pada massa quark top penting bagi prediksi massa boson W. Latihan: sebutkan dampak anomali m<sub>W</sub> terhadap batas fisika baru.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyajikan fitting statistik penuh perangkat lunak Gfitter.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kekuatan prediktif Model Standar di puncak kematangannya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pengukuran partikel berat hanya bermakna untuk partikel itu sendiri tanpa memengaruhi partikel lain via loop.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Hubungan Model Standar dengan Fisika Inti dan Kosmologi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjembatani kembali sifat quark/gluon/W/Z menuju nukleosintesis Big Bang dan reaksi bintang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjembatani kembali sifat quark/gluon/W/Z menuju nukleosintesis Big Bang dan reaksi bintang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rasio massa m<sub>d</sub> &gt; m<sub>u</sub> menentukan kestabilan hidrogen serta laju fusi matahari.</li>
+    <li>Tiga menit pertama Big Bang membentuk H, He, dan Li lewat keseimbangan reaksi lemah p &harr; n.</li>
+    <li>Struktur atom stabil bergantung pada rasio kecil m<sub>e</sub>/m<sub>p</sub> dan kekuatan &alpha; &asymp; 1/137.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T<sub>freeze-out</sub> &asymp; 0.8 MeV, rasio n/p &asymp; 1/6.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan faktor Boltzmann n/p = exp(&minus;&Delta;m c<sup>2</sup> / k<sub>B</sub>T) pada T = 0.8 MeV dan &Delta;m = 1.29 MeV (hasil: ~0.20). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan apa yang akan terjadi pada bintang dan kimia alam semesta jika proton lebih berat daripada neutron. Latihan: sebutkan peran gaya lemah dalam mempertahankan umur panjang matahari.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup sintesis Model Standar; membuka cakrawala keterbatasan di Bab 20.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengembalikan bahasan ke cabang Fisika Nuklir induknya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap partikel eksotik generasi 2–3 tidak pernah ada di alam selain buatan laboratorium.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 20: Salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h2></summary>
+<summary><h2>Bab 20: Melampaui Model Standar: Pertanyaan Terbuka Terbesar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu); Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merangkum batas nyata Model Standar: gravitasi kuantum, materi gelap, energi gelap, asimetri materi-antimateri, serta prospek teori masa depan.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>A. Ketiadaan Gravitasi Kuantum dalam Model Standar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan ketidakcocokan matematis antara relativitas umum dan teori medan kuantum di skala Planck.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enam quark (u tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan ketidakcocokan matematis antara relativitas umum dan teori medan kuantum di skala Planck.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung enam quark (u pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Model Standar hanya mencakup tiga dari empat gaya fundamental.</li>
+    <li>Interaksi gravitasi menjadi tak ter-renormalisasi pada energi mendekati M<sub>Pl</sub> &asymp; 1.2&times;10<sup>19</sup> GeV.</li>
+    <li>Graviton hipotetis spin-2 belum pernah terdeteksi secara langsung sebagai kuanta tunggal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Skala Planck M<sub>Pl</sub> = &radic;(&hbar;c/G), l<sub>Pl</sub> &asymp; 1.6&times;10<sup>&minus;35</sup> m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung energi skala Planck dalam GeV menggunakan G, &hbar;, dan c. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bandingkan energi LHC (~10<sup>4</sup> GeV) terhadap skala Planck (10<sup>19</sup> GeV: masih terpisah 15 orde besaran!). Latihan: sebutkan dua pendekatan teoretis kandidat gravitasi kuantum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami geometri teori dawai (string theory) maupun loop quantum gravity.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membuka evaluasi kritis atas kesuksesan Bab 19.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan deteksi gelombang gravitasi LIGO membuktikan langsung keberadaan partikel graviton tunggal.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>B. Materi Gelap dan Energi Gelap dalam Anggaran Kosmik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa seluruh partikel Model Standar hanya menyusun ~5% dari isi energi-massa alam semesta.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Menunjukkan bahwa seluruh partikel Model Standar hanya menyusun ~5% dari isi energi-massa alam semesta.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok kegagalan model enam quark (u pada subbab ini</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Materi gelap (~27%) berinteraksi gravitasi tanpa memancarkan atau menyerap cahaya.</li>
+    <li>Energi gelap (~68%) mendorong percepatan ekspansi kosmik masa kini.</li>
+    <li>Kandidat partikel materi gelap populer: WIMP, aksion, dan neutrino steril.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — enam quark (u; enam lepton (e — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>&Omega;<sub>b</sub> &asymp; 0.049, &Omega;<sub>DM</sub> &asymp; 0.265, &Omega;<sub>&Lambda;</sub> &asymp; 0.685.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan syarat sifat partikel kandidat materi gelap (netral listrik, stabil kosmik, non-relativistik/dingin) terhadap neutrino aktif. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jelaskan mengapa neutrino standar tak mungkin menjadi seluruh penyusun materi gelap dingin (terlalu ringan dan panas). Latihan: sebutkan tiga strategi pencarian materi gelap (langsung, tak langsung, collider).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail pengamatan kurva rotasi galaksi diulas di Astrofisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan keterbatasan terbesar cakupan katalog Bab 19.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan lubang hitam biasa atau debu gelap dengan partikel materi gelap non-baryonik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>C. Asimetri Materi-Antimateri dan Masalah CP Kuat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulas dua teka-teki simetri utama: hilangnya antimateri kosmik dan sangat kecilnya pelanggaran CP di QCD.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enam quark (u dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengulas dua teka-teki simetri utama: hilangnya antimateri kosmik dan sangat kecilnya pelanggaran CP di QCD.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait enam quark (u dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Rasio baryon terhadap foton terukur &eta;<sub>B</sub> &asymp; 6&times;10<sup>&minus;10</sup> tak terjelaskan oleh fase CKM semata.</li>
+    <li>Secara teoretis QCD mengizinkan suku pelanggar CP berparameter &theta;<sub>QCD</sub>.</li>
+    <li>Batas momen dipol listrik neutron menekan |&theta;<sub>QCD</sub>| &lt; 10<sup>&minus;10</sup> tanpa alasan jelas (strong CP problem).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EDM neutron &lt; 1.8&times;10<sup>&minus;26</sup> e&middot;cm, mekanisme Peccei-Quinn (aksion).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jelaskan mengapa partikel hipotetis aksion dianggap mampu memecahkan dua masalah sekaligus (strong CP dan materi gelap). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan ukuran pelanggaran CP teramati pada gaya lemah (besar) vs gaya kuat (hampir nol). Latihan: sebutkan mengapa penelitian EDM menjadi uji sensitif fisika baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model leptogenesis sphaleron rinci di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Melengkapi analisis pelanggaran CP Bab 14.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ketiadaan antimateri di dekat Bumi disebabkan oleh pemisahan spasial galaksi antimateri yang tersembunyi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>D. Grand Unified Theories (GUT) dan Peluruhan Proton</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan gagasan penyatuan ketiga gaya (kuat, EM, lemah) pada skala energi sangat tinggi ~10<sup>16</sup> GeV.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Pada akhir subbab, pembaca sanggup membedakan enam quark (u dari enam lepton (e dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
+  <p>Menjelaskan gagasan penyatuan ketiga gaya (kuat, EM, lemah) pada skala energi sangat tinggi ~10<sup>16</sup> GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enam quark (u dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tiga kopling &alpha;<sub>1</sub>, &alpha;<sub>2</sub>, &alpha;<sub>3</sub> cenderung mendekati satu titik pada energi 10<sup>15</sup>–10<sup>16</sup> GeV.</li>
+    <li>GUT menyatukan quark dan lepton dalam satu multiplet besar sehingga memprediksi peluruhan proton (mis. p &rarr; e<sup>+</sup>&pi;<sup>0</sup>).</li>
+    <li>Batas bawah eksperimental Super-Kamiokande (&tau;<sub>p</sub> &gt; 2.4&times;10<sup>34</sup> tahun) telah menggugurkan model SU(5) minimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>M<sub>GUT</sub> &asymp; 10<sup>16</sup> GeV, &tau;(p&rarr;e<sup>+</sup>&pi;<sup>0</sup>) &gt; 2.4&times;10<sup>34</sup> tahun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan batas bawah umur proton terhadap usia alam semesta (~1.38&times;10<sup>10</sup> tahun). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enam quark (u dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enam quark (u yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung rasio &tau;<sub>p</sub> / usia alam semesta (hasil: &gt;1.7&times;10<sup>24</sup> kali!). Latihan: bagaimana mungkin ilmuwan menguji umur lebih panjang dari usia alam semesta hanya dalam beberapa tahun? (menggunakan 10<sup>34</sup> proton sekaligus!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aljebra grup SO(10) dan E<sub>6</sub> tidak diturunkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) sebagai bahan mentahnya.</p>
+  <p>Mengaitkan kembali running coupling Bab 11.C dan Bab 13.D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan peluruhan proton sudah terbukti terjadi atau mustahil terjadi selamanya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
+  <summary><h3>E. Strategi Eksperimen Generasi Mendatang dan Penutup</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum tiga garis depan pencarian fisika melampaui Model Standar: energi, intensitas, dan kosmos.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enam quark (u — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum tiga garis depan pencarian fisika melampaui Model Standar: energi, intensitas, dan kosmos.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enam quark (u dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Energy frontier: tumbukan proton energi tertinggi (HL-LHC, FCC-hh) mencari partikel masif langsung.</li>
+    <li>Intensity frontier: eksperimen presisi tinggi (muon g&minus;2, osilasi neutrino DUNE/Hyper-K, peluruhan langka B).</li>
+    <li>Cosmic frontier: survei CMB, gelombang gravitasi, dan detektor langsung materi gelap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tiga frontier: energi, intensitas/presisi, kosmologi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan kelebihan dan keterbatasan penemuan langsung di collider vs bukti tidak langsung via anomali presisi. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) yang memuat enam quark (u: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enam quark (u diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Susun pemetaan singkat: pertanyaan terbuka mana (massa neutrino, materi gelap, kopling Higgs) yang paling cocok dijawab oleh masing-masing frontier. Latihan: sebutkan batas cakupan buku ini terhadap teori medan kuantum (TQM).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") dan subbab berikutnya ("Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup seluruh rangkaian Blueprint Buku 25.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi penutup konseptual cabang Fisika Partikel dan jembatan menuju Fisika Kuantum.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) secara tepat dalam rangkaian salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enam quark (u — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai enam quark (u dalam salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)</li>
-    <li>Pokok enam lepton (e pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — enam quark (u; enam lepton (e — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) diambil kasus yang memuat enam quark (u, lalu enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enam quark (u dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu)" sebagai bekal masuk; tanpa bekal itu, enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) untuk dipakai pada bab berikutnya, "Pendalaman: keluarga generasi". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang enam quark (u,d,c,s,t,b) dan enam lepton (e,mu,tau,nu) dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hanya pembangunan collider lebih raksasa satu-satunya jalan menemukan fisika baru di abad ini.</p>
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 21: Pendalaman: keluarga generasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme keluarga generasi langkah demi langkah; Bukti, data, dan contoh pendukung keluarga generasi; Batas keabsahan dan kegagalan model keluarga generasi; Salah tafsir yang lazim mengenai keluarga generasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: keluarga generasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme keluarga generasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian pendalaman: keluarga generasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga generasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keluarga generasi langkah demi langkah dalam pendalaman: keluarga generasi</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga generasi meletakkan bekal bagi seluruh rangkaian pendalaman: keluarga generasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: keluarga generasi dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keluarga generasi, kekeliruan khas pembaca adalah tertukar antara keluarga generasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian pendalaman: keluarga generasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga generasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: keluarga generasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keluarga generasi pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme keluarga generasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keluarga generasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: keluarga generasi dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian pendalaman: keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: keluarga generasi</li>
-    <li>Pokok kegagalan model keluarga generasi pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: keluarga generasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keluarga generasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian pendalaman: keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai keluarga generasi dalam pendalaman: keluarga generasi</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — keluarga generasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: keluarga generasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: keluarga generasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keluarga generasi") dan subbab berikutnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga generasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: keluarga generasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian pendalaman: keluarga generasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keluarga generasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait keluarga generasi dalam pendalaman: keluarga generasi</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga generasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (keluarga generasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: keluarga generasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga generasi diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga generasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga generasi dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada keluarga generasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga generasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga generasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: keluarga generasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai keluarga generasi") dan subbab berikutnya ("Sintesis sementara mengenai keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai keluarga generasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga generasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai keluarga generasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga generasi secara tepat dalam rangkaian pendalaman: keluarga generasi. Pada akhir subbab, pembaca sanggup membedakan keluarga generasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: keluarga generasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai keluarga generasi dalam pendalaman: keluarga generasi</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga generasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — keluarga generasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: keluarga generasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga generasi bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga generasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: keluarga generasi diambil kasus yang memuat keluarga generasi, lalu keluarga generasi dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga generasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga generasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: keluarga generasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keluarga generasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keluarga generasi" sebagai bekal masuk; tanpa bekal itu, keluarga generasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: keluarga generasi untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: keluarga generasi dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Partikel Fundamental: Fermion, Boson, dan Keluarga Quark" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: partikel Fundamental: Fermion, Boson, dan Keluarga Quark. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Partikel dan Model Standar. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
