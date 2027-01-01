@@ -167,7 +167,7 @@
   <p>E_DT ≈ 17,6 MeV/reaksi ≈ 3,39 × 10¹⁴ J/kg.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung jumlah reaksi per detik R = P_fusi / (17,6 MeV × 1,602 × 10⁻¹³ J/MeV). 2. Kalikan R dengan massa total 5 u (8,30 × 10⁻²⁷ kg) dan 86.400 s/hari.</p>
+  <p>1. Hitung jumlah reaksi per detik R = P_fusi / (17,6 MeV × 1,602 × 10⁻¹³ J/MeV). 2. Kalikan R dengan massa total 5 u (8,35 × 10⁻²⁷ kg) dan 86.400 s/hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk target daya fusi ITER sebesar P_fusion = 500 MWt, laju reaksi D–T adalah 500 × 10⁶ / (2,82 × 10⁻¹²) ≈ 1,77 × 10²⁰ reaksi per detik — hanya membakar sekitar 1,47 mg bahan bakar D–T per detik (≈ 127 gram/hari!). Latihan: berapa gram deuterium dan tritium yang terbakar per hari untuk pembangkit listrik fusi 1.000 MWt? (Kunci: ≈ 254 gram/hari!). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
@@ -316,7 +316,7 @@
   <p>1. Bandingkan Z_eff² plasma boron terhadap plasma D–T (Z_eff = 1). 2. Evaluasi suhu ekstrem yang dibutuhkan (~150–300 keV). 3. Bandingkan daya fusi dengan rugi Bremsstrahlung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada campuran stoikiometri 5p + 1¹¹B, nilai Z_eff = Σ n_i Z_i² / Σ n_i Z_i = (5×1 + 1×25)/(5 + 5) = 30/10 = 3,0 (tiga kali lebih tinggi dari D–T!). Karena daya Bremsstrahlung ∝ n_e² Z_eff, kerugian radiasi melonjak drastis di suhu lebih dari 100 keV. Latihan: hitung nilai Z_eff untuk campuran plasma 1D + 1³He. (Kunci: (1×1 + 1×4)/(1 + 2) = 5/3 ≈ 1,67). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Contoh: Faktor tolakan Coulomb sebanding dengan hasil kali muatan Z₁Z₂; untuk D–T (Z₁Z₂ = 1 × 1 = 1) sedangkan untuk p–¹¹B (Z₁Z₂ = 1 × 5 = 5), sehingga penghalang Coulomb p–¹¹B lima kali lebih tinggi dibanding D–T. Latihan: Hitung rasio hasil kali muatan Z₁Z₂ untuk reaksi D–³He (Z₁ = 1, Z₂ = 2) dibanding D–T (Z₁Z₂ = 1). (Kunci: 2 kali lebih tinggi). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pendekatan non-termal beam-target laser p–¹¹B.</p>
@@ -786,7 +786,7 @@
   <p>1. Ganti n dengan p/(2k_B T) ∝ βB²/T. 2. Kuadratkan n menjadi ∝ β²B⁴/T². 3. Cari suhu yang memaksimalkan kurva ⟨σv⟩/T² (~14–15 keV untuk D–T).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada T = 15 keV, ⟨σv⟩ ≈ 2,7 × 10⁻²² m³/s dan rasio ⟨σv⟩/T² ≈ 1,2 × 10⁻²⁴ m³/(s·keV²). Di T = 65 keV meski ⟨σv⟩ puncak ~8,9 × 10⁻²² m³/s (3,3× lebih besar), rasio ⟨σv⟩/T² merosot drastis ke 0,21 × 10⁻²⁴ (6× lebih buruk!). Latihan: jika medan magnet B diperbesar 2 kali lipat pada β dan T tetap, berapa kali lipat daya fusi per volume meningkat? (Kunci: 2⁴ = 16 kali lipat!). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: pada T = 15 keV, ⟨σv⟩ ≈ 2,7 × 10⁻²² m³/s dan rasio ⟨σv⟩/T² ≈ 1,2 × 10⁻²⁴ m³/(s·keV²). Di T = 65 keV meski ⟨σv⟩ puncak ~8,9 × 10⁻²² m³/s (3,3× lebih besar), rasio ⟨σv⟩/T² merosot drastis ke 0,21 × 10⁻²⁴ m³/(s·keV²) (turun ~5,7×!). Latihan: Bandingkan nilai relatif ⟨σv⟩/T² pada T = 20 keV (⟨σv⟩ ≈ 4,2×10⁻²²) terhadap T = 65 keV (⟨σv⟩ ≈ 8,9×10⁻²²). (Kunci: 1,05×10⁻²⁴ vs 0,21×10⁻²⁴ → 5,0× lebih tinggi pada 20 keV!). (Sumber: J. Wesson (2011), Tokamaks, 4th ed., Oxford University Press).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas batas stabilitas MHD β (batas Troyon, di Buku 21).</p>
@@ -1070,7 +1070,7 @@
   <p>1. Identifikasi nilai target Q. 2. Hitung P_heat = P_fusion / Q. 3. Hitung P_α = 0,20 × P_fusion. 4. Hitung fraksi pemanasan diri f_α = P_α / (P_α + P_heat) = Q / (Q + 5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada Q = 5, daya alfa tepat sama dengan daya pemanas eksternal (P_α = P_heat, f_α = 50%). Pada target ITER Q = 10 (500 MW fusi, 50 MW pemanas), P_α = 100 MW sehingga f_α = 10/(10+5) = 66,7% pemanasan plasma sudah berasal dari reaksi fusi sendiri! Latihan: berapakah fraksi pemanasan diri f_α pada Q = 1 (breakeven)? (Kunci: 1/(1 + 5) = 1/6 ≈ 16,7%). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Pada ambang break-even ilmiah Q = 1 (P_fus = P_heat), daya pemanas eksternal masih memasok mayoritas pemanasan karena P_α = 0,2 P_heat; sedangkan pada Q = 25 (konsep pembangkit komersial), P_α = 5 P_heat sehingga api fusi hampir mandiri penuh (Q = ∞ saat ignition). Latihan: Jika suatu mesin uji hipotetis mencapai P_fus = 120 MW dengan P_heat = 60 MW, berapa nilai Q dan posisi rezimnya dibanding ambang break-even Q = 1? (Kunci: Q = 2,0; di atas break-even ilmiah namun belum burning plasma). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas engineering gain Q_eng yang memasukkan efisiensi turbin listrik (~35%).</p>
@@ -1113,7 +1113,7 @@
   <p>Rasio suhu plasma terhadap titik leleh tungsten (3.695 K) adalah (T / T_leleh). Efek pendinginan pengotor Z_eff = Σ n_i Z_i² / n_e.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Plasma T = 15 keV memiliki suhu 15 × 1,160 × 10⁷ K = 1,74 × 10⁸ K, sekitar 47.000 kali lebih panas daripada titik leleh tungsten (3.695 K). Latihan: Hitung suhu dalam kelvin untuk plasma 12 keV dan rasionya terhadap titik leleh tungsten 3.695 K. (Kunci: 1,39 × 10⁸ K; ≈ 37.670×). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Plasma T = 20 keV memiliki suhu 20 × 1,160 × 10⁷ K = 2,32 × 10⁸ K, sekitar 62.800 kali lebih panas daripada titik leleh tungsten (3.695 K). Latihan: Hitung suhu dalam kelvin untuk plasma 12 keV dan rasionya terhadap titik leleh tungsten 3.695 K. (Kunci: 1,39 × 10⁸ K; ≈ 37.670×). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku bagi plasma termal yang dalam kontak langsung tanpa lapisan batas divertor.</p>
@@ -2493,7 +2493,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1 GW termal fusi D–T (1.000 MW) mengonsumsi sekitar 55,6 kg tritium per tahun penuh operasi (FPY).</li>
+    <li>1 GW termal fusi D–T (1.000 MW) mengonsumsi sekitar 56,0 kg tritium per tahun penuh operasi (FPY).</li>
     <li>Mengingat waktu paruh tritium 12,3 tahun dan kehilangan pemrosesan, selimut wajib mencapai TBR lebih besar dari 1,05–1,10.</li>
   </ul>
 
@@ -2501,10 +2501,10 @@
   <p>m_T/tahun = (P_fus × 3,154 × 10⁷ s / 2,820 × 10⁻¹² J) × (3,016 × 1,6605 × 10⁻²⁷ kg).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konsumsi spesifik tritium ≈ 55,6 kg per GW_th·tahun.</p>
+  <p>Konsumsi spesifik tritium ≈ 56,0 kg per GW_th·tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada P_fus = 1.000 MW (1 GW_th) dengan faktor kapasitas 80%, konsumsi tritium tahunan ialah 0,80 × 55,6 ≈ 44,5 kg/tahun. Jika TBR = 1,10, produksi tritium kotor mencapai 49,0 kg/tahun. Latihan: Berapa kilogram tritium yang terkonsumsi per tahun oleh pembangkit 2.500 MW termal pada faktor kapasitas 85%? (Kunci: 2,5 × 0,85 × 55,6 ≈ 118,2 kg/tahun). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Contoh: Pada P_fus = 1.000 MW (1 GW_th) dengan faktor kapasitas 80%, konsumsi tritium tahunan ialah 0,80 × 56,0 = 44,8 kg/tahun. Jika TBR = 1,10, produksi tritium kotor mencapai 49,3 kg/tahun. Latihan: Berapa kilogram tritium yang terkonsumsi per tahun oleh pembangkit 2.500 MW termal pada faktor kapasitas 85%? (Kunci: 2,5 × 0,85 × 56,0 = 119,0 kg/tahun). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
   <p>TBR dihitung termasuk cakupan bukaan port diagnostik dan pemanas yang tidak dilapisi selimut.</p>
@@ -2752,7 +2752,7 @@
   <p>Fraksi D/H di air laut ≈ 1,5 × 10⁻⁴; kelimpahan alami ⁶Li di litium ≈ 7,5%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk 1 GW_th·tahun dibutuhkan ~55,6 kg tritium, yang secara stoikiometris menuntut pemrosesan lebih dari 111 kg ⁶Li murni (≈ 1,48 ton litium alami).</p>
+  <p>Untuk 1 GW_th·tahun dibutuhkan ~56,0 kg tritium, yang secara stoikiometris menuntut pemrosesan lebih dari 111 kg ⁶Li murni (≈ 1,48 ton litium alami).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan kelimpahan ⁶Li 7,5%, mendapatkan 111 kg ⁶Li murni membutuhkan sekitar 111 / 0,075 = 1.480 kg (1,48 ton) logam litium alami. Latihan: Jika efisiensi penangkapan neutron ⁶Li hanya 50%, berapa ton litium alami yang perlu diputar per GW_th·tahun? (Kunci: ≈ 2,96 ton litium alami). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
@@ -3289,7 +3289,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Seluruh konstanta fisik dasar harus mengacu NIST CODATA 2022 (SP 961).</li>
-    <li>Parameter desain, Q, burning plasma, dan misi teknis ITER merujuk pada ITER Engineering Basis Handbook (2026) Vol. 1 Ch. 4 serta laporan teknis resmi ITER.</li>
+    <li>Parameter desain, Q, burning plasma, dan misi teknis ITER merujuk pada ITER Engineering Basis Handbook (2026) Vol. 1 Ch. 4.</li>
+    <li>Fisika fusi magnetik/inersia dan plasma umum merujuk IAEA (2012) Fusion Physics (STI/PUB/1562) serta J. Wesson (2011) Tokamaks edisi ke-4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
