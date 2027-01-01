@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 31</h2>
 
-<p><strong>Batas Cakupan:</strong> Spin-1/2; Pauli matrices; fermions vs bosons; prinsip Pauli exclusion; distribusi Fermi-Dirac dan Bose-Einstein; statistik makroskopik. TIDAK membahas kondensasi Bose-Einstein detail eksperimental (belum dialokasikan — kandidat buku baru)</p>
+<p><strong>Batas Cakupan:</strong> Spin-1/2; matriks Pauli; fermion vs boson; prinsip larangan Pauli; distribusi Fermi-Dirac dan Bose-Einstein; statistik makroskopik. TIDAK membahas kondensasi Bose-Einstein detail eksperimental (belum dialokasikan — kandidat buku baru)</p>
 
 <p><strong>Struktur:</strong> 18 bab, 94 subbab (5–6 subbab per bab, bervariasi), seluruhnya dilengkapi 8 label Brief baku berurutan (<code>Tujuan</code>, <code>Poin bahasan</code>, <code>Definisi &amp; notasi</code>, <code>Rumus &amp; prosedur</code>, <code>Contoh &amp; latihan</code>, <code>Batas Cakupan</code>, <code>Keterkaitan</code>, <code>Kesalahan umum</code>).</p>
 
@@ -507,7 +507,7 @@
   <ul>
     <li>Definisi generator rotasi infinitesemal J_n = n̂·S⃗</li>
     <li>Bentuk hingga U(n̂, θ) = exp(-i θ n̂·S⃗ / ℏ)</li>
-    <li>Pembuktian R_z(θ) S_x R_z†(θ) = S_x cos θ - S_y sin θ</li>
+    <li>Pembuktian R_z(θ) S_x R_z†(θ) = S_x cos θ + S_y sin θ</li>
     <li>Mengapa rotasi berurutan pada sumbu berbeda tidak komutatif</li>
     <li>Hubungan dengan aljabar Lie su(2) [S1]</li>
   </ul>
@@ -692,7 +692,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sudut Euler α = π/2, β = π, γ = 0: cos(π/2) = 0 dan sin(π/2) = 1. Elemen atas kanan adalah -e^{-iπ/2}(1) = i, dan bawah kiri adalah e^{iπ/2}(1) = i. Jadi D = [[0, i], [i, 0]] = i σ_x, dengan det = -i² = +1. Latihan: evaluasi D^{(1/2)}(0, π/2, π) dan cek D† D = I.</p>
+  <p>Untuk sudut Euler α = π, β = π, γ = 0: cos(π/2) = 0 dan sin(π/2) = 1, dengan (α - γ)/2 = π/2. Elemen atas kanan adalah -e^{-iπ/2}(1) = +i, dan bawah kiri adalah e^{iπ/2}(1) = +i. Jadi D = [[0, i], [i, 0]] = i σ_x, dengan det = -i² = +1. Latihan: evaluasi D^{(1/2)}(0, π/2, π) dan cek D† D = I.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengikuti konvensi sudut Euler aktif ZYZ (Sakurai) yang mungkin berbeda tanda jika memakai konvensi ZXZ atau rotasi pasif.</p>
@@ -1385,7 +1385,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk elektron dalam logam tembaga (n ≈ 8,47 × 10²⁸ m⁻³, ε_F ≈ 7,00 eV = 1,12 × 10⁻¹⁸ J): tekanan degenerasi P = (2/5)(8,47 × 10²⁸)(1,12 × 10⁻¹⁸) = 3,79 × 10¹⁰ Pa ≈ 37,9 GPa (374.000 kali tekanan atmosfer!). Latihan: hitung bagaimana P berubah jika kerapatan n dilipatgandakan 8 kali.</p>
+  <p>Untuk estimasi orde besaran nukleon dalam inti atom berat (kerapatan nukleon n ≈ 1,7 × 10⁴⁴ m⁻³, massa m_n = 1,675 × 10⁻²⁷ kg): skala tekanan degenerasi P ~ (ℏ² / m_n) n^{5/3} = ((1,055×10⁻³⁴)² / 1,675×10⁻²⁷) × (1,7×10⁴⁴)^{5/3} ≈ 6,64×10⁻⁴² × 1,61×10⁷⁴ ≈ 1,1 × 10³³ Pa. Estimasi skala ini menunjukkan besarnya tekanan kuantum yang menahan keruntuhan inti. Latihan: hitung bagaimana skala P berubah jika kerapatan n dilipatgandakan 8 kali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memperhitungkan gaya tarik elektrostatik ion positif yang menyeimbangkan tekanan degenerasi sehingga logam tidak meledak keluar.</p>
@@ -4073,7 +4073,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca yang ingin melanjutkan ke fisika semikonduktor disarankan mempelajari ulang Subbab 10.C (simetri partikel-lubang), Subbab 12.B (rapat keadaan 3D/2D), dan Subbab 14.A (integral Fermi-Dirac). Bagi peminat optika kuantum dan fotonika, pijakan terbaik adalah Subbab 7.C (efek Hong-Ou-Mandel), Subbab 9.E (fluktuasi mode), dan Bab 15 (gas foton). Latihan: rancang peta belajar pribadi 4 minggu untuk satu cabang lanjutan pilihan Anda.</p>
+  <p>Pembaca yang ingin melanjutkan ke fisika semikonduktor disarankan mempelajari ulang Subbab 10.C (simetri partikel-lubang), Subbab 12.B (rapat keadaan 3D/2D), dan Subbab 14.A (integral Fermi-Dirac). Bagi peminat optika kuantum dan fotonika, pijakan terbaik adalah Subbab 7.C (efek Hong-Ou-Mandel), Subbab 9.E (fluktuasi mode), dan Bab 15 (gas foton). Sebagai contoh pemetaan cepat pada tembaga di T = 300 K: k_B T = 0,0259 eV, ε_F = 7,05 eV (ε_F / k_B T ≈ 272 ≫ 1 → wajib gas Fermi degenerat), sedangkan ℏω_D ≈ 0,0296 eV (Θ_D = 343 K, mendekati k_B T → mode fonon mendekati rezim klasik). Latihan: tentukan pendekatan statistik yang tepat untuk natrium (ε_F = 3,24 eV, Θ_D = 158 K) pada T = 10 K dan T = 300 K.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kondensasi Bose-Einstein eksperimental sengaja dibatasi sebagai pratinjau konseptual sesuai Batas Cakupan dokumen ini.</p>
