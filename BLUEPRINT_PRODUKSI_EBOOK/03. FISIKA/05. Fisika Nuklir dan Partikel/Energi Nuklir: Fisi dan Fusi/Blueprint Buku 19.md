@@ -2,5279 +2,3202 @@
 
 <h2>Daftar Bab Buku 19</h2>
 
-<p><strong>Batas Cakupan:</strong> Penambangan uranium; enrichment centrifuge; fabrikasi bahan bakar; reprocessing; geological disposal limbah radioaktif. TIDAK membahas reaktor desain (dibahas di Buku 18 (Fisika Nuklir dan Partikel))</p>
+<p><strong>Batas Cakupan:</strong> Penambangan uranium; enrichment sentrifugasi; fabrikasi bahan bakar; reprocessing; geological disposal limbah radioaktif. TIDAK membahas desain reaktor (dibahas di Buku 18, Fisika Nuklir dan Partikel).</p>
+
+<p><strong>Rujukan Primer Utama:</strong> IAEA (2019), <em>The Nuclear Fuel Cycle</em>, Department of Nuclear Energy, Vienna (https://www.iaea.org/sites/default/files/19/02/the-nuclear-fuel-cycle.pdf); IAEA Emergency Reference: <em>Nuclear Fuel Cycle — Enrichment</em> (https://www.iaea.org/emergency/nuclear-fuel-cycle/enrichment); NIST CODATA 2022 (SP 961, Mei 2024), <em>Fundamental Physical Constants</em> (https://physics.nist.gov/cuu/pdf/wall_2022.pdf).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</h2></summary>
+<summary><h2>Bab 1: Peta Siklus Bahan Bakar Nuklir dan Batas Cakupan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memperkenalkan alur hulu (front-end) hingga hilir (back-end) siklus bahan bakar nuklir, perbedaan siklus terbuka dan tertutup, serta batas tegas buku ini terhadap desain reaktor di Buku 18.</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Tahapan Hulu (Front-End) vs Hilir (Back-End)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengurutkan tahapan hulu dan hilir siklus bahan bakar nuklir pembangkit listrik tenaga nuklir (PLTN) modern. Fokus subbab: Memetakan sepuluh langkah utama mulai dari penambangan bijih uranium hingga pembuangan geologis dalam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hulu meliputi penambangan, penggilingan (yellowcake), konversi UF₆, pengayaan, dan fabrikasi pelet UO₂.</li>
+    <li>inti penggunaan berlangsung di reaktor.</li>
+    <li>hilir meliputi pendinginan kolam, penyimpanan kering, pemrosesan ulang (opsional), dan pembuangan geologis dalam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Hulu: Bijih → U₃O₈ → UF₆ → LEU (3–5%) → Pelet UO₂; Hilir: Kolam → Dry Cask → (PUREX) → Repositori.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Kelompokkan tahap prareaktor sebagai front-end. 2. Tandai proses fisi dan pembakaran (burnup) di dalam teras sebagai ranah operasi reaktor (Buku 18). 3. Kelompokkan pengelolaan bahan bakar bekas sebagai back-end.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk satu unit PLTN air ringan (PWR) berdaya 1.000 MWe yang beroperasi satu tahun, kebutuhan hulu umumnya sekitar 200 ton uranium alam, menghasilkan sekitar 25–27 ton bahan bakar bekas (spent fuel) per tahun di sisi hilir. Latihan: bila tiga unit PWR 1.000 MWe beroperasi bersamaan selama 1 tahun, taksir kebutuhan uranium alam totalnya. (Kunci: ≈ 600 ton uranium alam). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain teras, termohidrolika, atau keselamatan reaktor (dibahas di Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi peta jalan bagi seluruh pembahasan teknis Bab 2 hingga Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bahwa seluruh bahan bakar yang dimasukkan ke reaktor habis berubah menjadi limbah radioaktif tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Siklus Terbuka (Once-Through) vs Siklus Tertutup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan fraksi pemanfaatan uranium dan volume limbah tingkat tinggi pada kedua jenis siklus. Fokus subbab: Membandingkan dua strategi besar pengelolaan bahan bakar bekas: pembuangan langsung versus daur ulang uranium–plutonium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pada siklus terbuka, bahan bakar bekas langsung disimpan lalu dibuang geologis.</li>
+    <li>pada siklus tertutup, 96% uranium dan 1% plutonium dipisahkan lewat reprocessing untuk dijadikan bahan bakar MOX atau uranium terpengaya ulang.</li>
+    <li>hanya ~3% menjadi limbah tingkat tinggi (HLW).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Komposisi khas spent fuel LWR: 96% U + 1% Pu + 3% produk fisi/aktinida minor (HLW).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tentukan massa total bahan bakar bekas M_SF. 2. Hitung fraksi daur ulang 0,97 × M_SF (siklus tertutup). 3. Hitung fraksi limbah HLW murni 0,03 × M_SF.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dari 25,0 ton bahan bakar bekas LWR, terkandung sekitar 24,0 ton uranium (kadar U-235 sisa kurang dari 1%), 0,25 ton plutonium (250 kg), dan 0,75 ton produk fisi serta aktinida minor. Latihan: berapa ton produk fisi dan aktinida minor (HLW) dari 100 ton bahan bakar bekas LWR? (Kunci: ≈ 3,0 ton). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis geopolitik atau perjanjian proliferasi secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membuka perbandingan rinci pemrosesan ulang pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap bahwa bahan bakar bekas (spent fuel) tidak lagi mengandung bahan fisil yang dapat didaur ulang.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Kandungan Energi Spesifik Uranium dibanding Bahan Bakar Fosil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung massa U-235 yang dikonsumsi untuk menghasilkan 1 GWd energi termal. Fokus subbab: Menghitung kelipatan energi fisi satu atom U-235 (~200 MeV) terhadap pembakaran kimia batu bara (~4 eV/atom).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Fisi 1 atom U-235 melepas sekitar 200 MeV (~3,20 × 10⁻¹¹ J).</li>
+    <li>1 gram U-235 yang mengalami fisi penuh menghasilkan sekitar 8,2 × 10¹⁰ J ≈ 0,95 MWd (≈ 1 MWd/g).</li>
+    <li>jutaan kali lebih padat dari batu bara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_fisi ≈ 200 MeV/inti; E_spesifik ≈ 8,2 × 10¹⁰ J/g ≈ 0,95 MWd/g.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung jumlah inti dalam 1 gram U-235: N = N_A / 235 ≈ 2,56 × 10²¹ inti. 2. Kalikan dengan 200 MeV × 1,602 × 10⁻¹³ J/MeV. 3. Konversi ke MWd dengan membagi 8,64 × 10¹⁰ J/MWd.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: sebuah PLTN berdaya termal 3.000 MWt (efisiensi 33% → 1.000 MWe) menghabiskan energi 3.000 MWd per hari, sehingga memerlukan fisi murni sekitar 3,16 kg U-235 per hari (≈ 1,15 ton U-235 murni per tahun). Latihan: berapakah massa batu bara (nilai kalor 25 MJ/kg) yang setara dengan fisi 1,00 g U-235 (82 GJ)? (Kunci: 82.000 MJ / 25 MJ/kg ≈ 3.280 kg ≈ 3,3 ton batu bara!). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan faktor pemanfaatan bahan bakar atau efisiensi siklus Rankine.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjelaskan mengapa volume bahan bakar dan limbah nuklir sangat kecil per MWh listrik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan kebutuhan 1,15 ton U-235 murni per tahun dengan kebutuhan 1,15 ton uranium alam (perlu dibagi kadar ~0,7% dan memperhitungkan tails).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Batas Cakupan Buku 19 terhadap Desain Reaktor (Buku 18)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan mana pokok yang tuntas di Buku 19 dan mana yang merujuk kembali ke Buku 18. Fokus subbab: Menegaskan pemisahan tegas antara fisika/rekayasa siklus bahan bakar di luar teras dan fisika reaktor di Buku 18.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Buku 19 mencakup penambangan, milling, konversi, sentrifugasi &amp; SWU, fabrikasi, penyimpanan basah/kering, reprocessing PUREX, pembuangan geologis, dan neraca massa; perhitungan kekritisan k_eff, neutronik teras, dan termohidrolika tetap di Buku 18.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Buku 19: Front-end + Back-end; Buku 18: Desain &amp; Operasi Reaktor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Verifikasi apakah perhitungan berfokus pada aliran massa/isotop bahan bakar di luar teras. 2. Gunakan parameter masukan burnup (MWd/tU) dari Buku 18 tanpa menurunkan ulang difusi neutronnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: menghitung kebutuhan unit kerja pemisahan (SWU) untuk memperkaya UF₆ dari 0,711% ke 4,0% U-235 adalah inti Buku 19; menghitung faktor multiplikasi empat faktor k = ηεpf adalah cakupan Buku 18. Latihan: masuk buku manakah perancangan kolam pendingin penyimpanan bahan bakar bekas (spent fuel pool)? (Kunci: Buku 19, bagian back-end). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan perisai radiasi beton detail tingkat konstruksi sipil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi rumpun Energi Nuklir: Fisi dan Fusi bersama Buku 18 dan Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengulang penurunan persamaan difusi neutron teras reaktor di dalam bab siklus bahan bakar.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Standar Satuan Massa Uranium dan Burnup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengonversi massa yellowcake U₃O₈ ke massa unsur uranium murni (tU). Fokus subbab: Menetapkan konvensi satuan industri: tU (ton uranium logam), tHM (ton logam berat), U₃O₈, dan GWd/tU.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Rasio massa uranium dalam U₃O₈ adalah (3 × 238,03) / (3 × 238,03 + 8 × 16,00) = 714,09 / 842,09 ≈ 0,8480 (84,8%).</li>
+    <li>dalam UF₆ adalah 238,03 / 352,02 ≈ 0,6762.</li>
+    <li>dalam UO₂ adalah 238,03 / 270,03 ≈ 0,8815.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>m_U = 0,8480 · m_{U₃O₈} = 0,6762 · m_{UF₆} = 0,8815 · m_{UO₂}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi senyawa kimia uranium (U₃O₈, UF₆, atau UO₂). 2. Kalikan massa senyawa dengan fraksi massa uranium eksaknya. 3. Pastikan semua neraca pengayaan dinyatakan dalam basis unsur uranium (kgU atau tU).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 100 ton U₃O₈ murni mengandung tepat 84,80 ton unsur uranium (tU). Untuk membentuk 25,0 ton pelet UO₂, dibutuhkan unsur uranium sebanyak 25,0 × 0,8815 = 22,04 tU. Latihan: hitung massa gas UF₆ yang mengandung 100,0 tU murni. (Kunci: 100,0 / 0,6762 ≈ 147,9 ton UF₆). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas variasi harga pasar spot U₃O₈ harian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan reprocessing". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan di seluruh perhitungan neraca massa Bab 2 hingga Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan langsung massa U₃O₈ dengan massa UF₆ tanpa mengonversi keduanya ke basis unsur U.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Contoh penerapan gagasan reprocessing</h2></summary>
+<summary><h2>Bab 2: Geologi Uranium, Eksplorasi, dan Penambangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui mekanisme reprocessing langkah demi langkah; Bukti, data, dan contoh pendukung reprocessing; Salah tafsir yang lazim mengenai reprocessing; Pertanyaan terbuka terkait reprocessing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan reprocessing sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengulas kelimpahan alam uranium, komposisi isotop alami, serta tiga metode penambangan utama (tambang terbuka, bawah tanah, dan in-situ leaching).</p>
 
   <details>
-  <summary><h3>A. Mekanisme reprocessing langkah demi langkah</h3></summary>
+  <summary><h3>A. Kelimpahan Kerak Bumi dan Isotop Uranium Alam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian contoh penerapan gagasan reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan peran fisil U-235 dan peran fertil U-238 dalam uranium alam. Fokus subbab: Menyajikan proporsi alami isotop U-238, U-235, dan U-234 beserta umur paruhnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme reprocessing langkah demi langkah dalam contoh penerapan gagasan reprocessing</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uranium sekitar 500 kali lebih melimpah daripada emas di kerak bumi (~2–3 ppm).</li>
+    <li>uranium alam tersusun dari 99,274% U-238, 0,720% U-235 (fisil), dan ~0,0055% U-234.</li>
+    <li>produsen utama dunia adalah Kazakhstan, Kanada, dan Australia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan reprocessing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>U_alam: 99,3% U-238 (t_{1/2} = 4,47×10⁹ thn) + 0,7% U-235 (t_{1/2} = 7,04×10⁸ thn).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi kadar isotop U-235 alami x_f = 0,00711 (fraksi massa). 2. Bedakan antara fraksi atom (0,720%) dan fraksi massa (0,711%). 3. Hitung kebutuhan bijih dari kadar endapan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: suatu endapan bijih mengandung kadar 0,10% U₃O₈ (1,0 kg U₃O₈ per ton bijih). Untuk menghasilkan 100 ton U₃O₈ (dengan perolehan penggilingan 90%), diperlukan bijih sebanyak 100 / (0,0010 × 0,90) ≈ 111.100 ton bijih. Latihan: bila kadar bijih sangat tinggi seperti di Kanada (15% U₃O₈) dengan perolehan 95%, berapa ton bijih yang dibutuhkan untuk 100 ton U₃O₈? (Kunci: ≈ 702 ton bijih). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas eksplorasi geofisika seismik atau penambangan laut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reprocessing meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan reprocessing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
+  <p>Membuka perbandingan tiga teknik ekstraksi bijih pada Subbab 2B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada reprocessing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan reprocessing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencampur kadar bijih 0,10% dengan kadar kuning U₃O₈ lebih dari 80%.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung reprocessing</h3></summary>
+  <summary><h3>B. Tambang Terbuka (Open-Pit) dan Tambang Bawah Tanah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian contoh penerapan gagasan reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih metode penambangan berdasarkan kedalaman dan kadar uranium bijih. Fokus subbab: Membandingkan karakteristik teknis tambang terbuka (kadar rendah, dekat permukaan) vs tambang bawah tanah (kadar tinggi, dalam).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan reprocessing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung reprocessing pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tambang terbuka cocok bagi endapan dangkal berkadar rendah (0,03%–0,5% U₃O₈).</li>
+    <li>tambang bawah tanah dipakai untuk endapan dalam berkadar sangat tinggi (hingga 15–20% seperti Cigar Lake).</li>
+    <li>memerlukan ventilasi ketat untuk mengendalikan gas radon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan reprocessing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio pengupasan (stripping ratio) = Volume batuan penutup / Volume bijih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Evaluasi kedalaman dan ketebalan endapan. 2. Hitung rasio pengupasan untuk uji keekonomian tambang terbuka. 3. Rencanakan laju ventilasi udara guna menekan paparan anak luruh radon-222.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: sebuah tambang terbuka memiliki rasio pengupasan 8 : 1 dan menambang 2,0 × 10⁶ ton bijih berkadar 0,05% U₃O₈ per tahun. Batuan penutup yang harus dipindahkan adalah 16,0 × 10⁶ ton, dan potensi uranium mentahnya 1.000 ton U₃O₈. Latihan: bila perolehan pabrik penggilingan 88%, berapa ton U₃O₈ produk akhir? (Kunci: 880 ton U₃O₈). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme reprocessing langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail rancangan peledakan atau hidrolika terowongan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reprocessing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian contoh penerapan gagasan reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reprocessing dalam contoh penerapan gagasan reprocessing</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reprocessing") dan subbab berikutnya ("Pertanyaan terbuka terkait reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Disandingkan dengan metode in-situ leaching pada Subbab 2C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa seluruh tambang uranium dunia menggunakan penggalian terbuka besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait reprocessing</h3></summary>
+  <summary><h3>C. In-Situ Leaching (ISL) / In-Situ Recovery (ISR)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian contoh penerapan gagasan reprocessing. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan reprocessing.</p>
+  <p>Membandingkan kelebihan lingkungan dan syarat akuifer tertutup bagi operasi ISL. Fokus subbab: Menjelaskan teknik pelarutan kimia langsung di bawah tanah yang kini menyumbang lebih dari separuh produksi uranium dunia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait reprocessing dalam contoh penerapan gagasan reprocessing</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Larutan pelindi (asam sulfat encer atau bikarbonat alkalis dengan oksidator) dipompa ke lapisan batuan berpori berisi uranium; cairan kaya uranium dipompa kembali ke permukaan tanpa mengangkat batuan sisa (tailings) masif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lixiviant: H₂SO₄ encer (asam) atau NaHCO₃/O₂ (alkalis).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan formasi batupasir permeabel diapit lapisan lempung kedap air (confined aquifer). 2. Oksidasi U(IV) tak-larut menjadi U(VI) larut. 3. Ekstrak lewat resin penukar ion (IX) di permukaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jika sebuah sumur ISL memompa larutan berkadar 60 mg U/L dengan laju alir 100 L/s (8,64 × 10⁶ L/hari), produksi uranium mentahnya per hari adalah 60 × 10⁻⁶ kg/L × 8,64 × 10⁶ L = 518 kg U/hari (≈ 189 ton U/tahun). Latihan: hitung produksi uranium per tahun jika kadar larutan naik menjadi 80 mg U/L pada laju alir yang sama. (Kunci: ≈ 252 ton U/tahun). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan reprocessing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reprocessing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan geokimia transpor reaktif 3D akuifer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian contoh penerapan gagasan reprocessing. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan reprocessing.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan reprocessing dalam contoh penerapan gagasan reprocessing</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan reprocessing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan reprocessing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan reprocessing untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan geological disposal limbah radioaktif". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi sumber pasokan dominan sebelum tahap penggilingan (milling) di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap ISL dapat diterapkan pada seluruh formasi granit keras tak-berpori.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Radioaktivitas Alami Bijih, Gas Radon, dan Keselamatan Pekerja</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung aktivitas spesifik uranium alam dan mengendalikan risiko inhalasi radon. Fokus subbab: Menjelaskan keberadaan deret peluruhan U-238 (termasuk Ra-226 dan Rn-222) dalam bijih mentah.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>U-238 sendiri pemancar alfa lemah berumur sangat panjang.</li>
+    <li>bahaya radiasi terbesar di tambang berasal dari anak luruh berumur pendek radon-222 (Po-218, Pb-214, Bi-214).</li>
+    <li>ventilasi aktif dan perisai jarak wajib diterapkan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rn-222: t_{1/2} = 3,82 hari; A = λ N = (ln 2 / t_{1/2}) N.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung konstanta peluruhan λ = ln(2)/t_{1/2}. 2. Evaluasi aktivitas A = λN untuk massa isotop tertentu. 3. Bandingkan batas dosis pekerja radiasi IAEA (20 mSv/tahun rata-rata 5 tahun).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dalam 1,00 kg U-238 murni (N ≈ 2,53 × 10²⁴ inti, t_{1/2} = 4,47 × 10⁹ thn ≈ 1,41 × 10¹⁷ s), aktivitasnya adalah A = (0,693/1,41×10¹⁷)(2,53×10²⁴) ≈ 1,24 × 10⁷ Bq = 12,4 MBq. Latihan: berapakah aktivitas 1,00 kg U-238 setelah didiamkan selama 100 tahun? (Kunci: tetap ≈ 12,4 MBq karena t_{1/2} = 4,47 miliar tahun!). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas dosimetri paru-paru detail untuk aerosol alfa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pengelolaan ampas tambang (tailings) di Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan tingkat radioaktivitas bijih uranium alam dengan bahan bakar bekas reaktor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Neraca Massa dan Produktivitas Tambang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung total massa bijih dan limbah ampas (tailings) per 1.000 tU produk. Fokus subbab: Merangkum konversi dari massa bijih mentah ke konsentrat uranium di seluruh metode tambang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kadar rata-rata bijih rendah menghasilkan ratusan ribu ton ampas per 1.000 tU; penggunaan ISL memangkas volume ampas padat permukaan hingga mendekati nol.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>M_bijih = M_U / (0,8480 · kadar_{U₃O₈} · η_mill).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi target unsur uranium M_U ke massa setara U₃O₈ (bagi 0,8480). 2. Bagi dengan kadar bijih dan efisiensi perolehan η_mill.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk memasok 1.000 tU (setara 1.179 ton U₃O₈) dari bijih berkadar 0,10% U₃O₈ dengan η_mill = 90%, dibutuhkan bijih 1.179 / (0,0010 × 0,90) ≈ 1,31 × 10⁶ ton bijih. Latihan: hitung kebutuhan bijih jika kadar naik menjadi 1,00% U₃O₈. (Kunci: ≈ 1,31 × 10⁵ ton bijih). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis biaya kapital proyek tambang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dan membuka tahap penggilingan (milling) dan konversi UF₆ di Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan faktor efisiensi ekstraksi η_mill sehingga menaksir kebutuhan bijih terlalu rendah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Contoh penerapan gagasan geological disposal limbah radioaktif</h2></summary>
+<summary><h2>Bab 3: Penggilingan (Yellowcake) dan Konversi Menuju Gas UF₆</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian geological disposal limbah radioaktif dan kedudukannya dalam bab ini; Mekanisme geological disposal limbah radioaktif langkah demi langkah; Bukti, data, dan contoh pendukung geological disposal limbah radioaktif; Batas keabsahan dan kegagalan model geological disposal limbah radioaktif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan geological disposal limbah radioaktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan pengolahan kimia bijih menjadi konsentrat U₃O₈ (yellowcake) serta reaksi fluorinasi bertahap menjadi gas uranium heksafluorida (UF₆) siap pengayaan.</p>
 
   <details>
-  <summary><h3>A. Pengertian geological disposal limbah radioaktif dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penggilingan, Pelindian (Leaching), dan Pengendapan Yellowcake</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai geological disposal limbah radioaktif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa konsentrat yellowcake harus memiliki kadar uranium di atas 80%. Fokus subbab: Menguraikan langkah penghancuran bijih, pelindian asam/alkalis, ekstraksi pelarut, dan pengendapan menjadi U₃O₈.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian geological disposal limbah radioaktif dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bijih digerus halus, dilindi H₂SO₄ atau karbonat, dimurnikan lewat solvent extraction/resin, lalu diendapkan menjadi amonium diuranat dan dikalsinasi; hasil akhir U₃O₈ berkadar lebih dari 80% U siap dikapalkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti geological disposal limbah radioaktif sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — geological disposal limbah radioaktif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan geological disposal limbah radioaktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>U_bijih → Pelindian → Ekstraksi/IX → Kalsinasi → U₃O₈ (yellowcake, ~85% U).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur geological disposal limbah radioaktif diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi geological disposal limbah radioaktif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung kebutuhan reagen asam berdasarkan batuan induk (karbonat boros asam). 2. Pastikan pemurnian menghilangkan pengotor vanadium, besi, dan molibdenum. 3. Hitung massa yellowcake akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus geological disposal limbah radioaktif dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada geological disposal limbah radioaktif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data geological disposal limbah radioaktif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang geological disposal limbah radioaktif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: bila 1.000 ton bijih berkadar 0,20% U₃O₈ diproses dengan perolehan 92%, dihasilkan 1,84 ton U₃O₈ murni (mengandung 1,84 × 0,848 = 1,56 ton unsur U). Latihan: jika yellowcake komersial berkadar 80% U (bukan 84,8%), berapa massa yellowcake yang mengandung 1,56 ton U? (Kunci: 1,56 / 0,80 = 1,95 ton). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan geological disposal limbah radioaktif. Ruang subbab berikutnya ("Mekanisme geological disposal limbah radioaktif langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail desain mekanis ball mill atau tangki mixer-settler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, geological disposal limbah radioaktif meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Ke depan, hasilnya diteruskan ke "Mekanisme geological disposal limbah radioaktif langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil geological disposal limbah radioaktif sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme geological disposal limbah radioaktif langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Pada akhir subbab, pembaca sanggup membedakan geological disposal limbah radioaktif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan geological disposal limbah radioaktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme geological disposal limbah radioaktif langkah demi langkah dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: geological disposal limbah radioaktif dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — geological disposal limbah radioaktif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan geological disposal limbah radioaktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada geological disposal limbah radioaktif bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal geological disposal limbah radioaktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan geological disposal limbah radioaktif diambil kasus yang memuat geological disposal limbah radioaktif, lalu geological disposal limbah radioaktif dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data geological disposal limbah radioaktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga geological disposal limbah radioaktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan geological disposal limbah radioaktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian geological disposal limbah radioaktif dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung geological disposal limbah radioaktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian geological disposal limbah radioaktif dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, geological disposal limbah radioaktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung geological disposal limbah radioaktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan geological disposal limbah radioaktif dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bahan baku langsung fasilitas pemurnian dan konversi UF₆ pada Subbab 3B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada geological disposal limbah radioaktif, kekeliruan khas pembaca adalah tertukar antara geological disposal limbah radioaktif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa yellowcake harus selalu berwarna kuning cerah (proses suhu tinggi sering menghasilkan bubuk hijau gelap/hitam).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung geological disposal limbah radioaktif</h3></summary>
+  <summary><h3>B. Rantai Reaksi Kimia Konversi U₃O₈ → UO₂ → UF₄ → UF₆</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil geological disposal limbah radioaktif dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan empat tahap kimia utama konversi padat menjadi gas UF₆. Fokus subbab: Menjabarkan pemurnian basah hingga tingkat kemurnian nuklir dan fluorinasi bertahap menggunakan HF serta F₂.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung geological disposal limbah radioaktif pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>U₃O₈ dilarutkan dalam HNO₃ dan dimurnikan (TBP).</li>
+    <li>didenitrasi menjadi UO₃ lalu direduksi H₂ menjadi UO₂.</li>
+    <li>direaksikan HF menghasilkan UF₄ (green salt).</li>
+    <li>dioksidasi gas F₂ menjadi UF₆.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah geological disposal limbah radioaktif, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — geological disposal limbah radioaktif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan geological disposal limbah radioaktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>UO₂ + 4 HF → UF₄ + 2 H₂O; UF₄ + F₂ → UF₆.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks geological disposal limbah radioaktif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada geological disposal limbah radioaktif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan kemurnian nuklir (menghapus penyerap neutron boron/kadmium hingga tingkat ppm). 2. Hitung stoikiometri massa HF (20,0 g/mol) dan F₂ (38,0 g/mol) per mol U (238,0 g/mol). 3. Kemas UF₆ dalam silinder baja 48Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan geological disposal limbah radioaktif yang memuat geological disposal limbah radioaktif: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada geological disposal limbah radioaktif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada geological disposal limbah radioaktif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada geological disposal limbah radioaktif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk mengonversi 1,00 mol U (238,0 g) dari UO₂ ke UF₆, diperlukan tepat 4 mol HF (80,0 g) dan 1 mol F₂ (38,0 g). Jadi untuk 100 ton U (4,20 × 10⁵ mol), dibutuhkan sekitar 33,6 ton HF dan 16,0 ton F₂. Latihan: berapakah massa gas UF₆ yang dihasilkan dari 1,00 mol U? (Kunci: 238,0 + 6×19,0 = 352,0 g). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan geological disposal limbah radioaktif. Ruang subbab sebelumnya ("Mekanisme geological disposal limbah radioaktif langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model geological disposal limbah radioaktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses konversi kering (dry hydrofluorination).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme geological disposal limbah radioaktif langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, geological disposal limbah radioaktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model geological disposal limbah radioaktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model geological disposal limbah radioaktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok geological disposal limbah radioaktif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Pokok kegagalan model geological disposal limbah radioaktif pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti geological disposal limbah radioaktif sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — geological disposal limbah radioaktif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan geological disposal limbah radioaktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur geological disposal limbah radioaktif diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi geological disposal limbah radioaktif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus geological disposal limbah radioaktif dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada geological disposal limbah radioaktif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data geological disposal limbah radioaktif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang geological disposal limbah radioaktif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan geological disposal limbah radioaktif. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung geological disposal limbah radioaktif") dan subbab berikutnya ("Pertanyaan terbuka terkait geological disposal limbah radioaktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung geological disposal limbah radioaktif" sebagai bekal masuk; tanpa bekal itu, geological disposal limbah radioaktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait geological disposal limbah radioaktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil geological disposal limbah radioaktif sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait geological disposal limbah radioaktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok geological disposal limbah radioaktif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait geological disposal limbah radioaktif dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: geological disposal limbah radioaktif dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (geological disposal limbah radioaktif) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan geological disposal limbah radioaktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada geological disposal limbah radioaktif bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal geological disposal limbah radioaktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan geological disposal limbah radioaktif diambil kasus yang memuat geological disposal limbah radioaktif, lalu geological disposal limbah radioaktif dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data geological disposal limbah radioaktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga geological disposal limbah radioaktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan geological disposal limbah radioaktif. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model geological disposal limbah radioaktif") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan geological disposal limbah radioaktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model geological disposal limbah radioaktif" sebagai bekal masuk; tanpa bekal itu, geological disposal limbah radioaktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan geological disposal limbah radioaktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan geological disposal limbah radioaktif dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan geological disposal limbah radioaktif</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok geological disposal limbah radioaktif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan geological disposal limbah radioaktif dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: geological disposal limbah radioaktif dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — geological disposal limbah radioaktif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan geological disposal limbah radioaktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada geological disposal limbah radioaktif bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal geological disposal limbah radioaktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan geological disposal limbah radioaktif diambil kasus yang memuat geological disposal limbah radioaktif, lalu geological disposal limbah radioaktif dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data geological disposal limbah radioaktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga geological disposal limbah radioaktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan geological disposal limbah radioaktif. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait geological disposal limbah radioaktif") dan subbab berikutnya ("Sintesis sementara mengenai geological disposal limbah radioaktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait geological disposal limbah radioaktif" sebagai bekal masuk; tanpa bekal itu, geological disposal limbah radioaktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai geological disposal limbah radioaktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan geological disposal limbah radioaktif dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan sifat fisik gas UF₆ di Subbab 3C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada geological disposal limbah radioaktif, kekeliruan khas pembaca adalah tertukar antara geological disposal limbah radioaktif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap bahwa satu-satunya fluorinasi langsung dari U₃O₈ ke UF₆ tidak membutuhkan tahap reduksi menjadi UO₂/UF₄.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai geological disposal limbah radioaktif</h3></summary>
+  <summary><h3>C. Sifat Fisik Unik UF₆ dan Alasan Pemilihannya untuk Pengayaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan geological disposal limbah radioaktif secara tepat dalam rangkaian contoh penerapan gagasan geological disposal limbah radioaktif. Pada akhir subbab, pembaca sanggup membedakan geological disposal limbah radioaktif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan geological disposal limbah radioaktif.</p>
+  <p>Menghitung rasio massa molekul ²³⁵UF₆ terhadap ²³⁸UF₆ serta menjelaskan peran mono-isotop fluor-19. Fokus subbab: Menjelaskan mengapa seluruh fasilitas pengayaan gas memilih UF₆ meski bersifat sangat korosif dan reaktif terhadap air.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai geological disposal limbah radioaktif dalam contoh penerapan gagasan geological disposal limbah radioaktif</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Fluor hanya memiliki satu isotop stabil alami (¹⁹F), sehingga seluruh perbedaan massa molekul UF₆ murni berasal dari U-235 vs U-238; titik sublimasinya rendah (56,5 °C pada 1 atm) sehingga mudah diuapkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: geological disposal limbah radioaktif dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — geological disposal limbah radioaktif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan geological disposal limbah radioaktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>M(²³⁵UF₆) = 349,0 u; M(²³⁸UF₆) = 352,0 u; ΔM = 3,0 u.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada geological disposal limbah radioaktif bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal geological disposal limbah radioaktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung massa molar ²³⁵UF₆ dan ²³⁸UF₆. 2. Evaluasi rasio massa α_m = 352/349 ≈ 1,00860. 3. Hitung akar rasio massa √(352/349) ≈ 1,00429 (relevan bagi difusi gas!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan geological disposal limbah radioaktif diambil kasus yang memuat geological disposal limbah radioaktif, lalu geological disposal limbah radioaktif dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data geological disposal limbah radioaktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga geological disposal limbah radioaktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: beda massa relatif 3/352 hanya 0,85%! Itulah sebabnya difusi gas membutuhkan lebih dari 1.000 tahap berurutan, sementara sentrifugasi memanfaatkan selisih eksponensial terhadap ΔM·v². Latihan: hitung rasio akar kuadrat massa molekul √(M₂₃₈/M₂₃₅) hingga lima angka di belakang koma. (Kunci: √(352/349) ≈ 1,00429). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan geological disposal limbah radioaktif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan geological disposal limbah radioaktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas diagram fase penuh tekanan tinggi UF₆.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan geological disposal limbah radioaktif" sebagai bekal masuk; tanpa bekal itu, geological disposal limbah radioaktif kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan geological disposal limbah radioaktif untuk dipakai pada bab berikutnya, "Bukti dan data mengenai fabrikasi bahan bakar". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan geological disposal limbah radioaktif dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan sifat kimia-fisika UF₆ dengan efisiensi sentrifugasi di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa fluor alami memiliki beberapa isotop berbeda yang mengganggu pemisahan isotop uranium.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bahaya Kimia HF dan Reaktivitas UF₆ terhadap Kelembapan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan reaksi hidrolisis UF₆ dan memprioritaskan bahaya kimia dibanding radiologinya. Fokus subbab: Mengulas risiko utama keselamatan pabrik konversi: kebocoran UF₆ yang bereaksi hebat dengan uap air membentuk UO₂F₂ dan gas HF beracun.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk uranium alam/LEU, bahaya paling fatal di pabrik konversi dan pengayaan adalah toksisitas kimia asam fluorida (HF) dan uranil fluorida (UO₂F₂), bukan paparan radiasi eksternal.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>UF₆ + 2 H₂O → UO₂F₂ (aerosol padat) + 4 HF (gas korosif).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung mol HF yang terlepas (4 mol HF per 1 mol UF₆ bocor). 2. Jaga tekanan operasi sub-atmosfer bila memungkinkan untuk mencegah kebocoran keluar. 3. Siapkan deteksi optik/HF cepat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila 1,00 kg UF₆ (2,84 mol) bocor ke udara lembap, terbentuk 11,4 mol gas HF ≈ 227 gram HF korosif dan 875 gram aerosol padat UO₂F₂. Latihan: berapa gram gas HF terbentuk jika 500 gram UF₆ bereaksi sempurna dengan uap air? (Kunci: ≈ 113,5 g HF). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur tanggap darurat medis paparan HF.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan standar tinggi pengemasan silinder baja 48Y dan 30B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa risiko utama kebocoran UF₆ di pabrik konversi adalah reaksi berantai nuklir.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengecualian Jalur PHWR (CANDU): Tanpa Pengayaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan efisiensi sumber daya dan kesederhanaan hulu CANDU terhadap PWR/BWR. Fokus subbab: Menjelaskan bahwa reaktor air berat (CANDU) dapat langsung memakai UO₂ uranium alam tanpa konversi ke UF₆ dan pengayaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Karena air berat (D₂O) menyerap neutron jauh lebih sedikit dibanding air ringan (H₂O), CANDU dapat mencapai kekritisan dengan U-235 alami 0,711%; memotong seluruh tahap konversi UF₆ dan pengayaan.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>PWR/BWR: U_alam → UF₆ → LEU (3–5%) → UO₂; CANDU: U_alam → UO₂ langsung.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan alur hulu PWR (5 langkah) vs CANDU (3 langkah). 2. Perhatikan kompensasi biaya awal air berat D₂O dan burnup lebih rendah (~7,5 GWd/tU vs ~50 GWd/tU pada PWR).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tanpa biaya pengayaan, biaya bahan bakar hulu CANDU lebih rendah dan lebih fleksibel menggunakan uranium daur ulang, namun membutuhkan sekitar 7 kali lebih banyak massa bundel bahan bakar per MWd karena burnup-nya lebih rendah (~7,5 vs 50 GWd/tU). Latihan: jika satu CANDU menghasilkan 1.000 GWd, taksir massa uranium alam yang dipakai (burnup 7,5 GWd/tU). (Kunci: ≈ 133 tU). (Sumber: IAEA Emergency Reference: Nuclear Fuel Cycle — Enrichment (iaea.org)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas detail desain kanal tekanan CANDU (Buku 18).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pembanding penting sebelum membahas teknologi pengayaan di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa seluruh pembangkit nuklir di dunia wajib menggunakan uranium terpengaya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pengelolaan Ampas Tambang (Tailings) dan Remediasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi penghalang tanah liat, penutup air, dan pemantauan air tanah jangka panjang pada kolam tailings. Fokus subbab: Menjelaskan cara penahanan aman limbah penggilingan bervolume besar yang mengandung radium-226 dan logam berat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ampas mengandung ~85% radioaktivitas awal bijih (terutama anak luruh U-238); diolah untuk menetralkan asam lalu ditutup lapisan tanah liat/batuan penahan radon dan erosi air.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kandungan U sisa di tailings ~5–15% dari bijih awal; penghalang radon berlapis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Netralkan pH larutan sisa asam dengan kapur Ca(OH)₂. 2. Gunakan pelapis geomembran/lempung di dasar kolam. 3. Pasang penutup komposit saat penutupan tambang (decommissioning).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila 1.000.000 ton bijih berkadar 0,10% U₃O₈ diproses dengan perolehan 90%, tersisa sekitar 999.100 ton ampas padat yang tetap memuat ~100 ton U₃O₈ sisa beserta hampir seluruh radium-226 asli. Latihan: berapa persentase radioaktivitas bijih awal yang umumnya tertinggal di dalam ampas tailings? (Kunci: sekitar 85%, karena thorium-230 dan radium-226 tidak ikut terekstrak bersama yellowcake). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik rekayasa bendungan geoteknik detail.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 dan membuka teknologi sentrifugasi gas di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa setelah uranium dipisahkan, ampas tambang (tailings) menjadi sepenuhnya bebas radioaktivitas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Bukti dan data mengenai fabrikasi bahan bakar</h2></summary>
+<summary><h2>Bab 4: Pengayaan Isotop: Sentrifugasi Gas dan Metode Lain</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fabrikasi bahan bakar; Bukti, data, dan contoh pendukung fabrikasi bahan bakar; Teknik pengukuran yang terkait dengan fabrikasi bahan bakar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai fabrikasi bahan bakar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan fisika pemisahan isotop ²³⁵UF₆ dan ²³⁸UF₆ dengan sentrifugasi gas ultra-cepat, perbandingan dengan difusi gas, serta metode laser masa depan.</p>
 
   <details>
-  <summary><h3>A. Pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fisika Pemisahan Sentrifugasi Gas Ultra-Cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian bukti dan data mengenai fabrikasi bahan bakar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fabrikasi bahan bakar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung faktor pemisahan kesetimbangan radial α₀ = exp(ΔM v_w² / (2RT)). Fokus subbab: Menganalisis profil tekanan radial eksponensial gas biner dalam silinder berputar dengan kecepatan keliling ratusan m/s.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian fabrikasi bahan bakar dalam bukti dan data mengenai fabrikasi bahan bakar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gaya sentrifugal mendorong molekul lebih berat (²³⁸UF₆) ke dinding luar silinder sementara ²³⁵UF₆ relatif terkonsentrasi dekat poros; berbeda dari difusi gas, faktor pemisahan bergantung pada SELISIH massa ΔM (bukan rasio!), dan tumbuh kuadratik terhadap kecepatan dinding v_w.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — fabrikasi bahan bakar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fabrikasi bahan bakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>α₀ = exp( (M₂₃₈ − M₂₃₅) v_w² / (2 R T) ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi ΔM = 3,00 × 10⁻³ kg/mol, R = 8,314 J/(mol·K), dan suhu gas T (~310 K). 2. Masukkan kecepatan tangensial dinding v_w. 3. Evaluasi eksponen ΔM v_w²/(2RT). 4. Ambil nilai eksponensialnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada kecepatan dinding v_w = 500 m/s dan T = 310 K, eksponennya adalah (0,003 × 250.000) / (2 × 8,314 × 310) ≈ 0,1455, memberi faktor pemisahan radial α₀ = e^{0,1455} ≈ 1,157. Pada v_w = 700 m/s, α₀ melonjak menjadi ≈ 1,330! Latihan: hitung α₀ jika v_w = 600 m/s dan T = 310 K. (Kunci: eksponen ≈ 0,2095; α₀ ≈ 1,233). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fabrikasi bahan bakar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain bantalan magnetik rotor atau resonansi kritis mekanis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fabrikasi bahan bakar meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai fabrikasi bahan bakar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fabrikasi bahan bakar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian bukti dan data mengenai fabrikasi bahan bakar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fabrikasi bahan bakar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai fabrikasi bahan bakar</li>
-    <li>Pokok hubungan dasar fabrikasi bahan bakar pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fabrikasi bahan bakar, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fabrikasi bahan bakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fabrikasi bahan bakar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fabrikasi bahan bakar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fabrikasi bahan bakar yang memuat fabrikasi bahan bakar: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada fabrikasi bahan bakar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fabrikasi bahan bakar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fabrikasi bahan bakar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fabrikasi bahan bakar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar penyusunan kaskade sentrifugal di Subbab 4B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fabrikasi bahan bakar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa kecepatan dinding sentrifus tidak berputar terlalu cepat (realitanya mencapai 400–700 m/s, lebih cepat dari suara di udara!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung fabrikasi bahan bakar</h3></summary>
+  <summary><h3>B. Sirkulasi Arus Berlawanan (Countercurrent) dan Kaskade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian bukti dan data mengenai fabrikasi bahan bakar. Pada akhir subbab, pembaca sanggup membedakan fabrikasi bahan bakar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai fabrikasi bahan bakar.</p>
+  <p>Membedakan fungsi susunan seri (meningkatkan kadar pengayaan) dan susunan paralel (meningkatkan kapasitas produksi). Fokus subbab: Menjelaskan bagaimana aliran aksial internal memperbesar pemisahan radial menjadi faktor pemisahan tahap lebih tinggi, lalu dirangkai seri-paralel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai fabrikasi bahan bakar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fabrikasi bahan bakar pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pemanasan ringan di dasar memicu arus konveksi aksial yang menggandakan efek pemisahan radial sepanjang tinggi rotor; ribuan sentrifus dirangkai paralel untuk throughput besar dan beberapa tahap seri untuk mencapai 3–5% U-235.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fabrikasi bahan bakar dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — fabrikasi bahan bakar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fabrikasi bahan bakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N_tahap = ln[(x_p(1−x_t)) / (x_t(1−x_p))] / ln(α).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fabrikasi bahan bakar bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fabrikasi bahan bakar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung rasio kelimpahan pada produk R_p = x_p/(1−x_p) dan ekor R_t = x_t/(1−x_t). 2. Evaluasi ln(R_p/R_t). 3. Bagi dengan ln(α) untuk mendapatkan perkiraan jumlah tahap seri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fabrikasi bahan bakar diambil kasus yang memuat fabrikasi bahan bakar, lalu fabrikasi bahan bakar dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fabrikasi bahan bakar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fabrikasi bahan bakar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk memperkaya uranium dari umpan x_f = 0,711% menjadi produk x_p = 4,00% dengan ekor x_t = 0,25% pada faktor pemisahan efektif per tahap α = 1,30: rasio R_p/R_t = (0,04/0,96)/(0,0025/0,9975) ≈ 16,62. Jumlah tahap ideal ≈ ln(16,62)/ln(1,30) ≈ 10,7 (≈ 11 tahap seri!). Latihan: bila α diperbesar menjadi 1,50, berapa jumlah tahap seri idealnya? (Kunci: ln(16,62)/ln(1,50) ≈ 6,9 → 7 tahap!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fabrikasi bahan bakar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fabrikasi bahan bakar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas optimasi profil kaskade tak-pencampuran (ideal cascade).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fabrikasi bahan bakar dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan fabrikasi bahan bakar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian bukti dan data mengenai fabrikasi bahan bakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fabrikasi bahan bakar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fabrikasi bahan bakar dalam bukti dan data mengenai fabrikasi bahan bakar</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — fabrikasi bahan bakar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fabrikasi bahan bakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fabrikasi bahan bakar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fabrikasi bahan bakar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
+  <p>Membandingkan efisiensi energi sentrifus terhadap difusi gas di Subbab 4C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fabrikasi bahan bakar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai fabrikasi bahan bakar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menukar fungsi sambungan paralel dan seri pada pabrik pengayaan sentrifugal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar</h3></summary>
+  <summary><h3>C. Perbandingan Energi Sentrifugasi Gas vs Difusi Gas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian bukti dan data mengenai fabrikasi bahan bakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fabrikasi bahan bakar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kebutuhan energi listrik spesifik (kWh per SWU) antara sentrifugasi gas dan difusi gas. Fokus subbab: Menunjukkan alasan historis penutupan hampir seluruh pabrik difusi gas dunia akibat konsumsi listrik yang sangat boros.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar dalam bukti dan data mengenai fabrikasi bahan bakar</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Difusi gas membutuhkan sekitar 2.400–2.500 kWh per SWU karena harus memompa UF₆ menembus ribuan penghalang berpori; sentrifugasi gas modern hanya butuh ~40–60 kWh per SWU (sekitar 40–50 kali lebih hemat!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fabrikasi bahan bakar dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — fabrikasi bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fabrikasi bahan bakar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Difusi gas: ~2.400 kWh/SWU; Sentrifugasi gas: ~50 kWh/SWU.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fabrikasi bahan bakar bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fabrikasi bahan bakar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung total kebutuhan listrik pabrik = Kapasitas (SWU/thn) × (kWh/SWU). 2. Bagi dengan 8.760 jam/tahun untuk memperoleh daya listrik rata-rata (MW).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fabrikasi bahan bakar diambil kasus yang memuat fabrikasi bahan bakar, lalu fabrikasi bahan bakar dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fabrikasi bahan bakar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fabrikasi bahan bakar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pabrik pengayaan berkapasitas 1,0 × 10⁶ SWU/tahun memakai difusi gas membutuhkan ~2,4 × 10⁹ kWh/tahun (daya ≈ 274 MW!). Menggunakan sentrifugasi gas (50 kWh/SWU), kebutuhannya turun drastis menjadi hanya ~5,7 MW. Latihan: berapa MW daya listrik rata-rata yang dihemat pada kapasitas 3,0 × 10⁶ SWU/tahun? (Kunci: ≈ 805 MW). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fabrikasi bahan bakar. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fabrikasi bahan bakar") dan subbab berikutnya ("Sintesis sementara mengenai fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas riwayat komersialisasi pabrik lama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fabrikasi bahan bakar dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan definisi matematis SWU pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa biaya listrik difusi gas dan sentrifugasi gas berada pada orde yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai fabrikasi bahan bakar</h3></summary>
+  <summary><h3>D. Teknologi Pengayaan Laser (AVLIS dan SILEX)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian bukti dan data mengenai fabrikasi bahan bakar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fabrikasi bahan bakar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan pendekatan berbasis uap atom (AVLIS) dan berbasis molekul UF₆ (MLIS/SILEX). Fokus subbab: Mengulas konsep eksitasi foton selektif isotop menggunakan laser tertala presisi tinggi sebagai teknologi generasi lanjut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai fabrikasi bahan bakar dalam bukti dan data mengenai fabrikasi bahan bakar</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perbedaan energi tingkat atomik/vibrasi antara U-235 dan U-238 (isotope shift) memungkinkan foton laser mengionisasi atau mengeksitasi hanya U-235; berpotensi memberi faktor pemisahan jauh lebih tinggi per tahap tunggal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fabrikasi bahan bakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Δν_isotope(U-235 vs U-238) ~ beberapa GHz.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tentukan jenis umpan (uap logam U untuk AVLIS; gas UF₆ terdinginkan supersonik untuk SILEX). 2. Pilih panjang gelombang laser resonan dengan U-235. 3. Pisahkan spesies terionisasi atau terdisosiasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada proses uap atom AVLIS, pergeseran frekuensi garis optik U-235 dibanding U-238 sekitar ~5–10 GHz (cukup lebar untuk dipisahkan laser zat warna/semikonduktor berlebar garis MHz). Latihan: mengapa gas UF₆ pada SILEX harus didinginkan secara ekspansi supersonik sebelum disinari laser? (Kunci: agar tingkat energi vibrasi bawah terkumpul dan spektrum serapan tidak tumpang tindih akibat pelebaran termal). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fabrikasi bahan bakar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas status lisensi komersial rahasia atau detail desain nosel laser.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai fabrikasi bahan bakar untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang fabrikasi bahan bakar". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
+  <p>Menutup bahasan perbandingan teknologi pengayaan sebelum masuk hitungan neraca SWU Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa pengayaan laser saat ini sudah menggantikan seluruh kapasitas sentrifugasi global.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Klasifikasi Kadar Pengayaan (LEU, HALEU, dan HEU)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengklasifikasikan jenis bahan bakar untuk PWR/BWR, SMR generasi IV, dan reaktor riset. Fokus subbab: Memetakan kategori standar internasional IAEA berdasarkan persentase massa U-235.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uranium alam (0,711%).</li>
+    <li>LEU (kurang dari 20%, lazimnya 3–5% untuk PLTN konvensional).</li>
+    <li>HALEU (5%–20%, untuk banyak SMR &amp; reaktor generasi lanjut).</li>
+    <li>HEU (≥20%, dibatasi ketat untuk propulsi/riset tertentu).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>LEU: lebih dari 0,711% dan kurang dari 20%; HALEU: 5%–19,9%; HEU: ≥ 20%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca fraksi massa U-235 x_p. 2. Kelompokkan menurut ambang 5% dan 20%. 3. Catat tingkat pengamanan (safeguards) IAEA yang berlaku.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bahan bakar standar PWR berkadar 4,2% termasuk LEU, sedangkan bahan bakar SMR pendingin natrium berkadar 19,5% termasuk HALEU (masih di bawah ambang 20% proliferasi). Latihan: bila bahan bakar mengandung 22,0% U-235, masuk kategori apakah? (Kunci: HEU). (Sumber: IAEA Emergency Reference: Nuclear Fuel Cycle — Enrichment (iaea.org)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rincian hukum rezim non-proliferasi NPT.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan parameter input x_p untuk perhitungan SWU di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan ambang batas LEU/HEU di angka 5% atau 10% (ambang resmi IAEA tepat 20%).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</h2></summary>
+<summary><h2>Bab 5: Neraca Massa Pengayaan dan Unit Kerja Pemisahan (SWU)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar fabrikasi bahan bakar; Bukti, data, dan contoh pendukung fabrikasi bahan bakar; Batas keabsahan dan kegagalan model fabrikasi bahan bakar; Pertanyaan terbuka terkait fabrikasi bahan bakar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang fabrikasi bahan bakar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menurunkan rumus eksak kebutuhan umpan F, produksi limbah ekor T, dan Separative Work Units (SWU) menggunakan fungsi nilai Dirac–Peierls V(x).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fabrikasi bahan bakar</h3></summary>
+  <summary><h3>A. Neraca Massa Total dan Neraca Isotop U-235</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fabrikasi bahan bakar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung massa uranium alam umpan F dan uranium terdeplesi (tails) T untuk setiap kg produk LEU. Fokus subbab: Menurunkan rasio umpan terhadap produk F/P = (x_p − x_t) / (x_f − x_t).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Pokok hubungan dasar fabrikasi bahan bakar pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dua persamaan kekekalan massa (F = P + T dan F x_f = P x_p + T x_t) menentukan seluruh aliran massa pabrik pengayaan; menurunkan kadar ekor x_t menghemat umpan alam tetapi menaikkan kerja SWU.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fabrikasi bahan bakar, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — fabrikasi bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>F / P = (x_p − x_t) / (x_f − x_t); T / P = (x_p − x_f) / (x_f − x_t).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fabrikasi bahan bakar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fabrikasi bahan bakar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan kadar umpan x_f (alam = 0,00711), produk x_p, dan ekor x_t. 2. Evaluasi F/P = (x_p−x_t)/(x_f−x_t). 3. Hitung T = F − P. 4. Verifikasi F·x_f = P·x_p + T·x_t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fabrikasi bahan bakar yang memuat fabrikasi bahan bakar: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada fabrikasi bahan bakar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fabrikasi bahan bakar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fabrikasi bahan bakar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk menghasilkan P = 1,00 kgU pada kadar x_p = 4,00% dari alam x_f = 0,711% dengan ekor x_t = 0,25%: F/P = (0,0400 − 0,0025)/(0,00711 − 0,0025) = 0,0375 / 0,00461 ≈ 8,13 kgU alam, dan T ≈ 7,13 kgU ekor (DU). Latihan: hitung F/P dan T/P jika kadar ekor dinaikkan ke x_t = 0,30%. (Kunci: F/P = 0,0370/0,00411 ≈ 9,00; T/P ≈ 8,00). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas umpan uranium daur ulang (RepU) yang memiliki isotop U-236.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fabrikasi bahan bakar meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi bahan masukan langsung rumus SWU pada Subbab 5B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fabrikasi bahan bakar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa untuk membuat 4% U-235 dari 0,7% cukup membagi 4/0,7 ≈ 5,7 kg (mengabaikan U-235 yang ikut terbuang di ekor!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fabrikasi bahan bakar</h3></summary>
+  <summary><h3>B. Fungsi Nilai V(x) dan Rumus Eksak SWU</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fabrikasi bahan bakar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung nilai SWU = P·V(x_p) + T·V(x_t) − F·V(x_f) secara presisi. Fokus subbab: Mendefinisikan fungsi nilai pemisahan V(x) = (2x − 1) ln[x/(1−x)] dan menghitung SWU untuk tiap skenario pengayaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fabrikasi bahan bakar pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>SWU (satuan kgSWU atau tSWU) adalah ukuran usaha energi/pemisahan murni, bebas dari teknologi spesifik; memiliki sifat simetris V(x) = V(1−x) dan bernilai minimum 0 pada x = 0,50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fabrikasi bahan bakar, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — fabrikasi bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>V(x) = (2x − 1) ln(x / (1 − x)); SWU = P·V(x_p) + T·V(x_t) − F·V(x_f).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fabrikasi bahan bakar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fabrikasi bahan bakar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Evaluasi V(x_p), V(x_t), dan V(x_f). 2. Kalikan masing-masing dengan massa P, T, dan F. 3. Hitung P·V(x_p) + T·V(x_t) − F·V(x_f). 4. Verifikasi satuan dalam kgSWU.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fabrikasi bahan bakar yang memuat fabrikasi bahan bakar: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada fabrikasi bahan bakar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fabrikasi bahan bakar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fabrikasi bahan bakar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk kasus x_f = 0,00711 (V = 4,869), x_p = 0,0400 (V = 2,924), dan x_t = 0,0025 (V = 5,959) dengan P = 1, F = 8,134, T = 7,134: SWU = 1(2,924) + 7,134(5,959) − 8,134(4,869) ≈ 2,924 + 42,51 − 39,60 ≈ 5,83 kgSWU/kgP. Latihan: cek nilai V(0,50) dan jelaskan artinya. (Kunci: 0 × ln(1) = 0, titik nilai terendah). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fabrikasi bahan bakar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemisahan multikomponen untuk isotop U-234 dan U-236.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi perkakas penting untuk optimasi kadar ekor ekonomi pada Subbab 5C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa satuan SWU adalah satuan massa fisik yang sama dengan kgU (SWU adalah satuan usaha pemisahan!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fabrikasi bahan bakar</h3></summary>
+  <summary><h3>C. Trade-Off Kadar Ekor (Tails Assay) terhadap Biaya Umpan vs SWU</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fabrikasi bahan bakar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis dampak penurunan x_t dari 0,30% ke 0,20% terhadap kebutuhan umpan alam dan SWU. Fokus subbab: Menunjukkan mengapa memperkaya kadar rendah (misal 0,711% → 4%) memakan mayoritas kerja SWU dibanding 4% → 90%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Pokok kegagalan model fabrikasi bahan bakar pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Menurunkan x_t menghemat bijih uranium alam tetapi menuntut lebih banyak kerja SWU.</li>
+    <li>ketika harga uranium mahal, operator menurunkan x_t (underfeeding).</li>
+    <li>ketika harga SWU mahal, operator menaikkan x_t (overfeeding).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fabrikasi bahan bakar, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — fabrikasi bahan bakar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fabrikasi bahan bakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>x_t turun ⇒ F turun, SWU naik; x_t naik ⇒ F naik, SWU turun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fabrikasi bahan bakar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fabrikasi bahan bakar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung total biaya C_total = c_F·F + c_SWU·SWU untuk dua pilihan x_t. 2. Bandingkan rasio harga c_F / c_SWU. 3. Pilih x_t optimum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang fabrikasi bahan bakar yang memuat fabrikasi bahan bakar: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada fabrikasi bahan bakar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fabrikasi bahan bakar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fabrikasi bahan bakar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: membuat 1 kgU pada 4% (x_f = 0,711%): pada x_t = 0,30% butuh F = 9,00 kgU dan SWU = 5,32; pada x_t = 0,20% butuh F = 7,44 kgU (hemat 17%!) namun SWU naik menjadi 6,54 (naik 23%!). Latihan: bila harga uranium sangat tinggi sementara listrik sangat murah, arah mana kadar ekor x_t digeser? (Kunci: diturunkan, disebut underfeeding). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fabrikasi bahan bakar") dan subbab berikutnya ("Pertanyaan terbuka terkait fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan biaya modal kontrak berjangka uranium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan termodinamika pemisahan dengan ekonomi praktis siklus bahan bakar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa menurunkan kadar ekor x_t selalu menghemat baik umpan maupun kerja SWU sekaligus.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fabrikasi bahan bakar</h3></summary>
+  <summary><h3>D. Mengapa Sebagian Besar Kerja SWU Terjadi di Kadar Rendah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fabrikasi bahan bakar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung perbandingan SWU tahap 0,711% → 4% melawan 4% → 90% untuk jumlah uranium alam umpan tetap. Fokus subbab: Memperlihatkan fakta mengejutkan bahwa memperkaya dari 0,7% ke 4% membutuhkan lebih dari setengah total SWU untuk mencapai 90% HEU.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait fabrikasi bahan bakar dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Karena konsentrasi U-235 di bawah 5% sangat encer, sebagian besar molekul yang harus diputar adalah U-238 yang dibuang; begitu mencapai 20% HALEU, massa gas yang tersisa sudah sangat kecil sehingga SWU tambahan menuju 90% relatif sedikit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — fabrikasi bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>x_p = 4% → ~5,8 SWU/kgP; x_p = 90% (x_t=0,25%) → ~195 SWU/kgP (namun hanya 1/25 kgP dari umpan yang sama!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Fiksasikan massa umpan alam F = 1.000 kgU. 2. Hitung SWU untuk memprosesnya ke 4%, 20%, dan 90%. 3. Bandingkan rasio SWU tiap tahap terhadap totalnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dari 1.000 kgU alam (ekor 0,25%), produksi 4% menghasilkan 122,9 kgU dan memakan ~717 SWU. Melanjutkan hasil 4% tersebut ke 90% hanya menghasilkan 5,13 kgU namun total SWU naik ke ~1.000 SWU — artinya tahap awal 0,7% → 4% sudah menyelesaikan ~72% seluruh kerja menuju 90%! Latihan: berapa kgU produk 20% yang didapat dari 1.000 kgU alam (ekor 0,25%)? (Kunci: 1000 × 0,00461 / 0,1975 ≈ 23,3 kgU). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fabrikasi bahan bakar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas implikasi keamanan proliferasi secara politis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
+  <p>Memberikan wawasan kuantitatif paling tajam tentang fisika kaskade.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa memperkaya dari 20% ke 90% membutuhkan usaha 4 kali lebih besar dari 0,7% ke 20%.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fabrikasi bahan bakar</h3></summary>
+  <summary><h3>E. Pengelolaan Uranium Terdeplesi (Depleted Uranium / DU)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Pada akhir subbab, pembaca sanggup membedakan fabrikasi bahan bakar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar.</p>
+  <p>Menghitung akumulasi massa DU tahunan bagi satu unit PLTN 1.000 MWe. Fokus subbab: Mengulas volume besar produk samping ekor DU (kadar U-235 ~0,2–0,3%) yang dihasilkan pabrik pengayaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fabrikasi bahan bakar dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sekitar 85–88% massa uranium alam masuk pabrik pengayaan berakhir sebagai DU dalam bentuk UF₆ padat dalam silinder baja 48Y; disimpan untuk potensi bahan bakar reaktor cepat pembiak atau didekonversi menjadi U₃O₈ stabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fabrikasi bahan bakar dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fabrikasi bahan bakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>M_DU = T ≈ 7–8 × M_LEU.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fabrikasi bahan bakar bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fabrikasi bahan bakar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung massa produk LEU tahunan PLTN (misal 25 tU). 2. Kalikan rasio T/P (~7,13 untuk x_t = 0,25%). 3. Evaluasi jumlah silinder 48Y (kapasitas ~12,5 ton UF₆ ≈ 8,45 tU per silinder).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang fabrikasi bahan bakar diambil kasus yang memuat fabrikasi bahan bakar, lalu fabrikasi bahan bakar dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fabrikasi bahan bakar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fabrikasi bahan bakar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: satu PWR 1.000 MWe yang memuat ulang 25 tU/tahun (4% U-235) menghasilkan ekor sekitar 178 tU DU per tahun (setara ~263 ton UF₆, mengisi sekitar 21 silinder baja 48Y setiap tahun!). Latihan: berapa ton unsur U yang terkandung di dalam satu silinder baja 48Y berisi 12,5 ton UF₆? (Kunci: 12,5 × 0,6762 ≈ 8,45 tU). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fabrikasi bahan bakar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemanfaatan non-nuklir logam DU.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang fabrikasi bahan bakar dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup bahasan pengayaan Bab 5 dan membuka fabrikasi pelet serta kelongsong di Bab 6.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fabrikasi bahan bakar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — fabrikasi bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fabrikasi bahan bakar") dan subbab berikutnya ("Sintesis sementara mengenai fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai fabrikasi bahan bakar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fabrikasi bahan bakar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fabrikasi bahan bakar dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fabrikasi bahan bakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang fabrikasi bahan bakar. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang fabrikasi bahan bakar untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami reprocessing". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa sebagian besar massa uranium alam tidak masuk ke reaktor melainkan disimpan sebagai ekor DU.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Perbandingan pendekatan dalam memahami reprocessing</h2></summary>
+<summary><h2>Bab 6: Rekonversi dan Fabrikasi Bahan Bakar Nuklir (UO₂ &amp; MOX)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian reprocessing dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung reprocessing; Penerapan reprocessing pada kasus nyata; Batas keabsahan dan kegagalan model reprocessing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami reprocessing sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan perubahan kembali gas UF₆ terpengaya menjadi bubuk UO₂, pemadatan pelet keramik, pengisian batang Zircaloy, serta perakitan bundel bahan bakar PWR/BWR.</p>
 
   <details>
-  <summary><h3>A. Pengertian reprocessing dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Rekonversi UF₆ Terpengaya Menjadi Bubuk Keramik UO₂</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan dua jalur industri utama rekonversi: jalur basah (ADU/AUC) dan jalur kering (IDR). Fokus subbab: Mengubah gas UF₆ (LEU 3–5%) menjadi bubuk oksida UO₂ murni dengan ukuran butir terkontrol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian reprocessing dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pada jalur basah, UF₆ dihidrolisis membentuk amonium diuranat lalu dikalsinasi; pada jalur kering (Integrated Dry Route), UF₆ langsung bereaksi dengan uap air dan hidrogen dalam tanur putar menjadi bubuk UO₂ bebas limbah cair.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>UF₆ + 2 H₂O + H₂ → UO₂ + 6 HF (reaksi keseluruhan IDR).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kendalikan ukuran butir bubuk (mencapai sinterabilitas tinggi). 2. Periksa rasio oksigen/uranium (O/U ≈ 2,00–2,02). 3. Pastikan kemurnian isotop tidak tercampur (criticality safety!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk memproduksi 1,00 ton pelet UO₂ terpengaya 4,0%, dibutuhkan sekitar 0,8815 ton U terpengaya yang berasal dari 1,304 ton gas UF₆. Latihan: berapa mol gas HF sampingan yang terbentuk pada reaksi IDR per 1 mol UF₆? (Kunci: 6 mol HF). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reprocessing. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses produksi bahan bakar TRISO berlapis karbon untuk HTGR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reprocessing meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami reprocessing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung reprocessing pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reprocessing. Ruang subbab sebelumnya ("Pengertian reprocessing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan reprocessing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian reprocessing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan reprocessing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reprocessing dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan reprocessing pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan reprocessing pada kasus nyata dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami reprocessing. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reprocessing") dan subbab berikutnya ("Batas keabsahan dan kegagalan model reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reprocessing dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan proses pemadatan dan sintering pelet di Subbab 6B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada reprocessing, kekeliruan khas pembaca adalah tertukar antara reprocessing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa seluruh pabrik fabrikasi hanya memakai metode pengendapan basah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model reprocessing</h3></summary>
+  <summary><h3>B. Penekanan dan Sintering Pelet Keramik UO₂</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan peran pori mikro sebesar ~5% untuk menampung gas produk fisi selama operasi di reaktor. Fokus subbab: Mengulas proses pencetakan bubuk menjadi pelet hijau lalu pemanasan ~1.700 °C hingga mencapai ~95% kerapatan teoretis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Pokok kegagalan model reprocessing pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pelet UO₂ ditekan lalu disinter dalam atmosfer hidrogen pada ~1.700 °C.</li>
+    <li>kerapatan teoretis UO₂ adalah 10,97 g/cm³.</li>
+    <li>target industri ~10,4 g/cm³ (~95% TD) guna menyediakan ruang akomodasi pengembangan termal dan gas fisi (Xe, Kr).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ρ_teori(UO₂) = 10,97 g/cm³; target industri ≈ 95% TD ≈ 10,4 g/cm³.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Ukur volume silinder pelet (umumnya d ≈ 8,2 mm, h ≈ 10 mm untuk PWR). 2. Kalikan kerapatan ~10,4 g/cm³ untuk mendapat massa pelet (~5,5 g). 3. Periksa kehalusan permukaan lewat penggerindaan presisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: sebuah pelet UO₂ PWR berdiameter 8,2 mm dan tinggi 10 mm memiliki volume V = π(0,41)²(1,0) ≈ 0,528 cm³. Dengan kerapatan 10,4 g/cm³ (95% TD), massanya sekitar 5,49 g — menghasilkan energi listrik setara hampir 1 ton batu bara! Latihan: hitung massa satu batang bahan bakar PWR penuh yang memuat 360 pelet tersebut. (Kunci: 360 × 5,49 g ≈ 1,98 kg UO₂ ≈ 1,74 kgU). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan reprocessing pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perancangan geometri chamfer dan dish ujung pelet secara detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan reprocessing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reprocessing dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reprocessing dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami reprocessing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reprocessing. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model reprocessing") dan subbab berikutnya ("Pertanyaan terbuka terkait reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami reprocessing dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan pemasukan pelet ke dalam tabung kelongsong Zircaloy pada Subbab 6C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada reprocessing, kekeliruan khas pembaca adalah tertukar antara reprocessing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap bahwa target sintering pelet adalah kerapatan 100% tanpa pori sama sekali.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait reprocessing</h3></summary>
+  <summary><h3>C. Kelongsong Paduan Zirkonium (Zircaloy) dan Pengisian Gas Helium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung penampang serapan neutron termal zirkonium yang sangat kecil dibanding baja tahan karat. Fokus subbab: Menjelaskan alasan dipilihnya paduan zirkonium sebagai penghalang penahanan pertama produk fisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait reprocessing dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Zirkonium memiliki penampang serapan neutron termal sangat rendah (~0,18 barn, dibanding besi ~2,6 barn), tahan korosi air panas 300 °C, dan kuat mekanik; celah dalam tabung diisi gas helium bertekanan (~20–30 bar) untuk transfer panas dan mencegah keruntuhan creep.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>σ_a(Zr) ≈ 0,18 barn vs σ_a(Fe) ≈ 2,6 barn.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Masukkan tumpukan pelet ke dalam tabung Zircaloy sepanjang ~4 m. 2. Pasang pegas penahan (plenum) di bagian atas untuk gas fisi. 3. Isi gas He bertekanan dan las kedap kedua ujung (end plugs).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: penggantian kelongsong baja tahan karat menjadi Zircaloy menurunkan serapan neutron parasit oleh struktur logam sekitar 14 kali lipat sehingga memungkinkan pengayaan U-235 lebih rendah. Latihan: berapa banyak pelet 10 mm yang dibutuhkan untuk panjang aktif 3,66 m? (Kunci: 366 pelet). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reprocessing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reprocessing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas risiko oksidasi zirkonium–uap air suhu sangat tinggi saat kecelakaan parah (Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian perbandingan pendekatan dalam memahami reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan reprocessing dalam perbandingan pendekatan dalam memahami reprocessing</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami reprocessing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami reprocessing untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada penambangan uranium". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi unit dasar sebelum perakitan bundel bahan bakar di Subbab 6D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa gas pengisi di dalam batang bahan bakar adalah udara biasa atau argon (selalu helium karena konduktivitas termal tinggi dan tak reaktif!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perakitan Bundel (Fuel Assembly) PWR vs BWR</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung jumlah batang bahan bakar dan total massa uranium dalam satu bundel standar PWR 17×17. Fokus subbab: Membandingkan susunan kisi bundel bahan bakar 17×17 pada PWR dan 10×10 pada BWR.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bundel PWR 17×17 memiliki 289 posisi kisi: 264 batang bahan bakar + 25 tabung pemandu (guide tubes) untuk batang kendali dan instrumentasi; satu teras PWR 1.000 MWe memuat ~157–193 bundel (~80–100 tU total).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>PWR 17×17: 264 fuel rods + 25 guide/instrument tubes; massa ≈ 460–500 kgU/bundel.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung posisi kisi total 17² = 289. 2. Kurangkan tabung pemandu batang kendali (25). 3. Kalikan jumlah batang (264) dengan massa U per batang (~1,74 kgU).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu bundel PWR 17×17 dengan 264 batang masing-masing 1,74 kgU memuat sekitar 459 kgU (≈ 521 kg UO₂). Teras berisi 193 bundel menyimpan total ≈ 88,6 tU di dalam reaktor. Latihan: bila sepertiga teras diganti setiap 18 bulan, berapa tU bahan bakar baru yang dibutuhkan tiap pengisian ulang? (Kunci: ≈ 29,5 tU). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penempatan racun neutron terbakar (burnable absorber Gd₂O₃).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan tahap hulu (front-end) sebelum menuju tahap hilir di Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung massa uranium satu bundel PWR dengan mengalikan seluruh 289 posisi kisi (25 di antaranya bukan batang bahan bakar!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keselamatan Kekritisan di Pabrik Fabrikasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan konsep batas aman geometri (geometrically safe vessel) dan penghindaran moderasi air. Fokus subbab: Mengulas batas geometri dan moderasi agar bubuk/pelet LEU tidak pernah mencapai reaksi berantai tak sengaja.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di pabrik fabrikasi, seluruh tangki dan tempat penyimpanan dibatasi diameternya serta diatur jarak antar raknya agar kebocoran neutron selalu cukup tinggi; pengayaan dibatasi kurang dari 5% untuk menjaga margin keselamatan besar.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>k_eff(pabrik) ≤ 0,95 (termasuk kondisi kontingensi banjir moderasi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Batasi massa atau diameter silinder wadah kimia. 2. Hindari genangan air tak terduga di area bubuk kering. 3. Terapkan aturan jarak aman (spacing) antar bundel selesai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebuah bundel PWR segar yang disimpan kering di udara sangat subkritis (k_eff jauh di bawah 1) karena ketiadaan air moderator neutron; namun rak kolam penyimpanan harus memakai sekat boron agar saat terendam air tetap k_eff ≤ 0,95. Latihan: mengapa keberadaan air hujan/banjir berbahaya di dekat wadah uranium terpengaya? (Kunci: air memperlambat neutron menjadi termal sehingga penampang fisi U-235 melonjak drastis!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kode simulasi Monte Carlo MCNP/SCALE untuk analisis kekritisan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyambungkan seluruh bahasan front-end Bab 1–6 menuju pengelolaan bahan bakar bekas Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa uranium segar berkadar 4% tidak mungkin kritis di luar reaktor dalam keadaan apa pun.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada penambangan uranium</h2></summary>
+<summary><h2>Bab 7: Karakteristik Bahan Bakar Bekas (Spent Fuel) dan Panas Peluruhan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian penambangan uranium dan kedudukannya dalam bab ini; Penerapan penambangan uranium pada kasus nyata; Batas keabsahan dan kegagalan model penambangan uranium; Salah tafsir yang lazim mengenai penambangan uranium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada penambangan uranium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedah perubahan komposisi isotop setelah pembakaran ~50 GWd/tU serta penurunan eksponensial panas peluruhan dan radioaktivitas terhadap waktu.</p>
 
   <details>
-  <summary><h3>A. Pengertian penambangan uranium dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Komposisi Isotop Bahan Bakar Bekas LWR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian besaran dan hubungan kunci pada penambangan uranium. Pada akhir subbab, pembaca sanggup membedakan penambangan uranium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada penambangan uranium.</p>
+  <p>Menghitung massa uranium sisa, plutonium, produk fisi, dan aktinida minor dari satu bundel PWR bekas. Fokus subbab: Menguraikan komposisi akhir bahan bakar bekas setelah 3–5 tahun operasi di dalam reaktor air ringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian penambangan uranium dalam besaran dan hubungan kunci pada penambangan uranium</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Setelah burnup ~45–50 GWd/tU, kadar U-235 turun dari ~4,2% menjadi ~0,8–1,0%; terbentuk ~1% plutonium (sekitar 2/3 fisil Pu-239/Pu-241) dan ~3–4% produk fisi (termasuk Cs-137, Sr-90) serta aktinida minor (Np, Am, Cm).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Spent fuel ≈ 95–96% U (~0,8% U-235) + ~1% Pu + ~3–4% FP &amp; Minor Actinides.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Catat massa awal HM (logam berat) dan nilai burnup. 2. Evaluasi fraksi ~96% U, ~1% Pu, dan ~3% HLW. 3. Hitung massa masing-masing komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dari satu bundel PWR seberat 460 kgU awal yang dibakar hingga 50 GWd/tU, keluar sekitar 441 kg uranium sisa (≈ 4 kg U-235), 4,6 kg plutonium total, dan 14 kg produk fisi serta aktinida minor. Latihan: berapa kilogram plutonium yang terkandung dalam 30 ton bahan bakar bekas PWR? (Kunci: ≈ 300 kg Pu). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan penambangan uranium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan kode deplesi isotop seperti ORIGEN secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penambangan uranium meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada penambangan uranium. Ke depan, hasilnya diteruskan ke "Penerapan penambangan uranium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan penambangan uranium pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian besaran dan hubungan kunci pada penambangan uranium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penambangan uranium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penambangan uranium pada kasus nyata dalam besaran dan hubungan kunci pada penambangan uranium</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian penambangan uranium dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penambangan uranium dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar kebutuhan pendinginan kolam di Bab 8 dan pemisahan kimia PUREX di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penambangan uranium rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada penambangan uranium. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bahwa bahan bakar bekas habis terbakar menjadi abu ringan seperti batu bara (padahal ~99% massanya tetap logam berat U/Pu!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model penambangan uranium</h3></summary>
+  <summary><h3>B. Panas Peluruhan (Decay Heat) dan Rumus Way–Wigner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian besaran dan hubungan kunci pada penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung daya panas peluruhan P_d(t) menggunakan rumus pendekatan Way–Wigner setelah pemadaman reaktor. Fokus subbab: Menjelaskan mengapa bahan bakar bekas tetap memancarkan panas meski reaksi berantai fisi sudah dihentikan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada penambangan uranium</li>
-    <li>Pokok kegagalan model penambangan uranium pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Produk fisi yang tidak stabil terus meluruh beta dan gamma melepas panas.</li>
+    <li>pada t = 1 detik pasca-shutdown panas ~6–7% daya penuh.</li>
+    <li>turun cepat seperti t^{−0,2}.</li>
+    <li>setelah 40 tahun radioaktivitas menyusut sekitar 1.000 kali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambangan uranium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (penambangan uranium) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada penambangan uranium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P_d(t) / P₀ ≈ 0,066 [ t^{−0,2} − (t + t₀)^{−0,2} ] (t, t₀ dalam detik).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambangan uranium bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambangan uranium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Masukkan daya termal operasi P₀ dan lama iradiasi t₀ (dalam detik). 2. Evaluasi P_d pada waktu pendinginan t. 3. Konversi ke kW/tHM untuk perencanaan penyimpanan kering.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada penambangan uranium diambil kasus yang memuat penambangan uranium, lalu penambangan uranium dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambangan uranium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambangan uranium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: reaktor 3.000 MWt beroperasi lama (t₀ = 10⁸ s ≈ 3,2 thn). Pada t = 1 hari (86.400 s), suku t^{−0,2} ≈ 0,103 dan (t+t₀)^{−0,2} ≈ 0,025, memberi P_d/P₀ ≈ 0,0051 (≈ 15 MWt!). Setelah 10 tahun (~3,15 × 10⁸ s), panas turun ke ≈ 1 kW/tHM. Latihan: berapa daya panas peluruhan dari 10 tHM bahan bakar bekas berusia 10 tahun (≈ 1,2 kW/tHM)? (Kunci: ≈ 12 kW total). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada penambangan uranium. Ruang subbab sebelumnya ("Penerapan penambangan uranium pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan rinci spektrum energi gamma dan neutron spontan Cm-244.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penambangan uranium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada penambangan uranium dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai penambangan uranium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian besaran dan hubungan kunci pada penambangan uranium. Pada akhir subbab, pembaca sanggup membedakan penambangan uranium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada penambangan uranium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penambangan uranium dalam besaran dan hubungan kunci pada penambangan uranium</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penambangan uranium") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menentukan durasi minimal pendinginan basah di Bab 8 sebelum pemindahan ke penyimpanan kering.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap bahwa begitu batang kendali dimasukkan penuh, panas dari teras atau bahan bakar bekas langsung menjadi nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang penambangan uranium</h3></summary>
+  <summary><h3>C. Peluruhan Radioaktivitas Jangka Pendek, Menengah, dan Panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian besaran dan hubungan kunci pada penambangan uranium. Pada akhir subbab, pembaca sanggup membedakan penambangan uranium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada penambangan uranium.</p>
+  <p>Menghitung sisa aktivitas Cs-137 dan Sr-90 setelah pendinginan 30, 90, dan 300 tahun. Fokus subbab: Memisahkan tiga rezim waktu bahaya radiasi: produk fisi berumur pendek, Cs-137/Sr-90 (~30 thn), dan aktinida berumur panjang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penambangan uranium dalam besaran dan hubungan kunci pada penambangan uranium</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dalam beberapa bulan pertama, I-131 (8 hari) meluruh habis.</li>
+    <li>pada rentang 1–300 tahun, panas dan gamma didominasi Cs-137 (30,2 thn) dan Sr-90 (28,8 thn).</li>
+    <li>setelah ~500 tahun, radiotoksisitas didominasi plutonium dan aktinida minor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambangan uranium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (penambangan uranium) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada penambangan uranium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>A(t) = A₀ (1/2)^{t / t_{1/2}}; setelah 10 t_{1/2}, sisa aktivitas ≈ 0,1%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambangan uranium bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambangan uranium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung rasio waktu t / t_{1/2}. 2. Evaluasi faktor (1/2)^{t/t_{1/2}}. 3. Kalikan dengan aktivitas awal A₀.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada penambangan uranium diambil kasus yang memuat penambangan uranium, lalu penambangan uranium dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambangan uranium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambangan uranium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: isotop Cs-137 (t_{1/2} = 30,2 tahun) setelah disimpan selama 302 tahun (10 waktu paruh) menyusut menjadi (1/2)¹⁰ = 1/1.024 ≈ 0,098% (kurang dari 0,1% aktivitas awalnya!). Setelah 40 tahun total penyimpanan bahan bakar bekas, radioaktivitas keseluruhan turun sekitar 1.000 kali lipat. Latihan: berapa persen Sr-90 (t_{1/2} = 28,8 tahun) yang tersisa setelah 57,6 tahun? (Kunci: (1/2)² = 25%). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada penambangan uranium. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penambangan uranium") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rantai peluruhan detail isotop curium dan neptunium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada penambangan uranium dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan penambangan uranium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian besaran dan hubungan kunci pada penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penambangan uranium dalam besaran dan hubungan kunci pada penambangan uranium</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (penambangan uranium) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada penambangan uranium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada penambangan uranium. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada penambangan uranium untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada penambangan uranium". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar pemisahan limbah berumur pendek vs panjang pada Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa seluruh produk fisi berbahaya selama ratusan ribu tahun (produk fisi utama meluruh dalam ~300–500 tahun!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Radiotoksisitas dan Perbandingan dengan Bijih Uranium Asli</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan waktu persilangan siklus terbuka (~100.000–300.000 tahun) melawan siklus tertutup dengan pemisahan aktinida (~300–1.000 tahun). Fokus subbab: Menunjukkan waktu persilangan (crossover time) ketika radiotoksisitas bahan bakar bekas turun kembali menyamai bijih uranium alam.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada siklus terbuka, adanya plutonium dan aktinida minor menjaga radiotoksisitas di atas bijih alam selama ratusan ribu tahun; pemisahan dan daur ulang U+Pu+MA memangkas waktu isolasi kritis menjadi ratusan tahun.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>t_crossover: terbuka ≈ 10⁵–3×10⁵ thn; tertutup (partisi+transmutasi) ≈ 300–1.000 thn.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Plot kurva radiotoksisitas (Sv/tHM) terhadap waktu logaritmik. 2. Bandingkan dengan garis acuan bijih uranium alam yang setara. 3. Baca titik perpotongan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila 99,9% plutonium dan aktinida minor dipisahkan untuk didaur ulang, sisa limbah HLW murni terutama produk fisi (Cs-137, Sr-90) yang radiotoksisitasnya turun di bawah bijih uranium asli dalam waktu kurang dari ~500 tahun. Latihan: bila waktu isolasi kritis turun dari 200.000 tahun ke 400 tahun, berapa faktor pemendekannya? (Kunci: 500 kali lebih singkat). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas indeks bahaya ingesi ICRP secara detail.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi argumen teknis utama penelitian siklus tertutup di Bab 11 dan Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa produk fisi dan aktinida minor memiliki rentang waktu bahaya yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Implikasi Panas &amp; Radiasi pada Back-End</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan transisi aman dari kolam air ke wadah kering berdasarkan panas spesifik per bundel. Fokus subbab: Menyusun keterkaitan antara usia pendinginan, tingkat bahaya, dan jenis wadah penyimpanan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Usia 0–5 tahun: kolam air wajib (panas tinggi &amp; perisai gamma).</li>
+    <li>usia 5–40 tahun: penyimpanan kering (dry cask, pendinginan udara pasif).</li>
+    <li>usia lebih dari 40–50 tahun: siap pembuangan geologis dalam.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kolam (0–5+ thn) → Dry Cask (5–50+ thn) → Repositori Geologis Dalam.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi panas per bundel (kW/bundel). 2. Cek batas termal kelongsong Zircaloy (umumnya ≤ 400 °C pada dry cask). 3. Pilih tahap penyimpanan yang sesuai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu bundel PWR berdaya ~40 kW saat baru keluar kolam menurun drastis menjadi sekitar 1,0–1,5 kW setelah didinginkan selama 5–7 tahun di dalam air, sehingga aman dipindahkan ke dry cask berpendingin udara pasif. Latihan: bila satu dry cask menampung 32 bundel PWR masing-masing 1,0 kW, berapakah total beban panas wadah tersebut? (Kunci: 32 kW). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas batas lisensi regulasi nasional tertentu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan membuka rekayasa kolam pendingin di Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa bahan bakar bekas dapat langsung dimasukkan ke tong kering tanpa pendinginan kolam awal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Parameter penentu dan sensitivitasnya pada penambangan uranium</h2></summary>
+<summary><h2>Bab 8: Penyimpanan Basah: Kolam Bahan Bakar Bekas (Spent Fuel Pool)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian penambangan uranium dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model penambangan uranium; Salah tafsir yang lazim mengenai penambangan uranium; Pertanyaan terbuka terkait penambangan uranium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada penambangan uranium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan peran ganda air kolam sebagai pendingin panas peluruhan sekaligus perisai radiasi gamma yang sangat transparan untuk penanganan jarak jauh.</p>
 
   <details>
-  <summary><h3>A. Pengertian penambangan uranium dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fungsi Ganda Air: Pendinginan dan Perisai Radiasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penambangan uranium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambangan uranium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung atenuasi sinar gamma menggunakan tebal separuh nilai (HVL) air. Fokus subbab: Menghitung ketebalan lapisan air yang diperlukan untuk menekan laju dosis gamma di permukaan kolam ke tingkat aman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian penambangan uranium dalam parameter penentu dan sensitivitasnya pada penambangan uranium</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Air berkedalaman ~3–4 meter di atas puncak bundel bahan bakar menurunkan radiasi gamma jutaan kali lipat (sehingga operator dapat berjalan aman tepat di atas tepi kolam); sekaligus memiliki kapasitas panas tinggi (4,18 kJ/kg·K).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (penambangan uranium) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada penambangan uranium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>I = I₀ exp(−μ x); HVL(air, gamma ~1 MeV) ≈ 10 cm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan ketebalan perisai air x di atas bundel (umumnya ≥ 3 m = 300 cm). 2. Bagi x dengan HVL (≈ 10 cm) untuk memperoleh jumlah separuh nilai n. 3. Hitung faktor atenuasi 2^{−n}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk lapisan air setebal 3,0 m (300 cm) dengan HVL = 10 cm, n = 30, sehingga radiasi gamma diredam oleh faktor 2^{−30} ≈ 9,3 × 10⁻¹⁰ (hampir satu miliar kali lebih lemah!). Latihan: bila tebal air hanya 1,0 m (100 cm), berapa faktor peredamannya? (Kunci: 2^{−10} = 1/1.024 ≈ 9,8 × 10⁻⁴). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan buildup factor Compton 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penambangan uranium meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada penambangan uranium. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model penambangan uranium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penambangan uranium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penambangan uranium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada penambangan uranium</li>
-    <li>Pokok kegagalan model penambangan uranium pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian penambangan uranium dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penambangan uranium dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai penambangan uranium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penambangan uranium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambangan uranium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penambangan uranium dalam parameter penentu dan sensitivitasnya pada penambangan uranium</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambangan uranium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambangan uranium bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambangan uranium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada penambangan uranium diambil kasus yang memuat penambangan uranium, lalu penambangan uranium dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambangan uranium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambangan uranium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penambangan uranium") dan subbab berikutnya ("Pertanyaan terbuka terkait penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada penambangan uranium dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan mengapa bahan bakar bekas tampak biru lembut (radiasi Cherenkov) namun aman dilihat dari atas kolam.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penambangan uranium, kekeliruan khas pembaca adalah tertukar antara penambangan uranium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa cahaya biru Cherenkov di kolam disebabkan oleh panas air yang mendidih.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait penambangan uranium</h3></summary>
+  <summary><h3>B. Beban Panas Kolam dan Laju Kenaikan Suhu Tanpa Pendinginan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penambangan uranium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambangan uranium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan waktu hingga suhu kolam naik dari 35 °C ke titik didih 100 °C pada beban panas P_pool. Fokus subbab: Menghitung seberapa cepat air kolam memanas jika pompa pendingin aktif padam total.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait penambangan uranium dalam parameter penentu dan sensitivitasnya pada penambangan uranium</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Massa air kolam besar (umumnya 1.000–2.000 m³) memberikan waktu penyangga puluhan jam bahkan hari sebelum air mendidih jika terjadi kehilangan daya listrik total.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>dT / dt = P_pool / (m_air · c_p); c_p = 4,184 kJ/(kg·K).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung massa air m_air = ρ·V (kg). 2. Kalikan c_p untuk kapasitas termal kolam (MJ/K). 3. Bagi total panas peluruhan P_pool (MW) dengan kapasitas termal. 4. Hitung waktu Δt = ΔT / (dT/dt).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: kolam berisi V = 1.500 m³ air (m = 1,50 × 10⁶ kg) dengan beban panas P_pool = 3,0 MWt. Kapasitas termalnya 1,50 × 10⁶ × 4,184 × 10³ = 6,28 × 10⁹ J/K. Laju kenaikan suhu = 3,0 × 10⁶ / 6,28 × 10⁹ ≈ 4,78 × 10⁻⁴ K/s ≈ 1,72 °C/jam. Untuk naik 65 °C (35 → 100 °C) butuh ~37,8 jam! Latihan: berapa waktu mendidih bila beban panas naik menjadi 6,0 MWt? (Kunci: ≈ 18,9 jam). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penambangan uranium") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan laju penguapan air pasca-didih secara detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
+  <p>Menghubungkan keselamatan termal kolam dengan kebutuhan sistem pasok air darurat.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa air kolam bahan bakar bekas langsung menguap habis dalam hitungan menit saat listrik padam.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam penambangan uranium</h3></summary>
+  <summary><h3>C. Pengendalian Kekritisan dengan Rak Ber-Boron (Boral/Metamic)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan peran penyerap neutron boron-10 (σ_a ≈ 3.840 barn) di dinding sekat rak penyimpanan. Fokus subbab: Menjelaskan bagaimana rak penyimpanan rapat mencegah reaksi berantai meski bundel direndam penuh air.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penambangan uranium dalam parameter penentu dan sensitivitasnya pada penambangan uranium</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Karena air kolam bertindak sebagai moderator neutron yang baik, sekat paduan aluminium–boron karbida (B₄C) dipasang di antara bundel agar faktor multiplikasi tetap subkritis (k_eff ≤ 0,95); pada PWR sering ditambah asam borat terlarut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambangan uranium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>k_eff(kolam) ≤ 0,95; σ_a(¹⁰B, termal) ≈ 3.840 barn.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambangan uranium bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambangan uranium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pasang sekat B₄C di sekeliling tiap sel rak. 2. Pastikan jarak pusat-ke-pusat (pitch) mencukupi. 3. Lakukan pemantauan rutin kadar boron terlarut (ppm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada penambangan uranium diambil kasus yang memuat penambangan uranium, lalu penambangan uranium dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambangan uranium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambangan uranium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: isotop boron-10 (20% kelimpahan boron alam) memiliki penampang serapan neutron termal ≈ 3.840 barn, lebih dari 1.400 kali lebih besar dibanding besi. Cukup beberapa milimeter pelat ber-boron untuk mengisolasi neutron antar bundel bersebelahan. Latihan: bila kolam menampung bahan bakar baru yang belum terbakar, apakah nilai k_eff-nya lebih tinggi atau lebih rendah dibanding bahan bakar bekas? (Kunci: lebih tinggi, karena belum kehilangan U-235 dan belum menumpuk racun produk fisi). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada penambangan uranium. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis degradasi kimia pelat absorber neutron jangka panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada penambangan uranium untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan penambangan uranium". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada penambangan uranium dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan kembali keselamatan kekritisan Bab 6E ke tahap hilir.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa bahan bakar bekas di dalam kolam diletakkan saling bersentuhan rapat tanpa sekat penyerap neutron.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemurnian Air Kolam dan Pengelolaan Filter Resin</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan fungsi resin penukar ion dalam menangkap ion radioaktif terlarut (Co-60, Cs-137). Fokus subbab: Mengulas sistem demineralisasi dan filtrasi yang menjaga kejernihan air serta meminimalkan korosi kelongsong.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Air kolam disirkulasikan melewati filter mekanik dan unggun resin penukar ion untuk menjaga konduktivitas sangat rendah (kurang dari 1 μS/cm); resin bekas menjadi limbah tingkat rendah–menengah (LLW/ILW).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konduktivitas air kolam PWR/BWR target kurang dari 1–2 μS/cm.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Monitor pH dan konduktivitas secara kontinu. 2. Ganti atau regenerasi resin saat kapasitas jenuh. 3. Stabilisasi resin bekas dalam semen/bitumen sebagai limbah ILW.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju korosi kelongsong Zircaloy ditekan sangat rendah di air murni sehingga bundel dapat disimpan aman di bawah air selama lebih dari 40–50 tahun tanpa kebocoran berarti. Latihan: masuk kategori limbah manakah filter resin bekas kolam yang menyerap ion Co-60 dan Cs-137? (Kunci: LLW/ILW, bukan HLW!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas detail rancangan pompa dan penukar kalor baja tahan karat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi gambaran operasional kolam sebelum transisi ke dry cask di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa seluruh air kolam bersifat sangat asam dan terus-menerus dibuang ke sungai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Batas Kapasitas Kolam dan Alasan Beralih ke Dry Cask</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan keunggulan operasional penyimpanan basah (akses mudah, densitas tinggi) vs kering (pasif, tanpa listrik). Fokus subbab: Menjelaskan mengapa kolam di tapak PLTN akhirnya penuh sehingga penyimpanan kering menjadi standar industri global.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyimpanan basah memerlukan daya listrik pompa aktif terus-menerus; setelah 5–10 tahun pendinginan, pemindahan ke dry cask menurunkan risiko termal secara pasif untuk masa simpan 40–100 tahun.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aktif (kolam) → Pasif (dry cask konveksi alami).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan biaya pemeliharaan jangka panjang sistem aktif vs pasif. 2. Evaluasi panas peluruhan bundel tertua. 3. Jadwalkan pemuatan kering berkala.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika sebuah PWR menghasilkan 25 bundel bekas setiap 18 bulan, selama 40 tahun operasi akan terkumpul sekitar 667 bundel — melampaui kapasitas awal banyak kolam lama sehingga kelebihan bundel dialihkan ke bantalan dry cask di luar gedung. Latihan: berapa banyak dry cask berkapasitas 32 bundel yang dibutuhkan untuk menampung 640 bundel? (Kunci: 20 unit dry cask). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas detail regulasi lisensi perpanjangan masa simpan nasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 dan membuka teknologi penyimpanan kering di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa seluruh bahan bakar bekas harus tinggal di kolam berair selama ribuan tahun.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Contoh penerapan gagasan penambangan uranium</h2></summary>
+<summary><h2>Bab 9: Penyimpanan Kering (Dry Cask Storage) dan Pendinginan Pasif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian penambangan uranium dan kedudukannya dalam bab ini; Mekanisme penambangan uranium langkah demi langkah; Penerapan penambangan uranium pada kasus nyata; Salah tafsir yang lazim mengenai penambangan uranium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan penambangan uranium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengulas konstruksi tabung baja-beton kedap ganda, pengisian gas inert helium, konveksi udara alami, serta daya tahan puluhan hingga ratusan tahun.</p>
 
   <details>
-  <summary><h3>A. Pengertian penambangan uranium dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Arsitektur Multi-Penghalang Dry Cask</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi fungsi tiap penghalang terhadap radiasi gamma, radiasi neutron, dan benturan fisik. Fokus subbab: Membedah lapisan perlindungan fisik dry cask: tabung baja las kedap (canister), perisai beton/baja tebal, dan selubung luar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian penambangan uranium dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tabung dalam baja tahan karat diisi gas inert helium.</li>
+    <li>lapisan beton/baja meredam radiasi gamma.</li>
+    <li>lapisan polimer kaya hidrogen (seperti resin borated) meredam neutron spontan (Cm-244).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gamma → Pb/Baja/Beton; Neutron → Polimer kaya H/Boron; Pendinginan → Konveksi alami.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan canister kering bebas sisa air (vakum drying). 2. Isi ulang helium murni untuk perpindahan panas konduksi. 3. Pasang overpack beton berventilasi udara bawah-atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: satu modul dry cask beton vertikal umumnya memiliki ketebalan dinding beton ~70–85 cm dengan berat total terisi mencapai 120–180 ton — tahan benturan kendaraan, angin kencang, maupun gempa bumi kuat. Latihan: mengapa perisai neutron membutuhkan bahan kaya hidrogen (seperti polietilena) alih-alih timbal (Pb) saja? (Kunci: inti berat seperti Pb kurang efektif memperlambat neutron cepat lewat tumbukan elastis dibanding inti ringan hidrogen). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan penambangan uranium. Ruang subbab berikutnya ("Mekanisme penambangan uranium langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis elemen hingga uji tabrakan pesawat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penambangan uranium meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan penambangan uranium. Ke depan, hasilnya diteruskan ke "Mekanisme penambangan uranium langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme penambangan uranium langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penambangan uranium langkah demi langkah dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penambangan uranium. Ruang subbab sebelumnya ("Pengertian penambangan uranium dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan penambangan uranium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penambangan uranium dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penambangan uranium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi acuan langsung bagi persyaratan perisai transportasi di Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa perisai timbal murni adalah peredam terbaik bagi semua jenis radiasi termasuk neutron cepat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan penambangan uranium pada kasus nyata</h3></summary>
+  <summary><h3>B. Pendinginan Pasif Konveksi Alami dan Gas Pengisi Helium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penambangan uranium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung konduktivitas termal dan laju aliran udara minimum untuk membuang 30 kW panas peluruhan. Fokus subbab: Menjelaskan bagaimana perbedaan massa jenis udara panas di saluran ventilasi menciptakan aliran pendingin tanpa satu pun pompa atau listrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan penambangan uranium pada kasus nyata dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Udara dingin masuk dari celah bawah overpack, memanas di dinding luar canister, dan keluar lewat ventilasi atas (efek cerobong); helium di dalam canister memiliki konduktivitas termal ~5 kali lebih tinggi dari udara sehingga menjaga suhu puncak kelongsong tetap aman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P_panas = ṁ c_p ΔT; k_He ≈ 0,15 W/(m·K) vs k_udara ≈ 0,026 W/(m·K).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan beban panas canister P_panas (W) dan kenaikan suhu udara diizinkan ΔT (~40–60 K). 2. Hitung laju aliran massa udara ṁ = P_panas / (c_p ΔT) dengan c_p,udara ≈ 1.005 J/(kg·K).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk membuang panas peluruhan 30,0 kW dengan kenaikan suhu udara ΔT = 50 K, laju aliran udara konveksi alami yang diperlukan hanya ṁ = 30.000 / (1.005 × 50) ≈ 0,60 kg/s (≈ 0,5 m³/s). Latihan: bila panas peluruhan turun menjadi 15,0 kW setelah 20 tahun, berapa laju aliran udara ṁ untuk ΔT yang sama? (Kunci: ≈ 0,30 kg/s). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penambangan uranium. Ruang subbab sebelumnya ("Mekanisme penambangan uranium langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas simulasi CFD turbulensi penuh saluran ventilasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penambangan uranium langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan mengapa dry cask bersifat *walk-away safe* saat kehilangan daya listrik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa dry cask memiliki kipas listrik internal untuk membuang panas.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai penambangan uranium</h3></summary>
+  <summary><h3>C. Pengeringan Vakum untuk Mencegah Korosi dan Radiólisis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Pada akhir subbab, pembaca sanggup membedakan penambangan uranium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan penambangan uranium.</p>
+  <p>Menilai risiko pembentukan gas hidrogen (H₂) akibat radiolisis bila sisa air tertinggal di dalam wadah. Fokus subbab: Menjelaskan pentingnya mengeluarkan seluruh uap air dari canister sebelum ditutup dan dilas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penambangan uranium dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Radiasi gamma dan neutron memecah molekul air menjadi H₂ dan O₂ (radiolisis); pengeringan vakum hingga tekanan di bawah ~3 torr memastikan kadar air sisa minimal sehingga korosi dan penumpukan gas mudah terbakar tercegah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Target vakum pengeringan: ≤ 3 torr (≈ 400 Pa) stabil selama 30 menit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kuras air kolam dari canister yang sudah dimuat. 2. Pompa vakum untuk menguapkan air sisa hingga tekanan ≤ 400 Pa. 3. Lakukan uji stabilitas tekanan (vacuum hold test). 4. Isi gas helium inert.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: bila 100 gram air tersisa tidak sengaja di dalam canister dan terurai sempurna oleh radiolisis, dapat terbentuk sekitar 11,1 gram gas H₂ (~135 liter pada STP). Oleh sebab itu uji pengeringan vakum adalah langkah wajib paling kritis. Latihan: mengapa gas oksigen yang keluar juga berbahaya di dalam canister? (Kunci: mempercepat oksidasi kelongsong Zircaloy dan memungkinkan campuran H₂–O₂ mudah meledak). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan penambangan uranium pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas mekanisme hidrida kelongsong burnup sangat tinggi secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penambangan uranium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan kimia radiasi langsung ke keselamatan penyimpanan jangka panjang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa canister boleh langsung ditutup dan dilas segera setelah diangkat dari kolam air.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait penambangan uranium</h3></summary>
+  <summary><h3>D. Batas Dosis Permukaan dan Masa Simpan Sementara (Interim Storage)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penambangan uranium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan tren penurunan panas dan radiasi selama penyimpanan sementara. Fokus subbab: Mengulas batas laju dosis permukaan serta konsep penyimpanan sementara 40–100 tahun sambil menunggu repositori geologis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait penambangan uranium dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Setelah 40 tahun penyimpanan, panas peluruhan dan radioaktivitas bahan bakar bekas menyusut hingga ~1.000 kali lebih rendah dibanding saat baru keluar reaktor, mempermudah penanganan pembuangan akhir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penurunan 40 tahun ≈ 1.000×; masa desain canister ≥ 40–60 tahun (dapat diperpanjang).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur laju dosis gamma dan neutron di permukaan dan jarak 1 m. 2. Pantau suhu udara keluar ventilasi secara berkala. 3. Evaluasi integritas las dan beton tiap siklus perpanjangan izin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: bahan bakar bekas berusia 40 tahun umumnya memiliki daya panas hanya ~0,3–0,5 kW per bundel (kurang dari sepertiga setrika listrik rumah tangga), membuat pengemasan akhir dalam tembaga untuk pembuangan geologis jauh lebih mudah. Latihan: berapa daya panas satu wadah berisi 4 bundel berusia 40 tahun pada 0,4 kW/bundel? (Kunci: 1,6 kW). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penambangan uranium") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis biaya konstruksi fasilitas ISFSI terpusat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang penambangan uranium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penambangan uranium dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penambangan uranium. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penambangan uranium") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan penambangan uranium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian contoh penerapan gagasan penambangan uranium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambangan uranium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penambangan uranium dalam contoh penerapan gagasan penambangan uranium</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambangan uranium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambangan uranium bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambangan uranium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penambangan uranium diambil kasus yang memuat penambangan uranium, lalu penambangan uranium dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambangan uranium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambangan uranium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan penambangan uranium untuk dipakai pada bab berikutnya, "Keterkaitan reprocessing dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penambangan uranium dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan pengemasan dan transportasi ke repositori atau fasilitas reprocessing di Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada penambangan uranium, kekeliruan khas pembaca adalah tertukar antara penambangan uranium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap bahwa penyimpanan kering adalah pembuangan akhir permanen tanpa pengawasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Perbandingan Penyimpanan Basah vs Kering</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih kombinasi optimum kolam–dry cask dalam strategi back-end PLTN. Fokus subbab: Menyandingkan metrik keselamatan, kebutuhan daya, kapasitas panas, dan biaya operasional kedua metode.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolam wajib untuk 5 tahun pertama (daya tinggi); dry cask unggul untuk 5–100 tahun (pasif, tahan gempa, modular, biaya operasional rendah).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kolam (aktif, tinggi panas) + Dry Cask (pasif, panas rendah).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi waktu pendinginan pasca-discharge. 2. Hitung panas per bundel. 3. Pindahkan ke dry cask saat di bawah batas termal desain.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pendekatan hibrida (5–7 tahun di kolam dilanjutkan penyimpanan kering) menjaga risiko termal tetap rendah dan membebaskan ruang kolam untuk siklus pengisian ulang berikutnya. Latihan: sebutkan satu keunggulan utama dry cask dibanding kolam saat terjadi pemadaman listrik total berkepanjangan. (Kunci: pendinginan konveksi udara sepenuhnya pasif tanpa membutuhkan pompa listrik). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain bunker bawah tanah dangkal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan membuka keselamatan transportasi bahan radioaktif di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kedua metode saling menggantikan sepenuhnya (keduanya selalu berurutan).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Keterkaitan reprocessing dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 10: Transportasi Bahan Bakar Nuklir dan Standar IAEA</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar reprocessing; Mekanisme reprocessing langkah demi langkah; Penerapan reprocessing pada kasus nyata; Salah tafsir yang lazim mengenai reprocessing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan reprocessing dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengulas regulasi keselamatan kemasan transportasi Tipe B(U) yang tahan uji jatuh, uji tusuk, uji kebakaran 800 °C, dan uji perendaman air.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar reprocessing</h3></summary>
+  <summary><h3>A. Klasifikasi Kemasan Transportasi IAEA (SSR-6)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan reprocessing dengan bahasan lain di buku ini.</p>
+  <p>Menentukan kelas kemasan wajib untuk yellowcake, UF₆ segar, dan bahan bakar bekas. Fokus subbab: Membedakan kemasan Excepted, Industrial (IP), Tipe A, Tipe B(U)/B(M), dan Tipe C sesuai tingkat aktivitas muatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar reprocessing pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Yellowcake diangkut dalam drum Industrial (IP).</li>
+    <li>UF₆ alam/LEU memakai silinder baja tahan banting 48Y/30B.</li>
+    <li>bahan bakar bekas dan HLW wajib memakai kemasan Tipe B yang tahan kecelakaan ekstrem.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada keterkaitan reprocessing dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>U₃O₈ → IP-1/IP-2; UF₆ → 48Y/30B (pengaman overpack); Spent fuel/HLW → Tipe B(U).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Identifikasi nilai aktivitas total terhadap ambang A₁/A₂ IAEA. 2. Periksa kandungan fisil (label F). 3. Pilih kelas kemasan yang sesuai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan reprocessing dengan bahasan lain di buku ini diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: satu pengiriman bahan bakar bekas memiliki aktivitas jutaan kali lipat di atas ambang A₂, sehingga hanya kemasan Tipe B bersertifikat (berat ~100 ton untuk hanya beberapa ton muatan!) yang diizinkan melintas di jalan raya atau kereta api. Latihan: apakah yellowcake U₃O₈ membutuhkan kemasan Tipe B seberat 100 ton? (Kunci: tidak, cukup kemasan Industrial/IP karena radioaktivitasnya sangat rendah). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme reprocessing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas klausul hukum pengiriman lintas batas laut kode INF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reprocessing meletakkan bekal bagi seluruh rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme reprocessing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan reprocessing dengan bahasan lain di buku ini dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan rincian empat uji kecelakaan ekstrem Tipe B pada Subbab 10B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada reprocessing, kekeliruan khas pembaca adalah tertukar antara reprocessing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa bahan bakar bekas diangkut dengan truk bak terbuka biasa.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme reprocessing langkah demi langkah</h3></summary>
+  <summary><h3>B. Empat Uji Kecelakaan Ekstrem Kemasan Tipe B</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung energi kinetik benturan uji jatuh 9 meter dan memaknai uji api 800 °C selama 30 menit. Fokus subbab: Menjabarkan rangkaian uji mekanis, termal, dan perendaman berurutan pada satu prototipe kemasan Tipe B yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme reprocessing langkah demi langkah dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Satu wadah Tipe B wajib lulus berurutan: (1) jatuh bebas 9 m ke permukaan keras tak-deformasi.</li>
+    <li>(2) jatuh 1 m ke pin baja berdiameter 15 cm.</li>
+    <li>(3) kebakaran penuh 800 °C selama 30 menit.</li>
+    <li>(4) terendam air sedalam 15 m selama 8 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada keterkaitan reprocessing dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E_jatuh = m · g · h (h = 9 m, v ≈ 13,3 m/s ≈ 48 km/jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung kecepatan impak v = √(2gh) pada h = 9 m (≈ 13,3 m/s). 2. Evaluasi energi kinetik E = mgh. 3. Perhatikan bahwa keempat uji dilakukan BERURUTAN pada satu wadah tanpa perbaikan antara!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan reprocessing dengan bahasan lain di buku ini diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: sebuah wadah transportasi Tipe B bermassa m = 100 ton (1,0 × 10⁵ kg) yang dijatuhkan dari ketinggian h = 9,0 m menghantam lantai keras pada kecepatan v ≈ 13,3 m/s dengan energi kinetik benturan E = 10⁵ × 9,81 × 9,0 ≈ 8,83 MJ! Latihan: berapa energi kinetik benturan wadah seberat 50 ton dalam uji jatuh 9 m? (Kunci: ≈ 4,41 MJ). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reprocessing") dan subbab berikutnya ("Penerapan reprocessing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji kecepatan tinggi pesawat untuk kemasan Tipe C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan reprocessing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan reprocessing dengan bahasan lain di buku ini dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjamin ketahanan wadah selama pemindahan ke reprocessing atau repositori.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada reprocessing, kekeliruan khas pembaca adalah tertukar antara reprocessing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa keempat uji dilakukan pada empat wadah baru berbeda yang terpisah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan reprocessing pada kasus nyata</h3></summary>
+  <summary><h3>C. Batas Indeks Transportasi (TI) dan Laju Dosis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai TI dari laju dosis terukur pada jarak 1 meter dari permukaan paket. Fokus subbab: Menjelaskan metrik Indeks Transportasi (TI) yang mengatur jarak aman dan jumlah paket dalam satu kendaraan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan reprocessing pada kasus nyata dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>TI didefinisikan sebagai laju dosis maksimum pada jarak 1 m (dalam mSv/jam) dikalikan 100 (setara mrem/jam); batas permukaan paket eksklusif adalah 2 mSv/jam (atau 10 mSv/jam untuk penggunaan eksklusif khusus).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TI = 100 × Ḋ(1 m, dalam mSv/jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ukur laju dosis gamma+neutron maksimum pada jarak 1 m dari permukaan luar. 2. Kalikan angka (mSv/jam) dengan 100. 3. Bulatkan ke atas satu angka desimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan reprocessing dengan bahasan lain di buku ini yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jika laju dosis maksimum pada jarak 1 meter dari sebuah kemasan transportasi adalah 0,045 mSv/jam (45 μSv/jam), maka Indeks Transportasinya adalah TI = 100 × 0,045 = 4,5. Latihan: berapakah laju dosis pada jarak 1 meter bila label paket menunjukkan TI = 2,0? (Kunci: 0,020 mSv/jam = 20 μSv/jam). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan reprocessing dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme reprocessing langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas Criticality Safety Index (CSI) secara detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reprocessing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi pemahaman keselamatan pengangkutan sebelum reprocessing di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mengalikan 100 saat mengubah mSv/jam menjadi angka TI.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai reprocessing</h3></summary>
+  <summary><h3>D. Rekam Jejak Keselamatan Transportasi Nuklir Global</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan reprocessing dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan mekanisme pertahanan berlapis dan pelacakan satelit selama pengangkutan. Fokus subbab: Mengulas statistik historis pengiriman bahan bakar bekas melalui darat, rel, dan laut selama lebih dari lima dekade.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reprocessing dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Lebih dari puluhan ribu pengiriman bahan bakar bekas telah berlangsung di seluruh dunia tanpa satu pun insiden pelepasan radioaktif yang melukai publik, berkat desain pasif kemasan Tipe B.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada keterkaitan reprocessing dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengiriman berizin → Pengawalan + Pelacakan GPS + Sertifikasi Tipe B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Periksa sertifikat persetujuan desain otoritas pengawas. 2. Lakukan uji kebocoran dan kontaminasi permukaan sebelum berangkat. 3. Koordinasi rute darurat lokal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dalam uji tabrakan lokomotif kereta api skala penuh berkecepatan lebih dari 160 km/jam ke sebuah wadah Tipe B, lokomotif hancur total sementara wadah bahan bakar tetap kedap utuh tanpa kebocoran. Latihan: sebutkan satu tujuan utama uji api 800 °C selama 30 menit pada wadah Tipe B. (Kunci: mensimulasikan kebakaran bahan bakar hidrokarbon berat di sekitar wadah saat kecelakaan lalu lintas). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan reprocessing pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas protokol keamanan fisik kerahasiaan rute.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan reprocessing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
+  <p>Menutup bahasan logistik Bab 10 menuju pemrosesan ulang kimia di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada reprocessing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bahwa jika wadah Tipe B tenggelam ke laut dangkal, isinya langsung larut menyebar.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait reprocessing</h3></summary>
+  <summary><h3>E. Ringkasan Pemilihan Moda Transportasi: Rel, Kapal, vs Truk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan reprocessing dengan bahasan lain di buku ini.</p>
+  <p>Menentukan moda optimal berdasarkan berat cask (100+ ton) dan jarak tempuh. Fokus subbab: Membandingkan kapasitas angkut dan profil risiko transportasi darat, kereta api, dan kapal laut khusus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait reprocessing dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Cask bahan bakar bekas seberat lebih dari 100 ton lebih efisien diangkut memakai kereta api berat atau kapal khusus berlambung ganda (INF-2/3) dibandingkan truk jalan raya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Truk (silinder U₃O₈/UF₆/fuel segar); Kereta/Kapal (cask spent fuel ~100–130 ton).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan berat kotor kemasan terhadap batas beban gandar jalan raya. 2. Pilih jalur rel atau laut bila jarak jauh dan volume besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: satu pengiriman kapal laut khusus dapat membawa belasan cask HLW sekaligus dengan sistem pemantauan suhu ruang kargo dan lambung ganda anti-tenggelam. Latihan: mengapa uranium segar (LEU) lebih mudah diangkut dibanding bahan bakar bekas? (Kunci: tidak memerlukan perisai gamma/neutron berat karena belum mengalami fisi). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reprocessing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas tarif asuransi pengiriman internasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan reprocessing dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan reprocessing dengan bahasan lain di buku ini yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reprocessing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 10 dan membuka pemrosesan ulang PUREX di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian keterkaitan reprocessing dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam reprocessing dalam keterkaitan reprocessing dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan reprocessing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan reprocessing dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami penambangan uranium". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
+  <p>Menganggap bahwa risiko pengiriman bahan bakar segar sama tingginya dengan bahan bakar bekas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Perbandingan pendekatan dalam memahami penambangan uranium</h2></summary>
+<summary><h2>Bab 11: Pemrosesan Ulang (Reprocessing) PUREX dan Bahan Bakar MOX</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui mekanisme penambangan uranium langkah demi langkah; Penerapan penambangan uranium pada kasus nyata; Batas keabsahan dan kegagalan model penambangan uranium; Pertanyaan terbuka terkait penambangan uranium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami penambangan uranium sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan siklus tertutup berbasis ekstraksi pelarut PUREX untuk memisahkan uranium (~96%) dan plutonium (~1%) dari limbah tingkat tinggi (~3%) serta daur ulang menjadi MOX.</p>
 
   <details>
-  <summary><h3>A. Mekanisme penambangan uranium langkah demi langkah</h3></summary>
+  <summary><h3>A. Tujuan dan Keuntungan Siklus Tertutup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung massa uranium dan plutonium yang diperoleh kembali dari 100 tHM bahan bakar bekas. Fokus subbab: Menilai penghematan bijih uranium alam (~20–30%) dan pemangkasan volume limbah HLW hingga ~3–4 kali lipat lewat reprocessing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme penambangan uranium langkah demi langkah dalam perbandingan pendekatan dalam memahami penambangan uranium</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Dengan memisahkan 96% U dan 1% Pu, ketergantungan pada tambang uranium baru menurun.</li>
+    <li>volume limbah kaca vitrifikasi HLW jauh lebih ringkas.</li>
+    <li>plutonium tidak menumpuk bebas di repositori geologis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (penambangan uranium) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami penambangan uranium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>100 tHM spent fuel → 96 tU (RepU) + 1 tPu + 3 t HLW (produk fisi + MA).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung massa awal spent fuel. 2. Terapkan efisiensi pemulihan PUREX (~99,8% untuk U dan Pu). 3. Bandingkan volume HLW tervitrifikasi terhadap bahan bakar bekas utuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dari 1.000 tHM bahan bakar bekas yang diproses ulang (sekitar beban 40 reaktor selama setahun), diperoleh kembali ~960 ton uranium (RepU) dan ~10 ton plutonium yang dapat dijadikan ~125 ton bahan bakar MOX baru! Latihan: berapa ton limbah murni (produk fisi + aktinida minor) yang tersisa dari 1.000 tHM tersebut? (Kunci: ≈ 30 ton). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami penambangan uranium. Ruang subbab berikutnya ("Penerapan penambangan uranium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teknologi pemrosesan pirokimia garam cair (pyroprocessing) secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penambangan uranium meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami penambangan uranium. Ke depan, hasilnya diteruskan ke "Penerapan penambangan uranium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi motivasi sebelum merinci tahap kimia PUREX di Subbab 11B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (U-235 + neutron termal melepas 200 MeV dan 2-3 neutron); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa seluruh 100% bahan bakar bekas dibuang sebagai limbah HLW dalam siklus tertutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan penambangan uranium pada kasus nyata</h3></summary>
+  <summary><h3>B. Prinsip Kimia Proses PUREX (TBP–Kerosene)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penambangan uranium. Pada akhir subbab, pembaca sanggup membedakan penambangan uranium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami penambangan uranium.</p>
+  <p>Menjelaskan peran perbedaan tingkat oksidasi Pu(IV) vs Pu(III) untuk memisahkan plutonium dari uranium. Fokus subbab: Menguraikan langkah pencacahan mekanis (shearing), pelarutan dalam HNO₃ panas, dan ekstraksi pelarut TBP untuk memisahkan U(VI) dan Pu(IV).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan penambangan uranium pada kasus nyata dalam perbandingan pendekatan dalam memahami penambangan uranium</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uranium(VI) dan plutonium(IV) larut baik di fase organik TBP/kerosene sementara produk fisi tetap di fase air asam nitrat; reduksi selektif Pu(IV) menjadi Pu(III) menarik hanya plutonium kembali ke fase air.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fase organik: TBP 30% dalam kerosene; Reduksi: Pu(IV) → Pu(III) (tak larut organik).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Potong batang Zircaloy menjadi segmen ~3–5 cm. 2. Larutkan isi pelet dalam HNO₃ panas (potongan Zircaloy tak larut → limbah ILW). 3. Ekstrak U+Pu ke fase organik TBP. 4. Reduksi Pu ke Pu(III) untuk memisahkan dari U.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: proses PUREX di fasilitas industri seperti La Hague (Prancis) mampu mencapai faktor pemulihan lebih dari 99,8% untuk U dan Pu serta faktor dekontaminasi produk fisi di atas 10⁶. Latihan: masuk ke fase manakah (air atau organik) sebagian besar produk fisi seperti Cs-137 dan Sr-90 saat ekstraksi TBP pertama? (Kunci: fase air/asam nitrat, menjadi rafinat HLW). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami penambangan uranium. Ruang subbab sebelumnya ("Mekanisme penambangan uranium langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencantumkan resep kimia operasional atau dimensi tangki ekstraktor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penambangan uranium langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghasilkan bahan baku U dan Pu untuk fabrikasi MOX pada Subbab 11C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambangan uranium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa kelongsong logam Zircaloy ikut larut dalam asam nitrat panas.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model penambangan uranium</h3></summary>
+  <summary><h3>C. Fabrikasi dan Pemakaian Bahan Bakar MOX (Mixed Oxide)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penambangan uranium. Pada akhir subbab, pembaca sanggup membedakan penambangan uranium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami penambangan uranium.</p>
+  <p>Menghitung massa plutonium fisil yang dibutuhkan untuk merakit satu bundel MOX. Fokus subbab: Menjelaskan pencampuran oksida plutonium (PuO₂, ~5–8%) dengan oksida uranium terdeplesi (DUO₂) menjadi pelet bahan bakar baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami penambangan uranium</li>
-    <li>Pokok kegagalan model penambangan uranium pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bahan bakar MOX memanfaatkan ~1% Pu hasil reprocessing dan ekor DU yang melimpah.</li>
+    <li>dapat menggantikan ~30% teras PWR konvensional tanpa ubahan besar.</li>
+    <li>memerlukan kotak sarung tangan kedap udara karena toksisitas alfa plutonium.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambangan uranium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — penambangan uranium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami penambangan uranium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>MOX ≈ 5–8% PuO₂ + 92–95% DUO₂ (setara LEU ~4% U-235).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambangan uranium bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambangan uranium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan target kadar PuO₂ (misal 7,0% massa). 2. Kalikan dengan massa satu bundel UO₂/MOX (~520 kg). 3. Evaluasi kebutuhan pengamanan radiasi alfa dan neutron spontan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami penambangan uranium diambil kasus yang memuat penambangan uranium, lalu penambangan uranium dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambangan uranium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambangan uranium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: satu bundel MOX PWR seberat 520 kg dengan kadar 7,0% PuO₂ memuat sekitar 36,4 kg PuO₂ (≈ 32,1 kg unsur plutonium). Jika 125 ton MOX diproduksi, sekitar 240 bundel baru dapat disuplai kembali ke PLTN. Latihan: berapa kilogram DUO₂ yang dibutuhkan untuk melengkapi satu bundel MOX 520 kg berkadar 7,0% PuO₂? (Kunci: 520 − 36,4 = 483,6 kg DUO₂). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami penambangan uranium. Ruang subbab sebelumnya ("Penerapan penambangan uranium pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail penyesuaian batang kendali teras MOX (Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penambangan uranium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami penambangan uranium dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan cara menutup loop plutonium di dalam siklus bahan bakar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa bahan bakar MOX mengandung lebih dari 50% plutonium (lazimnya hanya 5–8% untuk PWR!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait penambangan uranium</h3></summary>
+  <summary><h3>D. Uranium Daur Ulang (RepU) dan Tantangan Isotop U-236</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengulas peran penyerap neutron parasit U-236 dan pemancar gamma kuat anak luruh U-232. Fokus subbab: Menjelaskan mengapa uranium sisa ~0,8–1,0% U-235 dari reprocessing tidak identik penuh dengan uranium alam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait penambangan uranium dalam perbandingan pendekatan dalam memahami penambangan uranium</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>RepU mengandung U-236 (~0,4–0,6%) yang menyerap neutron sehingga pengayaan ulang harus sedikit lebih tinggi (~0,2–0,3% lebih kaya U-235) dibanding umpan alam; adanya U-232 juga menuntut perisai tambahan di pabrik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambangan uranium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>U_alam: 0% U-236; RepU: ~0,8–1,0% U-235 + ~0,4–0,6% U-236.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambangan uranium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambangan uranium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan kadar U-235 RepU terhadap uranium alam (0,711%). 2. Tambahkan kompensasi pengayaan ekstra untuk mengimbangi serapan neutron U-236. 3. Periksa batasan dosis gamma pabrik fabrikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami penambangan uranium yang memuat penambangan uranium: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada penambangan uranium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambangan uranium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambangan uranium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk menyamai kinerja reaktivitas LEU 4,0% dari uranium alam, RepU ber-U-236 sebesar 0,5% mungkin perlu diperkaya hingga ~4,2–4,3% U-235. Latihan: mengapa RepU umumnya tidak dicampur sembarangan dengan gas UF₆ alam dalam sentrifus yang sama? (Kunci: agar tidak mengontaminasi jalur alam dengan U-236 dan anak luruh gamma U-232). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami penambangan uranium. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penambangan uranium") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengayaan ulang RepU di reaktor CANDU (DUPIC).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penambangan uranium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi pemahaman rantai daur ulang penuh dari Bab 11A.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa uranium sisa reprocessing langsung dapat menggantikan uranium alam tanpa memperhitungkan U-236.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam penambangan uranium</h3></summary>
+  <summary><h3>E. Ringkasan Pro–Kontra Siklus Terbuka vs Tertutup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambangan uranium secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penambangan uranium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambangan uranium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun matriks keputusan strategis pengelolaan bahan bakar bekas tingkat nasional. Fokus subbab: Membandingkan keduanya dari sisi biaya, volume HLW, efisiensi sumber daya, dan risiko proliferasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penambangan uranium dalam perbandingan pendekatan dalam memahami penambangan uranium</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Siklus terbuka lebih murah di harga uranium rendah dan lebih sederhana secara pengawasan proliferasi; siklus tertutup menghemat sumber daya ~25%, memangkas volume HLW ~4×, dan membuka jalan bagi reaktor cepat (Gen IV).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambangan uranium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — penambangan uranium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami penambangan uranium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Terbuka: murah &amp; sederhana; Tertutup: hemat U &amp; volume HLW kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambangan uranium diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambangan uranium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan biaya reprocessing + MOX terhadap biaya tambang baru + pembuangan langsung. 2. Evaluasi ketersediaan ruang geologis dan kebijakan energi jangka panjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambangan uranium dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada penambangan uranium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambangan uranium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambangan uranium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: negara dengan kapasitas PLTN besar dan sumber daya tambang terbatas (seperti Prancis dan Jepang) memilih siklus tertutup, sedangkan negara dengan pasokan uranium melimpah dan lahan luas (seperti Kanada dan AS) memilih siklus terbuka sementara menunggu ekonomi reaktor cepat. Latihan: berapa persentase kira-kira penghematan uranium alam pada satu kali daur ulang MOX/RepU? (Kunci: sekitar 20–30%). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami penambangan uranium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penambangan uranium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas preferensi kebijakan politik negara tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penambangan uranium" sebagai bekal masuk; tanpa bekal itu, penambangan uranium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami penambangan uranium untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang reprocessing". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambangan uranium sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 11 dan membuka vitrifikasi serta pembuangan geologis dalam di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap salah satu siklus mutlak unggul di seluruh kondisi harga uranium dan kebijakan energi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Sejarah perkembangan pemahaman tentang reprocessing</h2></summary>
+<summary><h2>Bab 12: Vitrifikasi HLW dan Pembuangan Geologis Dalam (DGR)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar reprocessing; Bukti, data, dan contoh pendukung reprocessing; Penerapan reprocessing pada kasus nyata; Salah tafsir yang lazim mengenai reprocessing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang reprocessing sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan imobilisasi limbah cair tingkat tinggi menjadi kaca borosilikat tahan larut serta prinsip penghalang berganda repositori geologis dalam.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar reprocessing</h3></summary>
+  <summary><h3>A. Klasifikasi Limbah Radioaktif IAEA (GSG-1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang reprocessing.</p>
+  <p>Membedakan limbah LLW/ILW (~97% volume namun hanya ~5% radioaktivitas) dari HLW (~3% volume namun ~95% radioaktivitas). Fokus subbab: Memetakan enam kelas limbah IAEA mulai dari VLLW (sangat rendah) hingga HLW (tingkat tinggi).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Pokok hubungan dasar reprocessing pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hampir seluruh volume limbah nuklir berasal dari pakaian kerja, filter, dan komponen ringan (LLW/ILW) yang dibuang dekat permukaan; hanya fraksi kecil HLW/spent fuel yang memerlukan pembuangan geologis dalam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>LLW/ILW ≈ 97% volume (≈ 5% aktivitas); HLW ≈ 3% volume (≈ 95% aktivitas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Klasifikasikan limbah berdasarkan tingkat aktivitas dan umur paruh (short-lived vs long-lived). 2. Pilih rute pembuangan dekat permukaan (LLW) atau dalam tanah (ILW-LL/HLW).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dari seluruh limbah operasional satu PLTN 1.000 MWe per tahun, volume HLW tervitrifikasi hanya sekitar 3–4 m³ (sekitar ukuran dua kulkas besar!), cukup untuk listrik bagi jutaan rumah tangga. Latihan: berapa persen total radioaktivitas limbah nuklir yang umumnya terkandung dalam fraksi HLW? (Kunci: sekitar 95%). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang reprocessing. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rincian batas aktivitas pelepasan bebas (clearance level) tiap nuklida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reprocessing meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang reprocessing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
+  <p>Menyiapkan teknik imobilisasi kaca vitrifikasi HLW di Subbab 12B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada reprocessing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang reprocessing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bahwa seluruh volume limbah industri nuklir merupakan limbah tingkat tinggi yang panas dan berbahaya ribuan tahun.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung reprocessing</h3></summary>
+  <summary><h3>B. Proses Vitrifikasi Kaca Borosilikat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung massa dan volume kaca HLW yang dihasilkan dari 1 tHM bahan bakar bekas. Fokus subbab: Mengubah cairan asam nitrat berisi produk fisi dan aktinida minor menjadi padatan kaca borosilikat homogen di dalam tabung baja tahan karat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung reprocessing pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Limbah cair dikalsinasi lalu dilebur bersama frit kaca borosilikat pada suhu ~1.100–1.150 °C; limbah menjadi bagian dari jaringan atom kaca (bukan sekadar terbungkus!) sehingga sangat tahan pencucian air tanah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kandungan oksida limbah dalam kaca ≈ 12–18% massa; ρ_kaca ≈ 2,7–2,8 g/cm³.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Identifikasi massa produk fisi dan aktinida minor (~30–35 kg per tHM). 2. Bagi dengan fraksi muatan kaca (~0,15) untuk mendapat massa kaca (~200–230 kg/tHM). 3. Bagi kerapatan kaca untuk volume (~80 L/tHM).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk 25 tHM bahan bakar bekas per tahun (satu unit PWR 1.000 MWe), limbah murninya ~750 kg, menghasilkan sekitar 5,0 ton kaca borosilikat bervolume hanya ~1,8 m³ (sekitar 12 tabung baja berkapasitas 150 L!). Latihan: bila muatan kaca dinaikkan dari 15% ke 20%, berapa ton kaca yang dihasilkan dari 750 kg limbah? (Kunci: 750 / 0,20 = 3,75 ton). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang reprocessing. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reprocessing") dan subbab berikutnya ("Penerapan reprocessing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas keramik synroc eksperimental secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan reprocessing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang reprocessing dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan reprocessing pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan reprocessing pada kasus nyata dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung reprocessing") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang reprocessing dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi penghalang pertama di sistem repositori geologis dalam Subbab 12C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada reprocessing, kekeliruan khas pembaca adalah tertukar antara reprocessing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa limbah HLW cair disimpan langsung dalam botol kaca biasa tanpa peleburan kimia.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai reprocessing</h3></summary>
+  <summary><h3>C. Konsep Multi-Penghalang Repositori Geologis Dalam (DGR)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan peran lempung bentonit yang mengembang (swelling clay) dalam menghambat aliran air tanah. Fokus subbab: Memaparkan empat lapis penghalang independen: matriks kaca/pelet, wadah tembaga/baja tebal, penyangga lempung bentonit, dan batuan induk stabil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reprocessing dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Repositori dibangun pada kedalaman ~400–500 meter dalam formasi batuan stabil (granit, lempung, atau garam); bila satu penghalang bocor ratusan ribu tahun mendatang, penghalang berikutnya tetap menahan radionuklida.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks + Canister Tembaga (5 cm) + Bentonit + Batuan Granit/Lempung (kedalaman ~450 m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Evaluasi permeabilitas hidraulik batuan induk (harus sangat rendah). 2. Pastikan kondisi geokimia reduktif (minim oksigen agar tembaga/UO₂ tak larut). 3. Uji stabilitas tektonik jutaan tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: repositori permanen pertama di dunia (Onkalo, Finlandia) dibangun di dalam batuan granit Prakambrium berusia 1,8 miliar tahun pada kedalaman ~420–450 m memakai tabung tembaga tahan korosi setebal 5 cm berbungkus lempung bentonit. Latihan: mengapa lingkungan bawah tanah tanpa oksigen (anoksik/reduktif) penting bagi umur wadah tembaga? (Kunci: korosi tembaga berlangsung sangat lambat tanpa oksigen sehingga tahan lebih dari 100.000 tahun). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang reprocessing. Ruang subbab sebelumnya ("Penerapan reprocessing pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan transport hidrogeologi 3D spesifik situs.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan reprocessing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
+  <p>Menjadi penutup fisik dari siklus bahan bakar nuklir terbuka maupun tertutup.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada reprocessing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang reprocessing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bahwa pembuangan geologis hanya berupa menaruh drum di dalam gua biasa tanpa rekayasa penghalang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait reprocessing</h3></summary>
+  <summary><h3>D. Perbandingan Formasi Batuan Induk: Granit, Lempung, dan Garam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menilai keunggulan konduktivitas termal dan sifat penyembuhan diri (self-sealing) masing-masing batuan. Fokus subbab: Membandingkan tiga kandidat geologi utama dunia untuk repositori permanen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait reprocessing dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Granit sangat kuat secara mekanis dan konduktivitas termalnya baik (Finlandia, Swedia).</li>
+    <li>Lempung menahan radionuklida secara kimia lewat sorpsi dan menutup retakan sendiri (Prancis, Swiss).</li>
+    <li>Garam sangat kering dan plastis (AS WIPP).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Granit (kuat) vs Lempung (sorpsi tinggi) vs Garam (kering &amp; plastis).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan konduktivitas termal, sorpsi kimia, dan keberadaan retakan. 2. Evaluasi kedalaman minimum terhadap siklus zaman es mendatang (~400 m).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: batuan garam hampir tidak mengandung air bebas sehingga korosi wadah sangat minimal, dan jika muncul retakan akibat tekanan, sifat plastis garam menutup celah kembali secara alami (self-sealing). Latihan: keunggulan utama apa yang dimiliki batuan lempung dibanding granit retak? (Kunci: kemampuan sorpsi kimia tinggi terhadap aktinida dan permeabilitas sangat rendah). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reprocessing") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyek pembuangan lubang bor sangat dalam (deep borehole 5 km).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas wawasan rekayasa hilir siklus bahan bakar.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hanya satu jenis batuan tunggal (misal granit saja) yang aman untuk pembuangan geologis.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang reprocessing</h3></summary>
+  <summary><h3>E. Reaktor Alam Oklo sebagai Analogi Geologis 2 Miliar Tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan retensi geokimia Oklo dengan validasi keamanan jangka panjang repositori geologis. Fokus subbab: Menyajikan bukti alamiah di Gabon tempat reaksi fisi berantai alami berlangsung dan produk fisinya hampir tidak berpindah selama ~2 miliar tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang reprocessing dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sekitar 2 miliar tahun lalu (saat kadar U-235 alami ~3%), air tanah memoderasi endapan uranium Oklo membentuk ~16 reaktor alam; hampir seluruh plutonium dan aktinida berat tetap tertahan di batuan asli.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (reprocessing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang reprocessing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>U-235 (2 miliar thn lalu) ≈ 3,1% (setara LEU modern!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung kadar U-235 masa lalu memakai t_{1/2}(U-235) = 7,04×10⁸ thn dan t_{1/2}(U-238) = 4,47×10⁹ thn. 2. Bandingkan rasio 2^{t/t_5} / 2^{t/t_8}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: dua miliar tahun lalu (≈ 2,84 waktu paruh U-235 dan 0,45 waktu paruh U-238), rasio kelimpahannya adalah 0,72% × 2^{2,84}/2^{0,45} ≈ 0,72% × 5,24 ≈ 3,77% (kadar sekitar ~3–3,6% — cukup untuk kritis dengan air biasa!). Latihan: berapa kira-kira persen U-235 alami 1 miliar tahun yang lalu? (Kunci: ≈ 1,64%). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang reprocessing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait reprocessing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail geokimia isotop neodimium di situs Oklo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang reprocessing dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 12 dan membuka keamanan proliferasi serta neraca akhir di Bab 13–18.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang reprocessing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil reprocessing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam reprocessing dalam sejarah perkembangan pemahaman tentang reprocessing</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang reprocessing untuk dipakai pada bab berikutnya, "Reprocessing". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa seluruh produk fisi di Oklo menyebar cepat ke seluruh dunia melalui air tanah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Reprocessing</h2></summary>
+<summary><h2>Bab 13: Pengamanan Nuklir (Safeguards) IAEA dan Akuntansi Material</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian reprocessing dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar reprocessing; Mekanisme reprocessing langkah demi langkah; Salah tafsir yang lazim mengenai reprocessing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan reprocessing sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan kerangka pengawasan kuantitatif terhadap kehilangan atau pengalihan bahan nuklir (MUF) serta konsep Significant Quantity (SQ).</p>
 
   <details>
-  <summary><h3>A. Pengertian reprocessing dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konsep Material Unaccounted For (MUF)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai MUF = (BI + I) − (O + EI) dan menilai batas ketidakpastian pengukuran. Fokus subbab: Merumuskan neraca akuntansi material pada fasilitas pengayaan, fabrikasi, dan reprocessing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian reprocessing dalam reprocessing</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Akuntansi material memeriksa selisih antara persediaan awal + masukan terhadap keluaran + persediaan akhir.</li>
+    <li>nilai MUF nol secara ideal.</li>
+    <li>dalam praktik wajib berada di dalam batas ketidakpastian statistik instrumen σ_MUF.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>MUF = (BI + I) − (O + EI).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Catat Persediaan Awal (BI) dan total Masukan (I) dalam periode akuntansi. 2. Catat Keluaran (O) dan Persediaan Akhir (EI). 3. Evaluasi MUF dan bandingkan dengan ambang batas 3σ_MUF.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: suatu fasilitas fabrikasi memiliki BI = 500,0 kgU, menerima I = 2.000,0 kgU, mengirim O = 1.950,0 kgU, dan mencatat EI = 548,5 kgU. Nilai MUF = (2.500,0) − (2.498,5) = +1,5 kgU (masih wajar bila σ_MUF = 1,0 kgU). Latihan: bila EI ternyata terukur 540,0 kgU (σ_MUF = 1,0 kgU), berapa nilai MUF dan apakah perlu investigasi? (Kunci: MUF = +10,0 kgU = 10σ_MUF → wajib investigasi segera!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam reprocessing. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail sensor Cherenkov inspektur lapangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, reprocessing meletakkan bekal bagi seluruh rangkaian reprocessing. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian reprocessing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam reprocessing</li>
-    <li>Pokok hubungan dasar reprocessing pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — reprocessing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam reprocessing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam reprocessing. Ruang subbab sebelumnya ("Pengertian reprocessing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme reprocessing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian reprocessing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme reprocessing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan neraca massa Bab 5 ke pengawasan keselamatan internasional.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap bahwa setiap nilai MUF sedikit tak nol otomatis berarti terjadi pencurian bahan nuklir.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme reprocessing langkah demi langkah</h3></summary>
+  <summary><h3>B. Kuantitas Signifikan (Significant Quantity / SQ)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian reprocessing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan nilai SQ untuk plutonium, HEU (≥20% U-235), dan LEU (kurang dari 20% U-235). Fokus subbab: Memaparkan ambang massa fisil yang didefinisikan IAEA sebagai perkiraan kebutuhan satu perangkat nuklir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme reprocessing langkah demi langkah dalam reprocessing</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Menurut IAEA: 1 SQ = 8 kg untuk plutonium (total).</li>
+    <li>25 kg U-235 dalam HEU.</li>
+    <li>75 kg U-235 dalam LEU (karena masih butuh pengayaan lanjut).</li>
+    <li>serta 20 ton untuk uranium alam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>SQ: Pu = 8 kg; HEU = 25 kg U-235; LEU = 75 kg U-235; U_alam = 20 t.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi jenis dan kadar pengayaan bahan. 2. Bagi massa U-235 atau Pu total dengan nilai SQ terkait. 3. Evaluasi frekuensi inspeksi yang diperlukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: satu ton LEU berkadar 4,0% U-235 mengandung 40 kg U-235, yang setara 40/75 ≈ 0,53 SQ (membutuhkan pengamanan ketat meski tidak dapat dipakai langsung). Sebaliknya 10 kg plutonium terpisah setara 1,25 SQ. Latihan: berapa kilogram U-235 dalam 2,0 ton uranium alam (0,711%), dan setara berapa SQ? (Kunci: 14,22 kg U-235; 2,0/20 = 0,10 SQ). (Sumber: IAEA Emergency Reference: Nuclear Fuel Cycle — Enrichment (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar reprocessing") dan subbab berikutnya ("Salah tafsir yang lazim mengenai reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail perancangan perangkat non-sipil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menegaskan mengapa pemisahan plutonium murni di PUREX diawasi sangat ketat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada reprocessing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa nilai SQ plutonium adalah 25 kg (25 kg adalah untuk U-235 dalam HEU; Pu adalah 8 kg).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai reprocessing</h3></summary>
+  <summary><h3>C. Pemisahan Risiko: Proliferasi di Pengayaan vs Reprocessing</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian reprocessing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai reprocessing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep *spent fuel standard* sebagai penghalang radiasi alami terhadap penyalahgunaan. Fokus subbab: Membandingkan dua titik paling sensitif dalam siklus bahan bakar nuklir: sentrifugasi dan pemisahan plutonium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai reprocessing dalam reprocessing</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sentrifugasi yang sudah diatur untuk 4% LEU dapat dikonfigurasi ulang untuk kadar lebih tinggi; pada bahan bakar bekas utuh, radiasi gamma tinggi produk fisi melindungi Pu secara alami (spent fuel standard).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: reprocessing dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua titik sensitif utama: Pengayaan (front-end) &amp; Reprocessing (back-end).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada reprocessing bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal reprocessing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Evaluasi waktu konversi (conversion time) masing-masing material. 2. Bandingkan pengamanan berbasis segel kamera (C/S) dan verifikasi isotop.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi reprocessing diambil kasus yang memuat reprocessing, lalu reprocessing dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data reprocessing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga reprocessing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: menurut kriteria pengawasan, waktu deteksi target untuk plutonium terpisah atau HEU sangat singkat (orde minggu), sedangkan untuk bahan bakar bekas yang masih menyimpan produk fisi aktif jauh lebih panjang karena butuh fasilitas hot-cell terperisai. Latihan: mengapa fasilitas MOX tanpa pemisahan Pu murni (co-processing U+Pu) dianggap lebih tahan proliferasi dibanding PUREX klasik? (Kunci: plutonium tidak pernah hadir dalam bentuk murni terpisah). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini reprocessing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme reprocessing langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas diplomasi perjanjian NPT atau sanksi internasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme reprocessing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan reprocessing dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup bahasan pengawasan Bab 13 menuju alternatif siklus thorium di Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada reprocessing, kekeliruan khas pembaca adalah tertukar antara reprocessing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap bahwa satu-satunya risiko proliferasi berasal dari pembangkit listriknya sendiri (reaktor adalah bagian paling sulit disembunyikan).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang reprocessing</h3></summary>
+  <summary><h3>D. Teknologi Containment &amp; Surveillance (C/S) di Kolam dan Dry Cask</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian reprocessing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok reprocessing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan cara kerja pemantauan segel kawat/optik dan pencitraan Cherenkov pada kolam. Fokus subbab: Mengulas penggunaan segel tahan rusak dan kamera pemantau berkelanjutan untuk menjaga kesinambungan pengetahuan (continuity of knowledge).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang reprocessing dalam reprocessing</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Segel dipasang pada penutup dry cask dan silinder UF₆.</li>
+    <li>kamera memantau perpindahan bundel di kolam 24/7.</li>
+    <li>jika segel utuh dan kamera tak terputus, inspektur tak perlu menghitung ulang seluruh isi wadah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah reprocessing, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Continuity of Knowledge (CoK) = Segel + Kamera + Verifikasi Nondestruktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks reprocessing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada reprocessing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pasang segel pasif atau elektronik pada akses penutup cask. 2. Verifikasi rekaman pengawasan per periode inspeksi. 3. Gunakan alat uji optik/gamma bila segel terganggu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reprocessing yang memuat reprocessing: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada reprocessing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada reprocessing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada reprocessing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sebuah dry cask beton seberat 150 ton yang telah disegel IAEA dengan segel serat optik dapat diverifikasi integritasnya dalam beberapa menit tanpa membuka las baja dalamnya. Latihan: mengapa pemantauan segel sangat penting bagi keamanan penyimpanan kering? (Kunci: menjamin tidak ada bundel bekas yang dikeluarkan diam-diam di antara jadwal inspeksi). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reprocessing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai reprocessing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas protokol keamanan siber kamera pengawas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan reprocessing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan reprocessing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan reprocessing secara tepat dalam rangkaian reprocessing. Pada akhir subbab, pembaca sanggup membedakan reprocessing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam reprocessing.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan reprocessing dalam reprocessing</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti reprocessing sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — reprocessing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reprocessing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur reprocessing diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi reprocessing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus reprocessing dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada reprocessing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data reprocessing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang reprocessing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reprocessing. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang reprocessing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang reprocessing" sebagai bekal masuk; tanpa bekal itu, reprocessing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal reprocessing untuk dipakai pada bab berikutnya, "Pendalaman: enrichment centrifuge". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil reprocessing sebagai bahan mentahnya.</p>
+  <p>Menyambungkan operasional dry cask Bab 9 ke regulasi IAEA.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada reprocessing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam reprocessing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira inspektur harus membuka paksa las dry cask setiap tahun untuk menghitung bundel.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Prinsip Safeguards-by-Design (SBD)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi tiga keuntungan SBD: biaya inspeksi lebih rendah, akurasi MUF lebih tinggi, dan kejelasan jalur pipa. Fokus subbab: Merangkum integrasi persyaratan pengawasan sejak tahap perancangan awal fasilitas nuklir baru.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fasilitas modern dirancang dengan jalur pipa transparan, titik sampel terpadu, dan ruang kamera tetap sehingga inspeksi mudah dilakukan tanpa mengganggu operasi produksi.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>SBD = Safeguards terintegrasi sejak tahap desain konseptual.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi titik kontrol material utama (KMP). 2. Tempatkan sensor massa/aliran daring. 3. Kurangi area tersembunyi (dead zones) yang menjebak sisa material.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik sentrifugasi modern menggunakan pemantauan kadar pengayaan daring (online enrichment monitor) pada pipa UF₆ untuk memastikan produksi tetap di bawah 5% LEU tanpa perlu menghentikan aliran gas. Latihan: apa manfaat utama mengurangi dead zones di dalam fasilitas reprocessing? (Kunci: memperkecil akumulasi material tertahan sehingga memperkecil ketidakpastian MUF). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas standar perancangan fisik keamanan (physical protection INFCIRC/225).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan membuka siklus bahan bakar alternatif thorium di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyisipkan persyaratan pengawasan baru setelah pabrik selesai dibangun (jauh lebih mahal dan kurang efektif).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Pendalaman: enrichment centrifuge</h2></summary>
+<summary><h2>Bab 14: Siklus Bahan Bakar Alternatif: Thorium (Th-232 / U-233)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian enrichment centrifuge dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung enrichment centrifuge; Penerapan enrichment centrifuge pada kasus nyata; Salah tafsir yang lazim mengenai enrichment centrifuge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: enrichment centrifuge sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan kelimpahan alam, jalur pembiakan neutron menjadi U-233, keunggulan limbah aktinida minor rendah, serta tantangan U-232 pada siklus thorium.</p>
 
   <details>
-  <summary><h3>A. Pengertian enrichment centrifuge dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Kelimpahan Alam dan Reaksi Pembiakan Th-232 → U-233</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: enrichment centrifuge.</p>
+  <p>Menuliskan rantai peluruhan beta dari Th-232 menjadi Pa-233 hingga U-233. Fokus subbab: Menjelaskan bahwa thorium-232 bersifat fertil (bukan fisil!) dan harus menyerap satu neutron untuk menjadi bahan bakar fisil U-233.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian enrichment centrifuge dalam pendalaman: enrichment centrifuge</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Thorium sekitar 3–4 kali lebih melimpah daripada uranium di kerak bumi.</li>
+    <li>terdiri hampir 100% Th-232.</li>
+    <li>tidak mengandung isotop fisil alami seperti U-235 sehingga wajib dibantu pemicu awal (U-235 atau Pu-239).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enrichment centrifuge sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (enrichment centrifuge) diurai lebih dulu, sebab kekeliruan pada pendalaman: enrichment centrifuge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>²³²Th + n → ²³³Th (22 mnt) →β ²³³Pa (27 hari) →β ²³³U (fisil).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enrichment centrifuge diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enrichment centrifuge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Serap neutron termal oleh Th-232 menghasilkan Th-233. 2. Biarkan peluruhan beta ganda (waktu paruh Pa-233 = 27 hari) menghasilkan U-233. 3. Hindari Pa-233 menyerap neutron parasit sebelum meluruh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enrichment centrifuge dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada enrichment centrifuge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enrichment centrifuge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enrichment centrifuge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: karena Pa-233 memiliki waktu paruh 27 hari yang relatif lama, dalam reaktor padat fluks neutron tinggi sebagian Pa-233 dapat menyerap neutron menjadi Pa-234 (→ U-234 tak fisil). Pada reaktor garam cair (MSR), Pa-233 dapat dipisahkan sementara untuk meluruh bebas menjadi U-233. Latihan: mengapa kita tidak bisa menyalakan reaktor murni berisi Th-232 saja tanpa pemicu awal? (Kunci: Th-232 tidak fisil terhadap neutron termal). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain spesifik reaktor garam cair thorium (Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enrichment centrifuge meletakkan bekal bagi seluruh rangkaian pendalaman: enrichment centrifuge. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enrichment centrifuge sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung enrichment centrifuge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: enrichment centrifuge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: enrichment centrifuge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung enrichment centrifuge pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: enrichment centrifuge. Ruang subbab sebelumnya ("Pengertian enrichment centrifuge dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan enrichment centrifuge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian enrichment centrifuge dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan enrichment centrifuge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: enrichment centrifuge dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan enrichment centrifuge pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enrichment centrifuge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan enrichment centrifuge pada kasus nyata dalam pendalaman: enrichment centrifuge</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: enrichment centrifuge. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung enrichment centrifuge") dan subbab berikutnya ("Salah tafsir yang lazim mengenai enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: enrichment centrifuge dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membandingkan siklus thorium dengan uranium–plutonium pada Bab 1–12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enrichment centrifuge, kekeliruan khas pembaca adalah tertukar antara enrichment centrifuge dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa thorium-232 dapat langsung membelah sendiri seperti U-235 tanpa proses pembiakan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai enrichment centrifuge</h3></summary>
+  <summary><h3>B. Keunggulan Limbah Aktinida Minor yang Lebih Rendah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: enrichment centrifuge.</p>
+  <p>Membandingkan jumlah tangkapan neutron beruntun yang diperlukan dari Th-232 vs U-238 untuk mencapai transuranik (Pu/Am/Cm). Fokus subbab: Menjelaskan mengapa siklus thorium menghasilkan jauh lebih sedikit plutonium dan aktinida minor berumur panjang dibanding uranium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai enrichment centrifuge dalam pendalaman: enrichment centrifuge</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Dari U-238 hanya butuh 1 tangkapan neutron untuk membentuk Pu-239; dari Th-232 (A = 232) dibutuhkan 5–6 tangkapan neutron beruntun untuk mencapai Np/Pu/Am, sehingga produksi limbah transuranik menyusut drastis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enrichment centrifuge, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (enrichment centrifuge) diurai lebih dulu, sebab kekeliruan pada pendalaman: enrichment centrifuge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ΔA(U-238 → Pu-239) = 1; ΔA(Th-232 → Pu-239) = 7.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enrichment centrifuge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enrichment centrifuge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan nomor massa awal Th-232 dengan U-238. 2. Evaluasi kemungkinan tiap inti menangkap neutron tanpa mengalami fisi. 3. Simpulkan penurunan tajam inventori aktinida minor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: enrichment centrifuge yang memuat enrichment centrifuge: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada enrichment centrifuge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enrichment centrifuge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enrichment centrifuge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: peluang 5 tangkapan neutron beruntun tanpa satu pun kejadian fisi di antaranya sangat kecil (~10⁻³–10⁻⁴), membuat radiotoksisitas jangka panjang (di atas 500 tahun) siklus thorium jauh lebih rendah dibanding siklus terbuka uranium. Latihan: sebutkan satu keuntungan utama ThO₂ secara sifat bahan terhadap UO₂. (Kunci: titik lebur lebih tinggi ~3.300 °C vs ~2.850 °C dan stabilitas kimia sangat baik). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan enrichment centrifuge pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan rinci produksi U-233 dalam teras heterogen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan enrichment centrifuge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyandingkan keunggulan thorium dengan tantangan radiasi U-232 di Subbab 14C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada enrichment centrifuge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa siklus thorium sama sekali tidak menghasilkan produk fisi radioaktif (produk fisi Cs-137 dan Sr-90 tetap dihasilkan!).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait enrichment centrifuge</h3></summary>
+  <summary><h3>C. Tantangan Utama: Pembentukan U-232 dan Gamma Kuat Tl-208</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enrichment centrifuge tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menilai implikasi perisai jarak jauh hot-cell akibat adanya Tl-208 (2,6 MeV) dalam siklus thorium. Fokus subbab: Menjelaskan mengapa bahan bakar thorium bekas sulit diproses ulang secara manual akibat sinar gamma 2,6 MeV dari anak luruh U-232.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait enrichment centrifuge dalam pendalaman: enrichment centrifuge</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Reaksi samping (n, 2n) menghasilkan sedikit U-232 (t_{1/2} = 68,9 thn).</li>
+    <li>salah satu anak luruhnya, Tl-208, memancarkan sinar gamma sangat keras (2,61 MeV).</li>
+    <li>memerlukan fabrikasi jarak jauh penuh namun sekaligus meningkatkan ketahanan proliferasi!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enrichment centrifuge sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>²³²U → ... → ²⁰⁸Tl (E_γ = 2,614 MeV!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enrichment centrifuge diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enrichment centrifuge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi keberadaan pengotor isotop U-232 pada tingkat ppm–ribuan ppm. 2. Evaluasi laju dosis gamma 2,61 MeV untuk kebutuhan perisai hot-cell. 3. Terapkan pemrosesan jarak jauh penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enrichment centrifuge dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada enrichment centrifuge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enrichment centrifuge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enrichment centrifuge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: sinar gamma 2,61 MeV dari Tl-208 memiliki daya tembus jauh lebih tinggi dibanding gamma Cs-137 (0,662 MeV), sehingga memerlukan tebal perisai timbal atau beton jauh lebih besar di fasilitas fabrikasi U-233. Latihan: mengapa keberadaan U-232 justru dianggap menguntungkan dari sisi pencegahan penyalahgunaan (proliferasi)? (Kunci: radiasi gamma ekstrem menyulitkan penanganan manual diam-diam dan mempermudah deteksi satelit/sensor). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: enrichment centrifuge. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai enrichment centrifuge") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail rantai peluruhan Thorium penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enrichment centrifuge sebagai bahan mentahnya.</p>
+  <p>Menjelaskan mengapa industri komersial saat ini tetap didominasi uranium.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa pemrosesan ulang thorium jauh lebih murah dan mudah daripada PUREX uranium.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang enrichment centrifuge</h3></summary>
+  <summary><h3>D. Kelarutan ThO₂ dalam Asam dan Proses THOREX</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: enrichment centrifuge.</p>
+  <p>Membandingkan proses THOREX (untuk thorium) terhadap PUREX (untuk uranium). Fokus subbab: Mengulas kesulitan kimia melarutkan keramik ThO₂ yang sangat stabil sehingga membutuhkan katalis HF dalam asam nitrat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enrichment centrifuge dalam pendalaman: enrichment centrifuge</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ThO₂ sangat tahan asam sehingga tidak larut dalam HNO₃ murni; proses THOREX menambahkan sedikit HF korosif untuk mempercepat pelarutan, menambah tantangan korosi tangki.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>THOREX: HNO₃ + HF katalis (berbeda dari PUREX HNO₃ murni).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tambahkan HF dalam konsentrasi kecil untuk melarutkan ThO₂. 2. Gunakan Al(NO₃)₃ untuk mengkompleks fluor sisa agar tak merusak tangki baja tahan karat. 3. Ekstrak U dan Th dengan TBP.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: sifat stabil luar biasa keramik ThO₂ yang sangat menguntungkan selama iradiasi di dalam reaktor justru menjadi tantangan utama ketika harus dilarutkan kembali saat reprocessing. Latihan: senyawa kimia apa yang ditambahkan pada asam nitrat agar pelet ThO₂ dapat larut? (Kunci: asam fluorida / HF encer). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: enrichment centrifuge. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait enrichment centrifuge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ekstraksi pirokimia garam fluorida cair.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: enrichment centrifuge dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi perbandingan kimia reprocessing Bab 11B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa pelet ThO₂ dapat langsung diproses di fasilitas PUREX eksisting tanpa modifikasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam enrichment centrifuge</h3></summary>
+  <summary><h3>E. Ringkasan Status Komersial Siklus Thorium vs Uranium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian pendalaman: enrichment centrifuge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enrichment centrifuge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai kapan investasi siklus thorium menjadi layak secara ekonomi dan teknis. Fokus subbab: Merangkum alasan mengapa siklus uranium masih mendominasi pasar energi meski cadangan thorium melimpah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enrichment centrifuge dalam pendalaman: enrichment centrifuge</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uranium alam masih murah dan infrastruktur pengayaan/PUREX sudah mapan secara global; thorium sangat prospektif untuk negara ber-cadangan thorium tinggi (seperti India) dan reaktor garam cair generasi lanjut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enrichment centrifuge sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uranium: siap &amp; ekonomis hari ini; Thorium: cadangan strategis jangka panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enrichment centrifuge diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enrichment centrifuge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan ketersediaan bijih lokal dan kesiapan rantai pasok (TRL). 2. Pertimbangkan biaya pengembangan infrastruktur THOREX/hot-cell baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enrichment centrifuge dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada enrichment centrifuge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enrichment centrifuge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enrichment centrifuge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: tidak ada fasilitas pengayaan isotop yang dapat langsung memisahkan U-233 dari alam karena thorium tidak mengandung isotop fisil alami; seluruh siklus thorium wajib dimulai dari pemicu U-235 atau Pu-239. Latihan: sebutkan satu negara yang paling aktif menjalankan peta jalan tiga tahap berbasis thorium. (Kunci: India, dengan reaktor air berat diikuti pembiak cepat lalu thorium). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyeksi kebijakan energi nasional pasca-2050.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: enrichment centrifuge untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami enrichment centrifuge". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enrichment centrifuge sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 14 dan membuka partisi &amp; transmutasi di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa pembangkit listrik tenaga thorium komersial skala gigawatt sudah mendominasi jaringan dunia saat ini.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Perbandingan pendekatan dalam memahami enrichment centrifuge</h2></summary>
+<summary><h2>Bab 15: Partisi dan Transmutasi (P&amp;T) serta Siklus Bahan Bakar Lanjut</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar enrichment centrifuge; Mekanisme enrichment centrifuge langkah demi langkah; Penerapan enrichment centrifuge pada kasus nyata; Batas keabsahan dan kegagalan model enrichment centrifuge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami enrichment centrifuge sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan strategi memisahkan aktinida minor (Np, Am, Cm) lalu menghancurkannya lewat fisi/transmutasi di reaktor cepat untuk memangkas waktu isolasi limbah.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar enrichment centrifuge</h3></summary>
+  <summary><h3>A. Pemisahan Aktinida Minor (Partisi Lanjut)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enrichment centrifuge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa pemisahan Am/Cm dari lantanida (Nd, Eu, Sm) sangat sulit secara kimia. Fokus subbab: Memperluas PUREX untuk memisahkan neptunium, amerisium, dan curium dari rafinat HLW sebelum vitrifikasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Pokok hubungan dasar enrichment centrifuge pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Aktinida minor trivalen (Am³⁺, Cm³⁺) memiliki jari-jari ion dan sifat kimia sangat mirip dengan lantanida hasil fisi yang jumlahnya jauh lebih besar dan menyerap neutron kuat; memerlukan ligan organik selektif khusus (misal SANEX/DIAMEX).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enrichment centrifuge, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>PUREX (U, Pu) → DIAMEX/SANEX (memisahkan Am, Cm dari lantanida).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enrichment centrifuge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enrichment centrifuge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pisahkan U dan Pu lewat PUREX. 2. Ekstrak bersama aktinida minor dan lantanida. 3. Gunakan ligan selektif nitrogen/sulfur untuk memisahkan Am/Cm dari lantanida.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami enrichment centrifuge yang memuat enrichment centrifuge: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada enrichment centrifuge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enrichment centrifuge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enrichment centrifuge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: bila lantanida tidak dipisahkan terlebih dahulu, penampang serapan neutronnya yang besar akan meracuni efisiensi reaktor transmutasi. Latihan: tiga unsur aktinida minor utama yang ditargetkan pada P&amp;T adalah apa saja? (Kunci: Neptunium (Np), Amerisium (Am), dan Curium (Cm)). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Ruang subbab berikutnya ("Mekanisme enrichment centrifuge langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas struktur molekul ligan ekstraktan spesifik secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enrichment centrifuge meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Ke depan, hasilnya diteruskan ke "Mekanisme enrichment centrifuge langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambungkan pemrosesan ulang Bab 11 dengan pembakaran aktinida Bab 15B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada enrichment centrifuge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira bahwa PUREX klasik sudah otomatis memisahkan seluruh aktinida minor dari limbah HLW.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme enrichment centrifuge langkah demi langkah</h3></summary>
+  <summary><h3>B. Transmutasi dalam Reaktor Cepat (Fast Spectrum)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enrichment centrifuge tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan rasio penampang fisi terhadap tangkapan (σ_f / σ_c) pada spektrum termal vs cepat. Fokus subbab: Menjelaskan mengapa neutron cepat (lebih dari 100 keV) jauh lebih efektif memecah aktinida minor dibanding neutron termal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme enrichment centrifuge langkah demi langkah dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Dalam spektrum neutron termal, aktinida minor seperti Am-241 lebih cenderung menangkap neutron (menjadi aktinida lebih berat) daripada membelah; pada spektrum cepat, rasio σ_f/σ_c melonjak tajam sehingga hampir semua aktinida dapat dibakar menghasilkan energi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enrichment centrifuge sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efisiensi transmutasi tinggi ⇔ rasio σ_f / σ_c lebih besar dari 1 (spektrum cepat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enrichment centrifuge diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enrichment centrifuge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung probabilitas fisi relatif P_f = σ_f / (σ_f + σ_c). 2. Bandingkan nilai P_f pada energi neutron 0,025 eV (termal) vs 1 MeV (cepat). 3. Evaluasi pengurangan radiotoksisitas jangka panjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enrichment centrifuge dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada enrichment centrifuge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enrichment centrifuge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enrichment centrifuge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: bila sebuah isotop memiliki σ_f = 0,2 barn dan σ_c = 1,8 barn di reaktor termal, peluang ia membelah hanya 10%. Dalam spektrum cepat dengan σ_f = 1,5 barn dan σ_c = 0,3 barn, peluang membelahnya melonjak menjadi 83%! Latihan: hitung peluang membelah P_f bila σ_f = 2,0 barn dan σ_c = 0,5 barn. (Kunci: 2,0 / 2,5 = 0,80 atau 80%). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar enrichment centrifuge") dan subbab berikutnya ("Penerapan enrichment centrifuge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem pemacu akselerator (ADS: Accelerator-Driven System) secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan enrichment centrifuge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enrichment centrifuge sebagai bahan mentahnya.</p>
+  <p>Memperlihatkan sinergi antara siklus tertutup Bab 11 dan reaktor cepat Gen IV.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada enrichment centrifuge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira bahwa reaktor air ringan termal standar dapat menghancurkan seluruh aktinida minor dengan efisien.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan enrichment centrifuge pada kasus nyata</h3></summary>
+  <summary><h3>C. Pemrosesan Ulang Kering (Pyroprocessing) untuk Bahan Bakar Logam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok enrichment centrifuge tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kelebihan pyroprocessing (tahan radiasi, kompak, tahan proliferasi) terhadap PUREX. Fokus subbab: Mengulas alternatif non-air berbasis elektrokimia garam cair LiCl–KCl pada suhu ~500 °C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan enrichment centrifuge pada kasus nyata dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Garam cair anorganik tidak rusak oleh radiasi ekstrem (bisa memproses bahan bakar dingin cepat); plutonium tetap bercampur bersama uranium dan aktinida minor (tidak pernah terpisah murni!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Elektrolit: eutektik LiCl–KCl pada ~500 °C; produk: paduan U+Pu+MA.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Larutkan bahan bakar logam bekas di anoda sel elektrokimia. 2. Endapkan uranium murni di katoda padat. 3. Endapkan campuran U+Pu+MA di katoda kadmium cair.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: berbeda dari PUREX berbasis air yang membutuhkan pendinginan bertahun-tahun agar pelarut organik tidak terurai radiolisis, pyroprocessing dapat langsung mengolah bahan bakar yang masih panas beberapa bulan pasca-operasi. Latihan: sebutkan satu keunggulan non-proliferasi utama pyroprocessing dibanding PUREX. (Kunci: plutonium selalu tetap bercampur dengan aktinida minor radioaktif, tidak pernah berupa Pu murni). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Ruang subbab sebelumnya ("Mekanisme enrichment centrifuge langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail termodinamika potensial elektrokimia tiap lantanida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme enrichment centrifuge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami enrichment centrifuge dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi opsi siklus tertutup di luar PUREX.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enrichment centrifuge, kekeliruan khas pembaca adalah tertukar antara enrichment centrifuge dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bahwa pyroprocessing sudah beroperasi pada skala puluhan ribu ton seperti PUREX.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model enrichment centrifuge</h3></summary>
+  <summary><h3>D. Dampak P&amp;T terhadap Ukuran dan Kapasitas Repositori Geologis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enrichment centrifuge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung pemangkasan beban termal jangka panjang pada formasi granit/lempung. Fokus subbab: Menilai seberapa besar peningkatan kapasitas pemuatan repositori jika sumber panas jangka panjang (Am-241 dan Pu) dipisahkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Pokok kegagalan model enrichment centrifuge pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kapasitas repositori umumnya dibatasi oleh panas puncak batuan (≤100 °C pada lempung), bukan sekadar volume fisik; memisahkan Pu+Am memungkinkan muatan limbah per meter terowongan meningkat 3–5 kali lipat!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enrichment centrifuge sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Batas repositori: termal batuan (misal ≤ 100 °C), bukan volume kosong.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enrichment centrifuge diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enrichment centrifuge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi penyumbang panas utama di atas 100 tahun (Am-241, t_{1/2} = 432 thn). 2. Hitung rasio pengurangan panas bila 99% Am dipisahkan. 3. Taksir penghematan panjang terowongan repositori.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enrichment centrifuge dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada enrichment centrifuge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enrichment centrifuge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enrichment centrifuge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pemisahan Cs/Sr untuk penyimpanan permukaan jangka pendek ditambah pembakaran Pu/Am dapat meningkatkan kapasitas muat efektif satu situs repositori geologis hingga 5–10 kali lipat! Latihan: mengapa Am-241 (t_{1/2} = 432 thn) sangat mendominasi beban panas repositori di usia 100–1.000 tahun? (Kunci: Cs-137 dan Sr-90 sudah sebagian besar meluruh habis setelah ~300 tahun). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Ruang subbab sebelumnya ("Penerapan enrichment centrifuge pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan konduksi panas transient 3D batuan granit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan enrichment centrifuge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enrichment centrifuge sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang enrichment centrifuge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enrichment centrifuge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enrichment centrifuge dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model enrichment centrifuge") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami enrichment centrifuge dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan enrichment centrifuge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enrichment centrifuge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan enrichment centrifuge dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (enrichment centrifuge) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami enrichment centrifuge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enrichment centrifuge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami enrichment centrifuge dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 12C (DGR) dengan optimasi siklus lanjut.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enrichment centrifuge, kekeliruan khas pembaca adalah tertukar antara enrichment centrifuge dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap bahwa ukuran terowongan repositori hanya ditentukan oleh volume tabung limbah fisik saja.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam enrichment centrifuge</h3></summary>
+  <summary><h3>E. Ringkasan Perbandingan Siklus Sekali Pakai, MOX, dan P&amp;T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian perbandingan pendekatan dalam memahami enrichment centrifuge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai enrichment centrifuge — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih metrik keberlanjutan yang tepat saat membandingkan ketiga generasi siklus bahan bakar. Fokus subbab: Menyandingkan ketiga arsitektur siklus bahan bakar terhadap waktu isolasi limbah dan efisiensi sumber daya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enrichment centrifuge dalam perbandingan pendekatan dalam memahami enrichment centrifuge</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sekali pakai: ~1% U terpakai, isolasi ~200.000 thn.</li>
+    <li>Daur ulang MOX tunggal: hemat ~25% U, volume HLW turun ~4×.</li>
+    <li>Siklus P&amp;T penuh (reaktor cepat): lebih dari 90% U terpakai, isolasi ~300–500 thn!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enrichment centrifuge, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemanfaatan U: 0,6% (Terbuka) → 0,8% (MOX 1×) → lebih dari 90% (Reaktor Cepat + P&amp;T).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enrichment centrifuge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enrichment centrifuge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Evaluasi fraksi sumber daya alam terpakai. 2. Evaluasi volume kaca HLW per GWe·thn. 3. Evaluasi waktu persilangan radiotoksisitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami enrichment centrifuge yang memuat enrichment centrifuge: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada enrichment centrifuge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enrichment centrifuge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enrichment centrifuge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada siklus sekali pakai, hanya ~0,6% dari seluruh uranium alam (karena U-235 hanya 0,711% dan sebagian terbuang di ekor DU!) yang benar-benar berubah menjadi energi fisi. Siklus cepat penuh menaikkan angka itu hingga lebih dari 90%! Latihan: berapa kali lipat energi yang dapat diekstrak dari 1 ton uranium alam jika pemanfaatannya naik dari 0,6% menjadi 60%? (Kunci: tepat 100 kali lipat!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami enrichment centrifuge. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model biaya siklus penuh tingkat makroekonomi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami enrichment centrifuge untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang enrichment centrifuge". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup bahasan teknologi siklus lanjut Bab 15 menuju studi kasus neraca massa penuh di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa PLTN saat ini sudah memanfaatkan sebagian besar energi di dalam uranium alam.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang enrichment centrifuge</h2></summary>
+<summary><h2>Bab 16: Studi Kasus Neraca Massa Penuh PLTN 1.000 MWe per Tahun</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar enrichment centrifuge; Bukti, data, dan contoh pendukung enrichment centrifuge; Penerapan enrichment centrifuge pada kasus nyata; Pertanyaan terbuka terkait enrichment centrifuge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang enrichment centrifuge sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyatukan seluruh perhitungan Bab 1 hingga Bab 12 dalam satu simulasi neraca massa tahunan lengkap dari tambang bijih hingga repositori geologis.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar enrichment centrifuge</h3></summary>
+  <summary><h3>A. Menentukan Kebutuhan Energi Termal dan Massa Bahan Bakar Segar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enrichment centrifuge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung kebutuhan tahunan tU produk pengayaan P dan energi termal GWd/thn. Fokus subbab: Menghitung massa uranium terpengaya 4,0% U-235 per tahun bagi PWR 1.000 MWe (efisiensi 33%, capacity factor 90%, burnup 45 GWd/tU).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Pokok hubungan dasar enrichment centrifuge pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Daya termal = 1.000 / 0,33 = 3.030 MWt.</li>
+    <li>dengan CF = 90%, energi tahunan = 3.030 × 365 × 0,90 ≈ 995.355 MWd ≈ 995,4 GWd.</li>
+    <li>dibagi burnup 45 GWd/tU memberi P ≈ 22,1 tU/tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P = (P_e / η_th) × 365 × CF / Burnup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung daya termal P_t = P_e / η_th. 2. Kalikan 365 hari dan faktor kapasitas CF. 3. Bagi dengan target burnup (GWd/tU). 4. Konversi ke UO₂ (bagi 0,8815).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: PWR 1.000 MWe menghasilkan 995,4 GWd termal per tahun. Pada burnup 45 GWd/tU, kebutuhan bahan bakar segarnya adalah P = 22,12 tU/tahun (setara ≈ 25,1 ton pelet UO₂ ≈ 48 bundel PWR per tahun!). Latihan: hitung P bila burnup dinaikkan ke 50 GWd/tU. (Kunci: 995,4 / 50 ≈ 19,91 tU/tahun). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail optimasi jadwal siklus 18 atau 24 bulan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, enrichment centrifuge meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang enrichment centrifuge dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi angka dasar untuk perhitungan SWU, tambang, dan limbah pada Subbab 16B–16E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada enrichment centrifuge, kekeliruan khas pembaca adalah tertukar antara enrichment centrifuge dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa faktor kapasitas CF (0,90) atau efisiensi termal η_th (0,33) saat menghitung kebutuhan bahan bakar.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung enrichment centrifuge</h3></summary>
+  <summary><h3>B. Menghitung Kebutuhan Pengayaan, Umpan Alam, dan Ekor DU</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge.</p>
+  <p>Mengevaluasi aliran massa UF₆ dan jumlah silinder baja 48Y yang dihasilkan. Fokus subbab: Meneruskan P = 22,12 tU (4,0% U-235) menuju kebutuhan F (alam 0,711%), T (ekor 0,25%), dan total SWU tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung enrichment centrifuge pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Dengan F/P = 8,134 dan SWU/P = 5,83 kgSWU/kgU: dibutuhkan F = 179,9 tU alam (≈ 212,2 ton U₃O₈), menghasilkan T = 157,8 tU ekor DU, dan memakan ≈ 129.000 kgSWU (129 tSWU).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enrichment centrifuge, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (enrichment centrifuge) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang enrichment centrifuge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>F = 179,9 tU; T = 157,8 tU; SWU = 129,0 tSWU.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enrichment centrifuge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enrichment centrifuge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kalikan P = 22,12 tU dengan F/P = 8,134. 2. Konversi F ke U₃O₈ (bagi 0,8480). 3. Kalikan P dengan 5,83 untuk total tSWU.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang enrichment centrifuge yang memuat enrichment centrifuge: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada enrichment centrifuge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enrichment centrifuge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enrichment centrifuge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: kebutuhan tahunan PLTN 1.000 MWe ini adalah 212,2 ton yellowcake U₃O₈, 266,1 ton UF₆ umpan, dan 129 tSWU. Jika menggunakan sentrifugasi (50 kWh/SWU), energi listrik pengayaannya hanya 6,45 GWh/tahun — kurang dari 0,08% listrik yang dihasilkan PLTN itu sendiri (~7.884 GWh/tahun)! Latihan: hitung persen listrik yang dipakai pengayaan bila pabrik memakai difusi gas lama (2.400 kWh/SWU). (Kunci: 309,6 / 7.884 ≈ 3,9%!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar enrichment centrifuge") dan subbab berikutnya ("Penerapan enrichment centrifuge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung kerugian proses kimia minor (~0,5% per tahap).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan enrichment centrifuge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan enrichment centrifuge pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enrichment centrifuge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan enrichment centrifuge pada kasus nyata dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti enrichment centrifuge sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur enrichment centrifuge diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi enrichment centrifuge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus enrichment centrifuge dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada enrichment centrifuge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data enrichment centrifuge yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang enrichment centrifuge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung enrichment centrifuge") dan subbab berikutnya ("Pertanyaan terbuka terkait enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil enrichment centrifuge sebagai bahan mentahnya.</p>
+  <p>Memverifikasi rasio energi kembali (EROI) nuklir yang sangat tinggi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada enrichment centrifuge rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap bahwa energi listrik untuk memperkaya uranium hampir sama besarnya dengan listrik yang dihasilkan PLTN.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait enrichment centrifuge</h3></summary>
+  <summary><h3>C. Menghitung Kebutuhan Bijih Tambang dan Limbah Ampas (Tailings)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge.</p>
+  <p>Menghitung massa bijih dan volume ampas padat tahunan. Fokus subbab: Mengonversi 212,2 ton U₃O₈ menjadi kebutuhan penggalian bijih pada kadar rata-rata 0,10% dengan efisiensi giling 90%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait enrichment centrifuge dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dibutuhkan sekitar 235.800 ton bijih mentah per tahun (~646 ton/hari); menghasilkan ~235.600 ton ampas padat (bila tidak memakai ISL).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (enrichment centrifuge) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang enrichment centrifuge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>M_bijih = 212,2 / (0,0010 × 0,90) ≈ 235.800 ton/thn.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Bagi massa U₃O₈ dengan kadar desimal (0,0010). 2. Bagi dengan efisiensi milling (0,90). 3. Bandingkan dengan PLTN batu bara 1.000 MWe (~3.000.000 ton batu bara/tahun!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: satu PLTN batu bara 1.000 MWe membakar sekitar 3,0–3,5 juta ton batu bara per tahun (dan menghasilkan ~7–8 juta ton CO₂!). Sebagai perbandingan, PLTN nuklir 1.000 MWe hanya membutuhkan 236 ribu ton bijih berkadar rendah (bahkan kurang dari 1.500 ton jika dari tambang Kanada 15%!). Latihan: berapa ton CO₂ langsung yang dihindari tiap tahun dibanding PLTN batu bara sekelasnya? (Kunci: sekitar 7–8 juta ton CO₂/tahun). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang enrichment centrifuge. Ruang subbab sebelumnya ("Penerapan enrichment centrifuge pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung emisi siklus hidup tidak langsung (tambang, semen, baja).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan enrichment centrifuge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang enrichment centrifuge dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi gambaran penuh sisi front-end siklus.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa massa bijih uranium yang dibutuhkan lebih besar daripada massa batu bara untuk daya sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang enrichment centrifuge</h3></summary>
+  <summary><h3>D. Menghitung Keluaran Bahan Bakar Bekas, HLW, dan Dry Cask</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge.</p>
+  <p>Menghitung jumlah dry cask atau tabung kaca HLW tahunan yang dihasilkan. Fokus subbab: Melacak 22,12 tHM bahan bakar bekas tahunan di kedua opsi: siklus terbuka (dry cask) vs siklus tertutup (kaca HLW).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang enrichment centrifuge dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Siklus terbuka: 22,12 tHM (~48 bundel) mengisi ~1,5 modul dry cask (kapasitas 32 bundel) per tahun.</li>
+    <li>Siklus tertutup: 21,2 tU (RepU) + 0,22 tPu + 0,66 t limbah murni → ~4,4 ton kaca borosilikat (~1,6 m³ = 11 tabung 150 L).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Terbuka: ≈ 1,5 dry cask/thn; Tertutup: ≈ 1,6 m³ kaca HLW/thn.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Evaluasi fraksi daur ulang vs limbah HLW. 2. Bagi jumlah bundel (48) dengan kapasitas dry cask (32). 3. Untuk kaca, bagi 660 kg dengan muatan kaca 15% dan ρ = 2,75 g/cm³.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: selama 60 tahun masa operasi penuh satu PLTN 1.000 MWe, total kaca HLW tervitrifikasi yang dihasilkan hanya ~96 m³ (setara kurang dari satu kolam renang kecil halaman rumah!), sementara total energi listrik bersih yang diproduksi mencapai ~473 TWh! Latihan: berapa total unit dry cask 32-bundel yang terakumulasi selama 40 tahun operasi siklus terbuka? (Kunci: 40 × 1,5 = 60 unit dry cask). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait enrichment centrifuge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas limbah pembongkaran akhir PLTN (decommissioning LLW/ILW).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang enrichment centrifuge dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengubah angka abstrak limbah nuklir menjadi gambaran volume fisik konkret.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membesar-besarkan volume limbah tingkat tinggi (HLW) hingga menyamakan dengan tumpukan abu batu bara.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam enrichment centrifuge</h3></summary>
+  <summary><h3>E. Ringkasan Audit Neraca Massa End-to-End</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pada akhir subbab, pembaca sanggup membedakan enrichment centrifuge dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge.</p>
+  <p>Memastikan jumlah massa produk P + ekor T tepat sama dengan umpan F. Fokus subbab: Memverifikasi kekekalan massa logam berat total di seluruh alur mulai dari F = 179,9 tU hingga keluaran akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam enrichment centrifuge dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Cek pengayaan: P (22,12) + T (157,78) = F (179,90 tU); cek U-235: 22,12(4%) + 157,78(0,25%) = 0,8848 + 0,3945 = 1,2793 tU-235 = 179,90(0,711%) (eksak!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah enrichment centrifuge, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — enrichment centrifuge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang enrichment centrifuge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>F = P + T; F x_f = P x_p + T x_t.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks enrichment centrifuge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada enrichment centrifuge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Jumlahkan seluruh massa keluaran per node proses. 2. Pastikan selisih terhadap masukan tepat nol (atau di bawah kerugian proses yang dideklarasikan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang enrichment centrifuge yang memuat enrichment centrifuge: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada enrichment centrifuge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada enrichment centrifuge diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada enrichment centrifuge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: neraca U-235 tahunan: masukan alam 179,90 × 0,00711 = 1,2791 tU-235; keluaran produk 22,12 × 0,0400 = 0,8848 tU-235; keluaran ekor 157,78 × 0,0025 = 0,3945 tU-235. Jumlah keluaran = 1,2793 tU-235 (selisih pembulatan 0,0002 tU, akurat lebih dari 99,98%!). Latihan: cek persentase U-235 alam yang berhasil masuk ke dalam produk bahan bakar LEU. (Kunci: 0,8848 / 1,2791 ≈ 69,2%; sisanya 30,8% ikut ke ekor DU!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang enrichment centrifuge") dan subbab berikutnya ("Sintesis sementara mengenai enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup audit finansial biaya siklus $/MWh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai enrichment centrifuge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup studi kasus utama Buku 19 menuju daftar kesalahan umum di Bab 17.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai enrichment centrifuge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan enrichment centrifuge secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang enrichment centrifuge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil enrichment centrifuge dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai enrichment centrifuge dalam sejarah perkembangan pemahaman tentang enrichment centrifuge</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: enrichment centrifuge dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — enrichment centrifuge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang enrichment centrifuge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada enrichment centrifuge bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal enrichment centrifuge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang enrichment centrifuge diambil kasus yang memuat enrichment centrifuge, lalu enrichment centrifuge dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data enrichment centrifuge dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga enrichment centrifuge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang enrichment centrifuge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam enrichment centrifuge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam enrichment centrifuge" sebagai bekal masuk; tanpa bekal itu, enrichment centrifuge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang enrichment centrifuge untuk dipakai pada bab berikutnya, "Keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang enrichment centrifuge dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek massa total tanpa memverifikasi kekekalan massa isotop U-235.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 17: Katalog Miskonsepsi Populer Siklus Bahan Bakar Nuklir</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fabrikasi bahan bakar; Mekanisme fabrikasi bahan bakar langkah demi langkah; Sejarah singkat pemahaman tentang fabrikasi bahan bakar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Meluruskan lima kesalahpahaman publik dan teknis paling sering ditemui terkait pengayaan, bahan bakar bekas, vitrifikasi, dan pembuangan limbah.</p>
 
   <details>
-  <summary><h3>A. Pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Miskonsepsi 1: PLTN Dapat Meledak Seperti Bom Nuklir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fabrikasi bahan bakar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan kebutuhan perakitan cepat massa superkritis HEU terhadap bahan bakar LEU ber-koefisien suhu negatif. Fokus subbab: Menjelaskan secara tegas mengapa perbedaan kadar U-235 (3–5% vs lebih dari 90%) dan geometri teras membuat ledakan nuklir mustahil pada LEU.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian fabrikasi bahan bakar dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bahan bakar PLTN mengandung 95–97% U-238 yang menyerap neutron cepat.</li>
+    <li>secara fisika tidak mungkin mencapai ledakan nuklir cepat seperti perangkat HEU lebih dari 90%.</li>
+    <li>bahkan dalam kecelakaan terburuk (kehilangan pendingin), mekanismenya adalah panas peluruhan, bukan ledakan fisi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fabrikasi bahan bakar, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>PLTN: 3–5% U-235 (mustahil ledakan nuklir); Perangkat HEU: lebih dari 90% U-235.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fabrikasi bahan bakar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fabrikasi bahan bakar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan kadar fisil dan rasio penyerapan neutron U-238. 2. Tunjukkan bahwa pemanasan moderator air justru mematikan reaksi fisi (negative void/temperature coefficient).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini yang memuat fabrikasi bahan bakar: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada fabrikasi bahan bakar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fabrikasi bahan bakar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fabrikasi bahan bakar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk membentuk massa kritis tanpa moderator (neutron cepat), uranium berkadar 4% LEU bahkan memiliki massa kritis tak hingga (tidak akan pernah kritis pada ukuran berapa pun!). Latihan: berapa ambang kadar minimum U-235 untuk dikategorikan HEU oleh IAEA? (Kunci: 20%). (Sumber: IAEA Emergency Reference: Nuclear Fuel Cycle — Enrichment (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail fisika kecelakaan non-nuklir (ledakan hidrogen).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fabrikasi bahan bakar meletakkan bekal bagi seluruh rangkaian keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fabrikasi bahan bakar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fabrikasi bahan bakar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar fabrikasi bahan bakar pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fabrikasi bahan bakar, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — fabrikasi bahan bakar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fabrikasi bahan bakar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fabrikasi bahan bakar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini yang memuat fabrikasi bahan bakar: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada fabrikasi bahan bakar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fabrikasi bahan bakar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fabrikasi bahan bakar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme fabrikasi bahan bakar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fabrikasi bahan bakar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme fabrikasi bahan bakar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan batas klasifikasi LEU Bab 4E dengan keselamatan dasar.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fabrikasi bahan bakar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyamakan kecelakaan kehilangan pendingin termal dengan ledakan nuklir fisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme fabrikasi bahan bakar langkah demi langkah</h3></summary>
+  <summary><h3>B. Miskonsepsi 2: Limbah HLW Berupa Cairan Hijau yang Bercahaya dalam Drum Bocor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan fabrikasi bahan bakar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan bentuk fisik sebenarnya: pelet keramik padat UO₂ di dalam kelongsong logam atau kaca borosilikat padat. Fokus subbab: Meluruskan citra fiksi media populer mengenai bentuk fisik bahan bakar bekas dan HLW modern.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme fabrikasi bahan bakar langkah demi langkah dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bahan bakar bekas adalah keramik padat sangat keras (mirip porselen hitam); HLW hasil reprocessing dilebur permanen menjadi padatan kaca hitam borosilikat di dalam silinder baja tahan karat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fabrikasi bahan bakar sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — fabrikasi bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Spent fuel = keramik padat UO₂; HLW akhir = padatan kaca borosilikat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fabrikasi bahan bakar diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fabrikasi bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Jelaskan tahap imobilisasi vitrifikasi ~1.150 °C. 2. Tegaskan tidak ada limbah cair bebas yang disimpan permanen di repositori geologis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fabrikasi bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada fabrikasi bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fabrikasi bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fabrikasi bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pelet keramik UO₂ tetap padat hingga suhu ~2.850 °C dan hampir tak larut dalam air tanah anoksik; kalaupun kaca borosilikat bersentuhan air, laju pelarutannya berlangsung sangat lambat dalam skala ribuan hingga ratusan ribu tahun. Latihan: mengapa cairan limbah nitrat HLW wajib diubah menjadi kaca padat sebelum pembuangan geologis? (Kunci: agar tidak dapat tumpah atau langsung mengalir bersama air tanah). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fabrikasi bahan bakar") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas tangki limbah cair warisan sejarah militer tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fabrikasi bahan bakar sebagai bahan mentahnya.</p>
+  <p>Menguatkan fakta rekayasa Bab 6B dan Bab 12B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fabrikasi bahan bakar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggambarkan limbah nuklir komersial modern sebagai cairan hijau bergelembung dalam drum besi tipis.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang fabrikasi bahan bakar</h3></summary>
+  <summary><h3>C. Miskonsepsi 3: Limbah Nuklir Belum Memiliki Solusi Pembuangan Permanen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan fabrikasi bahan bakar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini.</p>
+  <p>Membedakan kendala teknis (sudah terpecahkan) dari kendala penerimaan sosial dan politik situs. Fokus subbab: Menyajikan bukti nyata pembangunan dan kesiapan operasional repositori geologis dalam (seperti Onkalo Finlandia).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fabrikasi bahan bakar dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Teknologi penyimpanan kering (dry cask) sudah teruji lebih dari 40 tahun dan repositori geologis dalam (Onkalo, Finlandia) telah selesai dibangun pada kedalaman lebih dari 400 m; hambatan utama di banyak negara bersifat sosial-politik (NIMBY), bukan ketiadaan teknologi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fabrikasi bahan bakar dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Onkalo (Finlandia): granit stabil 1,8 miliar thn, kedalaman ~420–450 m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fabrikasi bahan bakar bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fabrikasi bahan bakar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pisahkan tantangan fisika/geologi dari proses perizinan publik. 2. Rujuk bukti analogi alam Oklo (2 miliar tahun) dan progres Onkalo.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini diambil kasus yang memuat fabrikasi bahan bakar, lalu fabrikasi bahan bakar dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fabrikasi bahan bakar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fabrikasi bahan bakar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: IAEA melaporkan bahwa fasilitas pembuangan geologis dalam pertama untuk bahan bakar bekas mulai memasuki tahap operasional pada pertengahan dekade 2020-an, membuktikan bahwa penahanan aman dalam batuan granit/lempung layak secara rekayasa. Latihan: sebutkan empat penghalang independen pada konsep multi-penghalang DGR. (Kunci: matriks kaca/pelet, wadah tembaga/baja, lempung bentonit, dan batuan induk stabil). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme fabrikasi bahan bakar langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perdebatan politik situs Yucca Mountain secara panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fabrikasi bahan bakar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan fakta Bab 12C ke persepsi publik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan tidak ada negara di dunia yang memiliki desain repositori geologis aman.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar</h3></summary>
+  <summary><h3>D. Miskonsepsi 4: Uranium Akan Segera Habis dalam Beberapa Dekade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fabrikasi bahan bakar secara tepat dalam rangkaian keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fabrikasi bahan bakar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep elastisitas cadangan terhadap harga serta lonjakan 60–100× bila siklus cepat diterapkan. Fokus subbab: Membedakan cadangan teridentifikasi pada harga tambang saat ini dari total sumber daya global dan potensi daur ulang/pembiak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fabrikasi bahan bakar dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pada laju pemakaian siklus terbuka saat ini, cadangan uranium ekonomis teridentifikasi mencukupi lebih dari 80–100 tahun.</li>
+    <li>kenaikan harga membuka endapan baru.</li>
+    <li>dengan daur ulang reaktor cepat, sumber daya yang sama cukup untuk ribuan tahun!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fabrikasi bahan bakar dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (fabrikasi bahan bakar) diurai lebih dulu, sebab kekeliruan pada keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Siklus terbuka: ~100 thn; Reaktor cepat + Daur ulang DU: ribuan tahun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fabrikasi bahan bakar bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fabrikasi bahan bakar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Bedakan *reserves* (ekonomis di harga sekarang) dari *resources* (total geologis). 2. Perhitungkan stok besar ekor DU yang sudah ditambang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini diambil kasus yang memuat fabrikasi bahan bakar, lalu fabrikasi bahan bakar dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fabrikasi bahan bakar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fabrikasi bahan bakar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: persediaan uranium terdeplesi (DU) yang sudah tersimpan di silinder baja seluruh dunia saat ini sudah cukup untuk menyuplai ribuan reaktor cepat selama berabad-abad tanpa membuka satu pun tambang baru! Latihan: berapa kali lipat masa pakai uranium meningkat bila efisiensi pemanfaatan naik dari 0,6% ke 60%? (Kunci: 100 kali lipat). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fabrikasi bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ekstraksi uranium dari air laut secara ekonomi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fabrikasi bahan bakar" sebagai bekal masuk; tanpa bekal itu, fabrikasi bahan bakar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan fabrikasi bahan bakar dengan bahasan lain di buku ini dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyambungkan Bab 5E (DU) dan Bab 15E (reaktor cepat).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa habisnya cadangan teridentifikasi berbiaya murah berarti seluruh uranium di kerak bumi lenyap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Miskonsepsi 5: Pengayaan Sentrifugasi Membutuhkan Daya Listrik Raksasa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahwa sentrifugasi gas modern mengonsumsi kurang dari 0,1% listrik yang dihasilkan PLTN. Fokus subbab: Memperbaiki anggapan usang yang berasal dari era pabrik difusi gas tahun 1950-an.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Anggapan boros listrik berasal dari difusi gas (~2.400 kWh/SWU); sentrifugasi gas modern (~50 kWh/SWU) telah memangkas kebutuhan listrik hingga ~98%.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penghematan sentrifus vs difusi gas ≈ (2.400 − 50) / 2.400 ≈ 97,9%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi daya spesifik 50 kWh/SWU dikalikan 129 tSWU/thn untuk 1 GWe PLTN. 2. Bagi dengan listrik tahunan PLTN (~7.884 GWh).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebagaimana dihitung pada Bab 16B, energi pengayaan sentrifus untuk menyuplai satu PLTN 1.000 MWe selama setahun hanyalah 6,45 GWh — setara produksi listrik PLTN tersebut selama sekitar ~7 jam saja dalam satu tahun penuh! Latihan: berapa jam output listrik PLTN 1.000 MWe yang dibutuhkan untuk melunasi energi pengayaan difusi gas (310 GWh)? (Kunci: ≈ 310 jam ≈ 13 hari!). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konsumsi energi penambangan bijih berkadar sangat rendah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 menuju daftar periksa akhir Buku 19 di Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan angka energi difusi gas lama saat menganalisis EROI siklus bahan bakar nuklir modern.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</h2></summary>
+<summary><h2>Bab 18: Daftar Periksa Akhir dan Transisi menuju Energi Fusi (Buku 20)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Bahan Bakar Nuklir: Penambangan hingga Limbah" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merangkum seluruh alur siklus bahan bakar fisi dari tambang hingga repositori, daftar periksa praproduksi naskah, serta jembatan menuju energi fusi pada Buku 20.</p>
 
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Sintesis Utuh Siklus Bahan Bakar Nuklir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghubungkan seluruh blok dari penambangan (Bab 2), konversi/pengayaan (Bab 3–5), fabrikasi (Bab 6), hingga back-end (Bab 7–12). Fokus subbab: Menyajikan peta terpadu sepuluh langkah siklus bahan bakar beserta angka konversi kunci per 1.000 MWe·tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>1.000 MWe·thn PWR: 236 kt bijih (0,1%) → 212 t U₃O₈ → 180 tU (266 t UF₆) → 129 tSWU → 22,1 tU LEU (4%) + 157,8 tU DU → 48 bundel → kolam → 1,5 dry cask (terbuka) atau 1,6 m³ kaca HLW (tertutup).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Alur penuh: Tambang → UF₆ → Sentrifus → Pelet UO₂ → (Reaktor) → Kolam → Dry Cask / PUREX → DGR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Verifikasi tiap node aliran massa dalam basis tU. 2. Pastikan pembagian open vs closed cycle jelas. 3. Cocokkan seluruh angka dengan neraca Bab 16.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: dalam siklus tertutup, dari 22,1 tHM spent fuel tahunan, sekitar 21,2 tU dan 0,22 tPu kembali ke siklus bahan bakar baru, sementara limbah akhir tervitrifikasi hanya ~1,6 m³ kaca borosilikat. Latihan: sebutkan dua fasilitas di mana kontrol kekritisan (k_eff ≤ 0,95) tetap wajib meski di luar teras reaktor. (Kunci: pabrik fabrikasi/pengayaan dan kolam penyimpanan bahan bakar bekas). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain teras reaktor fisi (Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merangkum seluruh isi Buku 19 dari Bab 1 sampai Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memperlakukan tahap hulu dan tahap hilir sebagai dua sistem terpisah tanpa keterkaitan kadar pengayaan dan burnup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>B. Daftar Periksa Konsistensi Satuan dan Tipografi Naskah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan seluruh rumus dan angka contoh konsisten lintas 18 bab. Fokus subbab: Menetapkan standar penulisan tU vs tHM vs tU₃O₈, SWU, GWd/tU, dan konstanta CODATA 2022 sebelum produksi naskah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gunakan tanda titik/koma desimal Bahasa Indonesia baku.</li>
+    <li>tulis tegas basis unsur uranium (tU) vs senyawa (UF₆, UO₂, U₃O₈).</li>
+    <li>bedakan MWe (listrik) dan MWt (termal).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>1 eV = 1,602 176 634 × 10⁻¹⁹ J; 1 MWd = 8,64 × 10¹⁰ J.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pindai seluruh tabel dan contoh numerik agar tidak ada pencampuran basis tU dan tUF₆. 2. Verifikasi semua nilai burnup dinyatakan dalam GWd/tU atau MWd/tHM. 3. Pastikan semua tautan rujukan IAEA valid.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: verifikasi konversi 1,00 ton UF₆ = 0,6762 tU dan 1,00 ton U₃O₈ = 0,8480 tU. Pada 100 ton UF₆ terdapat 67,62 tU, yang setara 67,62/0,8480 = 79,74 ton U₃O₈. Latihan: berapa ton UO₂ yang dapat dibuat dari 67,62 tU? (Kunci: 67,62 / 0,8815 ≈ 76,71 ton UO₂). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengatur tata letak sampul maupun konfigurasi distribusi buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjamin kualitas editorial seluruh 18 bab Buku 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampurkan angka daya listrik (1.000 MWe) langsung dengan angka daya termal (3.000 MWt) dalam rumus burnup.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Peta Kepatuhan Regulasi dan Standar Keselamatan IAEA</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengaitkan tiap tahapan siklus bahan bakar dengan kategori regulasi keselamatannya. Fokus subbab: Merangkum instrumen standar IAEA utama yang mengatur penambangan, transportasi, pengamanan, dan limbah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Transportasi merujuk SSR-6 (kemasan Tipe B).</li>
+    <li>klasifikasi limbah merujuk GSG-1 (VLLW–HLW).</li>
+    <li>pengawasan proliferasi merujuk safeguards (MUF &amp; SQ).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>SSR-6 (Transportasi); GSG-1 (Limbah); Safeguards (MUF &amp; SQ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Cocokkan jenis fasilitas dengan standar regulasi IAEA relevan. 2. Catat ambang batas dosis pekerja dan publik. 3. Pastikan penyebutan standar tidak mengutip klausul spesifik tanpa verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: seorang pekerja radiasi dikontrol pada batas dosis efektif IAEA rata-rata 20 mSv/tahun selama 5 tahun, sementara masyarakat umum dibatasi 1 mSv/tahun di atas radiasi latar alamiah. Latihan: berapa kali lebih ketat batas dosis tahunan publik dibanding rata-rata pekerja radiasi? (Kunci: 20 kali lebih ketat). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan regulasi nasional spesifik (misal BAPETEN atau NRC).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup bahasan keselamatan di seluruh Buku 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur batas dosis pekerja (20 mSv/thn) dengan batas dosis masyarakat umum (1 mSv/thn).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Peta Rujukan Primer Terverifikasi Buku 19</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah.</p>
+  <p>Menjamin ketertelusuran 100% semua angka, komposisi isotop, dan proses kimia. Fokus subbab: Mencatat seluruh sumber akademik dan lembaga internasional resmi yang dipakai pada Buku 19.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Dua sumber primer utama resmi: IAEA (2019), *The Nuclear Fuel Cycle* (iaea.org) beserta referensi pengayaan resmi IAEA; dan NIST CODATA 2022 (SP 961, Mei 2024) untuk seluruh konstanta atomik dan nuklir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>IAEA (2019): the-nuclear-fuel-cycle.pdf; NIST CODATA 2022 SP 961.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan setiap fakta persentase (0,7% U-235, 3–5% LEU, 96% U / 1% Pu / 3% HLW, penurunan 40 tahun 1.000×) cocok dengan dokumen IAEA. 2. Verifikasi seluruh nilai waktu paruh dan konstanta fisik terhadap NIST.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: angka penurunan radioaktivitas ~1.000 kali setelah 40 tahun penyimpanan serta komposisi 96% U / 1% Pu / 3% HLW langsung terverifikasi pada laporan resmi IAEA (2019). Latihan: hitung fraksi massa U-235 dalam LEU 4,0% dibanding uranium alam 0,711%. (Kunci: ≈ 5,63 kali lipat lebih kaya). (Sumber: IAEA (2019), The Nuclear Fuel Cycle, Department of Nuclear Energy, Vienna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan artikel opini populer tak terverifikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar daftar pustaka akhir edisi produksi Buku 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengutip blog non-resmi untuk angka komposisi bahan bakar bekas atau batas SQ.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Transisi dari Fisi Uranium menuju Energi Fusi (Buku 20)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah.</p>
+  <p>Memetakan perbedaan utama bahan bakar (uranium berat vs deuterium–tritium), limbah (HLW panjang vs aktivasi dinding), dan mekanisme reaksi. Fokus subbab: Menutup Buku 19 dengan membandingkan bahan bakar dan limbah fisi terhadap reaksi fusi termonuklir D–T dan D–D yang dibahas pada Buku 20.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Fisi memecah inti berat (U-235, ~200 MeV/reaksi) dan menghasilkan produk fisi serta aktinida minor berumur panjang; fusi menggabungkan inti ringan (D + T, 17,6 MeV/reaksi) tanpa reaksi berantai dan tanpa limbah aktinida minor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fisi: ²³⁵U + n (~200 MeV, ~0,85 MeV/nukleon); Fusi: D + T (17,6 MeV, ~3,5 MeV/nukleon!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan energi per nukleon fusi (~3,5 MeV/nukleon) terhadap fisi (~0,85 MeV/nukleon — fusi 4× lebih padat energi per kg bahan!). 2. Catat sumber deuterium (air laut) dan pembiakan tritium (litium-6). 3. Lanjutkan ke Buku 20.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: 1 kg bahan bakar fusi D–T menghasilkan energi sekitar 3,4 × 10¹⁴ J — sekitar empat kali lebih besar daripada 1 kg fisi U-235 murni (8,2 × 10¹³ J) dan sekitar 13 juta kali lebih besar daripada batu bara! Latihan: bandingkan energi per nukleon fusi D–T (17,6 / 5) terhadap fisi U-235 (200 / 236). (Kunci: fusi ≈ 3,52 MeV/nukleon vs fisi ≈ 0,847 MeV/nukleon; rasio ≈ 4,15×!). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: siklus Bahan Bakar Nuklir: Penambangan hingga Limbah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penampang lintang D–T atau kriteria Lawson secara rinci (inti Buku 20).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Energi Nuklir: Fisi dan Fusi. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Menuntaskan Buku 19 dan menyambungkannya mulus ke Buku 20 (*Fusi Nuklir: D-T, D-D, dan Reaksi Termonuklir*).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa karena energi per satu reaksi fisi (200 MeV) lebih besar dari satu reaksi fusi (17,6 MeV), maka fisi lebih padat energi per kilogram.</p>
 
   </details>
 
