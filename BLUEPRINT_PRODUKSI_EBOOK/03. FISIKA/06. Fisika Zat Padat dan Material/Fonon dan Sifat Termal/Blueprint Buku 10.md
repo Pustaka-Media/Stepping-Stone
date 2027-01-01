@@ -185,7 +185,7 @@
   <h4>Poin bahasan</h4><p>Syarat normalisasi $\int_0^{\omega_{\max}} g(\omega)\,d\omega = 3pN$; bentuk umum integral kapasitas panas kisi harmonik; bobot fungsi jendela termal (Baroni et al., 2001).</p>
   <h4>Definisi &amp; notasi</h4><p>$g(\omega)$ rapat keadaan fonon ($\mathrm{rad^{-1}\,s}$), $x = \hbar\omega / k_B T$ variabel tak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Persamaan umum harmonik: $C_V(T) = k_B \int_0^{\infty} g(\omega) \frac{x^2 e^x}{(e^x - 1)^2}\,d\omega$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Fungsi bobot $W(x) = x^2 e^x/(e^x - 1)^2$ bernilai $1$ saat $x \to 0$, $0{,}921$ saat $x = 1$, dan hanya $0{,}007$ saat $x = 10$ (modus beku). Latihan: Hitung nilai $W(x)$ pada $x = 2$ dan $x = 5$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Fungsi bobot $W(x) = x^2 e^x/(e^x - 1)^2$ bernilai $1$ saat $x \to 0$, $0{,}921$ saat $x = 1$, dan hanya $0{,}0045$ saat $x = 10$ (modus beku). Latihan: Hitung nilai $W(x)$ pada $x = 2$ dan $x = 5$.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk sistem harmonik tanpa pergeseran frekuensi bergantung suhu.</p>
   <h4>Keterkaitan</h4><p>Menjadi kerangka pemersatu bagi $g(\omega) = 3N\delta(\omega - \omega_E)$ (Einstein) dan $g(\omega) \propto \omega^2$ (Debye).</p>
   <h4>Kesalahan umum</h4><p>Melupakan faktor normalisasi total $3pN$ saat mendefinisikan $g(\omega)$ untuk kristal dengan lebih dari satu atom per sel.</p>
@@ -408,7 +408,7 @@
   <h4>Poin bahasan</h4><p>Integral energi dalam 1D dengan $g_{1D} \approx \frac{L}{\pi v_s}$; substitusi $x = \hbar\omega/k_B T$; nilai $\int_0^\infty \frac{x^2 e^x}{(e^x - 1)^2}\,dx = \frac{\pi^2}{3}$ (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$\Theta_{1D} = \pi\hbar v_s / (a k_B)$ suhu Debye 1D.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $T \ll \Theta_{1D}$, diperoleh $C_V^{1D}(T) = \frac{\pi^2}{3} R \frac{T}{\Theta_{1D}} = \frac{\pi k_B^2 L}{3\hbar v_s} T$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem rantai polimer kaku atau kawat karbon satu dimensi menunjukkan kontribusi kisi linier $C_V \propto T$ di suhu rendah. Latihan: Turunkan integral $C_V^{2D} \propto T^2$ untuk lapisan grafena 2D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem rantai polimer kaku atau kawat karbon satu dimensi menunjukkan kontribusi kisi linier $C_V^{1D} = \frac{\pi^2}{3}R(T/\Theta_{1D})$; untuk $\Theta_{1D} = 1000\,\mathrm{K}$ pada $T = 20\,\mathrm{K}$, diperoleh $C_V^{1D} = 0{,}547\,\mathrm{J\,mol^{-1}\,K^{-1}}$. Latihan: Turunkan integral $C_V^{2D} \propto T^2$ untuk lapisan grafena 2D.</p>
   <h4>Batas Cakupan</h4><p>Hanya sah bila tidak ada kopling elastik antar-rantai yang mengubah perilaku ke 3D.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan konteks dimensi rendah pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan semua zat padat harus mengikuti $T^3$ tanpa mengecek dimensi elastiknya.</p>
@@ -439,7 +439,7 @@
   <h4>Poin bahasan</h4><p>Hukum Hooke tensorial; persamaan gerak elastik; tiga polarisasi (1 LA, 2 TA) per arah propagasi; rumus $v_L$ dan $v_T$ dari modulus Lamé atau $B$ dan $G$ (Ashcroft &amp; Mermin, 1976).</p>
   <h4>Definisi &amp; notasi</h4><p>$\rho$ rapat massa ($\mathrm{kg\,m^{-3}}$), $B$ modulus ruah (Pa), $G$ modulus geser (Pa), $v_L$, $v_T$ kecepatan gelombang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada padatan isotropik: $v_L = \sqrt{\frac{B + 4G/3}{\rho}}$ dan $v_T = \sqrt{\frac{G}{\rho}}$. Selalu berlaku $v_L > v_T$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tembaga ($\rho = 8960\,\mathrm{kg\,m^{-3}}$, $B = 140\,\mathrm{GPa}$, $G = 48\,\mathrm{GPa}$), diperoleh $v_L = 4776\,\mathrm{m\,s^{-1}}$ dan $v_T = 2315\,\mathrm{m\,s^{-1}}$. Latihan: Hitung $v_L$ dan $v_T$ aluminium ($\rho = 2700$, $B = 76\,\mathrm{GPa}$, $G = 26\,\mathrm{GPa}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tembaga ($\rho = 8960\,\mathrm{kg\,m^{-3}}$, $B = 140\,\mathrm{GPa}$, $G = 48\,\mathrm{GPa}$), diperoleh $v_L = 4772\,\mathrm{m\,s^{-1}}$ dan $v_T = 2315\,\mathrm{m\,s^{-1}}$. Latihan: Hitung $v_L$ dan $v_T$ aluminium ($\rho = 2700$, $B = 76\,\mathrm{GPa}$, $G = 26\,\mathrm{GPa}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas gelombang permukaan Rayleigh atau panduan gelombang.</p>
   <h4>Keterkaitan</h4><p>Menyediakan nilai kecepatan rata-rata $v_m$ bagi suhu Debye elastik di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menganggap $v_L = v_T$ dalam menghitung suhu Debye dari data elastik.</p>
@@ -452,7 +452,7 @@
   <h4>Poin bahasan</h4><p>Volume elemen $4\pi k^2 dk$ dibagi $(2\pi)^3/V$; penjumlahan atas 1 polarisasi longitudinal dan 2 transversal; definisi $3/v_m^3 = 1/v_L^3 + 2/v_T^3$ (Debye, 1912).</p>
   <h4>Definisi &amp; notasi</h4><p>$v_m$ kecepatan bunyi efektif Debye ($\mathrm{m\,s^{-1}}$), $V$ volume kristal ($\mathrm{m^3}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Dari $N_s(\omega) = \frac{V}{(2\pi)^3}\frac{4\pi}{3}(\omega/v_s)^3$, turunan $dN_s/d\omega$ menghasilkan $g_D(\omega) = \frac{V\omega^2}{2\pi^2}(\frac{1}{v_L^3} + \frac{2}{v_T^3}) = \frac{3V\omega^2}{2\pi^2 v_m^3}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $v_L = 4776\,\mathrm{m\,s^{-1}}$ dan $v_T = 2315\,\mathrm{m\,s^{-1}}$ (Cu), diperoleh $v_m = 2594\,\mathrm{m\,s^{-1}}$ (didominasi modus transversal yang lebih lambat). Latihan: Buktikan bahwa modus transversal menyumbang lebih dari $85\,\%$ pada $3/v_m^3$ untuk $v_L \approx 2v_T$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $v_L = 4772\,\mathrm{m\,s^{-1}}$ dan $v_T = 2315\,\mathrm{m\,s^{-1}}$ (Cu), diperoleh $v_m = 2601\,\mathrm{m\,s^{-1}}$ (didominasi modus transversal yang lebih lambat). Latihan: Buktikan bahwa modus transversal menyumbang lebih dari $85\,\%$ pada $3/v_m^3$ untuk $v_L \approx 2v_T$.</p>
   <h4>Batas Cakupan</h4><p>Aproksimasi isotropik tidak berlaku presisi pada kristal sangat anisotropik seperti grafit.</p>
   <h4>Keterkaitan</h4><p>Menjadi inti matematika dari model Debye di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rata-rata aritmetik $(v_L + 2v_T)/3$ alih-alih rata-rata harmonik pangkat tiga $v_m$.</p>
@@ -644,7 +644,7 @@
   <h4>Poin bahasan</h4><p>Kriteria $\lambda_{\text{dom}} \approx h v_m / (3 k_B T)$; pemotongan modus rendah pada nanopartikel atau film tipis sub-mikrometer; deviasi ke bawah dari hukum $T^3$ (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$\lambda_{\text{dom}}$ panjang gelombang dominan (m), $d$ ukuran karakteristik sampel (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan taksiran $\lambda_{\text{dom}} \approx \frac{h v_m}{3 k_B T}$. Efek ukuran penting bila $\lambda_{\text{dom}} \gtrsim d$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tembaga ($v_m = 2594\,\mathrm{m\,s^{-1}}$) di $T = 1\,\mathrm{K}$, $\lambda_{\text{dom}} \approx 41\,\mathrm{nm}$; sehingga nanopartikel berukuran $20\,\mathrm{nm}$ sudah mulai menyimpang dari hukum $T^3$. Latihan: Hitung suhu mulai munculnya efek ukuran pada nanopartikel $10\,\mathrm{nm}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tembaga ($v_m = 2601\,\mathrm{m\,s^{-1}}$) di $T = 1\,\mathrm{K}$, $\lambda_{\text{dom}} \approx 41\,\mathrm{nm}$; sehingga nanopartikel berukuran $20\,\mathrm{nm}$ sudah mulai menyimpang dari hukum $T^3$. Latihan: Hitung suhu mulai munculnya efek ukuran pada nanopartikel $10\,\mathrm{nm}$.</p>
   <h4>Batas Cakupan</h4><p>Analisis lengkap sistem dimensi rendah dilanjutkan di Bab 12.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas ukuran di Subbab 5.B dengan eksperimen nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan luas permukaan spesifik saat menafsirkan kapasitas panas bubuk nano.</p>
@@ -802,7 +802,7 @@
   <h4>Poin bahasan</h4><p>Jumlah keadaan 2D $N_s(\omega) \propto \omega^2$; turunan $g_{2D}(\omega) \propto \omega$; substitusi $x = \hbar\omega/k_B T$; integral $\int_0^\infty \frac{x^3 e^x}{(e^x - 1)^2}\,dx = 6\zeta(3)$ (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$\zeta(3) \approx 1{,}20206$ konstanta Apéry, $\Theta_{2D}$ suhu Debye 2D.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk 2 cabang dalam-bidang linier ($\omega = v k$): $C_V^{2D}(T) = 12\zeta(3) R (T/\Theta_{2D})^2$ (normalisasi $2N$ modus).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di bawah batas suhu tinggi, kapasitas panas 2D naik secara kuadratik ($\propto T^2$) sehingga lebih besar dari hukum $T^3$ pada suhu sangat rendah. Latihan: Buktikan bahwa $\int_0^\infty \frac{x^3 e^x}{(e^x - 1)^2}\,dx = 3\int_0^\infty \frac{x^2}{e^x - 1}\,dx = 6\zeta(3)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di bawah batas suhu tinggi, kapasitas panas kisi 2D dengan dua cabang akustik dalam bidang memenuhi $C_V^{2D} = 12\zeta(3)R(T/\Theta_{2D})^2$; untuk $\Theta_{2D} = 1000\,\mathrm{K}$ pada $T = 20\,\mathrm{K}$, diperoleh $C_V^{2D} = 0{,}048\,\mathrm{J\,mol^{-1}\,K^{-1}}$ (jauh lebih besar dari hukum $T^3$ pada suhu sangat rendah). Latihan: Buktikan bahwa $\int_0^\infty \frac{x^3 e^x}{(e^x - 1)^2}\,dx = 3\int_0^\infty \frac{x^2}{e^x - 1}\,dx = 6\zeta(3)$.</p>
   <h4>Batas Cakupan</h4><p>Tidak memperhitungkan modus lentur kuadratik di luar bidang yang dibahas di Subbab 12.B.</p>
   <h4>Keterkaitan</h4><p>Memperluas diskusi dimensi 1D (Bab 6.D) dan 3D (Bab 8.C).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan hukum $T^3$ secara otomatis pada lapisan monolayer atom tanpa mengecek dimensi rapat keadaan.</p>
@@ -815,7 +815,7 @@
   <h4>Poin bahasan</h4><p>Simetri rotasi membran 2D menghasilkan $\omega_{ZA} = \alpha k^2$; kerapatan keadaan konstan $g_{ZA}(\omega) = \frac{A}{4\pi\alpha}$; kontribusi linier $C_V^{ZA} \propto T$ mendominasi grafena pada suhu rendah (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$\alpha = \sqrt{\kappa_b/\rho_{2D}}$ kekakuan lentur efektif ($\mathrm{m^2\,s^{-1}}$), $A$ luas sampel.</p>
   <h4>Rumus &amp; prosedur</h4><p>Karena $k = \sqrt{\omega/\alpha}$, maka $k\,dk = d\omega/(2\alpha)$ sehingga $g_{ZA}$ konstan dan integral kapasitas panas memberi $C_V^{ZA} = \frac{\pi k_B^2 A}{12\hbar\alpha} T$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada grafena bebas, eksitasi ZA memiliki energi jauh lebih rendah daripada modus LA/TA sehingga menyumbang mayoritas kapasitas panas di bawah $100\,\mathrm{K}$. Latihan: Tunjukkan secara umum bahwa untuk $\omega \propto k^s$ di dimensi $d$, berlaku $C_V \propto T^{d/s}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada grafena bebas ($\kappa \approx 1{,}1\,\mathrm{eV}$, $\rho_{2D} \approx 7{,}6\times 10^{-7}\,\mathrm{kg\,m^{-2}}$, sehingga $\alpha = \sqrt{\kappa/\rho_{2D}} \approx 4{,}82\times 10^{-7}\,\mathrm{m^2\,s^{-1}}$ dan luas molar $A_m \approx 15\,780\,\mathrm{m^2\,mol^{-1}}$), modus lentur ZA memberikan $C_V^{ZA} = A_m \frac{\pi k_B^2 T}{12\hbar\alpha} \approx 0{,}465\,\mathrm{J\,mol^{-1}\,K^{-1}}$ pada $30\,\mathrm{K}$ (dan $1{,}551\,\mathrm{J\,mol^{-1}\,K^{-1}}$ pada $100\,\mathrm{K}$), mendominasi kapasitas panas suhu rendah. Latihan: Tunjukkan secara umum bahwa untuk $\omega \propto k^s$ di dimensi $d$, berlaku $C_V \propto T^{d/s}$.</p>
   <h4>Batas Cakupan</h4><p>Efek interaksi substrat yang membuka celah kecil pada ZA tidak dihitung secara detail.</p>
   <h4>Keterkaitan</h4><p>Mengecek kembali validitas aturan umum dimensi–dispersi $T^{d/s}$.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan seluruh kapasitas panas grafena pada suhu rendah murni $\propto T^2$.</p>
@@ -1274,7 +1274,7 @@
   <h4>Poin bahasan</h4><p>Nilai $C_p(300\,\mathrm{K}) \approx 25{,}1\,\mathrm{J\,mol^{-1}\,K^{-1}}$; $\Theta_D \approx 470\,\mathrm{K}$; $\gamma \approx 4{,}98\,\mathrm{mJ\,mol^{-1}\,K^{-2}}$; puncak tajam lambda pada transisi feromagnetik–paramagnetik (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$T_C = 1043\,\mathrm{K}$ suhu Curie Fe, suku gelombang spin $C_{\text{mag}} \propto T^{3/2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada suhu rendah, tulis $C_V(T) = \gamma T + \alpha_m T^{3/2} + \beta T^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $300\,\mathrm{K}$, kontribusi kisi Debye Fe adalah $22,13$ dan elektronik $\gamma T \approx 1{,}49\,\mathrm{J\,mol^{-1}\,K^{-1}}$, sehingga total sudah melampaui $3R$ bahkan sebelum mencapai $T_C$. Latihan: Jelaskan bagaimana membedakan suku $T^{3/2}$ magnon dari $T^3$ fonon dengan memplot $(C - \gamma T)/T^{3/2}$ terhadap $T^{3/2}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $300\,\mathrm{K}$, kontribusi kisi Debye Fe adalah $22{,}13\,\mathrm{J\,mol^{-1}\,K^{-1}}$ dan elektronik $\gamma T \approx 1{,}49\,\mathrm{J\,mol^{-1}\,K^{-1}}$ (jumlah keduanya $23{,}62\,\mathrm{J\,mol^{-1}\,K^{-1}}$, masih di bawah $3R = 24{,}94\,\mathrm{J\,mol^{-1}\,K^{-1}}$); selisih hingga mencapai nilai eksperimen $C_p(300\,\mathrm{K}) \approx 25{,}1\,\mathrm{J\,mol^{-1}\,K^{-1}} > 3R$ berasal dari kontribusi eksitasi magnon/spin serta selisih $C_p - C_V$. Latihan: Jelaskan bagaimana membedakan suku $T^{3/2}$ magnon dari $T^3$ fonon dengan memplot $(C - \gamma T)/T^{3/2}$ terhadap $T^{3/2}$.</p>
   <h4>Batas Cakupan</h4><p>Transisi struktural $\alpha$-Fe (BCC) ke $\gamma$-Fe (FCC) di $1185\,\mathrm{K}$ hanya dicatat sebagai konteks.</p>
   <h4>Keterkaitan</h4><p>Memperlihatkan batas nyata model kisi murni saat berhadapan dengan tatanan spin.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan seluruh puncak tajam $T_C$ ke dalam perhitungan $\Theta_D(T)$.</p>
@@ -1340,7 +1340,7 @@
   <summary><h3>E. Rujukan ke topik superkonduktor di luar cakupan buku</h3></summary>
   <p><strong>Catatan:</strong> Menegaskan batas cakupan buku terhadap lompatan kapasitas panas pada transisi BCS.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mengetahui ke cabang mana harus beralih untuk mempelajari $C_s(T)$ di bawah suhu kritis $T_c$ (Baroni dkk., 2001).</p>
+  <h4>Tujuan</h4><p>Pembaca mengetahui ke cabang mana harus beralih untuk mempelajari $C_s(T)$ di bawah suhu kritis $T_c$ (Ashcroft &amp; Mermin, 1976; Tari, 2003).</p>
   <h4>Poin bahasan</h4><p>Ciri umum superkonduktor (lompatan $\Delta C/\gamma T_c = 1{,}43$ BCS dan peluruhan eksponensial di bawah $T_c$) hanya disebutkan sebagai penunjuk batas; seluruh teori dan eksperimen diserahkan ke cabang *Magnetisme dan Superkonduktivitas*.</p>
   <h4>Definisi &amp; notasi</h4><p>$T_c$ suhu kritis superkonduktor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan uji dasar: di atas $T_c$ logam superkonduktor berperilaku sebagai logam normal sesuai Bab 10 dan Bab 14.</p>
