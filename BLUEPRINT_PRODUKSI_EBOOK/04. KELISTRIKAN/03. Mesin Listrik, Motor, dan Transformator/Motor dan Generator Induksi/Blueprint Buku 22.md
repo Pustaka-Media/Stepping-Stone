@@ -169,7 +169,7 @@
   <h4>Definisi &amp; notasi</h4><p>s = (n_s - n) / n_s; n = (1 - s) · n_s.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur kecepatan poros n memakai takometer; hitung n_s dari f dan P; masukkan ke persamaan slip dan nyatakan dalam persen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 4-kutub 50 Hz (n_s = 1.500 rpm) yang berputar 1.440 rpm memiliki slip s = (1500 - 1440)/1500 = 0,04 (4%). Latihan: Hitung kecepatan poros jika slip motor 6-kutub 50 Hz sebesar 2,5% (hasil: 975 rpm).</p>
-  <h4>Batas Cakupan</h4><p>Hanya mode motorik (0 maksimal  s maksimal  1); nilai negatif terjadi saat menjadi generator induksi.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mode motorik (0 ≤ s ≤ 1); nilai negatif terjadi saat menjadi generator induksi.</p>
   <h4>Keterkaitan</h4><p>Variabel paling sentral pada rangkaian ekuivalen Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Membagi selisih kecepatan dengan n aktual bukan dengan kecepatan sinkron n_s.</p>
   </details>
@@ -516,7 +516,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca menjelaskan alasan penurunan frekuensi wajib diikuti penurunan tegangan proporsional.</p>
   <h4>Poin bahasan</h4><p>Variabel frekuensi drive mengendalikan tegangan dan frekuensi sekaligus untuk pengaturan kecepatan paling fleksibel [S1]; menjaga fluks Φ ∝ V/f tetap konstan [S1].</p>
-  <h4>Definisi &amp; notasi</h4><p>Φ ∝ V / f = konstan (untuk f maksimal  f_base).</p>
+  <h4>Definisi &amp; notasi</h4><p>Φ ∝ V / f = konstan (untuk f ≤ f_base).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung rasio nominal (mis. 400 V / 50 Hz = 8 V/Hz); terapkan profil linier ke frekuensi kerja target.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 400 V / 50 Hz yang dioperasikan pada 25 Hz membutuhkan tegangan VFD sekitar 200 V agar inti stator tidak jenuh. Latihan: Hitung tegangan VFD pada frekuensi 35 Hz (hasil: 280 V).</p>
   <h4>Batas Cakupan</h4><p>Berlaku di daerah torsi konstan di bawah frekuensi dasar f_base.</p>
@@ -625,7 +625,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca menyusun matriks pemilihan motor berdasarkan prioritas biaya dan efisiensi.</p>
   <h4>Poin bahasan</h4><p>Biaya SynRM lebih tinggi dibanding induksi namun lebih rendah dari motor magnet permanen (PM) [S3]; rentang field-weakening sedikit lebih sempit dari motor induksi [S3].</p>
-  <h4>Definisi &amp; notasi</h4><p>Biaya: Induksi < SynRM < PMSM; Efisiensi: Induksi < SynRM maksimal  PMSM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biaya: Induksi &lt; SynRM &lt; PMSM; Efisiensi: Induksi &lt; SynRM ≤ PMSM.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya awal pembelian, ketersediaan VFD, dan ketergantungan pada material logam tanah jarang (rare-earth magnet).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: SynRM menawarkan solusi efisiensi tinggi bebas magnet neodymium yang stabil terhadap risiko harga bahan baku tambang [S3]. Latihan: Sebutkan 1 kelemahan SynRM dibanding induksi sangkar pada kontrol skalar (membutuhkan sinkronisasi kecepatan/VFD khusus).</p>
   <h4>Batas Cakupan</h4><p>Perbandingan kualitatif dan parametrik tingkat sistem.</p>
@@ -822,7 +822,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memilih kontaktor dan MCCB/MPCB yang tahan arus lonjakan start tanpa tripping palsu.</p>
   <h4>Poin bahasan</h4><p>Kontaktor AC-3 dirancang memutus arus beban induktif dan menahan arus start hingga 6–8× I_rated [S1]; proteksi hubung singkat memakai kurva magnetik tinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rating kontaktor AC-3 minimal minimal  I_rated motor pada 400 V.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rating kontaktor AC-3 ≥ I_rated motor pada 400 V.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan rating kW/ampere kategori AC-3 pada pelat kontaktor; verifikasi koordinasi Tipe 1 atau Tipe 2 bersama pemutus sirkuit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 15 kW 400 V (28 A) membutuhkan kontaktor AC-3 minimal 32 A, bukan kontaktor AC-1 yang cepat hangus kontaknya. Latihan: Sebutkan perbedaan kontaktor AC-3 vs AC-4 (AC-4 untuk inching/plugging berat berulang).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada sistem tegangan rendah 400/690 V; switchgear tegangan menengah di luar cakupan.</p>
@@ -1384,7 +1384,7 @@
   <h4>Poin bahasan</h4><p>Memadukan konsep slip (Bab 3), aliran daya (Bab 6), pemilihan soft starter (Bab 7), ukuran kabel/TOR (Bab 12), dan efisiensi IE3 (Bab 11) [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>Target: P_out = 30 kW, 400 V, 50 Hz, 4-kutub, IE3 (93,6%).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung arus nominal, tentukan arus start tereduksi (3,5×), pilih kontaktor AC-3 dan penampang kabel, serta verifikasi efisiensi dan penghematan tahunan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 30 kW, η = 0,936, cos φ = 0,86, diperoleh I_rated = 53,9 A; memakai kabel Cu 25 mm², kontaktor AC-3 65 A, dan soft starter bypass. Latihan: Hitung torsi nominal poros bila kecepatan penuh 1.470 rpm (hasil: 194,9 N·m).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk 30 kW, η = 0,936, cos φ = 0,86, diperoleh I_rated = 53,8 A; memakai kabel Cu 25 mm², kontaktor AC-3 65 A, dan soft starter bypass. Latihan: Hitung torsi nominal poros bila kecepatan penuh 1.470 rpm (hasil: 194,9 N·m).</p>
   <h4>Batas Cakupan</h4><p>Studi kasus tingkat sistem kelistrikan; perhitungan hidrolik pipa di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menyintesis perhitungan inti Bab 1 hingga Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memilih ukuran kontaktor dan kabel hanya dari daya output mekanis tanpa membagi efisiensi dan cos φ.</p>
