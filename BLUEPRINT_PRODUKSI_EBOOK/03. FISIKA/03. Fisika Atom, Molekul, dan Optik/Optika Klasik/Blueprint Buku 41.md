@@ -1322,7 +1322,7 @@
 <p>Konjugasikan berkas baca pada H1; tempatkan H2 di bidang tengah kedalaman citra nyata; ukur sudut potong referensi H2.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk jarak pandang nyaman pengamat D = 500 mm, master H1 diletakkan z12 = 500 mm dari H2. Bila lebar objek 80 mm dan lebar pelat H1 120 mm, rentang gerak mata horizontal yang tetap melihat citra utuh adalah sekitar 40 mm (ditambah efek tepi bukaan). Latihan: berapa tinggi pelat H1 minimum agar paralaks horizontal utuh selebar 100 mm? Kunci jawaban: 180 mm.</p>
+<p>Untuk jarak pandang nyaman pengamat D = 500 mm, master H1 diletakkan z12 = 500 mm dari H2. Bila lebar objek 80 mm dan lebar pelat H1 120 mm, rentang gerak mata horizontal yang tetap melihat citra utuh adalah sekitar 40 mm (ditambah efek tepi bukaan). Latihan: berapa lebar pelat H1 minimum agar paralaks horizontal utuh selebar 100 mm? Kunci jawaban: 180 mm.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Getaran kecil selama eksposur transfer H1→H2 akan memudarkan seluruh salinan H2.</p>
@@ -3247,7 +3247,7 @@
 <p>Integrasikan peta pergeseran fasa seluruh luas sel; kalikan faktor λ/(2πα) untuk memperoleh massa dalam pikogram.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah sel darah merah memiliki integral pergeseran fasa optik ∬Δφ dA = 200 rad·µm² pada λ = 532 nm. Dengan konstanta α = 0,18×10⁻¹² m³/pg (0,18 µm³/pg), massa kering selnya adalah m = (0,532 µm × 60 µm²) / (2π × 0,18 µm³/pg) = 28,2 pg (konsisten dengan rentang massa kering hemoglobin normal sel darah merah ~27–33 pg). Latihan: jika ∬Δφ dA = 90 rad·µm², berapa massa m? Kunci jawaban: 42,3 pg.</p>
+<p>Sebuah sel darah merah memiliki integral pergeseran fasa optik ∬Δφ dA = 60 rad·µm² pada λ = 532 nm. Dengan konstanta α = 0,18×10⁻¹² m³/pg (0,18 µm³/pg), massa kering selnya adalah m = (0,532 µm × 60 µm²) / (2π × 0,18 µm³/pg) = 28,2 pg (konsisten dengan rentang massa kering hemoglobin normal sel darah merah ~27–33 pg). Latihan: jika ∬Δφ dA = 90 rad·µm², berapa massa m? Kunci jawaban: 42,3 pg.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Menuntut koreksi kelengkungan fasa latar objektif mikroskop sebelum integrasi.</p>
