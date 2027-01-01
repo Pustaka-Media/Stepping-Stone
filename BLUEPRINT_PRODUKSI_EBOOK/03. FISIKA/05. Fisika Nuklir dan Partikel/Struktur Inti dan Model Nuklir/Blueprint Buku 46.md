@@ -428,7 +428,7 @@
   <p>1. Hitung sudut ruang $\Delta\Omega$ dalam steradian; 2. Bagi laju cacahan bersih dengan efisiensi detektor $\varepsilon$; 3. Bagi dengan $I n_t \Delta\Omega$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah detektor seluas $2\text{ cm}^2$ dipasang pada jarak $20\text{ cm}$ dari target. Jika laju cacahan $500\text{ s}^{-1}$ pada $I n_t = 10^{31}\text{ m}^{-2}\text{s}^{-1}$, hitung $d\sigma/d\Omega$! <em>Kunci singkat:</em> $\Delta\Omega = 2/400 = 0{,}005\text{ sr}$, maka $d\sigma/d\Omega = 500/(10^{31}\times 0{,}005) = 10^{-26}\text{ m}^2/\text{sr} = 100\text{ b/sr}$ (atau $100\text{ mb/sr}$ bila $I n_t = 10^{34}$). <em>Latihan:</em> Hitung penampang lintang diferensial jika jarak detektor digandakan menjadi $40\text{ cm}$ dengan laju cacahan $125\text{ s}^{-1}$!</p>
+  <p>Sebuah detektor seluas $2\text{ cm}^2$ dipasang pada jarak $20\text{ cm}$ dari target. Jika laju cacahan $500\text{ s}^{-1}$ pada $I n_t = 10^{34}\text{ m}^{-2}\text{s}^{-1}$, hitung $d\sigma/d\Omega$! <em>Kunci singkat:</em> $\Delta\Omega = 2/400 = 0{,}005\text{ sr}$, maka $d\sigma/d\Omega = 500/(10^{34}\times 0{,}005) = 10^{-29}\text{ m}^2/\text{sr} = 100\text{ mb/sr}$. <em>Latihan:</em> Hitung penampang lintang diferensial jika jarak detektor digandakan menjadi $40\text{ cm}$ dengan laju cacahan $125\text{ s}^{-1}$!</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada pendekatan detektor kecil sehingga $\Delta\Omega \ll 1\text{ sr}$.</p>
@@ -820,13 +820,13 @@
   <ul><li>Cakupan inti dan motivasi fisis topik <em>Potensial optik global dan ketergantungan energi</em> dalam kerangka reaksi nuklir.</li><li>Pendalaman mekanisme, perumusan, serta batasan penerapan pada <em>model potensial optik dan hamburan elastis</em>.</li><li>Kewaspadaan konseptual untuk mencegah kekeliruan: menukar tanda suku asimetri isospin antara proton dan neutron.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Secara empiris kedalaman sumur riil menurun seiring energi: $V_0(E) \approx 52 - 0{,}3E + 24\frac{N-Z}{A}\text{ MeV}$ (tanda $-$ untuk proton, $+$ untuk neutron).</p>
+  <p>Secara empiris kedalaman sumur riil menurun seiring energi: $V_0(E) \approx 52 - 0{,}3E \pm 24\frac{N-Z}{A}\text{ MeV}$ (tanda $+$ untuk proton, $-$ untuk neutron).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Substitusikan energi proyektil $E$ ($\text{MeV}$); 2. Hitung suku asimetri $(N-Z)/A$; 3. Sesuaikan tanda untuk proton atau neutron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Perkirakan kedalaman sumur riil $V_0$ untuk neutron $15\text{ MeV}$ pada $^{208}\text{Pb}$ ($N=126, Z=82$) dengan rumus di atas! <em>Kunci singkat:</em> $(N-Z)/A = 44/208 = 0{,}212$; dengan tanda $+$ untuk neutron? Catatan: potensial simetri Lane bernilai menarik lebih kuat bagi proton ($+24(N-Z)/A$) dan lebih lemah bagi neutron ($-24(N-Z)/A$): $V_0(n) \approx 52 - 4{,}5 - 5{,}1 = 42{,}4\text{ MeV}$. <em>Latihan:</em> Hitung selisih $|V_0(p) - V_0(n)|$ akibat potensial simetri Lane pada $^{208}\text{Pb}$!</p>
+  <p>Perkirakan kedalaman sumur riil $V_0$ untuk neutron $15\text{ MeV}$ pada $^{208}\text{Pb}$ ($N=126, Z=82$) dengan rumus di atas! <em>Kunci singkat:</em> $(N-Z)/A = 44/208 = 0{,}212$; dengan tanda $-$ untuk neutron (potensial simetri Lane), $V_0(n) \approx 52 - 0{,}3(15) - 24(0{,}212) = 52 - 4{,}5 - 5{,}1 = 42{,}4\text{ MeV}$. <em>Latihan:</em> Hitung selisih $|V_0(p) - V_0(n)|$ akibat potensial simetri Lane pada $^{208}\text{Pb}$!</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aproksimasi global Becchetti-Greenlees untuk $A &gt; 40$ dan $E &lt; 50\text{ MeV}$.</p>
