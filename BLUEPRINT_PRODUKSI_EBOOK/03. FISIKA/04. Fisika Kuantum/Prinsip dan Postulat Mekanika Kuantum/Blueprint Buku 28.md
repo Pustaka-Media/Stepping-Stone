@@ -188,7 +188,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>d/dx[(1-x^2) dTheta/dx] + [lambda - m^2/(1-x^2)] Theta = 0. Keteraturan pada kedua kutub memaksa lambda = l(l+1) dan l = |m|, |m|+1, ... [S-7].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Substitusi P_1^0(x) = x dan P_1^1(x) = -(1-x^2)^(1/2) ke dalam persamaan polar untuk l=1. Latihan: verifikasi pula P_2^0(x) = (3x^2 - 1)/2.</p>
+  <p>Substitusi P_1^0(x) = x dan P_1^1(x) = (1-x^2)^(1/2) (konvensi tanpa fase Condon-Shortley pada P_l^m, selaras dengan Bab 3A) ke dalam persamaan polar untuk l=1. Latihan: verifikasi pula P_2^0(x) = (3x^2 - 1)/2.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan konvergensi deret hipergeometrik secara menyeluruh; fokus pada kondisi batas fisis.</p>
   <h4>Keterkaitan</h4>
@@ -982,7 +982,7 @@
   <h4>Poin bahasan</h4>
   <p>Definisi transformasi Fourier 3D, integrasi sudut exp(-i p.r / hbar), dan bentuk Lorentzian kuadrat phi_{100}(p).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>p_0 = hbar / a_0 = alpha m_e c; phi_{100}(p) = (2/pi)^(1/2) (2 p_0)^(5/2) / (p^2 + p_0^2)^2 (atau dalam satuan hbar=1).</p>
+  <p>p_0 = hbar / a_0 = alpha m_e c; phi_{100}(p) = (2 sqrt(2)/pi) p_0^(5/2) / (p^2 + p_0^2)^2 (ternormalisasi 3D: integral |phi_{100}(p)|^2 4 pi p^2 dp = 1).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan koordinat bola dalam r dengan sumbu z sejajar p; integral sudut menghasilkan 4 pi hbar sin(pr/hbar) / (pr).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1754,13 +1754,13 @@
   <p><strong>Catatan:</strong> Mengkaji keadaan Rydberg yang paling tajam secara radial dan paling dekat dengan orbit Bohr klasik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan lebar relatif radial Delta r / <r> mengecil seperti 1/sqrt(2n).</p>
+  <p>Pembaca mampu menganalisis jalur peluruhan dipol listrik tunggal dan penskalaan waktu hidup radiatif keadaan melingkar Rydberg.</p>
   <h4>Poin bahasan</h4>
   <p>Sifat tanpa node radial, satu puncak tajam di r = n^2 a_0, dan waktu hidup radiatif yang sangat panjang (~n^5).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>A_{n, n-1 -> n-1, n-2} berbanding terbalik terhadap n^5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari Bab 8E, hitung rasio Delta r / <r> = sqrt((n^2(n+2) - ...)) dan ambil limit n besar.</p>
+  <p>Dengan merujuk hasil ketajaman radial Delta r / <r> -> 1/sqrt(2n) dari Bab 8E tanpa mengulang penurunannya, terapkan aturan seleksi E1 (Delta l = +/-1, Delta m = 0, +/-1) pada keadaan l = m = n - 1 untuk menunjukkan hanya satu kanal peluruhan n, n-1 -> n-1, n-2 yang diizinkan dan turunkan penskalaan laju A ~ omega^3 |<r>|^2 ~ n^(-9) (n^2)^2 = n^(-5).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung waktu hidup keadaan melingkar pada n = 50 (orde puluhan milidetik). Latihan: sebutkan mengapa hanya ada satu jalur peluruhan E1 dari keadaan l = m = n - 1.</p>
   <h4>Batas Cakupan</h4>
@@ -1784,7 +1784,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ekspansikan (1/n^2 - 1/(n+1)^2) = (2n + 1) / (n^2(n+1)^2) yang mendekati 2/n^3 untuk n besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung frekuensi transisi n=100 ke n=99 (sekitar 6,58 GHz) dan bandingkan dengan omega_K/(2 pi) pada r = 100^2 a_0. Latihan: uji batas yang sama untuk n=10.</p>
+  <p>Hitung frekuensi transisi eksak n=100 ke n=99 dari c R_H (1/99^2 - 1/100^2) (sekitar 6,68 GHz) dan bandingkan dengan batas asimtotik omega_K/(2 pi) = 2 c R_infty / n^3 pada r = 100^2 a_0 (sekitar 6,58 GHz; selisih sekitar 1,5% yang mengecil menuju nol saat n menuju tak hingga). Latihan: uji batas yang sama untuk n=10.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku tepat untuk transisi Delta n = 1; Delta n = 2 cocok dengan harmonik ke-2 orbit elips.</p>
   <h4>Keterkaitan</h4>
