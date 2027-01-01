@@ -210,11 +210,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk setiap l, ada (2l + 1) nilai m yang diizinkan: m = -l, -l+1, ..., +l. Semua keadaan ini berenergi sama dalam potensial sentral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung sudut minimum antara L dan sumbu z untuk l=1 (54,74 derajat) dan l=2 (35,26 derajat). Latihan: hitung untuk l=3 dan amati batas l -> tak hingga.</p>
+  <p>Hitung sudut minimum antara L dan sumbu z untuk l=1 (45,00 derajat) dan l=2 (35,26 derajat). Latihan: hitung untuk l=3 dan amati batas l -> tak hingga.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya momentum sudut orbital; tidak menjumlahkan spin menjadi momentum sudut total j.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri ruang sudut dengan pola node sudut di Bab 12.</p>
+  <p>Menghubungkan geometri ruang sudut dengan pola node sudut di Bab 11C.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap besar momentum sudut orbital adalah l hbar alih-alih sqrt(l(l+1)) hbar.</p>
   </details>
@@ -262,7 +262,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas harmonik bola spinor atau harmonik bola tensor derajat tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan persamaan polar Bab 2C ke aplikasi sudut Bab 12 dan aturan seleksi Bab 15.</p>
+  <p>Melanjutkan persamaan polar Bab 2C ke aplikasi sudut Bab 11 dan aturan seleksi Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur tabel P_l^m yang sudah mengandung (-1)^m dengan rumus Y_l^m yang kembali mengalikan (-1)^m.</p>
   </details>
@@ -306,7 +306,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya inversi spasial; paritas intrinsik partikel tidak berubah pada transisi atomik.</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan untuk aturan seleksi Laporte pada Bab 15.</p>
+  <p>Digunakan untuk aturan seleksi Laporte pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap paritas ditentukan oleh indeks m atau n, bukan hanya oleh l.</p>
   </details>
@@ -350,7 +350,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya sampai l=2; l=3 (orbital f) dapat diturunkan dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Dipakai berulang dalam perhitungan ekspektasi sudut dan kerapatan probabilitas 3D di Bab 12.</p>
+  <p>Dipakai berulang dalam perhitungan ekspektasi sudut dan kerapatan probabilitas 3D di Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor akar pi dalam penyebut normalisasi Y_0^0.</p>
   </details>
@@ -556,7 +556,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan koreksi relativistik, Darwin, spin-orbit, atau pergeseran Lamb.</p>
   <h4>Keterkaitan</h4>
-  <p>Melandasi analisis degenerasi Coulomb di Bab 13 dan transisi spektral di Bab 15.</p>
+  <p>Melandasi analisis degenerasi Coulomb di Bab 11 dan transisi spektral di Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis E_n bergantung pada 1/n bukan 1/n^2, atau lupa kuadrat Z^2 pada ion hidrogenik.</p>
   </details>
@@ -648,7 +648,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fungsi radial dengan l berbeda (seperti R_{10} dan R_{21}) TIDAK selalu ortogonal; ortogonalitas psi_{nlm} penuh ditangani oleh Y_l^m.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi landasan perhitungan elemen matriks transisi radial di Bab 15.</p>
+  <p>Menjadi landasan perhitungan elemen matriks transisi radial di Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap integral_0^inf R_{10}(r) R_{21}(r) r^2 dr harus bernilai nol.</p>
   </details>
@@ -670,7 +670,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada penggunaan praktis fisika atom, bukan bukti analitik fungsi pembangkit.</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan langsung untuk menurunkan rumus Kramers di Bab 10.</p>
+  <p>Digunakan langsung untuk menurunkan rumus Kramers di Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Tertukar tanda negatif di depan suku x dalam relasi rekursi tiga suku.</p>
   </details>
@@ -718,7 +718,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada rata-rata sudut (atau orbital s yang simetris bola).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemahaman peta kerapatan 2D dan permukaan isosurface di Bab 12.</p>
+  <p>Menjadi dasar pemahaman peta kerapatan 2D dan permukaan isosurface di Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengatakan elektron 1s tidak memiliki kerapatan probabilitas di inti (yang nol adalah P(0), bukan |psi(0)|^2).</p>
   </details>
@@ -762,7 +762,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada fungsi gelombang murni hidrogenik; tidak berlaku langsung untuk orbital hibrida.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan analisis energi kinetik dari kelengkungan fungsi gelombang di Bab 11.</p>
+  <p>Menyiapkan analisis energi kinetik dari kelengkungan fungsi gelombang di Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung r = 0 pada orbital p sebagai node radial tambahan.</p>
   </details>
@@ -804,7 +804,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung posisi node radial 3s secara tepat hingga dua desimal. Latihan: periksa apakah 3s memiliki tiga puncak radial terpisah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada profil 1D P_{nl}(r); bentuk lobus 3D diuraikan pada Bab 12.</p>
+  <p>Fokus pada profil 1D P_{nl}(r); bentuk lobus 3D diuraikan pada Bab 11.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan solusi tertutup Bab 6B ke visualisasi kuantitatif Bab 8.</p>
   <h4>Kesalahan umum</h4>
@@ -854,7 +854,7 @@
   <h4>Batas Cakupan</h4>
   <p>Teorema Feynman-Hellmann hanya sah untuk keadaan eigen terikat non-degenerat (atau subruang yang tidak dicampur oleh dH/dZ).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengonfirmasi teorema Virial pada Bab 11 dan menyediakan input untuk relasi Kramers.</p>
+  <p>Mengonfirmasi teorema Virial pada Bab 9 dan menyediakan input untuk relasi Kramers.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira <1/r> sama dengan 1/<r> (untuk 1s: <1/r> = 1/a_0, sedangkan 1/<r> = 2/(3 a_0)).</p>
   </details>
@@ -914,7 +914,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Eksentrisitas klasik e = sqrt(1 - (l + 1/2)^2 / n^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung Delta r / <r> untuk 1s (0,577), 2p (0,447), dan 10l9 (0,224). Bandingkan terhadap orbital s (l=0) yang tetap memiliki Delta r / <r> konstan besar.</p>
+  <p>Hitung Delta r / <r> untuk 1s (0,577), 2p (0,447), dan 10l9 (0,218 eksak; batas asimtotik 1/sqrt(2n) adalah 0,224). Bandingkan terhadap orbital s (l=0) yang tetap memiliki Delta r / <r> konstan besar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk n = 10, l = 9, hitung <r> = 105 a_0 dan Delta r = 22,91 a_0. Latihan: hitung rasio Delta r / <r> untuk keadaan 10s (l=0).</p>
   <h4>Batas Cakupan</h4>
@@ -1194,7 +1194,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Uji x = 5,32 (r_{90} sekitar 2,66 a_0 = 1,41 angstrom): e^{-5,32}(1 + 5,32 + 14,15) = 0,100. Latihan: hitung fraksi probabilitas di dalam r <= 2 a_0 (0,762).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya sebagai alat visualisasi edukatif; orbital sebenarnya membentang asimtotik hingga r -> tak hingga (rujukan kerangka: [S-6]).</p>
+  <p>Hanya sebagai alat visualisasi edukatif; orbital sebenarnya membentang asimtotik hingga r -> tak hingga (rujukan kerangka: [S-3]).</p>
   <h4>Keterkaitan</h4>
   <p>Mencegah miskonsepsi di kelas fisika maupun kimia dasar.</p>
   <h4>Kesalahan umum</h4>
@@ -1260,7 +1260,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Tentukan rentang plot L minimum untuk menampilkan penuh orbital 1s (4 a_0), 2s (12 a_0), dan 3s (24 a_0). Latihan: tentukan sudut garis simpul 3d_{xz} pada bidang xz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas antarmuka pustaka grafis tertentu; fokus pada prinsip fisika dan matematis visualisasi (rujukan kerangka: [S-6]).</p>
+  <p>Tidak membahas antarmuka pustaka grafis tertentu; fokus pada prinsip fisika dan matematis visualisasi (rujukan kerangka: [S-4]).</p>
   <h4>Keterkaitan</h4>
   <p>Mengakhiri bagian geometri fungsi gelombang sebelum masuk ke transisi dan interaksi.</p>
   <h4>Kesalahan umum</h4>
@@ -1582,7 +1582,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas medan di mana H_dia menjadi lebih besar daripada jarak kulit Coulomb berada di luar rezim perturbasi (rujukan kerangka: [S-4]).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan nilai <r^2> Bab 8A ke fisika atom Rydberg Bab 18.</p>
+  <p>Menghubungkan nilai <r^2> Bab 8A ke fisika atom Rydberg Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan suku diamagnetik B^2 pada keadaan Rydberg n >= 30 di laboratorium medan tinggi.</p>
   </details>
@@ -1644,7 +1644,7 @@
   <h4>Poin bahasan</h4>
   <p>Fungsi gelombang dasar R_{10}^{2D}(r) proporsional exp(-2 r / a_0), faktor kerapatan radial 2 pi r |R|^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>r_mp^{2D}(1s) = a_0 / 4; <r>_{1s}^{2D} = (3/8) a_0 (dibanding 1,5 a_0 di 3D).</p>
+  <p>r_mp^{2D}(1s) = a_0 / 4; <r>_{1s}^{2D} = (1/2) a_0 = 0,5 a_0 (dibanding 1,5 a_0 di 3D).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Diferensialkan P_{1s}^{2D}(r) = r exp(-4 r / a_0) terhadap r untuk mencari r_mp = a_0 / 4.</p>
   <h4>Contoh &amp; latihan</h4>
