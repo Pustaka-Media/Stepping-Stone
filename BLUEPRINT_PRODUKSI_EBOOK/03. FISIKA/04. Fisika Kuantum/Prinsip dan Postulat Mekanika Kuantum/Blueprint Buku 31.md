@@ -1385,7 +1385,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk estimasi orde besaran nukleon dalam inti atom berat (kerapatan nukleon n ≈ 1,7 × 10⁴⁴ m⁻³, massa m_n = 1,675 × 10⁻²⁷ kg): skala tekanan degenerasi P ~ (ℏ² / m_n) n^{5/3} = ((1,055×10⁻³⁴)² / 1,675×10⁻²⁷) × (1,7×10⁴⁴)^{5/3} ≈ 6,64×10⁻⁴² × 1,61×10⁷⁴ ≈ 1,1 × 10³³ Pa. Estimasi skala ini menunjukkan besarnya tekanan kuantum yang menahan keruntuhan inti. Latihan: hitung bagaimana skala P berubah jika kerapatan n dilipatgandakan 8 kali.</p>
+  <p>Untuk estimasi orde besaran nukleon dalam inti atom berat (kerapatan nukleon n ≈ 1,7 × 10⁴⁴ m⁻³, massa m_n = 1,675 × 10⁻²⁷ kg): skala tekanan degenerasi P ~ (ℏ² / m_n) n^{5/3} = ((1,055×10⁻³⁴)² / 1,675×10⁻²⁷) × (1,7×10⁴⁴)^{5/3} ≈ 6,64×10⁻⁴² × 5,22×10⁷³ ≈ 3,5 × 10³² Pa. Estimasi skala ini menunjukkan besarnya tekanan kuantum yang menahan keruntuhan inti. Latihan: hitung bagaimana skala P berubah jika kerapatan n dilipatgandakan 8 kali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memperhitungkan gaya tarik elektrostatik ion positif yang menyeimbangkan tekanan degenerasi sehingga logam tidak meledak keluar.</p>
@@ -2687,7 +2687,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk elektron 2D bebas (g_s = 2) dalam luasan A = 1 m²: g₂D = 2 × 9,109×10⁻³¹ / (2π × (1,055×10⁻³⁴)²) = 2,60 × 10³⁷ J⁻¹ m⁻² = 4,17 × 10¹⁸ eV⁻¹ m⁻² = 4,17 × 10¹¹ eV⁻¹ cm⁻², tidak bergantung pada energi! Artinya setiap pita energi selebar 1 meV selalu berisi tepat 4,17 × 10⁸ keadaan per cm². Latihan: tentukan g₁D(ε) per meter untuk elektron pada ε = 0,1 eV.</p>
+  <p>Untuk elektron 2D bebas (g_s = 2) dalam luasan A = 1 m²: g₂D = 2 × 9,109×10⁻³¹ / (2π × (1,055×10⁻³⁴)²) = 2,60 × 10³⁷ J⁻¹ m⁻² = 4,17 × 10¹⁸ eV⁻¹ m⁻² = 4,17 × 10¹⁴ eV⁻¹ cm⁻², tidak bergantung pada energi! Artinya setiap pita energi selebar 1 meV selalu berisi tepat 4,17 × 10¹¹ keadaan per cm². Latihan: tentukan g₁D(ε) per meter untuk elektron pada ε = 0,1 eV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Asumsi kurva energi bebas parabolik; struktur pita 2D seperti graphene (dispersi Dirac linier) menghasilkan g(ε) ∝ |ε|.</p>
