@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Membahas dasar reaksi fusi termonuklir D–T (17,6 MeV) dan D–D, kelimpahan deuterium dan pembiakan tritium, penampang lintang fusi σ(E) dan puncak Gamow, reaktivitas termal ⟨σv⟩, kerugian radiasi Bremsstrahlung serta kriteria Lawson (nTτ<sub>E</sub>), perbandingan prinsip kurungan magnetik (MCF) versus kurungan inersia (ICF), faktor penguatan Q (Q<sub>sci</sub>, burning plasma, Q<sub>eng</sub>), profil spasial 1-D dan batas Greenwald, stabilitas termal/burn control, fluks neutron 14,1 MeV serta perisai material, bahan bakar lanjut (D–³He, p–¹¹B), diagnostik plasma, dan studi kasus terpadu 500 MW / 1.000 MW. <strong>Tidak</strong> membahas arsitektur rinci tokamak dan ITER (dibahas pada Buku 21) maupun rekayasa driver laser ICF (dibahas pada Buku 22).</p>
 
-<p><strong>Rujukan Primer Utama:</strong> ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (<a href="https://www.iter.org/sites/default/files/media/2026-01/vol.1_ch.04_role_and_distinctive_feature_dv4qgd_v2_0.pdf">iter.org PDF</a>); NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants (<a href="https://physics.nist.gov/cuu/pdf/wall_2022.pdf">physics.nist.gov PDF</a>).</p>
+<p><strong>Rujukan Primer Utama:</strong> ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (<a href="https://www.iter.org/sites/default/files/media/2026-01/vol.1_ch.04_role_and_distinctive_feature_dv4qgd_v2_0.pdf">iter.org PDF</a>); IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (<a href="https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1562_web.pdf">iaea.org PDF</a>); J. Wesson (2011), Tokamaks, 4th ed., Oxford University Press (<a href="https://global.oup.com/academic/product/tokamaks-9780199592234">oup.com</a>); NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants (<a href="https://physics.nist.gov/cuu/pdf/wall_2022.pdf">physics.nist.gov PDF</a>).</p>
 
 <details>
 <summary><h2>Bab 1: Dasar Energi Fusi Termonuklir dan Batas Cakupan</h2></summary>
@@ -22,8 +22,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Puncak energi ikat per nukleon berada di sekitar Fe-56 (~8,8 MeV/nukleon).</li>
-    <li>inti hidrogen sangat ringan (D: 1,11 MeV/nukleon.</li>
-    <li>T: 2,83 MeV/nukleon) melonjak tajam menuju He-4 (7,07 MeV/nukleon) saat berfusi.</li>
+    <li>Inti hidrogen sangat ringan (D: 1,11 MeV/nukleon; T: 2,83 MeV/nukleon) melonjak tajam menuju He-4 (7,07 MeV/nukleon) saat berfusi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -56,7 +55,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gaya nuklir kuat hanya bekerja pada jarak ~2–3 fm; untuk saling menyentuh, dua proton (Z₁ = Z₂ = 1) menghadapi tolakan Coulomb sekitar ~0,3–0,5 MeV — setara suhu klasik miliaran Kelvin!.</li>
+    <li>Gaya nuklir kuat hanya bekerja pada jarak ~2–3 fm.</li>
+    <li>Untuk saling menyentuh, dua proton (Z₁ = Z₂ = 1) menghadapi tolakan Coulomb sekitar ~0,3–0,5 MeV — setara suhu klasik miliaran Kelvin!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -90,8 +90,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dalam fisika fusi, suhu selalu dinyatakan dalam energi k_B T (eV/keV).</li>
-    <li>suhu optimal operasi reaktor D–T berada di sekitar 10–29 keV (~116–336 juta K).</li>
-    <li>plasma wajib terisolasi dari dinding material padat.</li>
+    <li>Suhu optimal operasi reaktor D–T berada di sekitar 10–29 keV (~116–336 juta K).</li>
+    <li>Plasma wajib terisolasi dari dinding material padat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -124,7 +124,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Buku 20 mencakup reaksi D–T, D–D, D–³He, p–¹¹B, penampang lintang σ(E), puncak Gamow, laju reaksi ⟨σv⟩, rugi radiasi Bremsstrahlung, kriteria Lawson, serta perbandingan konsep pengurungan magnetik vs inersia; rekayasa koil TF/PF, divertor, dan parameter rinci ITER dibahas di Buku 21.</li>
+    <li>Buku 20 mencakup reaksi D–T, D–D, D–³He, p–¹¹B, penampang lintang σ(E), puncak Gamow, laju reaksi ⟨σv⟩, rugi radiasi Bremsstrahlung, kriteria Lawson, serta perbandingan konsep pengurungan magnetik vs inersia.</li>
+    <li>Rekayasa koil TF/PF, divertor, dan parameter rinci ITER dibahas di Buku 21.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -158,8 +159,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fusi D–T melepas 3,4 × 10¹⁴ J/kg (~4× lebih besar dari fisi).</li>
-    <li>tidak memiliki reaksi berantai superkritis (padam instan saat pasok/pengurungan berhenti).</li>
-    <li>tidak menghasilkan aktinida minor berumur ratusan ribu tahun.</li>
+    <li>Tidak memiliki reaksi berantai superkritis (padam instan saat pasok/pengurungan berhenti).</li>
+    <li>Tidak menghasilkan aktinida minor berumur ratusan ribu tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -199,7 +200,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada kerangka pusat massa yang hampir diam, dua produk terbang berlawanan arah dengan momentum sama besar; akibatnya energi terbagi berbanding terbalik dengan massanya: E_α / E_n = m_n / m_α ≈ 1/4.</li>
+    <li>Pada kerangka pusat massa yang hampir diam, dua produk terbang berlawanan arah dengan momentum sama besar.</li>
+    <li>Akibatnya energi terbagi berbanding terbalik dengan massanya: E_α / E_n = m_n / m_α ≈ 1/4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -234,7 +236,7 @@
   <ul>
     <li>Cabang 1 menghasilkan tritium + proton (Q = 4,03 MeV).</li>
     <li>Cabang 2 menghasilkan helium-3 + neutron (Q = 3,27 MeV).</li>
-    <li>tidak memerlukan pembiakan tritium awal tetapi butuh suhu jauh lebih tinggi dan penampang lintangnya ~100× lebih kecil dari D–T.</li>
+    <li>Tidak memerlukan pembiakan tritium awal tetapi butuh suhu jauh lebih tinggi dan penampang lintangnya ~100× lebih kecil dari D–T.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -268,8 +270,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Reaksi D–³He menghasilkan energi tertinggi di kelas hidrogen–helium (18,3 MeV) seluruhnya pada partikel bermuatan.</li>
-    <li>meminimalkan kerusakan dinding oleh neutron.</li>
-    <li>namun reaksi samping D–D tetap memproduksi sedikit neutron 2,45 MeV dan ³He sangat langka di Bumi.</li>
+    <li>Meminimalkan kerusakan dinding oleh neutron.</li>
+    <li>Namun reaksi samping D–D tetap memproduksi sedikit neutron 2,45 MeV dan ³He sangat langka di Bumi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -303,8 +305,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Boron-11 sangat melimpah di Bumi dan tidak radioaktif.</li>
-    <li>produk akhirnya hanya tiga partikel alfa.</li>
-    <li>namun Z = 5 meningkatkan tolakan Coulomb 5× dan menaikkan rugi radiasi Bremsstrahlung drastis sehingga sangat sulit mencapai penyalaan termal.</li>
+    <li>Produk akhirnya hanya tiga partikel alfa.</li>
+    <li>Namun Z = 5 meningkatkan tolakan Coulomb 5× dan menaikkan rugi radiasi Bremsstrahlung drastis sehingga sangat sulit mencapai penyalaan termal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -380,8 +382,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sekitar 1 dari 6.420 atom hidrogen di air laut adalah deuterium (~33 mg D per liter air).</li>
-    <li>mudah diekstraksi dengan biaya energi sangat kecil.</li>
-    <li>cukup memasok kebutuhan energi manusia jutaan tahun.</li>
+    <li>Mudah diekstraksi dengan biaya energi sangat kecil.</li>
+    <li>Cukup memasok kebutuhan energi manusia jutaan tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -415,8 +417,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tritium meluruh menjadi ³He + e⁻ + ν̄_e dengan energi beta rata-rata hanya 5,7 keV (tak mampu menembus kulit mati manusia).</li>
-    <li>karena t_{1/2} pendek, tidak ada cadangan geologis tritium alami.</li>
-    <li>pasokan komersial saat ini hanya puluhan kg (terutama dari reaktor CANDU).</li>
+    <li>Karena t_{1/2} pendek, tidak ada cadangan geologis tritium alami.</li>
+    <li>Pasokan komersial saat ini hanya puluhan kg (terutama dari reaktor CANDU).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -485,8 +487,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>TBR = (laju tritium diproduksi) / (laju tritium dibakar).</li>
-    <li>untuk mengganti kehilangan peluruhan (5,5%/thn), kebocoran pipa, dan kerugian blanket, diperlukan TBR lokal lebih dari 1,10.</li>
-    <li>pengali neutron (n, 2n) dari Be/Pb sangat membantu.</li>
+    <li>Untuk mengganti kehilangan peluruhan (5,5%/thn), kebocoran pipa, dan kerugian blanket, diperlukan TBR lokal lebih dari 1,10.</li>
+    <li>Pengali neutron (n, 2n) dari Be/Pb sangat membantu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -519,7 +521,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk tiap 1 atom T (~3 u) dibutuhkan 1 atom ⁶Li (~6 u); pembakaran ~254 g D–T/hari hanya membutuhkan ~300 g ⁶Li murni per hari (atau beberapa kg litium alam/hari!).</li>
+    <li>Untuk tiap 1 atom T (~3 u) dibutuhkan 1 atom ⁶Li (~6 u).</li>
+    <li>Pembakaran ~254 g D–T/hari hanya membutuhkan ~300 g ⁶Li murni per hari (atau beberapa kg litium alam/hari!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -560,8 +563,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Energi Gamow E_G = (πα Z₁Z₂)² (2μc²).</li>
-    <li>faktor 1/E berasal dari panjang gelombang de Broglie (λ²).</li>
-    <li>eksponensial exp(−√(E_G/E)) adalah probabilitas terobosan kuantum WKB penghalang Coulomb.</li>
+    <li>Faktor 1/E berasal dari panjang gelombang de Broglie (λ²).</li>
+    <li>Eksponensial exp(−√(E_G/E)) adalah probabilitas terobosan kuantum WKB penghalang Coulomb.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -594,7 +597,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Reaksi D–T kebetulan membentuk inti majemuk tak-stabil ⁵He* tepat di dekat energi reaksi, mendongkrak faktor S(E) sekitar 100× lebih besar dari D–D dan D–³He; inilah anugerah fisika inti yang membuat fusi terestrial mungkin!.</li>
+    <li>Reaksi D–T kebetulan membentuk inti majemuk tak-stabil ⁵He* tepat di dekat energi reaksi, mendongkrak faktor S(E) sekitar 100× lebih besar dari D–D dan D–³He.</li>
+    <li>Inilah anugerah fisika inti yang membuat fusi terestrial mungkin!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -627,7 +631,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Sebagian besar reaksi fusi TIDAK terjadi pada energi rata-rata k_B T, melainkan pada ekor berenergi lebih tinggi di sekitar E₀ (umumnya 3–5 × k_B T); lebar jendela efektifnya Δ = 4 √(E₀ k_B T / 3).</li>
+    <li>Sebagian besar reaksi fusi TIDAK terjadi pada energi rata-rata k_B T, melainkan pada ekor berenergi lebih tinggi di sekitar E₀ (umumnya 3–5 × k_B T).</li>
+    <li>Lebar jendela efektifnya Δ = 4 √(E₀ k_B T / 3).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -660,7 +665,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena E_G ∝ (Z₁Z₂)², pada D–³He nilai E_G empat kali lebih besar dari D–T; akibatnya jendela Gamow bergeser naik sebesar 4^{1/3} ≈ 1,59 kali lipat.</li>
+    <li>Karena E_G ∝ (Z₁Z₂)², pada D–³He nilai E_G empat kali lebih besar dari D–T.</li>
+    <li>Akibatnya jendela Gamow bergeser naik sebesar 4^{1/3} ≈ 1,59 kali lipat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -693,7 +699,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Partikel berkas yang menembak target padat hampir seluruhnya kehilangan energi lewat tumbukan elektron (stopping power) sebelum sempat berfusi; oleh sebab itu bahan bakar harus dipanaskan menjadi plasma termal!.</li>
+    <li>Partikel berkas yang menembak target padat hampir seluruhnya kehilangan energi lewat tumbukan elektron (stopping power) sebelum sempat berfusi.</li>
+    <li>Oleh sebab itu bahan bakar harus dipanaskan menjadi plasma termal!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -734,8 +741,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Untuk dua spesies berbeda (D dan T): f = n_D n_T ⟨σv⟩.</li>
-    <li>jika total kepadatan n = n_D + n_T dengan campuran optimum 50:50 (n_D = n_T = n/2), maka f = (1/4)n²⟨σv⟩.</li>
-    <li>untuk spesies identik (D–D) wajib faktor 1/2 agar tak menghitung ganda.</li>
+    <li>Jika total kepadatan n = n_D + n_T dengan campuran optimum 50:50 (n_D = n_T = n/2), maka f = (1/4)n²⟨σv⟩.</li>
+    <li>Untuk spesies identik (D–D) wajib faktor 1/2 agar tak menghitung ganda.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -768,7 +775,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karena tekanan plasma p = 2nk_B T dibatasi oleh tekanan magnetik B²/(2μ₀) (parameter β konstan), maka n ∝ B²/T; substitusi ke f ∝ n²⟨σv⟩ menghasilkan daya fusi sebanding dengan ⟨σv⟩/T²!.</li>
+    <li>Karena tekanan plasma p = 2nk_B T dibatasi oleh tekanan magnetik B²/(2μ₀) (parameter β konstan), maka n ∝ B²/T.</li>
+    <li>Substitusi ke f ∝ n²⟨σv⟩ menghasilkan daya fusi sebanding dengan ⟨σv⟩/T²!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -837,7 +845,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada T = 15 keV, ⟨σv⟩_DD hanya sekitar ~2 × 10⁻²⁴ m³/s (sekitar 135× lebih kecil dari D–T!); ditambah Q-value D–D ~5× lebih kecil, membuat densitas daya D–D ratusan kali lebih rendah.</li>
+    <li>Pada T = 15 keV, ⟨σv⟩_DD hanya sekitar ~2 × 10⁻²⁴ m³/s (sekitar 135× lebih kecil dari D–T!).</li>
+    <li>Ditambah Q-value D–D ~5× lebih kecil, membuat densitas daya D–D ratusan kali lebih rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -870,7 +879,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di antara 10 dan 15 keV, ⟨σv⟩ naik dari 1,1 ke 2,7 × 10⁻²² m³/s (faktor 2,45×); sangat menguntungkan namun juga menuntut kontrol ketat terhadap lonjakan termal (thermal runaway).</li>
+    <li>Di antara 10 dan 15 keV, ⟨σv⟩ naik dari 1,1 ke 2,7 × 10⁻²² m³/s (faktor 2,45×).</li>
+    <li>Sangat menguntungkan namun juga menuntut kontrol ketat terhadap lonjakan termal (thermal runaway).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -911,8 +921,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bremsstrahlung tidak dapat diserap kembali oleh plasma tipis optis sehingga langsung hilang ke dinding.</li>
-    <li>sebanding dengan n_e², √T_e, dan muatan efektif pengotor Z_eff.</li>
-    <li>bahkan pengotor tungsten 0,01% sangat berbahaya!.</li>
+    <li>Sebanding dengan n_e², √T_e, dan muatan efektif pengotor Z_eff.</li>
+    <li>Bahkan pengotor tungsten 0,01% sangat berbahaya!.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -946,8 +956,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karena P_α ∝ n²⟨σv⟩ dan P_B ∝ n²√T, faktor kepadatan n² saling menghapus.</li>
-    <li>menghasilkan syarat mutlak independen dari n.</li>
-    <li>untuk D–T tercapai di T ≈ 4,3 keV, sedangkan D–D butuh ~35 keV.</li>
+    <li>Menghasilkan syarat mutlak independen dari n.</li>
+    <li>Untuk D–T tercapai di T ≈ 4,3 keV, sedangkan D–D butuh ~35 keV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -980,7 +990,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk penyalaan murni (ignition), pemanasan alfa P_α harus menyamai rugi konduksi P_loss = 3nk_B T/τ_E (bila Bremsstrahlung kecil); menghasilkan batas bawah Lawson nτ_E ≥ 12 k_B T / (⟨σv⟩ E_α).</li>
+    <li>Untuk penyalaan murni (ignition), pemanasan alfa P_α harus menyamai rugi konduksi P_loss = 3nk_B T/τ_E (bila Bremsstrahlung kecil).</li>
+    <li>Menghasilkan batas bawah Lawson nτ_E ≥ 12 k_B T / (⟨σv⟩ E_α).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1013,7 +1024,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dengan mengalikan T, sisi kanan menjadi ∝ T²/⟨σv⟩ yang memuncak minimum tepat di suhu operasi optimum T ≈ 14–15 keV; untuk penyalaan D–T dibutuhkan ~3–5 × 10²¹ keV·s·m⁻³ (sekitar 3 × 10²¹ pada target ITER Q = 10!).</li>
+    <li>Dengan mengalikan T, sisi kanan menjadi ∝ T²/⟨σv⟩ yang memuncak minimum tepat di suhu operasi optimum T ≈ 14–15 keV.</li>
+    <li>Untuk penyalaan D–T dibutuhkan ~3–5 × 10²¹ keV·s·m⁻³ (sekitar 3 × 10²¹ pada target ITER Q = 10!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1088,14 +1100,14 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>suhu plasma 10–20 keV setara lebih dari 100 juta K.</li>
-    <li>dinding padat meleleh di kisaran 1.500–3.700 K.</li>
-    <li>kontaminasi pengotor Z tinggi akibat erosi dinding meningkatkan Bremsstrahlung secara kuadratik.</li>
-    <li>dua solusi fisis ialah kurungan magnetik dan kurungan inersia.</li>
+    <li>Suhu plasma 10–20 keV setara lebih dari 100 juta K.</li>
+    <li>Dinding padat meleleh di kisaran 1.500–3.700 K.</li>
+    <li>Kontaminasi pengotor Z tinggi akibat erosi dinding meningkatkan Bremsstrahlung secara kuadratik.</li>
+    <li>Dua solusi fisis ialah kurungan magnetik dan kurungan inersia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>T (suhu plasma, keV; 1 keV ≈ 1,160 × 10⁷ K), Z (nomor atom pengotor), P_rad ∝ Z_eff².</p>
+  <p>T (suhu plasma, keV; 1 keV ≈ 1,160 × 10⁷ K), Z (nomor atom pengotor), P_rad ∝ n_e² Z_eff √T_e (berpangkat satu terhadap Z_eff pada n_e tetap).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Rasio suhu plasma terhadap titik leleh tungsten (3.695 K) adalah (T / T_leleh). Efek pendinginan pengotor Z_eff = Σ n_i Z_i² / n_e.</p>
@@ -1126,8 +1138,8 @@
   <ul>
     <li>MCF bekerja pada kepadatan rendah (~10²⁰ m⁻³) dan waktu kurungan detik.</li>
     <li>ICF bekerja pada kepadatan ekstrem (~10³¹ m⁻³) dan waktu kurungan nanodetik/pikodetik.</li>
-    <li>keduanya menarget produk nTτ_E ≈ 3 × 10²¹ keV·s·m⁻³.</li>
-    <li>faktor pembeda utama ialah mekanisme gaya penahan.</li>
+    <li>Keduanya menarget produk nTτ_E ≈ 3 × 10²¹ keV·s·m⁻³.</li>
+    <li>Faktor pembeda utama ialah mekanisme gaya penahan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1137,7 +1149,7 @@
   <p>Syarat Lawson D–T pada T ≈ 15 keV: n τ_E ≥ 2 × 10²⁰ m⁻³·s. Untuk MCF, τ_E ≈ 2 × 10²⁰ / n; untuk ICF, n ≈ 2 × 10²⁰ / τ_d.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ITER (MCF), n ≈ 10²⁰ m⁻³ dan τ_E ≈ 3 s menghasilkan nτ_E = 3 × 10²⁰ m⁻³·s (nTτ_E ≈ 3 × 10²¹ keV·s·m⁻³). Latihan: Jika sebuah kapsul ICF memiliki waktu bongkar inersia τ_d = 10⁻¹⁰ s, berapa kepadatan minimum n yang dibutuhkan agar nτ_d mencapai 2 × 10²⁰ m⁻³·s? (Kunci: 2 × 10³⁰ m⁻³). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Pada ITER (MCF), n ≈ 10²⁰ m⁻³ dan τ_E ≈ 3 s menghasilkan nτ_E = 3 × 10²⁰ m⁻³·s (nTτ_E ≈ 3 × 10²¹ keV·s·m⁻³). Latihan: Jika sebuah kapsul ICF memiliki waktu bongkar inersia τ_d = 10⁻¹⁰ s, berapa kepadatan minimum n yang dibutuhkan agar nτ_d mencapai 2 × 10²⁰ m⁻³·s? (Kunci: 2 × 10³⁰ m⁻³). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Estimasi orde besaran; profil suhu dan kepadatan spasial aktual membutuhkan faktor koreksi bentuk.</p>
@@ -1160,10 +1172,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>gaya Lorentz F = q(v × B) melingkarkan ion dan elektron di sepanjang garis medan.</li>
-    <li>tekanan magnetik p_B = B² / (2μ₀).</li>
-    <li>parameter β = p / p_B mengukur efisiensi pemakaian medan magnet.</li>
-    <li>daya fusi berskala P_F ∝ β² B⁴ V_p.</li>
+    <li>Gaya Lorentz F = q(v × B) melingkarkan ion dan elektron di sepanjang garis medan.</li>
+    <li>Tekanan magnetik p_B = B² / (2μ₀).</li>
+    <li>Parameter β = p / p_B mengukur efisiensi pemakaian medan magnet.</li>
+    <li>Daya fusi berskala P_F ∝ β² B⁴ V_p.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1196,11 +1208,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>dalam ICF tidak ada wadah magnet.</li>
-    <li>waktu kurungan dibatasi laju ekspansi suara c_s: τ_d ≈ R / (3c_s).</li>
-    <li>parameter kunci ialah areal density ρR (g/cm²).</li>
-    <li>fraksi bakar f_b ≈ ρR / (ρR + H_b) dengan H_b ≈ 6–7 g/cm² untuk D–T.</li>
-    <li>target khas ρR ≈ 3 g/cm² memberi f_b ≈ 30–33%.</li>
+    <li>Dalam ICF tidak ada wadah magnet.</li>
+    <li>Waktu kurungan dibatasi laju ekspansi suara c_s: τ_d ≈ R / (3c_s).</li>
+    <li>Parameter kunci ialah areal density ρR (g/cm²).</li>
+    <li>Fraksi bakar f_b ≈ ρR / (ρR + H_b) dengan H_b ≈ 6–7 g/cm² untuk D–T.</li>
+    <li>Target khas ρR ≈ 3 g/cm² memberi f_b ≈ 30–33%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1210,7 +1222,7 @@
   <p>f_b = ρR / (ρR + 6 g/cm²). Energi fusi dilepas E_fus = f_b × N_DT × 17,6 MeV, dengan 1 kg D–T mengandung sekitar 1,2 × 10²⁶ pasang reaksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika target D–T terkompresi mencapai ρR = 3 g/cm², fraksi bakar adalah f_b = 3 / (3 + 6) = 0,333 (33,3%). Latihan: Hitung fraksi bakar jika ρR ditingkatkan menjadi 6 g/cm² dan energi fusi yang dilepas dari 2 mg D–T (E_spesifik D–T penuh ≈ 338 MJ/mg). (Kunci: f_b = 0,50; E_fus ≈ 338 MJ). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Jika target D–T terkompresi mencapai ρR = 3 g/cm², fraksi bakar adalah f_b = 3 / (3 + 6) = 0,333 (33,3%). Latihan: Hitung fraksi bakar jika ρR ditingkatkan menjadi 6 g/cm² dan energi fusi yang dilepas dari 2 mg D–T (E_spesifik D–T penuh ≈ 338 MJ/mg). (Kunci: f_b = 0,50; E_fus ≈ 338 MJ). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus f_b sederhana mengabaikan efek self-heating gelombang pembakaran alfa dan asimetri implosi.</p>
@@ -1235,8 +1247,8 @@
   <ul>
     <li>MCF unggul pada keberlanjutan pulsa panjang (lebih dari 300 s pada ITER) dan densitas energi dinding rendah.</li>
     <li>ICF menuntut frekuensi tembakan tinggi (5–15 Hz) untuk daya listrik komersial.</li>
-    <li>kedua paradigma tetap menghadapi tantangan fluks neutron 14,1 MeV.</li>
-    <li>perbandingan adil wajib memakai efisiensi dinding-ke-plasma.</li>
+    <li>Kedua paradigma tetap menghadapi tantangan fluks neutron 14,1 MeV.</li>
+    <li>Perbandingan adil wajib memakai efisiensi dinding-ke-plasma.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1277,9 +1289,9 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Q_sci = P_fus / P_heat.</li>
-    <li>pada Q = 1 daya fusi tepat sama dengan daya pemanas plasma (break-even ilmiah).</li>
-    <li>karena 80% energi D–T keluar sebagai neutron dan hanya 20% sebagai partikel alfa, P_α = 0,2 P_fus.</li>
-    <li>sehingga Q = 5 P_α / P_heat.</li>
+    <li>Pada Q = 1 daya fusi tepat sama dengan daya pemanas plasma (break-even ilmiah).</li>
+    <li>Karena 80% energi D–T keluar sebagai neutron dan hanya 20% sebagai partikel alfa, P_α = 0,2 P_fus.</li>
+    <li>Sehingga Q = 5 P_α / P_heat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1312,10 +1324,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>total daya pemanas plasma P_tot = P_α + P_heat.</li>
-    <li>fraksi alfa f_α = P_α / (P_α + P_heat) = Q / (Q + 5).</li>
-    <li>burning plasma didefinisikan saat f_α ≥ 0,5 (Q ≥ 5).</li>
-    <li>pada Q = 10, f_α = 10 / 15 = 66,7% sehingga pemanasan internal mendominasi.</li>
+    <li>Total daya pemanas plasma P_tot = P_α + P_heat.</li>
+    <li>Fraksi alfa f_α = P_α / (P_α + P_heat) = Q / (Q + 5).</li>
+    <li>Burning plasma didefinisikan saat f_α ≥ 0,5 (Q ≥ 5).</li>
+    <li>Pada Q = 10, f_α = 10 / 15 = 66,7% sehingga pemanasan internal mendominasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1348,9 +1360,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>daya termal kotor termasuk faktor perkalian selimut neutron M_blanket ≈ 1,15–1,20.</li>
-    <li>daya listrik kotor P_e,gross = η_th (M P_fus + P_heat).</li>
-    <li>daya listrik untuk pemanas P_in = P_heat / η_h.</li>
+    <li>Daya termal kotor termasuk faktor perkalian selimut neutron M_blanket ≈ 1,15–1,20.</li>
+    <li>Daya listrik kotor P_e,gross = η_th (M P_fus + P_heat).</li>
+    <li>Daya listrik untuk pemanas P_in = P_heat / η_h.</li>
     <li>Q_eng = P_e,net / P_recirc harus lebih besar dari 1 untuk menjual listrik.</li>
   </ul>
 
@@ -1384,10 +1396,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>f_recirc = P_recirc / P_e,gross.</li>
-    <li>pembangkit fusi komersial menarget f_recirc ≤ 15–20%.</li>
-    <li>jika f_recirc mendekati 50%, ukuran turbin dan biaya per kWh melonjak dua kali lipat.</li>
-    <li>peningkatan η_h dan M sangat menurunkan ambang Q yang dibutuhkan.</li>
+    <li>F_recirc = P_recirc / P_e,gross.</li>
+    <li>Pembangkit fusi komersial menarget f_recirc ≤ 15–20%.</li>
+    <li>Jika f_recirc mendekati 50%, ukuran turbin dan biaya per kWh melonjak dua kali lipat.</li>
+    <li>Peningkatan η_h dan M sangat menurunkan ambang Q yang dibutuhkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1420,9 +1432,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>pada ITER mode pulsa induktif, P_fus = 500 MW, P_heat = 50 MW, Q = 10 selama lebih dari 300 s.</li>
-    <li>pada mode steady-state non-induktif, daya penggerak arus menaikkan P_heat sehingga Q ≈ 5.</li>
-    <li>pembangkit demo (DEMO) membidik Q_sci ≥ 25–40 agar f_recirc rendah.</li>
+    <li>Pada ITER mode pulsa induktif, P_fus = 500 MW, P_heat = 50 MW, Q = 10 selama lebih dari 300 s.</li>
+    <li>Pada mode steady-state non-induktif, daya penggerak arus menaikkan P_heat sehingga Q ≈ 5.</li>
+    <li>Pembangkit demo (DEMO) membidik Q_sci ≥ 25–40 agar f_recirc rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1450,7 +1462,7 @@
 <details>
 <summary><h2>Bab 9: Keseimbangan Profil Termal, Kepadatan, dan Tekanan Plasma</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini merupakan bab 6 subbab untuk memperdalam profil spasial 1D yang memodifikasi rumus Lawson rata-rata volume.</p>
+<p><strong>Catatan:</strong> Bab ini memperdalam profil spasial 1D yang memodifikasi rumus Lawson rata-rata volume.</p>
 
   <details>
   <summary><h3>A. Profil Kepadatan n(r) dan Suhu T(r) Parabola</h3></summary>
@@ -1462,10 +1474,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>plasma fusi tidak seragam.</li>
-    <li>profil parabola standar dimodelkan n(r) = n₀ (1 − r²/a²)^α_n dan T(r) = T₀ (1 − r²/a²)^α_T.</li>
-    <li>nilai rata-rata luas/volume lebih kecil daripada puncak.</li>
-    <li>semakin runcing profil, semakin tinggi laju reaksi di pusat untuk energi termal yang sama.</li>
+    <li>Plasma fusi tidak seragam.</li>
+    <li>Profil parabola standar dimodelkan n(r) = n₀ (1 − r²/a²)^α_n dan T(r) = T₀ (1 − r²/a²)^α_T.</li>
+    <li>Nilai rata-rata luas/volume lebih kecil daripada puncak.</li>
+    <li>Semakin runcing profil, semakin tinggi laju reaksi di pusat untuk energi termal yang sama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1475,7 +1487,7 @@
   <p>Rata-rata luas penampang silinder: ⟨n⟩ = n₀ / (1 + α_n) dan ⟨T⟩ = T₀ / (1 + α_T). Untuk α_n = 0,5 dan α_T = 1,0: ⟨n⟩ = n₀/1,5 dan ⟨T⟩ = T₀/2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika kepadatan puncak n₀ = 1,5 × 10²⁰ m⁻³ dengan α_n = 0,5, maka rata-rata luas ⟨n⟩ = 1,5 × 10²⁰ / 1,5 = 1,0 × 10²⁰ m⁻³. Latihan: Dengan suhu puncak T₀ = 24 keV dan profil parabola α_T = 1,0, berapa suhu rata-rata ⟨T⟩? (Kunci: 12 keV). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Jika kepadatan puncak n₀ = 1,5 × 10²⁰ m⁻³ dengan α_n = 0,5, maka rata-rata luas ⟨n⟩ = 1,5 × 10²⁰ / 1,5 = 1,0 × 10²⁰ m⁻³. Latihan: Dengan suhu puncak T₀ = 24 keV dan profil parabola α_T = 1,0, berapa suhu rata-rata ⟨T⟩? (Kunci: 12 keV). (Sumber: J. Wesson (2011), Tokamaks, 4th ed., Oxford University Press).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Profil tepi (pedestal) pada mode-H meningkatkan gradien di r/a ≈ 0,95 di luar bentuk parabola polos.</p>
@@ -1498,10 +1510,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>di rentang 10–20 keV, ⟨σv⟩_DT ≈ C_0 T².</li>
-    <li>sehingga rapat daya fusi sebanding dengan n² T² = p².</li>
-    <li>untuk tekanan rata-rata tetap, profil tekanan yang lebih runcing menghasilkan integral p² lebih besar.</li>
-    <li>hal ini dikenal sebagai faktor peaking tekanan.</li>
+    <li>Di rentang 10–20 keV, ⟨σv⟩_DT ≈ C_0 T².</li>
+    <li>Sehingga rapat daya fusi sebanding dengan n² T² = p².</li>
+    <li>Untuk tekanan rata-rata tetap, profil tekanan yang lebih runcing menghasilkan integral p² lebih besar.</li>
+    <li>Hal ini dikenal sebagai faktor peaking tekanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1511,7 +1523,7 @@
   <p>Untuk profil tekanan p(r) = p₀ (1 − ρ²)^α_p: ⟨p⟩ = p₀/(1+α_p) dan ⟨p²⟩ = p₀²/(1+2α_p). Maka faktor peaking f_peak = (1+α_p)² / (1+2α_p).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada profil datar (α_p = 0), f_peak = 1,0. Pada profil parabola α_p = 1,0, f_peak = 2² / 3 = 1,33 (+33% daya fusi pada energi termal yang sama). Latihan: Hitung faktor peaking f_peak untuk α_p = 2,0. (Kunci: 3² / 5 = 1,80). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Pada profil datar (α_p = 0), f_peak = 1,0. Pada profil parabola α_p = 1,0, f_peak = 2² / 3 = 1,33 (+33% daya fusi pada energi termal yang sama). Latihan: Hitung faktor peaking f_peak untuk α_p = 2,0. (Kunci: 3² / 5 = 1,80). (Sumber: J. Wesson (2011), Tokamaks, 4th ed., Oxford University Press).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya akurat bila T berada di jendela 10–20 keV tempat ⟨σv⟩ ∝ T² masih berlaku baik.</p>
@@ -1534,9 +1546,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>rapat energi termal gas ideal terionisasi penuh adalah (3/2) p = (3/2)(n_e T_e + n_i T_i).</li>
-    <li>energi total plasma W_th = ∫ (3/2) p dV.</li>
-    <li>dalam keadaan tunak, τ_E = W_th / P_loss dengan P_loss = P_heat + P_α − P_rad.</li>
+    <li>Rapat energi termal gas ideal terionisasi penuh adalah (3/2) p = (3/2)(n_e T_e + n_i T_i).</li>
+    <li>Energi total plasma W_th = ∫ (3/2) p dV.</li>
+    <li>Dalam keadaan tunak, τ_E = W_th / P_loss dengan P_loss = P_heat + P_α − P_rad.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1569,9 +1581,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>karena plasma netral listrik, setiap ion He²⁺ menggantikan dua muatan elektron sehingga mengurangi jumlah ion D dan T.</li>
-    <li>dengan fraksi abu f_He = n_He / n_e, rapat ion bahan bakar tersisa n_DT = n_e (1 − 2 f_He).</li>
-    <li>daya fusi turun secara kuadratik menurut (1 − 2 f_He)².</li>
+    <li>Karena plasma netral listrik, setiap ion He²⁺ menggantikan dua muatan elektron sehingga mengurangi jumlah ion D dan T.</li>
+    <li>Dengan fraksi abu f_He = n_He / n_e, rapat ion bahan bakar tersisa n_DT = n_e (1 − 2 f_He).</li>
+    <li>Daya fusi turun secara kuadratik menurut (1 − 2 f_He)².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1604,9 +1616,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>karena p = β B² / (2μ₀) dan rapat daya fusi pada 10–20 keV sebanding dengan p², maka rapat daya fusi berskala β² B⁴.</li>
-    <li>mengalikan dengan volume plasma V_p memberi P_F ∝ β² B⁴ V_p.</li>
-    <li>inilah alasan riset magnet superkonduktor medan tinggi mampu memperkecil volume reaktor secara drastis.</li>
+    <li>Karena p = β B² / (2μ₀) dan rapat daya fusi pada 10–20 keV sebanding dengan p², maka rapat daya fusi berskala β² B⁴.</li>
+    <li>Mengalikan dengan volume plasma V_p memberi P_F ∝ β² B⁴ V_p.</li>
+    <li>Inilah alasan riset magnet superkonduktor medan tinggi mampu memperkecil volume reaktor secara drastis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1639,9 +1651,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>selain batas β, plasma toroidal dibatasi oleh gangguan radiasi tepi bila kepadatan melampaui batas empiris Greenwald n_G = I_p / (π a²).</li>
-    <li>satuan praktis: I_p dalam MA, a dalam m, n_G dalam 10²⁰ m⁻³.</li>
-    <li>operasi tipikal dijaga pada fraksi f_G = n / n_G ≈ 0,80–0,85.</li>
+    <li>Selain batas β, plasma toroidal dibatasi oleh gangguan radiasi tepi bila kepadatan melampaui batas empiris Greenwald n_G = I_p / (π a²).</li>
+    <li>Satuan praktis: I_p dalam MA, a dalam m, n_G dalam 10²⁰ m⁻³.</li>
+    <li>Operasi tipikal dijaga pada fraksi f_G = n / n_G ≈ 0,80–0,85.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1651,7 +1663,7 @@
   <p>n_G [10²⁰ m⁻³] = I_p [MA] / (π a² [m²]).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk parameter ITER khas I_p = 15 MA dan a = 2,0 m, batas Greenwald adalah n_G = 15 / (π × 4) ≈ 1,19 × 10²⁰ m⁻³. Operasi di 0,85 n_G memberi n ≈ 1,01 × 10²⁰ m⁻³. Latihan: Hitung n_G untuk tokamak menengah dengan I_p = 6 MA dan a = 1,0 m. (Kunci: 6 / π ≈ 1,91 × 10²⁰ m⁻³). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Untuk parameter ITER khas I_p = 15 MA dan a = 2,0 m, batas Greenwald adalah n_G = 15 / (π × 4) ≈ 1,19 × 10²⁰ m⁻³. Operasi di 0,85 n_G memberi n ≈ 1,01 × 10²⁰ m⁻³. Latihan: Hitung n_G untuk tokamak menengah dengan I_p = 6 MA dan a = 1,0 m. (Kunci: 6 / π ≈ 1,91 × 10²⁰ m⁻³). (Sumber: J. Wesson (2011), Tokamaks, 4th ed., Oxford University Press).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas Greenwald bersifat empiris untuk plasma terkurung toroidal dan dapat dilampaui sementara di inti dengan peaking profil.</p>
@@ -1681,10 +1693,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>dW/dt = P_α(T) + P_heat − P_loss(T) − P_rad(T).</li>
-    <li>pada titik kesetimbangan T_eq, dW/dt = 0.</li>
-    <li>bila dW/dt positif, suhu plasma naik sendiri menuju lari termal.</li>
-    <li>bila negatif, pembakaran padam (quench).</li>
+    <li>DW/dt = P_α(T) + P_heat − P_loss(T) − P_rad(T).</li>
+    <li>Pada titik kesetimbangan T_eq, dW/dt = 0.</li>
+    <li>Bila dW/dt positif, suhu plasma naik sendiri menuju lari termal.</li>
+    <li>Bila negatif, pembakaran padam (quench).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1717,10 +1729,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>misalkan T = T_eq + δT.</li>
-    <li>titik stabil jika d(P_α − P_loss − P_rad)/dT bernilai negatif.</li>
-    <li>di kisaran 10–20 keV, P_α naik cepat (~T²) sementara P_loss naik lebih lambat (~T), sehingga titik nyala bawah biasanya tak stabil.</li>
-    <li>di atas ~30–40 keV, kenaikan ⟨σv⟩ melandai dan Bremsstrahlung tumbuh sehingga titik atas menjadi stabil.</li>
+    <li>Misalkan T = T_eq + δT.</li>
+    <li>Titik stabil jika d(P_α − P_loss − P_rad)/dT bernilai negatif.</li>
+    <li>Di kisaran 10–20 keV, P_α naik cepat (~T²) sementara P_loss naik lebih lambat (~T), sehingga titik nyala bawah biasanya tak stabil.</li>
+    <li>Di atas ~30–40 keV, kenaikan ⟨σv⟩ melandai dan Bremsstrahlung tumbuh sehingga titik atas menjadi stabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1753,9 +1765,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>massa total bahan bakar D–T dalam bejana ITER hanya sekitar beberapa gram.</li>
-    <li>jika suhu melonjak melewati batas tekanan β, ketidakstabilan MHD menghamburkan plasma ke dinding dalam hitungan milidetik.</li>
-    <li>energi termal jatuh cepat dan reaksi fusi berhenti seketika.</li>
+    <li>Massa total bahan bakar D–T dalam bejana ITER hanya sekitar beberapa gram.</li>
+    <li>Jika suhu melonjak melewati batas tekanan β, ketidakstabilan MHD menghamburkan plasma ke dinding dalam hitungan milidetik.</li>
+    <li>Energi termal jatuh cepat dan reaksi fusi berhenti seketika.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1788,9 +1800,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>pada rezim Q terbatas (sub-ignition), daya pemanas eksternal P_heat dapat diturunkan cepat bila suhu naik.</li>
-    <li>injeksi pelet D–T mengatur rasio isotop dan kepadatan.</li>
-    <li>penyuntikan gas mulia ringan (Ne, Ar) meningkatkan radiasi tepi untuk membuang kelebihan daya termal secara aman.</li>
+    <li>Pada rezim Q terbatas (sub-ignition), daya pemanas eksternal P_heat dapat diturunkan cepat bila suhu naik.</li>
+    <li>Injeksi pelet D–T mengatur rasio isotop dan kepadatan.</li>
+    <li>Penyuntikan gas mulia ringan (Ne, Ar) meningkatkan radiasi tepi untuk membuang kelebihan daya termal secara aman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1823,9 +1835,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>partikel alfa lahir pada 3,5 MeV dan melambat lewat tumbukan Coulomb selama waktu τ_s (~0,1–0,5 s).</li>
-    <li>selama perlambatan, perubahan laju reaksi tidak langsung muncul sebagai pemanasan termal.</li>
-    <li>pengendali modern menggunakan perkiraan fluks neutron langsung sebagai sinyal dini.</li>
+    <li>Partikel alfa lahir pada 3,5 MeV dan melambat lewat tumbukan Coulomb selama waktu τ_s (~0,1–0,5 s).</li>
+    <li>Selama perlambatan, perubahan laju reaksi tidak langsung muncul sebagai pemanasan termal.</li>
+    <li>Pengendali modern menggunakan perkiraan fluks neutron langsung sebagai sinyal dini.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1865,10 +1877,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>neutron 14,1 MeV membawa 80% daya fusi D–T dan menembus dinding pertama tanpa dibelokkan magnet.</li>
-    <li>beban dinding neutron q_n = 0,80 P_fus / A_wall.</li>
-    <li>batas praktis material baja tahan karat/feritik-martensitik saat ini berkisar 1–3 MW/m².</li>
-    <li>beban panas radiatif dan divertor ditambahkan terpisah.</li>
+    <li>Neutron 14,1 MeV membawa 80% daya fusi D–T dan menembus dinding pertama tanpa dibelokkan magnet.</li>
+    <li>Beban dinding neutron q_n = 0,80 P_fus / A_wall.</li>
+    <li>Batas praktis material baja tahan karat/feritik-martensitik saat ini berkisar 1–3 MW/m².</li>
+    <li>Beban panas radiatif dan divertor ditambahkan terpisah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1901,9 +1913,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>neutron 14,1 MeV jauh lebih merusak daripada neutron fisi (~2 MeV).</li>
-    <li>energi kisi yang terpental menggeser atom dan menciptakan vakansi (diukur dalam dpa).</li>
-    <li>reaksi nuklir (n,α) menghasilkan gas helium di dalam baja yang memicu pembengkakan (swelling) dan penggetasan batas butir.</li>
+    <li>Neutron 14,1 MeV jauh lebih merusak daripada neutron fisi (~2 MeV).</li>
+    <li>Energi kisi yang terpental menggeser atom dan menciptakan vakansi (diukur dalam dpa).</li>
+    <li>Reaksi nuklir (n,α) menghasilkan gas helium di dalam baja yang memicu pembengkakan (swelling) dan penggetasan batas butir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1936,9 +1948,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaksi D–T menghasilkan helium yang stabil.</li>
-    <li>namun neutron 14,1 MeV mengaktifkan atom dinding logam melalui reaksi (n,γ), (n,p), dan (n,2n).</li>
-    <li>pemilihan paduan rendah aktivasi (RAFM, SiC/SiC, V-4Cr-4Ti) memungkinkan limbah meluruh hingga aman didaur ulang dalam ~100 tahun.</li>
+    <li>Reaksi D–T menghasilkan helium yang stabil.</li>
+    <li>Namun neutron 14,1 MeV mengaktifkan atom dinding logam melalui reaksi (n,γ), (n,p), dan (n,2n).</li>
+    <li>Pemilihan paduan rendah aktivasi (RAFM, SiC/SiC, V-4Cr-4Ti) memungkinkan limbah meluruh hingga aman didaur ulang dalam ~100 tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1971,9 +1983,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>magnet superkonduktor Nb₃Sn harus dijaga pada suhu ~4,5 K.</li>
-    <li>setiap 1 W panas nuklir yang bocor ke sistem 4,5 K memerlukan ratusan watt daya pendinginan listrik di suhu ruang.</li>
-    <li>perisai harus meredam fluks neutron beberapa orde besaran menggunakan ketebalan efektif λ_att.</li>
+    <li>Magnet superkonduktor Nb₃Sn harus dijaga pada suhu ~4,5 K.</li>
+    <li>Setiap 1 W panas nuklir yang bocor ke sistem 4,5 K memerlukan ratusan watt daya pendinginan listrik di suhu ruang.</li>
+    <li>Perisai harus meredam fluks neutron beberapa orde besaran menggunakan ketebalan efektif λ_att.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2006,9 +2018,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>seluruh daya alfa dan pemanas eksternal (P_heat + P_α) harus dibuang keluar.</li>
-    <li>jika langsung mendarat di pelat divertor, beban panas melampaui 50 MW/m².</li>
-    <li>menyuntikkan gas radiatif memancarkan 70–85% daya secara merata ke seluruh dinding sehingga divertor hanya menerima ≤ 10 MW/m².</li>
+    <li>Seluruh daya alfa dan pemanas eksternal (P_heat + P_α) harus dibuang keluar.</li>
+    <li>Jika langsung mendarat di pelat divertor, beban panas melampaui 50 MW/m².</li>
+    <li>Menyuntikkan gas radiatif memancarkan 70–85% daya secara merata ke seluruh dinding sehingga divertor hanya menerima ≤ 10 MW/m².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2048,9 +2060,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaksi D + ³He → ⁴He (3,6 MeV) + p (14,7 MeV) menghasilkan total 18,3 MeV seluruhnya pada partikel bermuatan.</li>
-    <li>secara teoretis bisa dikonversi listrik langsung.</li>
-    <li>namun muatan Z = 2 pada He-3 menggandakan tolakan Coulomb sehingga suhu optimum naik ke ~50–60 keV dan reaksi samping D–D tetap memicu neutron.</li>
+    <li>Reaksi D + ³He → ⁴He (3,6 MeV) + p (14,7 MeV) menghasilkan total 18,3 MeV seluruhnya pada partikel bermuatan.</li>
+    <li>Secara teoretis bisa dikonversi listrik langsung.</li>
+    <li>Namun muatan Z = 2 pada He-3 menggandakan tolakan Coulomb sehingga suhu optimum naik ke ~50–60 keV dan reaksi samping D–D tetap memicu neutron.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2083,10 +2095,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaksi p + ¹¹B → 3 ⁴He + 8,7 MeV tidak menghasilkan neutron primer.</li>
-    <li>namun Z_B = 5 menyebabkan P_brem ∝ Z_eff² melonjak sangat tinggi.</li>
-    <li>pada kesetimbangan termal T_e = T_i, kerugian Bremsstrahlung melampaui daya fusi p–¹¹B.</li>
-    <li>konsep modern mengandalkan plasma non-termal (T_i ≫ T_e).</li>
+    <li>Reaksi p + ¹¹B → 3 ⁴He + 8,7 MeV tidak menghasilkan neutron primer.</li>
+    <li>Namun Z_B = 5 menyebabkan Z_eff meningkat sehingga P_brem ∝ n_e² Z_eff √T_e melonjak tajam.</li>
+    <li>Pada kesetimbangan termal T_e = T_i, kerugian Bremsstrahlung melampaui daya fusi p–¹¹B.</li>
+    <li>Konsep modern mengandalkan plasma non-termal (T_i ≫ T_e).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2096,7 +2108,7 @@
   <p>Untuk rasio kepadatan n_B / n_p = ε, Z_eff = (1 + 25ε) / (1 + 5ε).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada campuran stoikiometris ε = 0,2 (5 proton per 1 boron), Z_eff = (1 + 5) / (1 + 1) = 3,0, sehingga Bremsstrahlung naik 3² = 9 kali lipat dibanding plasma hidrogen murni! Latihan: Hitung Z_eff untuk campuran ramping boron ε = 0,1. (Kunci: (1 + 2,5) / (1 + 0,5) = 2,33). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Contoh: Pada campuran stoikiometris ε = 0,2 (5 proton per 1 boron), Z_eff = (1 + 5) / (1 + 1) = 3,0, sehingga pada n_e dan T_e tetap, Bremsstrahlung naik 3 kali lipat dibanding plasma hidrogen murni (Z_eff = 1,0)! Latihan: Hitung Z_eff untuk campuran ramping boron ε = 0,1. (Kunci: (1 + 2,5) / (1 + 0,5) = 2,33). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan P_brem non-relativistik masih harus ditambah efek relativistik elektron dan radiasi siklotron pada T lebih dari 100 keV.</p>
@@ -2119,7 +2131,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>jika seluruh energi keluar sebagai partikel bermuatan (seperti D–He-3 atau p–¹¹B), partikel dapat diperlambat oleh medan listrik balik V_ret sehingga energi kinetiknya langsung berubah menjadi arus searah; efisiensi konversi langsung dapat mencapai 60–80%, jauh di atas siklus uap ~35–40%.</li>
+    <li>Jika seluruh energi keluar sebagai partikel bermuatan (seperti D–He-3 atau p–¹¹B), partikel dapat diperlambat oleh medan listrik balik V_ret sehingga energi kinetiknya langsung berubah menjadi arus searah.</li>
+    <li>Efisiensi konversi langsung dapat mencapai 60–80%, jauh di atas siklus uap ~35–40%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2152,9 +2165,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaktor fusi menyediakan sumber panas bebas karbon di suhu 500–800 °C pada selimut pendingin.</li>
-    <li>panas ini dapat dipakai langsung untuk industri berat atau elektrolisis suhu tinggi (SOEC).</li>
-    <li>mengurangi ketergantungan pada bahan bakar fosil.</li>
+    <li>Reaktor fusi menyediakan sumber panas bebas karbon di suhu 500–800 °C pada selimut pendingin.</li>
+    <li>Panas ini dapat dipakai langsung untuk industri berat atau elektrolisis suhu tinggi (SOEC).</li>
+    <li>Mengurangi ketergantungan pada bahan bakar fosil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2164,7 +2177,7 @@
   <p>Laju massa hidrogen m_H2 = (η_H2 × P_e) / LHV_H2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pembangkit fusi yang menyalurkan P_e = 500 MW listrik ke unit elektrolisis ber-efisiensi 75% (berdasarkan LHV 120 MJ/kg) memproduksi m_H2 = (0,75 × 500) / 120 = 3,125 kg/s (≈ 270 ton H₂/hari). Latihan: Hitung laju produksi hidrogen per jam bila P_e = 240 MW, η_H2 = 0,75, dan LHV = 120 MJ/kg. (Kunci: 1,5 kg/s = 5.400 kg/jam). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Pembangkit fusi yang menyalurkan P_e = 500 MW listrik ke unit elektrolisis ber-efisiensi 75% (berdasarkan LHV 120 MJ/kg) memproduksi m_H2 = (0,75 × 500) / 120 = 3,125 kg/s (≈ 270 ton H₂/hari). Latihan: Hitung laju produksi hidrogen per jam bila P_e = 240 MW, η_H2 = 0,75, dan LHV = 120 MJ/kg. (Kunci: 1,5 kg/s = 5.400 kg/jam). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ketersediaan faktor kapasitas (duty factor) pembangkit fusi berpulsa perlu disangga tangki penyimpanan hidrogen.</p>
@@ -2187,7 +2200,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaktor hibrida fusi–fisi mengelilingi plasma D–T (cukup Q ≈ 1–3) dengan selimut uranium/torium subkritis (k_eff ≈ 0,95); faktor pengali energi selimut M_hibrida dapat mencapai 5–10 kali lipat sehingga mudah menghasilkan listrik bersih atau membakar limbah aktinida berumur panjang.</li>
+    <li>Reaktor hibrida fusi–fisi mengelilingi plasma D–T (cukup Q ≈ 1–3) dengan selimut uranium/torium subkritis (k_eff ≈ 0,95).</li>
+    <li>Faktor pengali energi selimut M_hibrida dapat mencapai 5–10 kali lipat sehingga mudah menghasilkan listrik bersih atau membakar limbah aktinida berumur panjang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2197,7 +2211,7 @@
   <p>Jika satu neutron 14,1 MeV memicu rata-rata 5 fisi (~200 MeV/fisi), energi yang dilepas menjadi 1.000 MeV (faktor pengali lebih dari 55× energi fusi awal).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Satu neutron fusi (14,1 MeV) yang rata-rata memicu hanya 2 fisi (2 × 200 MeV = 400 MeV) menaikkan total energi keluar dari 17,6 MeV menjadi ≈ 403,5 MeV (≈ 23× lipat!). Latihan: Bila sebuah plasma D–T hanya memiliki Q_sci = 2 (P_fus = 100 MW, P_heat = 50 MW) namun dikelilingi selimut hibrida bermultiplikasi M = 10, berapa total daya termal selimut? (Kunci: 1.000 MW termal). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Satu neutron fusi (14,1 MeV) yang rata-rata memicu hanya 2 fisi (2 × 200 MeV = 400 MeV) menaikkan total energi keluar dari 17,6 MeV menjadi ≈ 403,5 MeV (≈ 23× lipat!). Latihan: Bila sebuah plasma D–T hanya memiliki Q_sci = 2 (P_fus = 100 MW, P_heat = 50 MW) namun dikelilingi selimut hibrida bermultiplikasi M = 10, berapa total daya termal selimut? (Kunci: 1.000 MW termal). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konsep hibrida tetap membawa isu limbah produk fisi dan pengamanan nuklir (safeguards) sebagaimana dibahas di Buku 19.</p>
@@ -2227,9 +2241,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>setiap reaksi D–T melepas tepat 1 neutron 14,1 MeV dan energi total 17,6 MeV.</li>
-    <li>dengan mengukur laju neutron total S_n (n/s) lewat ruang fisi terkalibrasi dan detektor aktivasi foil, daya fusi dihitung eksak P_fus = S_n × 17,6 MeV.</li>
-    <li>kamera neutron juga memetakan profil sumber fusi.</li>
+    <li>Setiap reaksi D–T melepas tepat 1 neutron 14,1 MeV dan energi total 17,6 MeV.</li>
+    <li>Dengan mengukur laju neutron total S_n (n/s) lewat ruang fisi terkalibrasi dan detektor aktivasi foil, daya fusi dihitung eksak P_fus = S_n × 17,6 MeV.</li>
+    <li>Kamera neutron juga memetakan profil sumber fusi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2262,9 +2276,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>ion bermuatan yang bergerak termal memancarkan foton dengan pelebaran Doppler Δλ_FWHM.</li>
-    <li>pengukuran ini tidak mengganggu plasma (non-invasif).</li>
-    <li>suhu ion T_i sebanding dengan kuadrat pelebaran relatif (Δλ / λ₀)² dikalikan massa ion.</li>
+    <li>Ion bermuatan yang bergerak termal memancarkan foton dengan pelebaran Doppler Δλ_FWHM.</li>
+    <li>Pengukuran ini tidak mengganggu plasma (non-invasif).</li>
+    <li>Suhu ion T_i sebanding dengan kuadrat pelebaran relatif (Δλ / λ₀)² dikalikan massa ion.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2297,9 +2311,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>pulsa laser Nd:YAG ditembakkan melintasi plasma.</li>
-    <li>foton dihamburkan oleh elektron bebas (hamburan Thomson).</li>
-    <li>intensitas cahaya terhambur berbanding lurus dengan n_e, sedangkan pelebaran spektrumnya menentukan T_e secara lokal dengan resolusi sentimeter.</li>
+    <li>Pulsa laser Nd:YAG ditembakkan melintasi plasma.</li>
+    <li>Foton dihamburkan oleh elektron bebas (hamburan Thomson).</li>
+    <li>Intensitas cahaya terhambur berbanding lurus dengan n_e, sedangkan pelebaran spektrumnya menentukan T_e secara lokal dengan resolusi sentimeter.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2332,9 +2346,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>gelombang laser/inframerah jauh melewati plasma dengan frekuensi ω ≫ ω_p.</li>
-    <li>perbedaan indeks bias dari vakum menggeser fasa gelombang sebanding dengan λ × ∫ n_e dl.</li>
-    <li>teknik ini memberi data kepadatan waktu nyata untuk umpan balik kendali.</li>
+    <li>Gelombang laser/inframerah jauh melewati plasma dengan frekuensi ω ≫ ω_p.</li>
+    <li>Perbedaan indeks bias dari vakum menggeser fasa gelombang sebanding dengan λ × ∫ n_e dl.</li>
+    <li>Teknik ini memberi data kepadatan waktu nyata untuk umpan balik kendali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2367,9 +2381,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>bolometer menyerap foton dari seluruh spektrum (UV hingga sinar-X) dan mengukur kenaikan suhunya.</li>
-    <li>peta radiasi memungkinkan evaluasi langsung P_loss = P_heat + P_α − P_rad serta fraksi radiasi divertor f_rad.</li>
-    <li>lonjakan sinar-X lunak menandakan masuknya pengotor Z tinggi.</li>
+    <li>Bolometer menyerap foton dari seluruh spektrum (UV hingga sinar-X) dan mengukur kenaikan suhunya.</li>
+    <li>Peta radiasi memungkinkan evaluasi langsung P_loss = P_heat + P_α − P_rad serta fraksi radiasi divertor f_rad.</li>
+    <li>Lonjakan sinar-X lunak menandakan masuknya pengotor Z tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2409,10 +2423,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>parameter acuan ITER: P_fus = 500 MW, P_heat = 50 MW, Q = 10, t_pulse lebih dari 300 s.</li>
-    <li>energi terbagi 100 MW alfa dan 400 MW neutron.</li>
-    <li>laju reaksi 1,77 × 10²⁰ reaksi/s.</li>
-    <li>konsumsi D–T sangat kecil dalam satuan gram per pulsa.</li>
+    <li>Parameter acuan ITER: P_fus = 500 MW, P_heat = 50 MW, Q = 10, t_pulse lebih dari 300 s.</li>
+    <li>Energi terbagi 100 MW alfa dan 400 MW neutron.</li>
+    <li>Laju reaksi 1,77 × 10²⁰ reaksi/s.</li>
+    <li>Konsumsi D–T sangat kecil dalam satuan gram per pulsa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2445,7 +2459,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaktor komersial 1.000 MW D–T dengan Q = 25 (P_heat = 40 MW), faktor pengali selimut M = 1,15, η_th = 0,40, η_h = 0,50, dan P_aux = 60 MW; menilai apakah keluaran listrik bersih layak secara rekayasa.</li>
+    <li>Reaktor komersial 1.000 MW D–T dengan Q = 25 (P_heat = 40 MW), faktor pengali selimut M = 1,15, η_th = 0,40, η_h = 0,50, dan P_aux = 60 MW.</li>
+    <li>Menilai apakah keluaran listrik bersih layak secara rekayasa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2478,7 +2493,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1 GW termal fusi D–T (1.000 MW) mengonsumsi sekitar 55,6 kg tritium per tahun penuh operasi (FPY); mengingat waktu paruh tritium 12,3 tahun dan kehilangan pemrosesan, selimut wajib mencapai TBR lebih besar dari 1,05–1,10.</li>
+    <li>1 GW termal fusi D–T (1.000 MW) mengonsumsi sekitar 55,6 kg tritium per tahun penuh operasi (FPY).</li>
+    <li>Mengingat waktu paruh tritium 12,3 tahun dan kehilangan pemrosesan, selimut wajib mencapai TBR lebih besar dari 1,05–1,10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2511,9 +2527,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>untuk 1 GW_th·tahun (3,15 × 10¹⁶ J): batu bara (~25 MJ/kg) memerlukan ≈ 1,26 juta ton.</li>
-    <li>fisi U-235 (~80 TJ/kg) memerlukan ≈ 394 kg fisi murni (sekitar ~20–30 ton bahan bakar diperkaya).</li>
-    <li>fusi D–T (~338 TJ/kg) hanya membutuhkan ≈ 93 kg campuran D–T (37 kg D + 56 kg T).</li>
+    <li>Untuk 1 GW_th·tahun (3,15 × 10¹⁶ J): batu bara (~25 MJ/kg) memerlukan ≈ 1,26 juta ton.</li>
+    <li>Fisi U-235 (~80 TJ/kg) memerlukan ≈ 394 kg fisi murni (sekitar ~20–30 ton bahan bakar diperkaya).</li>
+    <li>Fusi D–T (~338 TJ/kg) hanya membutuhkan ≈ 93 kg campuran D–T (37 kg D + 56 kg T).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2546,7 +2562,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>sesuai hukum skala P_F ∝ β² B⁴ V_p, menaikkan medan magnet B secara moderat memangkas volume plasma drastis; tantangan beralih ke tegangan mekanis Lorentz pada kumparan dan beban dinding neutron q_n yang lebih padat.</li>
+    <li>Sesuai hukum skala P_F ∝ β² B⁴ V_p, menaikkan medan magnet B secara moderat memangkas volume plasma drastis.</li>
+    <li>Tantangan beralih ke tegangan mekanis Lorentz pada kumparan dan beban dinding neutron q_n yang lebih padat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2586,10 +2603,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>kepadatan plasma MCF sekitar 10⁻⁶ kali kepadatan udara.</li>
-    <li>massa bahan bakar aktif hanya hitungan gram.</li>
-    <li>setiap gangguan pendinginan atau kontaminasi dinding seketika mendinginkan plasma di bawah suhu nyala.</li>
-    <li>tidak ada mekanisme reaksi berantai eksponensial seperti fisi.</li>
+    <li>Kepadatan plasma MCF sekitar 10⁻⁶ kali kepadatan udara.</li>
+    <li>Massa bahan bakar aktif hanya hitungan gram.</li>
+    <li>Setiap gangguan pendinginan atau kontaminasi dinding seketika mendinginkan plasma di bawah suhu nyala.</li>
+    <li>Tidak ada mekanisme reaksi berantai eksponensial seperti fisi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2622,10 +2639,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaksi D–T memang tidak menghasilkan produk fisi berumur jutaan tahun seperti Pu-239.</li>
-    <li>tetapi neutron 14,1 MeV mengaktifkan struktur baja.</li>
-    <li>selain itu tritium adalah gas radioaktif pemancar beta (T_1/2 = 12,3 tahun).</li>
-    <li>desain rendah aktivasi memangkas masa simpan limbah ke kisaran ~100 tahun.</li>
+    <li>Reaksi D–T memang tidak menghasilkan produk fisi berumur jutaan tahun seperti Pu-239.</li>
+    <li>Tetapi neutron 14,1 MeV mengaktifkan struktur baja.</li>
+    <li>Selain itu tritium adalah gas radioaktif pemancar beta (T_1/2 = 12,3 tahun).</li>
+    <li>Desain rendah aktivasi memangkas masa simpan limbah ke kisaran ~100 tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2658,7 +2675,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>laporan berita sering merayakan Q_target lebih dari 1 (break-even target laser) tanpa menghitung efisiensi wall-plug driver (yang bisa hanya 0,5–10%); untuk pembangkit listrik komersial dibutuhkan Q_sci minimal 15–30 dengan efisiensi driver/pemanas tinggi dan siklus termal ~40%.</li>
+    <li>Laporan berita sering merayakan Q_target lebih dari 1 (break-even target laser) tanpa menghitung efisiensi wall-plug driver (yang bisa hanya 0,5–10%).</li>
+    <li>Untuk pembangkit listrik komersial dibutuhkan Q_sci minimal 15–30 dengan efisiensi driver/pemanas tinggi dan siklus termal ~40%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2668,7 +2686,7 @@
   <p>Jika efisiensi wall-plug driver laser η_h = 0,01 (1%) dan Q_target = 1,5, maka rasio energi termal keluar terhadap listrik masuk hanya 1,5 × 0,01 = 0,015 (1,5%!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Q_sci = 1,5 dengan efisiensi listrik-ke-laser 1% dan efisiensi uap 40%, listrik keluar hanya 0,6% dari listrik yang dipakai menyalakan laser. Latihan: Jika η_h = 0,10 dan η_th = 0,40 (abaikan M = 1 dan P_aux), berapa Q_sci minimum agar listrik kotor menyamai listrik masuk? (Kunci: 1 / (0,10 × 0,40) = 25). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: Pada Q_sci = 1,5 dengan efisiensi listrik-ke-laser 1% dan efisiensi uap 40%, listrik keluar hanya 0,6% dari listrik yang dipakai menyalakan laser. Latihan: Jika η_h = 0,10 dan η_th = 0,40 (abaikan M = 1 dan P_aux), berapa Q_sci minimum agar listrik kotor menyamai listrik masuk? (Kunci: 1 / (0,10 × 0,40) = 25). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menampik pentingnya Q_target lebih dari 1 sebagai tonggak ilmiah penting fisika plasma.</p>
@@ -2691,9 +2709,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>pada suhu ruang (300 K ≈ 0,025 eV), energi termal 600.000 kali lebih rendah dari suhu fusi D–T (15 keV).</li>
-    <li>peluang penerowongan Coulomb exp(−2π η) menjadi nol praktis secara matematis.</li>
-    <li>eksperimen fusi dingin 1989 gagal direproduksi karena artefak kalorimetri.</li>
+    <li>Pada suhu ruang (300 K ≈ 0,025 eV), energi termal 600.000 kali lebih rendah dari suhu fusi D–T (15 keV).</li>
+    <li>Peluang penerowongan Coulomb exp(−2π η) menjadi nol praktis secara matematis.</li>
+    <li>Eksperimen fusi dingin 1989 gagal direproduksi karena artefak kalorimetri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2726,7 +2744,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>meskipun laut menyimpan cukup deuterium untuk jutaan tahun, reaksi generasi pertama D–T membutuhkan tritium yang harus dibiakkan dari litium-6; cadangan litium darat memang cukup untuk ribuan tahun namun harus diproses, dimurnikan, dan bersaing dengan industri baterai.</li>
+    <li>Meskipun laut menyimpan cukup deuterium untuk jutaan tahun, reaksi generasi pertama D–T membutuhkan tritium yang harus dibiakkan dari litium-6.</li>
+    <li>Cadangan litium darat memang cukup untuk ribuan tahun namun harus diproses, dimurnikan, dan bersaing dengan industri baterai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2770,7 +2789,7 @@
     <li>1 keV / k_B = 1,160 45 × 10⁷ K.</li>
     <li>1 MeV = 1,602 18 × 10⁻¹³ J.</li>
     <li>1 u = 931,494 MeV/c² = 1,660 54 × 10⁻²⁷ kg.</li>
-    <li>kesalahan paling sering ialah lupa faktor 10³ antara eV dan keV atau antara J dan MJ.</li>
+    <li>Kesalahan paling sering ialah lupa faktor 10³ antara eV dan keV atau antara J dan MJ.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2803,7 +2822,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>di literatur fusi, n T τ_E sering ditulis dalam keV·s·m⁻³ atau 10²¹ keV·s·m⁻³, dan kadang dalam atm·s; mengetahui faktor konversi mencegah salah baca syarat penyalaan.</li>
+    <li>Di literatur fusi, n T τ_E sering ditulis dalam keV·s·m⁻³ atau 10²¹ keV·s·m⁻³, dan kadang dalam atm·s.</li>
+    <li>Mengetahui faktor konversi mencegah salah baca syarat penyalaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2836,17 +2856,18 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>pada reaksi A + B → C + D dari keadaan mendekati diam, p_C = −p_D sehingga E_C / E_D = m_D / m_C dan E_C + E_D = Q; uji cepat ini langsung menangkap salah ketik energi neutron atau partikel alfa.</li>
+    <li>Pada reaksi A + B → C + D dari keadaan mendekati diam, p_C = −p_D sehingga E_C / E_D = m_D / m_C dan E_C + E_D = Q.</li>
+    <li>Uji cepat ini langsung menangkap salah ketik energi neutron atau partikel alfa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>E_C = Q × m_D / (m_C + m_D), E_D = Q × m_C / (m_C + m_D).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk D–T: m_α ≈ 4 u, m_n ≈ 1 u → E_n = 17,6 × (4/5) = 14,08 MeV ≈ 14,1 MeV; E_α = 17,6 × (1/5) = 3,52 MeV ≈ 3,5 MeV.</p>
+  <p>Prinsip ini juga memverifikasi cabang reaksi selimut dan aneutronik ringan sebelum dihitung ke daya total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk cabang D–D → ³He + n (Q = 3,27 MeV), m_He3 ≈ 3 u dan m_n ≈ 1 u, maka E_n = 3,27 × (3/4) = 2,45 MeV dan E_He3 = 0,82 MeV. Latihan: Lakukan uji konservasi yang sama untuk cabang D–D → T + p (Q = 4,03 MeV; m_T ≈ 3 u, m_p ≈ 1 u). (Kunci: E_p ≈ 3,02 MeV; E_T ≈ 1,01 MeV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Contoh: Untuk reaksi pembiakan selimut ⁶Li(n,α)T (Q = 4,78 MeV), dengan m_α ≈ 4 u dan m_T ≈ 3 u, diperoleh E_T = 4,78 × (4/7) ≈ 2,73 MeV dan E_α = 4,78 × (3/7) ≈ 2,05 MeV. Latihan: Lakukan uji konservasi dua-benda untuk reaksi p + ⁶Li → ³He + ⁴He (Q = 4,02 MeV; m_He3 ≈ 3 u, m_α ≈ 4 u). (Kunci: E_He3 ≈ 2,30 MeV; E_α ≈ 1,72 MeV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Koreksi massa akurat (bukan bilangan bulat) mengubah angka di digit ketiga desimal.</p>
@@ -2869,10 +2890,10 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>untuk plasma 50–50 D–T, rapat daya fusi p_fus = (1/4) n² ⟨σv⟩ E_fus.</li>
-    <li>di T = 15 keV, ⟨σv⟩ ≈ 2,8 × 10⁻²² m³/s.</li>
-    <li>pada n = 10²⁰ m⁻³, p_fus bernilai sekitar 2 MW/m³.</li>
-    <li>angka ratusan MW/m³ hanya mungkin di B sangat tinggi atau ICF.</li>
+    <li>Untuk plasma 50–50 D–T, rapat daya fusi p_fus = (1/4) n² ⟨σv⟩ E_fus.</li>
+    <li>Di T = 15 keV, ⟨σv⟩ ≈ 2,8 × 10⁻²² m³/s.</li>
+    <li>Pada n = 10²⁰ m⁻³, p_fus bernilai sekitar 2 MW/m³.</li>
+    <li>Angka ratusan MW/m³ hanya mungkin di B sangat tinggi atau ICF.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2905,7 +2926,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>verifikasi konsistensi nilai Q = 10 (500 MW / 50 MW, lebih dari 300 s), Q = 5 (steady-state), triple product lebih dari 3 × 10²¹ keV·s·m⁻³, energi D–T 17,6 MeV (3,5 + 14,1 MeV), serta konstanta fisik NIST CODATA 2022.</li>
+    <li>Verifikasi konsistensi nilai Q = 10 (500 MW / 50 MW, lebih dari 300 s), Q = 5 (steady-state), triple product lebih dari 3 × 10²¹ keV·s·m⁻³, energi D–T 17,6 MeV (3,5 + 14,1 MeV), serta konstanta fisik NIST CODATA 2022.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2945,7 +2966,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>diketahui P_heat = 60 MW, daya hilang transport P_loss = 100 MW, daya radiasi P_rad = 40 MW pada kondisi tunak (dW/dt = 0); dicari P_α, P_fus, Q, dan f_α.</li>
+    <li>Diketahui P_heat = 60 MW, daya hilang transport P_loss = 100 MW, daya radiasi P_rad = 40 MW pada kondisi tunak (dW/dt = 0).</li>
+    <li>Dicari P_α, P_fus, Q, dan f_α.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2978,9 +3000,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaktor awal tanpa abu (f_He = 0) beroperasi di P_fus = 500 MW.</li>
-    <li>kemudian f_He naik ke 0,08 pada n_e dan T tetap.</li>
-    <li>dicari daya fusi baru dan kenaikan B yang diperlukan (pada β tetap) untuk mengembalikan daya ke 500 MW.</li>
+    <li>Reaktor awal tanpa abu (f_He = 0) beroperasi di P_fus = 500 MW.</li>
+    <li>Kemudian f_He naik ke 0,08 pada n_e dan T tetap.</li>
+    <li>Dicari daya fusi baru dan kenaikan B yang diperlukan (pada β tetap) untuk mengembalikan daya ke 500 MW.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3013,7 +3035,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>sebuah pembangkit ICF memakai kapsul D–T bermassa 3 mg yang terkompresi hingga ρR = 4 g/cm²; dicari fraksi bakar f_b, energi fusi per pulsa E_target, dan frekuensi tembakan untuk mencapai P_fus = 1.800 MW.</li>
+    <li>Sebuah pembangkit ICF memakai kapsul D–T bermassa 3 mg yang terkompresi hingga ρR = 4 g/cm².</li>
+    <li>Dicari fraksi bakar f_b, energi fusi per pulsa E_target, dan frekuensi tembakan untuk mencapai P_fus = 1.800 MW.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3023,7 +3046,7 @@
   <p>Pastikan satuan energi dalam MJ dan daya dalam MW (MJ/s) sebelum membagi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f_b = 4 / (4 + 6) = 0,40 (40%). E_target = 0,40 × 3 × 338 = 405,6 MJ per tembakan. Untuk 1.800 MW, f_rep = 1.800 / 405,6 ≈ 4,44 Hz. Latihan: Jika massa kapsul diturunkan ke 1,5 mg dengan ρR = 3 g/cm², berapa f_b, E_target, dan f_rep untuk P_fus = 1.000 MW? (Kunci: f_b = 0,333; E_target = 169 MJ; f_rep ≈ 5,92 Hz). (Sumber: ITER Engineering Basis Handbook (2026), Vol. 1 Ch. 4: The Role and Distinctive Features of ITER (iter.org)).</p>
+  <p>Contoh: f_b = 4 / (4 + 6) = 0,40 (40%). E_target = 0,40 × 3 × 338 = 405,6 MJ per tembakan. Untuk 1.800 MW, f_rep = 1.800 / 405,6 ≈ 4,44 Hz. Latihan: Jika massa kapsul diturunkan ke 1,5 mg dengan ρR = 3 g/cm², berapa f_b, E_target, dan f_rep untuk P_fus = 1.000 MW? (Kunci: f_b = 0,333; E_target = 169 MJ; f_rep ≈ 5,92 Hz). (Sumber: IAEA (2012), Fusion Physics, STI/PUB/1562, Vienna (iaea.org)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memperhitungkan energi laser yang hilang menjadi sinar-X atau pantulan.</p>
@@ -3046,7 +3069,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>reaktor fusi D–T berbentuk torus memiliki luas dinding A_wall = 500 m² dan P_fus = 1.250 MW; dicari beban dinding neutron q_n, fluks neutron, dan tebal perisai untuk menurunkan fluks sebesar faktor 10⁷ (λ_att = 8,5 cm).</li>
+    <li>Reaktor fusi D–T berbentuk torus memiliki luas dinding A_wall = 500 m² dan P_fus = 1.250 MW.</li>
+    <li>Dicari beban dinding neutron q_n, fluks neutron, dan tebal perisai untuk menurunkan fluks sebesar faktor 10⁷ (λ_att = 8,5 cm).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3079,17 +3103,17 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>pada kepadatan elektron yang sama dan suhu mendekati optimum masing-masing, bandingkan rasio Z_eff² antara D–T (Z_eff = 1,0) dan p–¹¹B stoikiometris (ε = 0,2, Z_eff = 3,0) serta faktor tambahan √T dari P_brem ∝ n_e² Z_eff² √T_e.</li>
+    <li>Pada kepadatan elektron yang sama dan suhu mendekati optimum masing-masing, bandingkan rasio Z_eff (pangkat satu!) antara D–T (Z_eff = 1,0) dan p–¹¹B stoikiometris (ε = 0,2, Z_eff = 3,0) serta faktor tambahan √T dari P_brem ∝ n_e² Z_eff √T_e.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P_brem ∝ Z_eff² √T_e.</p>
+  <p>P_brem ∝ n_e² Z_eff √T_e.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio P_brem(p–¹¹B) / P_brem(D–T) = (Z_eff2 / Z_eff1)² × √(T_e2 / T_e1).</p>
+  <p>Rasio P_brem(p–¹¹B) / P_brem(D–T) = (Z_eff2 / Z_eff1) × √(T_e2 / T_e1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada T_DT = 15 keV dan T_pB = 150 keV (10× lebih panas), rasio Bremsstrahlung ialah (3/1)² × √10 = 9 × 3,16 ≈ 28,5 kali lebih tinggi! Latihan: Hitung rasio kenaikan Bremsstrahlung bila T_pB = 240 keV terhadap T_DT = 15 keV dengan Z_eff = 2,5. (Kunci: 2,5² × √16 = 6,25 × 4 = 25×). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
+  <p>Contoh: Pada T_DT = 15 keV dan T_pB = 150 keV (10× lebih panas), rasio Bremsstrahlung ialah (3/1) × √10 ≈ 9,49 kali lebih tinggi! Latihan: Hitung rasio kenaikan Bremsstrahlung bila T_pB = 240 keV terhadap T_DT = 15 keV dengan Z_eff = 2,5. (Kunci: 2,5 × √16 = 10,0×). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pendekatan ini belum mencakup keuntungan mode non-termal T_i ≫ T_e.</p>
@@ -3098,7 +3122,7 @@
   <p>Menutup seluruh rangkaian latihan kuantitatif sebelum kesimpulan dan transisi buku.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Membandingkan daya fusi p–¹¹B hanya dari ketiadaan neutron tanpa memperhitungkan penalti Z_eff².</p>
+  <p>Membandingkan daya fusi p–¹¹B hanya dari ketiadaan neutron tanpa memperhitungkan penalti Z_eff dan √T_e.</p>
 
   </details>
 
@@ -3119,11 +3143,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>lima fondasi wajib: defek massa menghasilkan 17,6 MeV (20% alfa, 80% neutron).</li>
-    <li>puncak Gamow mengoptimalkan ⟨σv⟩.</li>
-    <li>kriteria Lawson nTτ_E lebih dari 3 × 10²¹ keV·s·m⁻³.</li>
+    <li>Lima fondasi wajib: defek massa menghasilkan 17,6 MeV (20% alfa, 80% neutron).</li>
+    <li>Puncak Gamow mengoptimalkan ⟨σv⟩.</li>
+    <li>Kriteria Lawson nTτ_E lebih dari 3 × 10²¹ keV·s·m⁻³.</li>
     <li>Q = 5 P_α / P_heat memisahkan break-even ilmiah dari listrik bersih.</li>
-    <li>neutron 14,1 MeV mendikte batas rekayasa material dan perisai.</li>
+    <li>Neutron 14,1 MeV mendikte batas rekayasa material dan perisai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3156,13 +3180,13 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>membedakan reaksi D–T dan D–D.</li>
-    <li>menjelaskan kebutuhan pembiakan tritium.</li>
-    <li>menghitung produk triple Lawson.</li>
-    <li>mengonversi Q_sci ke Q_eng.</li>
-    <li>memahami faktor peaking profil dan abu helium.</li>
-    <li>membedakan burning plasma dan ignition.</li>
-    <li>menghitung q_n.</li>
+    <li>Membedakan reaksi D–T dan D–D.</li>
+    <li>Menjelaskan kebutuhan pembiakan tritium.</li>
+    <li>Menghitung produk triple Lawson.</li>
+    <li>Mengonversi Q_sci ke Q_eng.</li>
+    <li>Memahami faktor peaking profil dan abu helium.</li>
+    <li>Membedakan burning plasma dan ignition.</li>
+    <li>Menghitung q_n.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3195,9 +3219,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>tahap 1 (eksperimen burning plasma seperti ITER): membuktikan Q = 10 berpulsa dan Q = 5 stasioner serta integrasi sistem.</li>
-    <li>tahap 2 (DEMO): membuktikan listrik bersih kontinu, pembiakan tritium mandiri TBR lebih dari 1,05, dan ketahanan material dpa tinggi.</li>
-    <li>tahap 3: skala ekonomi komersial.</li>
+    <li>Tahap 1 (eksperimen burning plasma seperti ITER): membuktikan Q = 10 berpulsa dan Q = 5 stasioner serta integrasi sistem.</li>
+    <li>Tahap 2 (DEMO): membuktikan listrik bersih kontinu, pembiakan tritium mandiri TBR lebih dari 1,05, dan ketahanan material dpa tinggi.</li>
+    <li>Tahap 3: skala ekonomi komersial.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3230,7 +3254,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>di Buku 20 kita telah memperlakukan plasma sebagai volume dengan parameter n, T, τ_E, dan β; di Buku 21 kita akan membuka bagaimana medan magnet toroidal dan poloidal dipilin menjadi permukaan fluks magnetik, apa itu faktor keselamatan q, bagaimana arus plasma diinduksi transformator solenoid, serta desain rinci ITER.</li>
+    <li>Di Buku 20 kita telah memperlakukan plasma sebagai volume dengan parameter n, T, τ_E, dan β.</li>
+    <li>Di Buku 21 kita akan membuka bagaimana medan magnet toroidal dan poloidal dipilin menjadi permukaan fluks magnetik, apa itu faktor keselamatan q, bagaimana arus plasma diinduksi transformator solenoid, serta desain rinci ITER.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3263,9 +3288,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>seluruh konstanta fisik dasar harus mengacu NIST CODATA 2022 (SP 961); parameter desain, Q, burning plasma, dan misi teknis ITER merujuk pada ITER Engineering Basis Handbook (2026) Vol.</li>
-    <li>1 Ch.</li>
-    <li>4 serta laporan teknis resmi ITER.</li>
+    <li>Seluruh konstanta fisik dasar harus mengacu NIST CODATA 2022 (SP 961).</li>
+    <li>Parameter desain, Q, burning plasma, dan misi teknis ITER merujuk pada ITER Engineering Basis Handbook (2026) Vol. 1 Ch. 4 serta laporan teknis resmi ITER.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
