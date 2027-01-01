@@ -2,5760 +2,3387 @@
 
 <h2>Daftar Bab Buku 29</h2>
 
-<p><strong>Batas Cakupan:</strong> Minimal mass neutrino; PMNS matrix; seesaw mechanism; eksperimen neutrino (T2K, NOvA, DUNE); implikasi unifikasi. TIDAK membahas neutrino kosmik (di cabang Astropartikel)</p>
+<p><strong>Batas Cakupan:</strong> Minimal mass neutrino; PMNS matrix; seesaw mechanism; eksperimen neutrino (T2K, NOvA, DUNE); implikasi unifikasi. TIDAK membahas neutrino kosmik (di cabang Astropartikel).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+
+<ol>
+
+  <li>Griffiths, D. J. (2008). <em>Introduction to Elementary Particles</em> (2nd rev. ed.). Wiley-VCH. ISBN 978-3-527-40601-2. <a href="https://www.wiley.com/en-us/shop/general-physics/introduction-to-elementary-particles-2nd-revised-edition-p-9783527406012">https://www.wiley.com/en-us/shop/general-physics/introduction-to-elementary-particles-2nd-revised-edition-p-9783527406012</a></li>
+
+  <li>Thomson, M. (2013). <em>Modern Particle Physics</em>. Cambridge University Press. ISBN 978-1-107-03426-6. <a href="https://www.cambridge.org/highereducation/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948">https://www.cambridge.org/highereducation/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948</a></li>
+
+  <li>Halzen, F., &amp; Martin, A. D. (1984). <em>Quarks and Leptons: An Introductory Course in Modern Particle Physics</em>. Wiley. ISBN 978-0-471-88741-6. <a href="https://bookshopnow.com/products/quarks-and-leptons-an-introductory-course-in-modern-particle-physics">https://bookshopnow.com/products/quarks-and-leptons-an-introductory-course-in-modern-particle-physics</a></li>
+
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar</h2></summary>
+<summary><h2>Bab 1: Pengantar Neutrino dan Paradoks Model Standar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan sifat dasar neutrino, sejarah penemuannya, serta alasan mengapa massa neutrino menandai fisika melampaui Model Standar.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Hipotesis Pauli dan penemuan Cowan-Reines</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan bagaimana peluruhan beta melahirkan hipotesis neutrino (1930) hingga deteksi reaktor pertamanya (1956).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Spektrum kontinu elektron pada peluruhan beta</li>
+    <li>Kelebihan energi dibawa partikel netral sangat ringan</li>
+    <li>Reaksi invers beta: ν̄_e + p → n + e⁺</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Neutrino adalah fermion netral berinteraksi lemah yang hadir dalam tiga rasa (ν_e, ν_μ, ν_τ) tanpa muatan listrik maupun warna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>p + ν̄_e → n + e⁺ (ambang energi E_ν ≥ 1,806 MeV). Langkah: hitung ambang energi dari selisih massa (m_n + m_e - m_p).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Δm = 939,565 + 0,511 - 938,272 = 1,804 MeV (ambang praktis ~1,806 MeV termasuk recoil neutron). Latihan: Mengapa detektor Cowan-Reines menggunakan kadmium terlarut dalam air? Kunci: Kadmium menangkap neutron terlambat sehingga menghasilkan sinyal koinsidensi ganda bersama anihilasi positron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas neutrino kosmik (cabang Astropartikel).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Fondasi sejarah dan fisik seluruh buku. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11 & 13</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Tiga rasa neutrino dan uji jumlah generasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan penemuan ν_μ (1962), ν_τ (2000), dan hasil LEP N_ν ≈ 3.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>ν_e berpasangan dengan elektron, ν_μ dengan muon, ν_τ dengan tau</li>
+    <li>Hasil lebar peluruhan Z di LEP menetapkan N_ν = 2,984 ± 0,008</li>
+    <li>Hanya berlaku bagi neutrino aktif ringan (m_ν &lt; m_Z/2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Neutrino aktif adalah tiga generasi neutrino tangan-kiri yang merasakan interaksi lemah melalui boson W± dan Z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>N_ν = Γ_Z(inv) / Γ_νν^SM. Langkah: verifikasi jumlah generasi neutrino yang berinteraksi lemah dengan Z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Lebar tak terlihat Z ≈ 499 MeV dibagi Γ_νν^SM ≈ 167,2 MeV memberi N_ν ≈ 2,98. Latihan: Apakah hasil LEP melarang keberadaan neutrino steril yang tidak berinteraksi dengan boson Z? Kunci: Tidak, karena neutrino steril tidak menyumbang pada Γ_Z(inv).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Neutrino steril dibahas singkat sebagai kandidat di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar tabel rasa neutrino. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11 & 13</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>C. Mengapa Model Standar minimal memprediksi m_ν = 0</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar.</p>
+  <p>Menunjukkan bahwa ketiadaan neutrino tangan-kanan ν_R menghalangi pembentukan suku massa Yukawa Dirac.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Suku massa Dirac membutuhkan pasangan ψ̄_L ψ_R</li>
+    <li>Model Standar minimal hanya memuat ν_L</li>
+    <li>Simetri bilangan lepton L otomatis kekal di SM minimal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Helisitas adalah proyeksi spin partikel terhadap arah momentumnya; dalam SM minimal seluruh neutrino teramati berhelisitas kiri (h = -1/2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>m_D (ν̄_L ν_R + ν̄_R ν_L). Langkah: periksa apakah ν_R ada dalam konten medan Model Standar minimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Karena ν_R absen dalam SM minimal, tidak ada suku Yukawa yang memberi massa pada neutrino saat medan Higgs memperoleh VEV. Latihan: Apakah pelanggaran bilangan lepton rasa (seperti osilasi ν_μ → ν_e) diperbolehkan bila m_ν = 0? Kunci: Tidak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulang penurunan Lagrangian EW BB28.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Motivasi BSM utama. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11 & 13</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Bukti eksperimen pertama: defisit surya dan atmosfer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menempatkan masalah neutrino surya (Homestake, Kamiokande) dan anomali atmosfer (Super-K 1998) sebagai bukti osilasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Homestake hanya mengukur ~1/3 fluks ν_e surya yang diprediksi model matahari</li>
+    <li>Super-Kamiokande (1998) membuktikan defisit ν_μ atmosfer bergantung sudut zenit</li>
+    <li>SNO (2001) membuktikan fluks total ketiga rasa sesuai model matahari</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Osilasi neutrino adalah fenomena kuantum di mana neutrino yang diproduksi sebagai satu rasa berubah menjadi rasa lain saat merambat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>R = (ν_μ / ν_e)_data / (ν_μ / ν_e)_MC. Langkah: bandingkan fluks ν_μ dari atas (L pendek) dan dari bawah menembus bumi (L panjang).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di Super-K, neutrino atmosfer dari bawah menempuh L ≈ 12.700 km sehingga sebagian besar ν_μ berosilasi menjadi ν_τ, sedangkan yang dari atas (L ≈ 20 km) belum sempat berosilasi. Latihan: Mengapa SNO menggunakan air berat (D₂O)? Kunci: Reaksi arus netral (NC) pada deuterium mendeteksi ketiga rasa ν_e, ν_μ, ν_τ secara setara.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas neutrino ekstragalaktik atau supernova (Astropartikel).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penghargaan Nobel Fisika 2015. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11 & 13</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Skala massa neutrino yang luar biasa kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan batas atas massa neutrino (&lt; 0,8 eV) terhadap fermion bermuatan lainnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Batas langsung KATRIN: m_νe &lt; 0,45-0,8 eV (90% CL)</li>
+    <li>Selisih kuadrat massa dari osilasi: Δm²₂₁ ≈ 7,5×10⁻⁵ eV², |Δm²₃₁| ≈ 2,5×10⁻³ eV²</li>
+    <li>Setidaknya enam orde magnitudo lebih ringan dari elektron (511 keV)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas absolut massa neutrino adalah batas atas energi massa diam yang diukur dari kinematika peluruhan beta, berbeda dari selisih kuadrat massa osilasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_e / m_ν &gt; 5,11×10⁵ / 0,8 ≈ 6,4 × 10⁵. Langkah: bandingkan kopling Yukawa efektif jika neutrino berupa partikel Dirac biasa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk menghasilkan m_ν = 0,05 eV lewat mekanisme Higgs biasa, dibutuhkan y_ν = √2 × 5×10⁻¹¹ / 246 ≈ 2,9 × 10⁻¹³. Latihan: Hitung rasio y_t / y_ν untuk m_t = 173 GeV dan m_ν = 0,05 eV. Kunci: ≈ 3,5 × 10¹².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas kosmologi Σm_ν disebut ringkas tanpa derivasi CMB.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: neutrino Massa dan Oscillation: Melampaui Model Standar untuk dipakai pada bab berikutnya, "Studi kasus: seesaw mechanism pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Alasan mengapa mekanisme seesaw sangat menarik. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11 & 13</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batas cakupan buku dan hubungan dengan BB28</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menegaskan fokus buku pada mekanisme massa, PMNS, seesaw, eksperimen berkas/reaktor, serta memisahkan neutrino kosmik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tercakup: massa minimal, PMNS, seesaw, T2K, NOvA, DUNE, unifikasi</li>
+    <li>Di luar cakupan: neutrino kosmik berenergi tinggi IceCube dan neutrino CMB</li>
+    <li>Lanjutan langsung dari batas Model Standar di BB28</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Neutrino terestrial adalah neutrino yang diproduksi oleh reaktor, pemercepat, atau interaksi sinar kosmik lokal di atmosfer bumi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skala energi terestrial utama: ~MeV (reaktor) hingga ~GeV (T2K, NOvA, DUNE). Langkah: cocokkan energi E dan jarak L terhadap rasio L/E ≈ 500 km/GeV.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada DUNE (L = 1.300 km), puncak osilasi pertama berada di sekitar E ≈ 2,6 GeV. Latihan: Berapa L/E ideal untuk eksperimen T2K (L = 295 km, E ≈ 0,6 GeV)? Kunci: ≈ 492 km/GeV.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas neutrino kosmik (cabang Astropartikel).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga fokus seluruh 20 bab. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11 & 13</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Studi kasus: seesaw mechanism pada sistem nyata</h2></summary>
+<summary><h2>Bab 2: Matematika Dasar Osilasi Neutrino Dua Rasa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar seesaw mechanism; Mekanisme seesaw mechanism langkah demi langkah; Penerapan seesaw mechanism pada kasus nyata; Teknik pengukuran yang terkait dengan seesaw mechanism. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: seesaw mechanism pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus probabilitas osilasi dua rasa secara transparan menggunakan superposisi keadaan kuantum.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar seesaw mechanism</h3></summary>
+  <summary><h3>A. Basis eigen rasa versus basis eigen massa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian studi kasus: seesaw mechanism pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan keadaan interaksi lemah |ν_α⟩ dari keadaan propagasi Hamiltonian bebas |ν_i⟩.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: seesaw mechanism pada sistem nyata</li>
-    <li>Pokok hubungan dasar seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>|ν_e⟩ = cos θ |ν₁⟩ + sin θ |ν₂⟩</li>
+    <li>|ν_μ⟩ = -sin θ |ν₁⟩ + cos θ |ν₂⟩</li>
+    <li>Sudut pencampuran θ menentukan kedalaman osilasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: seesaw mechanism pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Eigen massa adalah keadaan partikel yang merambat dengan fase kuantum pasti e^(-i E_i t); eigen rasa adalah keadaan yang terikat pada boson W±.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>|ν_α⟩ = ∑_i U*_αi |ν_i⟩. Langkah: tulis superposisi rasa awal pada t = 0 sebagai kombinasi linear eigen massa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika θ = 45° (pencampuran maksimal), maka |ν_e⟩ = (|ν₁⟩ + |ν₂⟩)/√2 sehingga kedua komponen massa memiliki peluang awal 50%. Latihan: Berapa peluang awal menemukan |ν₁⟩ di dalam |ν_e⟩ jika θ = 33,5°? Kunci: cos²(33,5°) ≈ 0,695.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: seesaw mechanism pada sistem nyata. Ruang subbab berikutnya ("Mekanisme seesaw mechanism langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kasus dua rasa sebagai fondasi intuitif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seesaw mechanism meletakkan bekal bagi seluruh rangkaian studi kasus: seesaw mechanism pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme seesaw mechanism langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: seesaw mechanism pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Prasyarat langsung menuju matriks PMNS 3×3. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme seesaw mechanism langkah demi langkah</h3></summary>
+  <summary><h3>B. Evolusi waktu dan beda fase relativistik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian studi kasus: seesaw mechanism pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung beda fase Δφ antara dua komponen massa yang merambat sejauh L pada energi E.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme seesaw mechanism langkah demi langkah dalam studi kasus: seesaw mechanism pada sistem nyata</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>E_i = √(p² + m_i²) ≈ p + m_i²/(2E)</li>
+    <li>Dalam satuan alami, t ≈ L (karena v ≈ c)</li>
+    <li>Δφ = (E₂ - E₁) t ≈ Δm² L / (2E)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: seesaw mechanism pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Panjang osilasi L_osc adalah jarak tempuh di mana probabilitas perubahan rasa kembali persis ke nilai awalnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δφ/2 = 1,267 × Δm² (eV²) × L (km) / E (GeV). Langkah: gunakan faktor konversi praktis 1,267 untuk semua perhitungan cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: seesaw mechanism pada sistem nyata diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk Δm² = 2,5 × 10⁻³ eV², L = 295 km, dan E = 0,6 GeV, maka Δφ/2 = 1,267 × 2,5×10⁻³ × 295 / 0,6 ≈ 1,557 rad. Latihan: Nilai sin²(1,557 rad) berapa? Kunci: ≈ 1,000 (tepat di maksimum osilasi pertama!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: seesaw mechanism pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar seesaw mechanism") dan subbab berikutnya ("Penerapan seesaw mechanism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi gelombang datar tanpa paket gelombang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan seesaw mechanism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: seesaw mechanism pada sistem nyata dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada seesaw mechanism, kekeliruan khas pembaca adalah tertukar antara seesaw mechanism dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Rumus kerja paling sering dipakai di seluruh buku. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan seesaw mechanism pada kasus nyata</h3></summary>
+  <summary><h3>C. Probabilitas osilasi P(ν_α → ν_β) dan survival</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian studi kasus: seesaw mechanism pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan rumus terkenal sin²(2θ) sin²(1,267 Δm² L/E) beserta pengecekan konservasi peluang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan seesaw mechanism pada kasus nyata dalam studi kasus: seesaw mechanism pada sistem nyata</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>P(ν_e → ν_μ) = sin²(2θ) sin²(1,267 Δm² L/E)</li>
+    <li>P(ν_e → ν_e) = 1 - P(ν_e → ν_μ)</li>
+    <li>Tanpa osilasi bila θ = 0 atau Δm² = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: seesaw mechanism pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Probabilitas survival adalah peluang menemukan neutrino tetap dalam rasa asalnya setelah menempuh jarak L.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>L_osc (km) = 2,48 × E (GeV) / Δm² (eV²). Langkah: evaluasi kapan argumen sinus mencapai π/2 (maksimum pertama di L_osc/2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: seesaw mechanism pada sistem nyata yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika Δm² = 7,5 × 10⁻⁵ eV² dan E = 3 MeV (0,003 GeV), maka L_osc = 2,48 × 0,003 / 7,5×10⁻⁵ ≈ 99 km (maksimum pertama di ~50 km). Latihan: Hitung P(ν_e → ν_μ) pada L = L_osc/2 jika sin²(2θ) = 0,85. Kunci: 0,85.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: seesaw mechanism pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme seesaw mechanism langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi osilasi vakum tanpa efek materi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme seesaw mechanism langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada seesaw mechanism ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dipakai di Bab 3 hingga Bab 12. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan seesaw mechanism</h3></summary>
+  <summary><h3>D. Mengapa osilasi hanya mengukur Δm² bukan massa absolut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian studi kasus: seesaw mechanism pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa fase global e^(-i m₁² L / 2E) menghilang saat mengambil kuadrat amplitudo.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan seesaw mechanism dalam studi kasus: seesaw mechanism pada sistem nyata</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hanya beda fase (m₂² - m₁²) yang masuk ke |A|²</li>
+    <li>Menggeser m₁ dan m₂ dengan konstanta sama tetap mengubah Δm² karena kuadratik</li>
+    <li>Tanda Δm² juga tak terlihat pada osilasi vakum dua rasa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: seesaw mechanism pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Invariansi fase global adalah sifat mekanika kuantum di mana pengalian fungsi gelombang dengan e^(iχ) tidak mengubah probabilitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Δm²₂₁ = m₂² - m₁². Langkah: sadari bahwa osilasi vakum dua rasa tidak membedakan m₂ &gt; m₁ dari m₁ &gt; m₂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pasangan massa (0,001; 0,009) eV dan (0,1000; 0,1004) eV sama-sama memiliki Δm² ≈ 8 × 10⁻⁵ eV². Latihan: Eksperimen jenis apa yang dibutuhkan untuk mengukur massa absolut neutrino? Kunci: Pengukuran titik ujung peluruhan beta seperti KATRIN atau peluruhan beta ganda tanpa neutrino.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: seesaw mechanism pada sistem nyata. Ruang subbab sebelumnya ("Penerapan seesaw mechanism pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek materi untuk menentukan tanda Δm² dibahas di Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan seesaw mechanism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: seesaw mechanism pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memahami batas informasi osilasi. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam seesaw mechanism</h3></summary>
+  <summary><h3>E. Efek rata-rata osilasi cepat (decoupling jarak jauh)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian studi kasus: seesaw mechanism pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa ketika Δm² L / E &gt;&gt; 1, suku sin²(Δφ/2) merata menjadi 1/2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam seesaw mechanism dalam studi kasus: seesaw mechanism pada sistem nyata</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Resolusi energi detektor terbatas mengaburkan puncak osilasi cepat</li>
+    <li>Nilai rata-rata ⟨sin²(Δφ/2)⟩ = 1/2</li>
+    <li>P(ν_e → ν_e) → 1 - (1/2) sin²(2θ)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: seesaw mechanism pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rata-rata osilasi (averaging) terjadi ketika variasi fase di dalam satu bin energi detektor melebihi 2π radian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>⟨P(ν_e → ν_μ)⟩ = (1/2) sin²(2θ). Langkah: gunakan untuk memperkirakan peluang osilasi jarak sangat jauh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: seesaw mechanism pada sistem nyata yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk θ = 45° (sin² 2θ = 1), rata-rata jarak jauh memberi peluang 50% tetap dan 50% berubah rasa. Latihan: Bila sin²(2θ) = 0,80, berapa peluang survival rata-rata jarak jauh? Kunci: 1 - 0,40 = 0,60.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: seesaw mechanism pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas koherensi panjang paket gelombang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: seesaw mechanism pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: PMNS matrix". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membantu analisis detektor reaktor jauh. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pendalaman: PMNS matrix</h2></summary>
+<summary><h2>Bab 3: Matriks PMNS dan Osilasi Tiga Rasa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian PMNS matrix dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model PMNS matrix; Salah tafsir yang lazim mengenai PMNS matrix; Pertanyaan terbuka terkait PMNS matrix. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: PMNS matrix sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas osilasi dua rasa ke kerangka lengkap tiga generasi menggunakan matriks uniter PMNS.</p>
 
   <details>
-  <summary><h3>A. Pengertian PMNS matrix dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Struktur dan parametrisasi standar matriks PMNS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian pendalaman: PMNS matrix. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PMNS matrix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun matriks U_PMNS 3×3 sebagai hasil kali tiga matriks rotasi (θ₁₂, θ₂₃, θ₁₃) dan fase CP δ_CP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian PMNS matrix dalam pendalaman: PMNS matrix</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>U = R₂₃(θ₂₃) × U₁₃(θ₁₃, δ_CP) × R₁₂(θ₁₂)</li>
+    <li>Tambahan dua fase Majorana (α₂₁, α₃₁) tidak berpengaruh pada osilasi</li>
+    <li>Mirip struktur CKM tetapi sudut pencampuran jauh lebih besar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Matriks Pontecorvo-Maki-Nakagawa-Sakata (PMNS) adalah matriks uniter 3×3 yang menghubungkan eigen rasa (ν_e, ν_μ, ν_τ) dengan eigen massa (ν₁, ν₂, ν₃).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>U_PMNS = [[c₁₂c₁₃, s₁₂c₁₃, s₁₃e^(-iδ)], ...]. Langkah: bandingkan besarnya sudut PMNS terhadap sudut kecil CKM.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Elemen terbesar di luar diagonal CKM hanya ~0,225, sedangkan di PMNS sin θ₂₃ ≈ 0,71 dan sin θ₁₂ ≈ 0,55. Latihan: Jika sin² θ₁₃ = 0,022, berapa perkiraan sudut θ₁₃? Kunci: θ₁₃ ≈ 8,5°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: PMNS matrix. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Parametrisasi fase Majorana ditinjau di Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PMNS matrix meletakkan bekal bagi seluruh rangkaian pendalaman: PMNS matrix. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Jantung teori osilasi tiga rasa. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model PMNS matrix</h3></summary>
+  <summary><h3>B. Nilai parameter osilasi global terkini</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian pendalaman: PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghimpun nilai acuan sudut θ₁₂, θ₂₃, θ₁₃, serta Δm²₂₁ dan |Δm²₃₁| dari kombinasi eksperimen dunia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: PMNS matrix</li>
-    <li>Pokok kegagalan model PMNS matrix pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>θ₁₂ ≈ 33,4° (sektor surya); Δm²₂₁ ≈ 7,41 × 10⁻⁵ eV²</li>
+    <li>θ₂₃ ≈ 49° (sektor atmosfer, mendekati 45°); |Δm²₃₁| ≈ 2,51 × 10⁻³ eV²</li>
+    <li>θ₁₃ ≈ 8,5° (sektor reaktor, terukur presisi Daya Bay)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada pendalaman: PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Parameter osilasi global diperoleh dari pencocokan serentak (global fit) data surya, atmosfer, reaktor, dan akselerator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio skala massa: |Δm²₃₁| / Δm²₂₁ ≈ 33,9. Langkah: gunakan rasio besar ini untuk memisahkan osilasi cepat (atmosfer) dan lambat (surya).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Karena |Δm²₃₁| ~ 34× lebih besar daripada Δm²₂₁, eksperimen jangka pendek seperti Daya Bay (L ~ 1,6 km) hampir murni peka terhadap θ₁₃. Latihan: Pada E = 4 MeV, di jarak L berapa osilasi θ₁₃ mencapai maksimum pertama? Kunci: L = 1,24 × 0,004 / 2,51×10⁻³ ≈ 1,98 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian PMNS matrix dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Parameter δ_CP masih memiliki ketidakpastian besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PMNS matrix dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
+  <p>Angka jangkar Bab 8-12. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai PMNS matrix</h3></summary>
+  <summary><h3>C. Masalah hierarki massa (Normal vs Inverted)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian pendalaman: PMNS matrix. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: PMNS matrix.</p>
+  <p>Menjelaskan dua urutan massa yang masih konsisten dengan data: m₁ &lt; m₂ &lt; m₃ (Normal) dan m₃ &lt; m₁ &lt; m₂ (Inverted).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PMNS matrix dalam pendalaman: PMNS matrix</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Δm²₂₁ &gt; 0 sudah pasti dari efek materi MSW di matahari</li>
+    <li>Tanda Δm²₃₁ (apakah ν₃ terberat atau teringan) belum pasti</li>
+    <li>Penting bagi eksperimen DUNE, JUNO, dan peluruhan beta ganda 0νββ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Urutan massa (mass ordering) menentukan apakah eigen massa ν₃ yang paling sedikit mengandung komponen ν_e merupakan yang terberat (Normal) atau teringan (Inverted).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>NO: Δm²₃₁ &gt; 0; IO: Δm²₃₂ &lt; 0. Langkah: petakan proporsi rasa |U_ei|² pada masing-masing tingkat massa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dalam urutan Normal, massa teringan m₁ dapat bernilai nol sehingga m₂ ≈ √(7,4×10⁻⁵) ≈ 0,0086 eV dan m₃ ≈ √(2,51×10⁻³) ≈ 0,050 eV. Latihan: Taksir jumlah total massa Σm_ν = m₁+m₂+m₃ untuk NO dengan m₁ = 0. Kunci: ≈ 0,059 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: PMNS matrix. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PMNS matrix") dan subbab berikutnya ("Pertanyaan terbuka terkait PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas implikasi struktur kosmologi CMB detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: PMNS matrix dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada PMNS matrix, kekeliruan khas pembaca adalah tertukar antara PMNS matrix dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pertanyaan kunci yang dikejar DUNE dan JUNO. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait PMNS matrix</h3></summary>
+  <summary><h3>D. Pelanggaran simetri CP di sektor lepton (δ_CP)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian pendalaman: PMNS matrix. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa perbandingan P(ν_μ → ν_e) dan P(ν̄_μ → ν̄_e) dapat membuka fase CP baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait PMNS matrix dalam pendalaman: PMNS matrix</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pada CPT invarian: P(ν_α → ν_β) = P(ν̄_β → ν̄_α)</li>
+    <li>Jika δ_CP ≠ 0, π maka P(ν_μ → ν_e) ≠ P(ν̄_μ → ν̄_e) di vakum</li>
+    <li>Invarian Jarlskog lepton J_CP jauh lebih besar potensinya dibanding kuark</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Asimetri CP A_CP = [P(ν_μ → ν_e) - P(ν̄_μ → ν̄_e)] / [P(ν_μ → ν_e) + P(ν̄_μ → ν̄_e)] mengukur perbedaan laju osilasi neutrino dan antineutrino.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>J_CP = (1/8) sin(2θ₁₂) sin(2θ₂₃) sin(2θ₁₃) cos θ₁₃ sin δ_CP. Langkah: hitung nilai maksimum |J_CP| saat sin δ_CP = ±1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan θ₁₂=33,4°, θ₂₃=45°, θ₁₃=8,5°, sin2θ₁₂≈0,92, sin2θ₂₃=1, sin2θ₁₃≈0,29, cosθ₁₃≈0,99 ⇒ |J_CP|_max ≈ 0,033 (sekitar 1.000× lebih besar dari kuark J_CKM ≈ 3×10⁻⁵!). Latihan: Nilai δ_CP berapa yang menghapus pelanggaran CP di osilasi? Kunci: δ_CP = 0° atau 180°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: PMNS matrix. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PMNS matrix") dan subbab berikutnya ("Sintesis sementara mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kaitan rinci ke leptogenesis dibahas di Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Target utama T2K, NOvA, dan DUNE. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai PMNS matrix</h3></summary>
+  <summary><h3>E. Perbandingan PMNS versus CKM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian pendalaman: PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan secara visual mengapa pencampuran lepton besar sementara pencampuran kuark hampir diagonal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai PMNS matrix dalam pendalaman: PMNS matrix</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>CKM: sudut kecil (~13°, 2,4°, 0,2°), mendekati matriks identitas</li>
+    <li>PMNS: sudut besar (~33°, 45°, 8,5°), sangat tidak diagonal</li>
+    <li>Salah satu petunjuk misteri fisika rasa (flavor puzzle)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Anarki flavor atau simetri diskrit (seperti μ-τ symmetry) adalah kerangka yang mencoba menjelaskan mengapa sudut θ₂₃ mendekati 45°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>|U_e3| ≈ 0,15 vs |V_ub| ≈ 0,0037. Langkah: bandingkan rasio elemen sudut jauh kedua matriks.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Rasio |U_e3| / |V_ub| ≈ 40 kali lebih besar pada sektor lepton dibanding kuark. Latihan: Apa konsekuensi jika sudut pencampuran lepton sekecil kuark? Kunci: Eksperimen osilasi neutrino akan jauh lebih sulit dideteksi karena amplitudo sin²(2θ) sangat kecil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan teori grup diskrit A₄/S₄ rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: PMNS matrix untuk dipakai pada bab berikutnya, "Implikasi unifikasi". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: PMNS matrix dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup perbandingan sektor kuark-lepton. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Implikasi unifikasi</h2></summary>
+<summary><h2>Bab 4: Pendekatan Eksperimen: Disappearance vs Appearance</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme implikasi unifikasi langkah demi langkah; Penerapan implikasi unifikasi pada kasus nyata; Batas keabsahan dan kegagalan model implikasi unifikasi; Pertanyaan terbuka terkait implikasi unifikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan implikasi unifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan strategi dua kanal pengukuran osilasi neutrino beserta keunggulan sinyal dan latarnya.</p>
 
   <details>
-  <summary><h3>A. Mekanisme implikasi unifikasi langkah demi langkah</h3></summary>
+  <summary><h3>A. Kanal disappearance (penghilangan rasa)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian implikasi unifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi unifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengukur berkurangnya jumlah neutrino rasa asal setelah menempuh jarak L dibanding prediksi tanpa osilasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme implikasi unifikasi langkah demi langkah dalam implikasi unifikasi</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Contoh: ν̄_e → ν̄_e (reaktor) dan ν_μ → ν_μ (T2K, MINOS, NOvA)</li>
+    <li>Keunggulan: laju kejadian besar dan statistik tinggi</li>
+    <li>Kelemahan: membutuhkan prediksi fluks awal sangat akurat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Eksperimen disappearance mengukur probabilitas survival P(ν_α → ν_α) untuk mendeteksi lembah kekurangan (dip) pada spektrum energi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>P(ν_μ → ν_μ) ≈ 1 - sin²(2θ₂₃) sin²(1,267 Δm²₃₁ L/E). Langkah: temukan energi E_dip di mana survival mencapai minimum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Di MINOS (L = 735 km, Δm²₃₁ = 2,5×10⁻³ eV²), lembah minimum pertama muncul di E_dip = 1,267 × 2,5×10⁻³ × 735 / (π/2) ≈ 1,48 GeV. Latihan: Jika sin²(2θ₂₃) = 0,98, berapa persen minimum survival pada E_dip? Kunci: 1 - 0,98 = 2%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam implikasi unifikasi. Ruang subbab berikutnya ("Penerapan implikasi unifikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peran near detector untuk menekan sistematis dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi unifikasi meletakkan bekal bagi seluruh rangkaian implikasi unifikasi. Ke depan, hasilnya diteruskan ke "Penerapan implikasi unifikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada implikasi unifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam implikasi unifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Strategi standar reaktor dan akselerator. Thomson (2013) Bab 12-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan implikasi unifikasi pada kasus nyata</h3></summary>
+  <summary><h3>B. Kanal appearance (kemunculan rasa baru)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam implikasi unifikasi.</p>
+  <p>Mencari kemunculan neutrino rasa baru yang hampir absen dari berkas awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan implikasi unifikasi pada kasus nyata dalam implikasi unifikasi</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Contoh: ν_μ → ν_e pada T2K, NOvA, dan DUNE</li>
+    <li>Sensitif terhadap θ₁₃, urutan massa, dan fase δ_CP</li>
+    <li>Dibatasi latar belakang kontaminasi ν_e intrinsik dan mis-identifikasi π⁰</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Eksperimen appearance mencari sinyal kelebihan partikel bermuatan rasa baru (misal elektron) dari berkas murni rasa lain (misal muon).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>P(ν_μ → ν_e) ≈ sin² θ₂₃ sin²(2θ₁₃) sin²(Δ₃₁). Langkah: evaluasi suku utama kemunculan sebelum koreksi interferensi δ_CP.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan sin² θ₂₃ ≈ 0,55 dan sin²(2θ₁₃) ≈ 0,085, peluang maksimum orde pertama hanya ≈ 4,7% (jauh lebih kecil dari disappearance ~98%). Latihan: Mengapa pion netral π⁰ menjadi latar belakang utama pada pencarian ν_e? Kunci: π⁰ meluruh menjadi 2 photon yang pancuran EM-nya dapat menyerupai pancuran elektron tunggal di detektor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam implikasi unifikasi. Ruang subbab sebelumnya ("Mekanisme implikasi unifikasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian algoritma rekonstruksi cincin Cherenkov.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi unifikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan implikasi unifikasi dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi unifikasi, kekeliruan khas pembaca adalah tertukar antara implikasi unifikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kunci penemuan δ_CP. Thomson (2013) Bab 12-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model implikasi unifikasi</h3></summary>
+  <summary><h3>C. Konsep berkas off-axis untuk mempersempit spektrum energi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam implikasi unifikasi.</p>
+  <p>Menjelaskan teknik menaruh detektor jauh sedikit miring (misal 2,5° di T2K) dari sumbu berkas pion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam implikasi unifikasi</li>
-    <li>Pokok kegagalan model implikasi unifikasi pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kinematika peluruhan π → μ + ν menghasilkan energi puncak sempit di sudut off-axis</li>
+    <li>Menurunkan fluks latar belakang energi tinggi (penekan latar NC π⁰)</li>
+    <li>Menyetel energi puncak tepat pada maksimum osilasi pertama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Berkas off-axis adalah konfigurasi di mana detektor ditempatkan pada sudut θ beberapa derajat dari sumbu utama peluruhan meson induk.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E_ν ≈ (0,43 E_π) / (1 + γ² θ²). Langkah: amati bahwa pada θ tetap, kenaikan E_π tidak menaikkan E_ν secara linear karena suku γ² θ² membatasinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada T2K (θ = 2,5° ≈ 0,044 rad), energi neutrino terkonsentrasi tajam di sekitar 0,6 GeV meski spektrum pion induknya lebar. Latihan: Apa konsekuensi negatif dari menggeser detektor lebih jauh off-axis? Kunci: Total intensitas fluks neutrino menurun sehingga butuh waktu ambil data lebih lama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam implikasi unifikasi. Ruang subbab sebelumnya ("Penerapan implikasi unifikasi pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan kinematika sudut laboratorium pion.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi unifikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan implikasi unifikasi dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Inovasi kunci T2K dan NOvA. Thomson (2013) Bab 12-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait implikasi unifikasi</h3></summary>
+  <summary><h3>D. Peran Near Detector (ND) dan Far Detector (FD)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam implikasi unifikasi.</p>
+  <p>Menjelaskan bagaimana detektor dekat membatalkan ketidakpastian fluks awal dan penampang lintang nuklir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait implikasi unifikasi dalam implikasi unifikasi</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>ND ditempatkan ~0,3-1 km sebelum osilasi sempat terjadi</li>
+    <li>FD ditempatkan ratusan hingga ribuan km di puncak osilasi</li>
+    <li>Rasio FD/ND menghilangkan sebagian besar error bersama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio detektor jauh terhadap dekat memanfaatkan korelasi kuat antara fluks awal dan penampang lintang di kedua lokasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>N_FD / N_ND = (Φ_FD / Φ_ND) × P_osc × (ε_FD / ε_ND). Langkah: kurangi error sistematis melalui rasio desain detektor identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada Daya Bay dan NOvA, desain detektor dekat dan jauh yang mirip secara fungsional memangkas error sistematis dari &gt; 5% menjadi &lt; 1%. Latihan: Apakah detektor dekat T2K (ND280) melihat osilasi standar? Kunci: Tidak pada L = 280 m karena Δm² L/E sangat kecil (~10⁻³ rad).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi unifikasi") dan subbab berikutnya ("Sintesis sementara mengenai implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Deteksi anomali short-baseline steril disebut terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Standar arsitektur eksperimen modern. Thomson (2013) Bab 12-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai implikasi unifikasi</h3></summary>
+  <summary><h3>E. Interaksi neutrino pada materi nuklir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengklasifikasikan saluran arus bermuatan quasi-elastic (CCQE), resonansi, dan DIS pada energi GeV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai implikasi unifikasi dalam implikasi unifikasi</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>CCQE: ν_l + n → l⁻ + p (dominan &lt; 1 GeV)</li>
+    <li>Resonansi: produksi Δ dan pion (1-3 GeV)</li>
+    <li>DIS: hamburan dalam inelastik pada kuark (&gt; 3 GeV)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penampang lintang neutrino sangat kecil (~10⁻³⁸ cm² pada 1 GeV) sehingga detektor harus bermassa ratusan hingga puluhan ribu ton.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>σ(νN) ≈ 0,67 × 10⁻³⁸ × E (GeV) cm² (skala energi GeV). Langkah: kalikan dengan jumlah nukleon N_nuk untuk menaksir laju kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: 1 kiloton air mengandung ~6 × 10³² nukleon. Pada E = 1 GeV, σ ≈ 6,7 × 10⁻³⁹ cm² sehingga probabilitas interaksi melewati 10 m air hanya ~4 × 10⁻¹³. Latihan: Mengapa penampang lintang antineutrino σ(ν̄N) sekitar 2× lebih kecil daripada σ(νN)? Kunci: Efek polarisasi helisitas arus lemah V-A menekan hamburan ν̄ terhadap kuark.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam implikasi unifikasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas efek inti 2p2h rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal implikasi unifikasi untuk dipakai pada bab berikutnya, "Pendalaman: implikasi unifikasi". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
+  <p>Prasyarat memahami deteksi DUNE dan T2K. Thomson (2013) Bab 12-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Pendalaman: implikasi unifikasi</h2></summary>
+<summary><h2>Bab 5: Efek Materi dan Mekanisme MSW</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian implikasi unifikasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar implikasi unifikasi; Mekanisme implikasi unifikasi langkah demi langkah; Penerapan implikasi unifikasi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: implikasi unifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana elektron dalam materi bumi atau matahari memodifikasi osilasi neutrino melalui indeks bias efektif.</p>
 
   <details>
-  <summary><h3>A. Pengertian implikasi unifikasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Potensial interaksi materi Wolfenstein</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan perbedaan potensial efektif antara ν_e (NC + CC pada elektron) dan ν_μ, ν_τ (hanya NC).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian implikasi unifikasi dalam pendalaman: implikasi unifikasi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ketiga rasa mengalami potensial arus netral (NC) sama besar</li>
+    <li>Hanya ν_e yang dapat bertukar boson W dengan elektron (CC)</li>
+    <li>V_CC = ± √2 G_F n_e (+ untuk ν_e, - untuk ν̄_e)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Potensial Wolfenstein V_CC adalah energi potensial koheren efektif yang dirasakan neutrino elektron saat melewati medium berkerapatan elektron n_e.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>V_CC (eV) ≈ 7,6 × 10⁻¹⁴ × Y_e × ρ (g/cm³). Langkah: gunakan Y_e ≈ 0,5 untuk materi netral biasa di bumi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Di kerak bumi (ρ ≈ 2,8 g/cm³, Y_e = 0,5), V_CC ≈ 1,06 × 10⁻¹³ eV. Latihan: Hitung energi parameter A = 2 E V_CC untuk neutrino DUNE berenergi E = 2,5 GeV (2,5×10⁹ eV). Kunci: A ≈ 5,3 × 10⁻⁴ eV² (cukup besar dibanding Δm²₃₁ = 2,5×10⁻³ eV²!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi densitas konstan di kerak bumi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi unifikasi meletakkan bekal bagi seluruh rangkaian pendalaman: implikasi unifikasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kunci penentuan urutan massa di DUNE. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar implikasi unifikasi</h3></summary>
+  <summary><h3>B. Sudut pencampuran dan Δm² efektif dalam materi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan kondisi resonansi MSW ketika A = Δm² cos(2θ).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: implikasi unifikasi</li>
-    <li>Pokok hubungan dasar implikasi unifikasi pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>sin²(2θ_m) = sin²(2θ) / [(cos 2θ - A/Δm²)² + sin²(2θ)]</li>
+    <li>Pada resonansi A = Δm² cos 2θ, sin²(2θ_m) = 1 (maksimal)</li>
+    <li>Resonansi terjadi pada ν jika Δm² &gt; 0, dan pada ν̄ jika Δm² &lt; 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Resonansi Mikheyev-Smirnov-Wolfenstein (MSW) adalah penguatan dramatis sudut pencampuran efektif saat energi potensial materi mengimbangi selisih massa vakum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E_res = (Δm² cos 2θ) / (2 V_CC). Langkah: evaluasi energi resonansi di mantel bumi atau inti matahari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di mantel bumi (ρ ≈ 4,5 g/cm³), resonansi sektor atmosfer (Δm²₃₁ = 2,5×10⁻³ eV², cos 2θ₁₃ ≈ 0,96) terjadi pada E_res ≈ 7 GeV. Latihan: Jika urutan massa ternyata Inverted (Δm²₃₁ &lt; 0), resonansi terjadi pada neutrino atau antineutrino? Kunci: Antineutrino (karena V_CC bertanda negatif).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: implikasi unifikasi. Ruang subbab sebelumnya ("Pengertian implikasi unifikasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme implikasi unifikasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas turunan non-adiabatik Landau-Zener penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian implikasi unifikasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme implikasi unifikasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: implikasi unifikasi dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi unifikasi, kekeliruan khas pembaca adalah tertukar antara implikasi unifikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penjelasan fisik urutan massa. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme implikasi unifikasi langkah demi langkah</h3></summary>
+  <summary><h3>C. Solusi masalah neutrino surya lewat MSW adiabatik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: implikasi unifikasi.</p>
+  <p>Menjelaskan bagaimana ν_e energi tinggi (&gt; 5 MeV) keluar dari inti matahari sebagai eigen massa murni ν₂.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme implikasi unifikasi langkah demi langkah dalam pendalaman: implikasi unifikasi</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kerapatan inti matahari sangat tinggi (~150 g/cm³)</li>
+    <li>Untuk ν_e &gt; 5 MeV (⁸B), V_CC &gt;&gt; Δm²₂₁ sehingga diproduksi hampir murni sebagai ν₂^m</li>
+    <li>Saat merambat keluar perlahan (adiabatik), keluar sebagai ν₂ sehingga P_ee ≈ sin² θ₁₂ ≈ 0,31</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Konversi rasa adiabatik adalah perubahan perlahan densitas medium sehingga neutrino tetap berada pada cabang eigen massa yang sama sepanjang perjalanannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>P_ee (⁸B, energi tinggi) ≈ sin² θ₁₂ ≈ 0,31. Langkah: bandingkan terhadap energi rendah pp (&lt; 0,4 MeV) yang didominasi osilasi vakum P_ee ≈ 1 - (1/2)sin²(2θ₁₂) ≈ 0,55.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada eksperimen Homestake dan Super-K, rasio terukur ~0,31-0,34 tepat sesuai prediksi MSW adiabatik dengan Δm²₂₁ &gt; 0. Latihan: Apa yang dibuktikan oleh fakta P_ee &lt; 0,5 untuk neutrino surya ⁸B? Kunci: Tidak dapat dijelaskan oleh osilasi vakum dua rasa rata-rata, membuktikan konversi materi MSW dan Δm²₂₁ &gt; 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar implikasi unifikasi") dan subbab berikutnya ("Penerapan implikasi unifikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Profil radial eksponensial matahari disebut singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan implikasi unifikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: implikasi unifikasi dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi unifikasi, kekeliruan khas pembaca adalah tertukar antara implikasi unifikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kemenangan fisika kuantum makroskopik. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan implikasi unifikasi pada kasus nyata</h3></summary>
+  <summary><h3>D. Efek materi di baseline panjang (NOvA vs DUNE)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kekuatan efek materi pada jarak 810 km (NOvA) dan 1.300 km (DUNE).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan implikasi unifikasi pada kasus nyata dalam pendalaman: implikasi unifikasi</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Semakin panjang L, semakin besar distorsi asimetri ν vs ν̄ oleh materi bumi</li>
+    <li>Pada DUNE (1.300 km), efek materi dapat memisahkan NO vs IO &gt; 5σ</li>
+    <li>NOvA (810 km) memiliki efek materi moderat sehingga sensitivitas hierarki masih degenerat dengan δ_CP</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Asimetri materi semu adalah perbedaan antara P(ν_μ → ν_e) dan P(ν̄_μ → ν̄_e) yang muncul akibat bumi terbuat dari materi (bukan antimateri).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>A_mat ≈ 2 V_CC L / 2 = V_CC L. Langkah: pisahkan kontribusi CP murni dari efek materi menggunakan ketergantungan L dan E.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di DUNE (L = 1.300 km), P(ν_μ → ν_e) menguat ~25% untuk urutan Normal dan melemah ~25% untuk urutan Inverted dibanding vakum. Latihan: Mengapa T2K (L = 295 km) relatif lebih bersih untuk mengukur δ_CP walau kurang sensitif terhadap urutan massa? Kunci: Karena baseline pendek memperkecil efek materi bumi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme implikasi unifikasi langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membandingkan sensitivitas fisis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi unifikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: implikasi unifikasi dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi unifikasi, kekeliruan khas pembaca adalah tertukar antara implikasi unifikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Landasan sinergi T2K + NOvA + DUNE. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang implikasi unifikasi</h3></summary>
+  <summary><h3>E. Efek day-night pada neutrino surya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan sedikit peningkatan fluks ν_e matahari di malam hari saat neutrino melewati bumi sebelum menyentuh detektor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang implikasi unifikasi dalam pendalaman: implikasi unifikasi</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pada siang hari neutrino hanya melewati sedikit udara</li>
+    <li>Pada malam hari neutrino menembus kerak dan mantel bumi sehingga terjadi regenerasi ν_e</li>
+    <li>Super-K mengukur asimetri A_DN ≈ -3,3%</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Asimetri siang-malam A_DN = 2(Φ_D - Φ_N)/(Φ_D + Φ_N) adalah ukuran regenerasi ν_e saat eigen massa ν₂ melewati materi bumi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Nilai negatif A_DN berarti fluks malam Φ_N lebih tinggi daripada fluks siang Φ_D. Langkah: evaluasi apakah tanda negatif konsisten dengan parameter LMA MSW.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Nilai terukur Super-K ≈ -3,3% ± 1,1% memberikan konfirmasi &gt; 3σ bahwa efek materi bumi sungguh bekerja pada neutrino energi MeV. Latihan: Mengapa efek ini sangat kecil (~3%)? Kunci: Karena densitas bumi (~5 g/cm³) jauh lebih kecil daripada inti matahari (~150 g/cm³).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan implikasi unifikasi pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa profil densitas inti bumi PREM rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi unifikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: implikasi unifikasi dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam implikasi unifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi unifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam implikasi unifikasi dalam pendalaman: implikasi unifikasi</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang implikasi unifikasi") dan subbab berikutnya ("Sintesis sementara mengenai implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai implikasi unifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian pendalaman: implikasi unifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi unifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai implikasi unifikasi dalam pendalaman: implikasi unifikasi</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: implikasi unifikasi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang seesaw mechanism". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
+  <p>Bukti langsung efek Wolfenstein. Thomson (2013) Bab 13</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang seesaw mechanism</h2></summary>
+<summary><h2>Bab 6: Neutrino Dirac versus Majorana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme seesaw mechanism langkah demi langkah; Penerapan seesaw mechanism pada kasus nyata; Batas keabsahan dan kegagalan model seesaw mechanism; Sejarah singkat pemahaman tentang seesaw mechanism. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang seesaw mechanism sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan pertanyaan paling mendalam dalam fisika neutrino: apakah neutrino adalah antipartikelnya sendiri?</p>
 
   <details>
-  <summary><h3>A. Mekanisme seesaw mechanism langkah demi langkah</h3></summary>
+  <summary><h3>A. Sifat fermion Dirac dan tambahan ν_R</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian salah tafsir yang lazim tentang seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan opsi konservatif memberi massa neutrino dengan menambahkan singlet tangan-kanan ν_R.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme seesaw mechanism langkah demi langkah dalam salah tafsir yang lazim tentang seesaw mechanism</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ν_R adalah singlet penuh di bawah SU(3)_C × SU(2)_L × U(1)_Y</li>
+    <li>Suku massa Dirac: -y_ν L̄ Φ̃ ν_R + h.c.</li>
+    <li>Bilangan lepton L tetap kekal secara eksak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fermion Dirac adalah partikel yang memiliki antipartikel berbeda (ν ≠ ν̄) sehingga mempunyai empat komponen independen (ν_L, ν_R, ν̄_L, ν̄_R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>m_D = y_ν v / √2. Langkah: perhatikan bahwa model ini tidak menjelaskan mengapa y_ν harus ~10⁻¹² kali lebih kecil dari y_e.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika neutrino bersifat Dirac, peluruhan beta ganda tanpa neutrino (0νββ) dilarang secara mutlak karena melanggar kekekalan L sebesar ΔL = 2. Latihan: Apakah neutrino Dirac dapat memiliki momen magnetik? Kunci: Ya, meskipun sangat kecil (μ_ν ~ 3×10⁻¹⁹ (m_ν/1 eV) μ_B).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan seesaw mechanism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penekanan pada perbedaan fisis tanpa aljabar spinor berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seesaw mechanism meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang seesaw mechanism. Ke depan, hasilnya diteruskan ke "Penerapan seesaw mechanism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang seesaw mechanism dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada seesaw mechanism, kekeliruan khas pembaca adalah tertukar antara seesaw mechanism dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Opsi massa pertama. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan seesaw mechanism pada kasus nyata</h3></summary>
+  <summary><h3>B. Konsep fermion Majorana (ν = ν̄)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian salah tafsir yang lazim tentang seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bahwa partikel netral penuh dapat bertindak sebagai antipartikelnya sendiri melalui operator konjugasi muatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan seesaw mechanism pada kasus nyata dalam salah tafsir yang lazim tentang seesaw mechanism</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat mutlak: muatan listrik Q = 0 dan muatan warna = 0</li>
+    <li>Suku massa Majorana: -(1/2) M_R ν̄_R^c ν_R + h.c.</li>
+    <li>Melanggar kekekalan bilangan lepton sebesar ΔL = 2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fermion Majorana adalah partikel spin-1/2 netral yang identik dengan antipartikelnya (ψ = ψ^c) sehingga hanya memiliki dua komponen aktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ψ^c = C ψ̄^T. Langkah: periksa bahwa semua kuark dan lepton bermuatan tidak boleh bersifat Majorana karena Q ≠ 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Satu-satunya fermion di dalam Model Standar yang mungkin bersifat Majorana adalah neutrino. Latihan: Mengapa photon bersifat &#x27;Majorana&#x27; dalam arti γ = γ̄ tetapi tidak disebut fermion Majorana? Kunci: Karena photon adalah boson spin-1, bukan fermion spin-1/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme seesaw mechanism langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa pembuktian sifat matriks konjugasi muatan C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme seesaw mechanism langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Opsi massa kedua yang sangat fundamental. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model seesaw mechanism</h3></summary>
+  <summary><h3>C. Operator Weinberg dimensi-5</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian salah tafsir yang lazim tentang seesaw mechanism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa massa neutrino Majorana adalah operator fisika baru berdimensi terendah (dimensi 5) di atas Model Standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang seesaw mechanism</li>
-    <li>Pokok kegagalan model seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>L_5 = (c_ij / Λ) (L̄_i Φ̃)(Φ̃^T L_j^c) + h.c.</li>
+    <li>Setelah SSB (Φ → v/√2), menghasilkan m_ν ~ v² / Λ</li>
+    <li>Memberi petunjuk langsung bahwa Model Standar adalah teori efektif energi rendah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Operator Weinberg adalah suku non-renormalisasi berdimensi massa 5 yang secara otomatis membangkitkan massa neutrino Majorana kecil jika skala fisika baru Λ sangat besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_ν ≈ v² / Λ. Langkah: masukkan v = 246 GeV dan m_ν ≈ 0,05 eV untuk menaksir skala energi baru Λ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Λ ≈ (246)² / (5 × 10⁻¹¹) ≈ 1,2 × 10¹⁵ GeV (sangat dekat dengan skala Grand Unification GUT ~10¹⁵-10¹⁶ GeV!). Latihan: Jika Λ = 1 TeV (10³ GeV), berapakah massa neutrino yang dihasilkan (tanpa faktor c kecil)? Kunci: m_ν ≈ 60 GeV (terlalu besar sehingga butuh kopling kecil c).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan seesaw mechanism pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hubungan langsung ke unifikasi dibahas di Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan seesaw mechanism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Jembatan ke mekanisme seesaw. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang seesaw mechanism</h3></summary>
+  <summary><h3>D. Peluruhan beta ganda tanpa neutrino (0νββ)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian salah tafsir yang lazim tentang seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang seesaw mechanism.</p>
+  <p>Menjelaskan eksperimen emas satu-satunya yang saat ini mampu membuktikan sifat Majorana neutrino.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang seesaw mechanism dalam salah tafsir yang lazim tentang seesaw mechanism</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Proses standar 2νββ: (A, Z) → (A, Z+2) + 2e⁻ + 2ν̄_e (sudah teramati)</li>
+    <li>Proses 0νββ: (A, Z) → (A, Z+2) + 2e⁻ (melanggar ΔL = 2)</li>
+    <li>Tanda tangan: puncak monokromatik jumlah energi kedua elektron tepat di Q_ββ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Peluruhan beta ganda tanpa neutrino (0νββ) adalah transisi inti di mana dua neutron berubah menjadi dua proton dengan memancarkan dua elektron tanpa neutrino.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>T₁/₂⁻¹ = G_0ν |M_0ν|² |m_ββ / m_e|². Langkah: identifikasi ketergantungan laju terhadap kuadrat massa efektif Majorana m_ββ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada inti ⁷⁶Ge (Q_ββ = 2,039 MeV), eksperimen mencari puncak tajam tepat pada jumlah energi E₁ + E₂ = 2,039 MeV. Latihan: Mengapa latar belakang utama berasal dari ujung atas spektrum 2νββ? Kunci: Jika resolusi energi detektor buruk, kejadian 2νββ dengan energi neutrino mendekati nol dapat bocor ke jendela Q_ββ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang seesaw mechanism. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model seesaw mechanism") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detektor 0νββ spesifik dirangkum di Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Uji eksperimen kunci ΔL = 2. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam seesaw mechanism</h3></summary>
+  <summary><h3>E. Fase Majorana α₂₁ dan α₃₁</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian salah tafsir yang lazim tentang seesaw mechanism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan peran dua fase CP tambahan pada matriks PMNS yang hanya bermakna jika neutrino bersifat Majorana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam seesaw mechanism dalam salah tafsir yang lazim tentang seesaw mechanism</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tidak muncul dalam rumus osilasi neutrino biasa</li>
+    <li>Muncul dalam massa efektif m_ββ pada 0νββ</li>
+    <li>Dapat menyebabkan interferensi destruktif sehingga m_ββ mendekati nol pada NO</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Massa efektif Majorana m_ββ = |∑_i U_ei² m_i| adalah kombinasi koheren massa yang sensitif terhadap fase relatif Majorana α₂₁ dan α₃₁.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_ββ = |c₁₂²c₁₃² m₁ + s₁₂²c₁₃² m₂ e^(iα₂₁) + s₁₃² m₃ e^(i(α₃₁-2δ))|. Langkah: evaluasi nilai minimum dan maksimum dengan memvariasikan fase.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dalam urutan Inverted (IO), batas bawah m_ββ selalu &gt; ~15 meV (dapat dijangkau eksperimen generasi berikut), sedangkan di NO dapat saling meniadakan mendekati 0. Latihan: Mengapa α₂₁ tidak muncul di osilasi P(ν_α → ν_β)? Kunci: Fase diagonal kanan pada U_PMNS saling hapus di U_αi U*_βi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang seesaw mechanism. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas implikasi fenomenologis utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang seesaw mechanism untuk dipakai pada bab berikutnya, "Seesaw mechanism". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Penting untuk memahami grafik 0νββ. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Seesaw mechanism</h2></summary>
+<summary><h2>Bab 7: Mekanisme Seesaw (Jungkat-Jungkit)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar seesaw mechanism; Bukti, data, dan contoh pendukung seesaw mechanism; Penerapan seesaw mechanism pada kasus nyata; Salah tafsir yang lazim mengenai seesaw mechanism. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan seesaw mechanism sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penjelasan paling elegan mengapa massa neutrino luar biasa kecil dibanding kuark dan lepton bermuatan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar seesaw mechanism</h3></summary>
+  <summary><h3>A. Matriks massa seesaw Tipe-I (2×2)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan nilai eigen m_ringan ≈ -m_D² / M_R dan m_berat ≈ M_R dari satu generasi ν_L dan ν_R berat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam seesaw mechanism</li>
-    <li>Pokok hubungan dasar seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>M = [[0, m_D], [m_D, M_R]] dengan M_R &gt;&gt; m_D</li>
+    <li>Determinan = -m_D²; Trace = M_R</li>
+    <li>Semakin berat M_R, semakin ringan neutrino aktif yang kita amati</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mekanisme seesaw (jungkat-jungkit) adalah mekanisme di mana massa neutrino ringan ditekan secara alami oleh massa sangat besar pasangan tangan-kanannya M_R.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_1 ≈ m_D² / M_R dan m_2 ≈ M_R. Langkah: periksa hasil kali m₁ × m₂ = m_D² (analogi jungkat-jungkit).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila m_D setara massa kuark top (~173 GeV) dan M_R = 10¹⁵ GeV, maka m_1 ≈ (173)² / 10¹⁵ ≈ 0,03 eV (tepat di skala atmosfer!). Latihan: Hitung M_R yang dibutuhkan jika m_D = 1 GeV dan m_1 = 0,05 eV. Kunci: M_R = 1 / 5×10⁻¹¹ = 2 × 10¹⁰ GeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada seesaw Tipe-I yang paling fundamental.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seesaw mechanism meletakkan bekal bagi seluruh rangkaian seesaw mechanism. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penjelasan paling populer massa kecil neutrino. Thomson (2013) Bab 13 & 18; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung seesaw mechanism</h3></summary>
+  <summary><h3>B. Konsekuensi sudut pencampuran kecil ν_L - ν_R</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan bahwa rasio pencampuran antara neutrino aktif dan neutrino berat steril sangat kecil (θ ≈ m_D / M_R).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam seesaw mechanism</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Eigen ringan hampir murni ν_L</li>
+    <li>Eigen berat hampir murni ν_R (steril)</li>
+    <li>Memenuhi seluruh batas eksperimen LEP dan LHC</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sudut pencampuran aktif-steril mengukur seberapa besar komponen neutrino berat N_R hadir di dalam neutrino aktif yang berinteraksi dengan boson W dan Z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>tan(2θ) = 2 m_D / M_R ⇒ θ ≈ m_D / M_R. Langkah: evaluasi orde besaran pencampuran untuk M_R skala GUT.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk m_D = 100 GeV dan M_R = 10¹⁴ GeV, θ ≈ 10⁻¹² sehingga probabilitas pencampuran θ² ≈ 10⁻²⁴ (mustahil terlihat di LHC). Latihan: Kapan neutrino berat N_R bisa dicari langsung di LHC? Kunci: Hanya bila M_R diturunkan ke skala GeV-TeV (low-scale seesaw).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam seesaw mechanism. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar seesaw mechanism") dan subbab berikutnya ("Penerapan seesaw mechanism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa ekspansi tiga generasi Tipe-I penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan seesaw mechanism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Menilai keterujian seesaw. Thomson (2013) Bab 13 & 18; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan seesaw mechanism pada kasus nyata</h3></summary>
+  <summary><h3>C. Sekilas seesaw Tipe-II dan Tipe-III</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan secara ringkas mediator berat Tipe-I (singlet fermion), Tipe-II (triplet skalar), dan Tipe-III (triplet fermion).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan seesaw mechanism pada kasus nyata dalam seesaw mechanism</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tipe-I: singlet fermion N_R</li>
+    <li>Tipe-II: triplet skalar Δ dengan VEV kecil v_Δ</li>
+    <li>Tipe-III: triplet fermion Σ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Mediator seesaw adalah partikel berat baru yang bila diintegralkan keluar menghasilkan operator Weinberg dimensi-5.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tipe-I: m_ν ~ y²v²/M_N; Tipe-II: m_ν ~ y_Δ v_Δ; Tipe-III: m_ν ~ y²v²/M_Σ. Langkah: bedakan tanda tangan eksperimennya di pemercepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Karena triplet skalar Δ bermuatan listrik (Δ⁺⁺), seesaw Tipe-II dapat menghasilkan sinyal pasangan lepton sejenis l⁺l⁺ di LHC jika M_Δ &lt; beberapa TeV. Latihan: Mengapa Tipe-I murni sulit diuji langsung di kolider energi TeV bila M_R ~ 10¹⁴ GeV? Kunci: Energi pusat massa LHC (13,6 TeV) sepuluh orde magnitudo lebih rendah dari M_R.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam seesaw mechanism. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung seesaw mechanism") dan subbab berikutnya ("Salah tafsir yang lazim mengenai seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uraian kualitatif ringkas tanpa Lagrangian triplet.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Wawasan spektrum model seesaw. Thomson (2013) Bab 13 & 18; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai seesaw mechanism</h3></summary>
+  <summary><h3>D. Hubungan skala seesaw dengan leptogenesis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam seesaw mechanism.</p>
+  <p>Menjelaskan bagaimana peluruhan melanggar CP dan ΔL dari N_R berat di alam semesta awal dapat melahirkan asimetri materi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai seesaw mechanism dalam seesaw mechanism</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tiga syarat Sakharov terpenuhi oleh peluruhan N_R</li>
+    <li>Melanggar bilangan lepton (L) yang diubah jadi barion (B) oleh proses sphaleron</li>
+    <li>Menghubungkan massa neutrino dengan keberadaan materi di alam semesta</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Leptogenesis adalah mekanisme teoretis di mana asimetri lepton dihasilkan dari peluruhan neutrino berat Majorana N_R lalu dikonversi menjadi asimetri materi-antimateri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>B - L tetap kekal di bawah proses sphaleron elektrolemah. Langkah: identifikasi jalur konversi ΔL → ΔB.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang seesaw mechanism yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika asimetri lepton dihasilkan sebelum transisi fase elektrolemah, proses sphaleron mengubah sekitar 35% asimetri lepton menjadi asimetri barion teramati (η_B ≈ 6×10⁻¹⁰). Latihan: Mengapa penemuan 0νββ dan CP violation lepton di DUNE penting bagi leptogenesis? Kunci: Keduanya mendukung syarat sifat Majorana dan sumber CP di sektor lepton meski tidak membuktikan leptogenesis secara mutlak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan seesaw mechanism pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan persamaan Boltzmann leptogenesis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan seesaw mechanism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada seesaw mechanism ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Koneksi besar ke kosmologi. Thomson (2013) Bab 13 & 18; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait seesaw mechanism</h3></summary>
+  <summary><h3>E. Keterbatasan dan alternatif non-seesaw</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian seesaw mechanism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyebut secara seimbang alternatif seperti model radiatif (loop) atau kopling Dirac sangat kecil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait seesaw mechanism dalam seesaw mechanism</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Seesaw standar sangat sulit diverifikasi langsung di skala GUT</li>
+    <li>Model radiatif (mis. Zee) menekan m_ν lewat faktor loop (1/16π²) dan massa ringan</li>
+    <li>Opsi massa Dirac murni tetap belum tersingkir secara eksperimen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prinsip kehati-hatian ilmiah menuntut kita memperlakukan seesaw sebagai hipotesis terdepan yang sangat elegan, namun bukan fakta yang sudah terkonfirmasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: klasifikasikan bukti mana yang menguji m_ν ≠ 0 (sudah pasti), sifat Majorana (sedang diuji), dan skala M_R (belum terukur).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang seesaw mechanism yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Bahkan jika 0νββ teramati di masa depan, mekanisme penyebabnya masih perlu dibedakan dari alternatif fisika baru ber-ΔL = 2. Latihan: Sebutkan satu alasan utama fisikawan tetap sangat menyukai seesaw Tipe-I. Kunci: Secara alami menghubungkan skala massa neutrino (~0,05 eV) dengan skala GUT (~10¹⁵ GeV) tanpa angka kecil buatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam seesaw mechanism. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan seimbang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal seesaw mechanism untuk dipakai pada bab berikutnya, "Mekanisme di balik implikasi unifikasi". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penutup konsep teori massa. Thomson (2013) Bab 13 & 18; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik implikasi unifikasi</h2></summary>
+<summary><h2>Bab 8: Eksperimen Neutrino Surya dan Reaktor</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian implikasi unifikasi dan kedudukannya dalam bab ini; Mekanisme implikasi unifikasi langkah demi langkah; Penerapan implikasi unifikasi pada kasus nyata; Batas keabsahan dan kegagalan model implikasi unifikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik implikasi unifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum pencapaian eksperimen energi MeV yang memetakan θ₁₂, Δm²₂₁, dan θ₁₃ dengan presisi tinggi.</p>
 
   <details>
-  <summary><h3>A. Pengertian implikasi unifikasi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Neutrino surya: Homestake, Super-K, dan SNO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi unifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Meninjau pembuktian konversi ν_e menjadi ν_μ/ν_τ dari inti matahari menggunakan tiga reaksi deteksi berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian implikasi unifikasi dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Homestake (Cl): hanya CC (ν_e)</li>
+    <li>Super-K (H₂O): elastis ES (ν_e dominan + sedikit ν_μ,ν_τ)</li>
+    <li>SNO (D₂O): CC (hanya ν_e) dan NC (semua rasa setara)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fluks arus netral (NC) adalah laju interaksi neutrino yang tidak bergantung rasa sehingga langsung mengukur total populasi seluruh neutrino aktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>R_CC/NC = Φ(ν_e) / Φ(ν_e + ν_μ + ν_τ) ≈ 0,34. Langkah: bandingkan rasio terhadap prediksi model surya standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: SNO membuktikan fluks total NC tepat 100% sesuai prediksi model fusi matahari sementara fluks ν_e hanya ~34%, menutup misteri neutrino surya 30 tahun. Latihan: Mengapa detektor H₂O biasa (Super-K) tidak bisa mengukur fluks NC secara bersih seperti D₂O? Kunci: Deuterium pada D₂O memiliki energi ikat lemah (2,2 MeV) yang mudah pecah oleh semua rasa neutrino.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik implikasi unifikasi. Ruang subbab berikutnya ("Mekanisme implikasi unifikasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Borexino (pp, ⁷Be) dirangkum singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi unifikasi meletakkan bekal bagi seluruh rangkaian mekanisme di balik implikasi unifikasi. Ke depan, hasilnya diteruskan ke "Mekanisme implikasi unifikasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konfirmasi θ₁₂ dan Δm²₂₁. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme implikasi unifikasi langkah demi langkah</h3></summary>
+  <summary><h3>B. Eksperimen reaktor jarak jauh: KamLAND</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi unifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bagaimana KamLAND menggunakan antineutrino ν̄_e dari puluhan reaktor nuklir Jepang (L ~ 180 km) untuk mengonfirmasi osilasi surya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme implikasi unifikasi langkah demi langkah dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menggunakan 1 kiloton sintilator cair ultra-murni</li>
+    <li>Mengamati pola osilasi spektrum energi ν̄_e secara langsung</li>
+    <li>Mengunci presisi Δm²₂₁ ≈ 7,5 × 10⁻⁵ eV²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Reaktor nuklir adalah sumber sangat murni dan terkalibrasi dari ν̄_e berenergi rendah (1-8 MeV) hasil peluruhan beta fragmen fisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>P(ν̄_e → ν̄_e) ≈ 1 - sin²(2θ₁₂) sin²(1,267 Δm²₂₁ L/E). Langkah: evaluasi rasio data terhadap prediksi tanpa osilasi terhadap L/E.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada E = 3,5 MeV dan L = 180 km, 1,267 × 7,5×10⁻⁵ × 180 / 0,0035 ≈ 4,89 rad (lebih dari satu periode osilasi penuh!). Latihan: Mengapa KamLAND digabung dengan SNO memberi presisi jauh lebih tinggi dibanding masing-masing sendiri? Kunci: SNO kuat menentukan θ₁₂, sedangkan KamLAND sangat tajam menentukan Δm²₂₁.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik implikasi unifikasi. Ruang subbab sebelumnya ("Pengertian implikasi unifikasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan implikasi unifikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian latar geoneutrino.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian implikasi unifikasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan implikasi unifikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik implikasi unifikasi dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi unifikasi, kekeliruan khas pembaca adalah tertukar antara implikasi unifikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Komplementaritas reaktor-surya. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan implikasi unifikasi pada kasus nyata</h3></summary>
+  <summary><h3>C. Eksperimen reaktor jarak pendek: Daya Bay, RENO, Double Chooz</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi unifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan penemuan dan pengukuran presisi sudut θ₁₃ pada jarak L ~ 1-2 km.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan implikasi unifikasi pada kasus nyata dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Daya Bay (Tiongkok) mengamati sin²(2θ₁₃) ≠ 0 &gt; 5σ pada 2012</li>
+    <li>Memakai detektor dekat (~0,5 km) dan jauh (~1,6 km) identik</li>
+    <li>Menghasilkan presisi terbaik θ₁₃ (sin² 2θ₁₃ ≈ 0,085 ± 0,002)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Osilasi jarak pendek pada reaktor didominasi suku θ₁₃ dan |Δm²₃₁| karena suku Δm²₂₁ belum sempat berkembang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>P(ν̄_e → ν̄_e) ≈ 1 - sin²(2θ₁₃) sin²(1,267 Δm²₃₁ L/E). Langkah: hitung jarak optimal maksimum pertama pada energi rata-rata reaktor E ≈ 4 MeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: L_opt = 1,24 × 0,004 / 2,51×10⁻³ ≈ 1,98 km (alasan detektor jauh Daya Bay dan RENO berada di ~1,5-1,9 km). Latihan: Mengapa nilai θ₁₃ yang relatif besar (~8,5°) menjadi kabar gembira bagi eksperimen CP violation seperti DUNE? Kunci: Amplitudo sinyal CP sebanding sin(2θ₁₃); bila θ₁₃ nol, efek δ_CP tidak akan pernah terukur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik implikasi unifikasi. Ruang subbab sebelumnya ("Mekanisme implikasi unifikasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada hasil Daya Bay sebagai acuan global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi unifikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada implikasi unifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik implikasi unifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuka jalan menuju T2K, NOvA, DUNE. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model implikasi unifikasi</h3></summary>
+  <summary><h3>D. Masa depan reaktor jarak menengah: JUNO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik implikasi unifikasi.</p>
+  <p>Menjelaskan misi detektor sintilator cair raksasa 20 kiloton JUNO (L ≈ 53 km) untuk menentukan urutan massa neutrino di vakum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Pokok kegagalan model implikasi unifikasi pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Terletak tepat di maksimum osilasi pertama surya (Δm²₂₁)</li>
+    <li>Mencari riak osilasi cepat atmosfer (Δm²₃₁ vs Δm²₃₂) di atas lembah lambat</li>
+    <li>Menuntut resolusi energi luar biasa (~3% / √E(MeV))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penentuan urutan massa bebas-materi memanfaatkan sedikit perbedaan frekuensi antara osilasi Δm²₃₁ dan Δm²₃₂ pada energi MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δm²₃₁ - Δm²₃₂ = Δm²₂₁ ≈ 7,5×10⁻⁵ eV². Langkah: perhatikan bahwa beda frekuensi ~3% menyebabkan pergeseran fase kecil pada puncak osilasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada jarak 53 km dan E = 3 MeV, fase atmosfer berosilasi cepat sekitar ~56 rad sementara fase surya tepat di π/2 rad. Latihan: Mengapa JUNO harus sangat independen dari eksperimen DUNE? Kunci: JUNO mengukur urutan massa di vakum tanpa bergantung pada fase δ_CP maupun efek materi bumi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik implikasi unifikasi. Ruang subbab sebelumnya ("Penerapan implikasi unifikasi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Status teknis ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi unifikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik implikasi unifikasi dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pendekatan komplementer terhadap DUNE. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai implikasi unifikasi</h3></summary>
+  <summary><h3>E. Anomali fluks antineutrino reaktor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi unifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Meninjau singkat defisit historis ~5-6% pada prediksi model fluks reaktor serta pembaruan analisis modern.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai implikasi unifikasi dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pengukuran rasio spektrum relatif (bump di 5 MeV) menunjukkan ketidaksempurnaan model fisi</li>
+    <li>Hasil terbaru memperlemah hipotesis neutrino steril eV tunggal</li>
+    <li>Menegaskan pentingnya pemodelan presisi fluks nuklir</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Anomali reaktor adalah selisih kecil antara laju ν̄_e terukur jarak sangat pendek (&lt; 100 m) dan prediksi teoretis spektrum fisi uranium/plutonium.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>R_obs/pred ≈ 0,94-0,99 bergantung model fluks terbaru. Langkah: evaluasi apakah defisit bergantung jarak L (ciri osilasi) atau konstan (ciri bias fluks).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Data Daya Bay menunjukkan kontribusi ²³⁵U menyimpang sedikit lebih besar dibanding ²³⁹Pu, lebih konsisten dengan bias prediksi fluks daripada osilasi steril universal. Latihan: Apa cara terbaik menguji anomali ini tanpa bergantung pada model teori fisi? Kunci: Mengukur langsung perbandingan spektrum di beberapa jarak berbeda (seperti eksperimen STEREO/PROSPECT).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik implikasi unifikasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model implikasi unifikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkas dan objektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada implikasi unifikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang implikasi unifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi unifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang implikasi unifikasi dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai implikasi unifikasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik implikasi unifikasi dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan implikasi unifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian mekanisme di balik implikasi unifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi unifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan implikasi unifikasi dalam mekanisme di balik implikasi unifikasi</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik implikasi unifikasi untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar seesaw mechanism". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik implikasi unifikasi dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada implikasi unifikasi, kekeliruan khas pembaca adalah tertukar antara implikasi unifikasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup eksperimen reaktor. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pertanyaan terbuka seputar seesaw mechanism</h2></summary>
+<summary><h2>Bab 9: Eksperimen Baseline Panjang T2K dan NOvA</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian seesaw mechanism dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar seesaw mechanism; Bukti, data, dan contoh pendukung seesaw mechanism; Salah tafsir yang lazim mengenai seesaw mechanism. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar seesaw mechanism sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah dua eksperimen akselerator unggulan generasi saat ini yang bersaing memetakan θ₂₃, Δm²₃₁, dan δ_CP.</p>
 
   <details>
-  <summary><h3>A. Pengertian seesaw mechanism dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Desain dan fisika eksperimen T2K (Jepang)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian pertanyaan terbuka seputar seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar seesaw mechanism.</p>
+  <p>Menjabarkan berkas J-PARC (Tokai) yang ditembakkan sejauh 295 km menuju detektor Cherenkov air Super-Kamiokande.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian seesaw mechanism dalam pertanyaan terbuka seputar seesaw mechanism</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Energi puncak off-axis 2,5°: E ≈ 0,6 GeV</li>
+    <li>Detektor jauh: 50 kiloton (22,5 kt fidusial) air murni dengan ~11.000 PMT</li>
+    <li>Identifikasi e vs μ dari ketajaman cincin Cherenkov</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Detektor Cherenkov air mengenali partikel bermuatan dari kerucut cahaya biru yang dipancarkan ketika partikel bergerak lebih cepat dari cahaya di dalam air.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>L/E = 295 / 0,6 ≈ 492 km/GeV. Langkah: verifikasi posisi pada puncak osilasi atmosfer pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Muon menghasilkan cincin Cherenkov bertepi sangat tajam karena tidak banyak menghambur, sedangkan elektron menghasilkan cincin kabur akibat pancuran EM. Latihan: Berapa waktu tempuh neutrino dari Tokai ke Kamioka pada laju c? Kunci: 295 km / 3×10⁵ km/s ≈ 0,98 ms.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar seesaw mechanism. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peningkatan T2K-II dan Hyper-K dibahas di Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seesaw mechanism meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar seesaw mechanism. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Pemimpin pengukuran δ_CP saat ini. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar seesaw mechanism</h3></summary>
+  <summary><h3>B. Hasil utama T2K: petunjuk pelanggaran CP</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian pertanyaan terbuka seputar seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum temuan T2K di mana sinyal ν_e lebih tinggi dan ν̄_e lebih rendah dari ekspektasi simetris CP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar seesaw mechanism</li>
-    <li>Pokok hubungan dasar seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mendukung nilai δ_CP di sekitar -90° (-π/2)</li>
+    <li>Menyingkirkan nilai pengonservasi CP (0 dan π) pada tingkat ~2-3σ</li>
+    <li>Presisi sin² θ₂₃ ≈ 0,53-0,56 (mendekati oktan atas atau maksimal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Degenerasi oktan θ₂₃ adalah ambiguitas apakah θ₂₃ sedikit di bawah 45° atau sedikit di atas 45° karena disappearance hanya bergantung pada sin²(2θ₂₃).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>sin²(2(45° + α)) = sin²(2(45° - α)) = cos²(2α). Langkah: gunakan kanal appearance ν_μ → ν_e (bergantung sin² θ₂₃) untuk memecah oktan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk θ₂₃ = 42° dan 48°, sin²(2θ₂₃) sama-sama 0,989, tetapi sin² θ₂₃ berbeda antara 0,448 dan 0,552 (selisih ~23% pada sinyal appearance!). Latihan: Jika P(ν_μ → ν_e) meningkat tajam dibanding prediksi CP-konservatif, ke arah mana δ_CP bergeser? Kunci: Ke sekitar -π/2 (-90°).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian seesaw mechanism dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Status masih indikasi belum mencapai 5σ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian seesaw mechanism dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Prestasi eksperimen baseline 295 km. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung seesaw mechanism</h3></summary>
+  <summary><h3>C. Desain dan fisika eksperimen NOvA (AS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian pertanyaan terbuka seputar seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar seesaw mechanism.</p>
+  <p>Menjelaskan berkas NuMI Fermilab yang menembus kerak bumi sejauh 810 km menuju detektor sintilator cair di Ash River.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar seesaw mechanism</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Energi puncak off-axis 0,8°: E ≈ 1,9 GeV</li>
+    <li>Detektor jauh: 14 kiloton sintilator cair dalam sel PVC bersegmen halus</li>
+    <li>Memungkinkan pencitraan kalorimetrik 3D untuk memisahkan e, μ, dan π⁰</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Detektor pelacak bersegmen halus (segmented scintillator) merekam pola deposisi energi setiap sel untuk mengidentifikasi partikel menggunakan machine learning (CNN).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>L/E = 810 / 1,9 ≈ 426 km/GeV. Langkah: perhatikan bahwa energi lebih tinggi dan jarak lebih panjang memperbesar efek materi ~2,7× dibanding T2K.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar seesaw mechanism yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan 810 km menembus kerak bumi, probabilitas osilasi NOvA jauh lebih peka terhadap selisih antara Normal dan Inverted Ordering daripada T2K. Latihan: Mengapa energi puncak NOvA disetel di ~1,9 GeV? Kunci: Untuk tetap tepat di puncak osilasi pertama pada L = 810 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar seesaw mechanism. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar seesaw mechanism") dan subbab berikutnya ("Salah tafsir yang lazim mengenai seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas arsitektur jaringan saraf CVN rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pesaing dan pasangan komplementer T2K. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai seesaw mechanism</h3></summary>
+  <summary><h3>D. Ketegangan ringan dan analisis gabungan T2K + NOvA</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian pertanyaan terbuka seputar seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar seesaw mechanism.</p>
+  <p>Membahas mengapa analisis gabungan kedua eksperimen menghasilkan nilai δ_CP dan urutan massa yang lebih ketat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai seesaw mechanism dalam pertanyaan terbuka seputar seesaw mechanism</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>NOvA sendiri cenderung lebih cocok dengan δ_CP ≈ +π/2 jika NO, atau -π/2 jika IO</li>
+    <li>T2K cenderung mendukung δ_CP ≈ -π/2 untuk kedua urutan</li>
+    <li>Analisis gabungan (joint fit) saat ini memperlihatkan preferensi pada NO</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Analisis gabungan (joint fit) menyatukan fungsi likelihood dua eksperimen berbeda untuk menghilangkan degenerasi parameter yang tak terpecahkan oleh satu eksperimen saja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>χ²_tot = χ²_T2K + χ²_NOvA (dengan kendala θ₁₃ dari Daya Bay). Langkah: petakan kurva minimum χ² pada ruang (δ_CP, sin² θ₂₃).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Perbedaan sensitivitas efek materi antara L = 295 km (T2K) dan L = 810 km (NOvA) memisahkan kontribusi fase δ_CP dari urutan massa saat data digabung. Latihan: Mengapa keduanya belum mencapai ambang 5σ untuk urutan massa maupun CP violation? Kunci: Statistik kejadian appearance ν_e di masing-masing eksperimen hanya puluhan hingga ~100 kejadian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung seesaw mechanism") dan subbab berikutnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Status data gabungan mutakhir secara objektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar seesaw mechanism dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada seesaw mechanism, kekeliruan khas pembaca adalah tertukar antara seesaw mechanism dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menunjukkan urgensi DUNE dan Hyper-K. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait seesaw mechanism</h3></summary>
+  <summary><h3>E. Keterbatasan intrinsik dan pelajaran bagi generasi baru</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian pertanyaan terbuka seputar seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar seesaw mechanism.</p>
+  <p>Merangkum tiga batas utama T2K/NOvA: statistik kejadian, error penampang lintang nuklir, dan efek materi moderat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait seesaw mechanism dalam pertanyaan terbuka seputar seesaw mechanism</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Butuh detektor bermassa puluhan kiloton dan daya berkas MW</li>
+    <li>Butuh kendala dekat (near detector) yang jauh lebih presisi</li>
+    <li>Butuh spektrum energi lebar (wide-band) untuk melihat puncak osilasi pertama dan kedua</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Spektrum energi lebar (wide-band beam) memungkinkan satu detektor mengukur osilasi pada beberapa rasio L/E secara serentak untuk memecah degenerasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δm²₃₁ L / (2 E_1) = π/2; E_2 = E_1 / 3. Langkah: temukan energi puncak osilasi kedua sebagai sepertiga energi puncak pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada DUNE (puncak pertama ≈ 2,6 GeV), puncak osilasi kedua berada di ≈ 0,87 GeV sehingga terlihat utuh pada berkas wide-band. Latihan: Keuntungan apa yang diperoleh jika puncak pertama dan kedua sama-sama terukur? Kunci: Memisahkan bentuk kurva energi δ_CP dari skala normalisasi Δm²₃₁ dan urutan massa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar seesaw mechanism. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai seesaw mechanism") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transisi menuju Bab 10 (DUNE).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar seesaw mechanism dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam seesaw mechanism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian pertanyaan terbuka seputar seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam seesaw mechanism dalam pertanyaan terbuka seputar seesaw mechanism</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar seesaw mechanism untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada minimal mass neutrino". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar seesaw mechanism dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penutup evaluasi T2K/NOvA. Thomson (2013) Bab 13</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada minimal mass neutrino</h2></summary>
+<summary><h2>Bab 10: DUNE: Eksperimen Baseline Sangat Panjang Generasi Berikutnya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian minimal mass neutrino dan kedudukannya dalam bab ini; Penerapan minimal mass neutrino pada kasus nyata; Pertanyaan terbuka terkait minimal mass neutrino; Teknik pengukuran yang terkait dengan minimal mass neutrino. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada minimal mass neutrino sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah arsitektur dan potensi ilmiah Deep Underground Neutrino Experiment (DUNE) sepanjang 1.300 km.</p>
 
   <details>
-  <summary><h3>A. Pengertian minimal mass neutrino dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konfigurasi Fermilab ke Sanford Lab (1.300 km)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada minimal mass neutrino. Pada akhir subbab, pembaca sanggup membedakan minimal mass neutrino dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino.</p>
+  <p>Menjelaskan berkas proton berdaya 1,2 MW (nantinya 2,4 MW) dari Illinois ke detektor jauh sedalam 1,5 km di South Dakota.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian minimal mass neutrino dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Baseline L = 1.300 km dengan spektrum berkas on-axis wide-band (0,5-5 GeV)</li>
+    <li>Kedalaman bawah tanah ~1.485 m memangkas fluks muon sinar kosmik ~10⁶×</li>
+    <li>Target massa fidusial total 40 kiloton argon cair (LAr)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — minimal mass neutrino — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada minimal mass neutrino, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>On-axis wide-band beam menempatkan detektor lurus di sumbu berkas agar menerima rentang energi luas untuk memetakan profil penuh osilasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>L/E pada puncak pertama (E ≈ 2,6 GeV) = 500 km/GeV. Langkah: evaluasi kepastian penentuan urutan massa akibat efek materi pada jarak 1.300 km.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Perjalanan 1.300 km dalam kerak bumi memakan waktu 4,33 ms (kedalaman maksimum lintasan ~33 km di bawah permukaan bumi). Latihan: Berapa banyak peningkatan daya berkas jika Fermilab naik dari 1,2 MW ke 2,4 MW? Kunci: Dua kali lipat jumlah proton per detik (2× statistik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada minimal mass neutrino dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan minimal mass neutrino pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian konstruksi sipil penggalian gua.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, minimal mass neutrino meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada minimal mass neutrino. Ke depan, hasilnya diteruskan ke "Penerapan minimal mass neutrino pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada minimal mass neutrino dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Proyek unggulan fisika neutrino global. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan minimal mass neutrino pada kasus nyata</h3></summary>
+  <summary><h3>B. Teknologi Liquid Argon Time Projection Chamber (LArTPC)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada minimal mass neutrino. Pada akhir subbab, pembaca sanggup membedakan minimal mass neutrino dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino.</p>
+  <p>Menguraikan bagaimana 40 kt argon cair menghasilkan citra 3D beresolusi milimeter dari lintasan partikel bermuatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan minimal mass neutrino pada kasus nyata dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Partikel bermuatan mengionisasi atom argon cair</li>
+    <li>Medan listrik seragam menyeret elektron ionisasi ke bidang kawat/piksel anoda</li>
+    <li>Resolusi spasial milimeter membedakan e⁻ dari pasangan γ → e⁺e⁻</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — minimal mass neutrino — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada minimal mass neutrino, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>LArTPC adalah detektor pencitraan 3D padat di mana elektron ionisasi hanyut secara seragam menuju sensor untuk merekonstruksi lintasan serta energi dE/dx.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>t_drift = d_drift / v_drift (v_drift ≈ 1,6 mm/μs pada E = 500 V/cm). Langkah: hitung waktu hanyut maksimum untuk satu modul detektor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada jarak hanyut maksimum 3,5 m (3.500 mm), elektron membutuhkan t_drift = 3500 / 1,6 ≈ 2,19 ms untuk mencapai bidang sensor. Latihan: Bagaimana LArTPC membedakan photon (dari latar π⁰) dari elektron asli (sinyal ν_e)? Kunci: Photon terbang beberapa cm tanpa jejak lalu berubah menjadi sepasang e⁺e⁻ dengan energi dE/dx dua kali lipat elektron tunggal pada awal lintasan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino. Ruang subbab sebelumnya ("Pengertian minimal mass neutrino dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perbandingan detail horizontal-drift vs vertical-drift.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian minimal mass neutrino dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada minimal mass neutrino dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada minimal mass neutrino, kekeliruan khas pembaca adalah tertukar antara minimal mass neutrino dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Keunggulan utama DUNE. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait minimal mass neutrino</h3></summary>
+  <summary><h3>C. Sensitivitas urutan massa dan δ_CP di DUNE</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada minimal mass neutrino. Pada akhir subbab, pembaca sanggup membedakan minimal mass neutrino dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino.</p>
+  <p>Menunjukkan proyeksi waktu operasi yang diperlukan DUNE untuk mencapai ambang penemuan 5σ pada kedua target utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait minimal mass neutrino dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Urutan massa (NO vs IO) dapat ditentukan &gt; 5σ dalam ~1-2 tahun operasi</li>
+    <li>Pelanggaran CP &gt; 5σ untuk sebagian besar nilai δ_CP dalam ~7-10 tahun</li>
+    <li>Mengukur θ₂₃, θ₁₃, dan Δm²₃₁ dengan presisi sub-persen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (minimal mass neutrino) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada minimal mass neutrino umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sensitivitas fraksi δ_CP adalah persentase dari seluruh rentang [0, 360°] di mana suatu eksperimen mampu memisahkan δ_CP dari 0° dan 180° pada tingkat tertentu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>P(ν_μ → ν_e) diukur pada puncak pertama dan kedua untuk mengunci δ_CP tanpa degenerasi. Langkah: bandingkan kekuatan sinyal materi pada mode ν vs ν̄.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dalam urutan Normal, kurva laju ν_e terdorong naik sementara ν̄_e tertekan turun pada jarak 1.300 km sehingga tidak mungkin tertukar dengan variasi kecil δ_CP. Latihan: Apa syarat agar DUNE mampu menguji sifat unitaritas matriks PMNS? Kunci: Pengukuran presisi serentak θ₁₃, θ₂₃, dan δ_CP serta pencocokan dengan hasil reaktor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada minimal mass neutrino dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan minimal mass neutrino pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proyeksi berdasarkan simulasi kolaborasi DUNE.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan minimal mass neutrino pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada minimal mass neutrino dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjawab dua misteri besar osilasi. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan minimal mass neutrino</h3></summary>
+  <summary><h3>D. Kompleks Detektor Dekat DUNE</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan peran tiga komponen detektor dekat untuk mengendalikan error fluks dan interaksi nuklir di bawah 2%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan minimal mass neutrino dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>ND-LAr: argon cair modular untuk mencocokkan target detektor jauh</li>
+    <li>ND-GAr / TMS: spektrometer magnetik pengukur momentum muon</li>
+    <li>SAND: monitor stabilitas berkas permanen di sumbu</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (minimal mass neutrino) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada minimal mass neutrino umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Konsep DUNE-PRISM menggerakkan detektor dekat secara menyamping (off-axis) untuk mengambil sampel energi berbeda dan menyusun kombinasi linear berkas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Σ w_i Φ_off-axis(E) ≈ Φ_osc(E). Langkah: gabungkan spektrum off-axis ND untuk merekonstruksi respons detektor terhadap spektrum terosilasi FD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teknik PRISM mengurangi ketergantungan pada model teoretis interaksi inti argon yang selama ini menjadi sumber error sistematis terbesar. Latihan: Mengapa target ND dan FD sama-sama wajib berupa argon (Ar)? Kunci: Agar efek inti nuklir (re-interaksi pion dan proton di dalam nukleus Ar) saling meniadakan pada rasio FD/ND.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait minimal mass neutrino") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian mekanika rel PRISM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada minimal mass neutrino rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menangani error sistematis generasi baru. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam minimal mass neutrino</h3></summary>
+  <summary><h3>E. Sains tambahan DUNE di luar berkas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyebut singkat kemampuan detektor 40 kt bawah tanah untuk mencari peluruhan proton dan neutrino ledakan lokal (termasuk catatan batas cakupan).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam minimal mass neutrino dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pencarian peluruhan proton (mis. p → K⁺ ν̄) untuk menguji teori unifikasi GUT</li>
+    <li>Sensitivitas tinggi terhadap kanal K⁺ berkat pencitraan 3D dE/dx LArTPC</li>
+    <li>Deteksi neutrino ledakan supernova galaksi bila terjadi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — minimal mass neutrino — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Peluruhan proton adalah prediksi utama teori unifikasi besar (GUT) yang menyatukan gaya kuat, lemah, dan elektromagnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>τ_p &gt; 10³⁴ tahun (batas saat ini). Langkah: hitung jumlah proton dalam 40 kt argon untuk menaksir sensitivitas waktu hidup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: 40 kt argon cair mengandung sekitar 2,4 × 10³⁴ nukleon sehingga dalam 10 tahun operasi dapat memantau ~2,4 × 10³⁵ nukleon·tahun. Latihan: Mengapa cabang neutrino kosmik energi tinggi tidak dibahas rinci di sini? Kunci: Topik neutrino kosmik berenergi tinggi berada di cakupan buku cabang Astropartikel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada minimal mass neutrino. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Neutrino supernova/kosmik hanya disebut selintas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada minimal mass neutrino untuk dipakai pada bab berikutnya, "Bukti dan data mengenai PMNS matrix". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada minimal mass neutrino dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 10. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Bukti dan data mengenai PMNS matrix</h2></summary>
+<summary><h2>Bab 11: Hyper-Kamiokande dan Peta Jalan Global</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui mekanisme PMNS matrix langkah demi langkah; Batas keabsahan dan kegagalan model PMNS matrix; Salah tafsir yang lazim mengenai PMNS matrix; Sejarah singkat pemahaman tentang PMNS matrix. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai PMNS matrix sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meninjau eksperimen kembar DUNE di Jepang yaitu Hyper-Kamiokande serta sinergi seluruh fasilitas osilasi dunia.</p>
 
   <details>
-  <summary><h3>A. Mekanisme PMNS matrix langkah demi langkah</h3></summary>
+  <summary><h3>A. Desain Hyper-Kamiokande (260 kt air)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian bukti dan data mengenai PMNS matrix. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan lompatan volume hampir 8× lebih besar dari Super-Kamiokande dengan baseline 295 km dari J-PARC.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme PMNS matrix langkah demi langkah dalam bukti dan data mengenai PMNS matrix</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Total massa air ~260 kiloton (fidusial ~187 kt)</li>
+    <li>Menggunakan ~20.000-40.000 tabung PMT beresolusi tinggi</li>
+    <li>Berkas off-axis 2,5° pada energi puncak 0,6 GeV</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Massa fidusial adalah volume inti detektor bagian dalam yang disaring dari latar belakang radioaktivitas dinding luar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Peningkatan statistik = (187 / 22,5) × (1,3 MW / 0,5 MW) ≈ 21,6×. Langkah: kalikan rasio massa fidusial dengan rasio daya berkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan laju ~20× lipat T2K, Hyper-K mampu mengumpulkan ribuan kejadian appearance ν_e hanya dalam beberapa tahun operasi. Latihan: Mengapa Hyper-K tidak sepeka DUNE terhadap urutan massa murni dari berkasnya sendiri? Kunci: Baseline 295 km terlalu pendek untuk memunculkan efek materi bumi yang kuat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kombinasi neutrino atmosfer Hyper-K disebut singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PMNS matrix meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai PMNS matrix. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai PMNS matrix dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada PMNS matrix, kekeliruan khas pembaca adalah tertukar antara PMNS matrix dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pesaing dan rekan komplementer DUNE. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model PMNS matrix</h3></summary>
+  <summary><h3>B. Perbandingan komplementer: DUNE vs Hyper-K vs JUNO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian bukti dan data mengenai PMNS matrix. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai PMNS matrix.</p>
+  <p>Membandingkan baseline, teknologi detektor, target energi, dan kekuatan utama ketiga fasilitas raksasa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai PMNS matrix</li>
-    <li>Pokok kegagalan model PMNS matrix pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>JUNO: 53 km, sintilator cair, 3-8 MeV → urutan massa di vakum</li>
+    <li>Hyper-K: 295 km, Cherenkov air, 0,6 GeV → statistik CP sangat tinggi</li>
+    <li>DUNE: 1.300 km, LArTPC, 0,5-5 GeV → urutan massa materi + profil wide-band</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Komplementaritas eksperimen adalah pendekatan di mana fasilitas berbeda mengukur parameter yang sama menggunakan teknik sistematis yang tidak saling berkorelasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tiga rasio L/E berbeda: 17.700 km/GeV (JUNO), 492 km/GeV (Hyper-K), 500 km/GeV (DUNE). Langkah: identifikasi ketidakpastian utama masing-masing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila JUNO, Hyper-K, dan DUNE sama-sama melaporkan urutan Normal, peluang kesalahan sistematis bersama praktis mendekati nol. Latihan: Detektor manakah yang paling unggul untuk pencitraan 3D memisahkan elektron dari konversi photon? Kunci: DUNE (LArTPC).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai PMNS matrix. Ruang subbab sebelumnya ("Mekanisme PMNS matrix langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian jadwal pendanaan antar negara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PMNS matrix langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai PMNS matrix dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Peta jalan fisika neutrino 2026-2040. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai PMNS matrix</h3></summary>
+  <summary><h3>C. Uji konsistensi unitaritas matriks PMNS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian bukti dan data mengenai PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bagaimana kombinasi seluruh eksperimen memeriksa apakah baris dan kolom matriks PMNS benar-benar berjumlah 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PMNS matrix dalam bukti dan data mengenai PMNS matrix</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>∑_i |U_αi|² = 1 untuk setiap rasa α = e, μ, τ</li>
+    <li>Pengukuran langsung ν_τ appearance sangat penting (masih terbatas)</li>
+    <li>Deviasi dari unitaritas menandakan adanya neutrino steril atau interaksi baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Uji unitaritas PMNS adalah metode memeriksa apakah skema tiga neutrino aktif sudah lengkap atau terdapat pencampuran dengan keadaan tersembunyi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>N_norm = |U_e1|² + |U_e2|² + |U_e3|². Langkah: periksa penjumlahan probabilitas survival dan appearance pada baris ν_e dan ν_μ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada baris ν_μ, |U_μ1|² + |U_μ2|² + |U_μ3|² harus sama dengan 1 dalam batas error ~1%. Latihan: Rasa neutrino manakah yang paling sulit diamati melalui kanal appearance CC? Kunci: ν_τ (karena ambang produksi tau ≈ 3,5 GeV dan waktu hidup τ sangat pendek).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai PMNS matrix. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PMNS matrix") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model unitarity violation spesifik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PMNS matrix rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai PMNS matrix. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pengujian ketuntasan model 3-rasa. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang PMNS matrix</h3></summary>
+  <summary><h3>D. Peran eksperimen nuStorm dan neutrino pabrik (masa depan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian bukti dan data mengenai PMNS matrix. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PMNS matrix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Meninjau singkat konsep sumber neutrino dari peluruhan muon terakumulasi untuk menekan ketidakpastian fluks &lt; 0,1%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PMNS matrix dalam bukti dan data mengenai PMNS matrix</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>μ⁺ → e⁺ + ν_e + ν̄_μ menghasilkan komposisi rasa murni terhitung eksak</li>
+    <li>Tidak bergantung pada produksi pion hadronik yang rumit</li>
+    <li>Konsep jangka panjang pasca-DUNE/Hyper-K</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pabrik neutrino (neutrino factory) adalah fasilitas konseptual yang memancarkan neutrino dari peluruhan berkas muon berenergi tinggi dalam cincin simpan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio fluks ν_e : ν̄_μ = 1 : 1 dengan energi diketahui pasti. Langkah: bandingkan terhadap kontaminasi ~1% ν_e di berkas pion konvensional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Tanpa kontaminasi ν_e intrinsik, pencarian ν_e → ν_μ (kanal T-conjugate) menjadi sangat bersih untuk menguji pelanggaran simetri pembalikan waktu T. Latihan: Apa tantangan teknis utama membangun pabrik neutrino? Kunci: Menangkap, mendinginkan, dan mempercepat muon dalam waktu kurang dari skala milidetik sebelum meluruh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai PMNS matrix. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PMNS matrix") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan konseptual singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Visi jangka panjang. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan PMNS matrix</h3></summary>
+  <summary><h3>E. Ringkasan jadwal pencapaian ilmiah global</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian bukti dan data mengenai PMNS matrix. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun garis waktu logis pencapaian kunci mulai dari konfirmasi urutan massa hingga uji δ_CP presisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan PMNS matrix dalam bukti dan data mengenai PMNS matrix</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Tahap 1: T2K/NOvA + JUNO mengunci urutan massa</li>
+    <li>Tahap 2: DUNE + Hyper-K mencapai signifikansi &gt; 5σ untuk CP violation</li>
+    <li>Tahap 3: kombinasi dengan eksperimen 0νββ dan KATRIN mengunci massa absolut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sinergi lintas pendekatan menggabungkan osilasi (Δm², sudut, δ_CP), kinematika beta (m_β), dan 0νββ (m_ββ) untuk memetakan penuh matriks massa neutrino.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tiga besaran massa berbeda: Δm²_ij (osilasi), m_β = √(∑|U_ei|² m_i²) (beta), m_ββ = |∑ U_ei² m_i| (0νββ). Langkah: petakan ketiga observabel dalam satu grafik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pengukuran m_β oleh KATRIN menguji skala massa terdegenerasi tanpa asumsi sifat Majorana. Latihan: Besaran massa manakah yang masih bernilai nol pada kasus urutan Normal dengan m₁ = 0? Kunci: Tidak ada yang nol (m_β ≈ 0,009 eV, hanya m₁ = 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai PMNS matrix. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PMNS matrix") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa spekulasi tanggal politik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PMNS matrix ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam PMNS matrix</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian bukti dan data mengenai PMNS matrix. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam PMNS matrix dalam bukti dan data mengenai PMNS matrix</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai PMNS matrix. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai PMNS matrix untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang implikasi unifikasi". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup rangkaian eksperimen osilasi. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Sejarah perkembangan pemahaman tentang implikasi unifikasi</h2></summary>
+<summary><h2>Bab 12: Pengukuran Massa Absolut Neutrino (KATRIN)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar implikasi unifikasi; Mekanisme implikasi unifikasi langkah demi langkah; Penerapan implikasi unifikasi pada kasus nyata; Sejarah singkat pemahaman tentang implikasi unifikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang implikasi unifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara mengukur massa absolut neutrino secara bebas-model menggunakan spektrometri titik ujung peluruhan beta.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar implikasi unifikasi</h3></summary>
+  <summary><h3>A. Kinematika titik ujung spektrum peluruhan tritium</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi unifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bagaimana massa neutrino yang tidak nol sedikit memotong dan melengkungkan ujung energi maksimum elektron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Pokok hubungan dasar implikasi unifikasi pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>³H → ³He⁺ + e⁻ + ν̄_e (Q_β ≈ 18,57 keV sangat rendah)</li>
+    <li>Distribusi energi akhir turun ke nol pada E_max = Q_β - m_ν</li>
+    <li>Semakin rendah Q_β, semakin besar fraksi kejadian dekat titik ujung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik ujung (endpoint) peluruhan beta adalah energi kinetik maksimum yang dapat dibawa elektron ketika neutrino dipancarkan dalam keadaan diam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>f_ujung ≈ (m_ν / Q_β)³. Langkah: hitung kecilnya fraksi peluruhan beta yang membawa informasi massa neutrino.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk m_ν = 0,5 eV dan Q_β = 18.570 eV, fraksi elektron pada 0,5 eV terakhir hanyalah (0,5 / 18570)³ ≈ 2 × 10⁻¹⁴ (sangat langka!). Latihan: Mengapa isotop tritium dipilih dibanding isotop ber-Q_β = 1 MeV? Kunci: Karena fraksi (m_ν / Q_β)³ pada Q_β = 1 MeV lebih dari 150.000× lebih kecil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Ruang subbab berikutnya ("Mekanisme implikasi unifikasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan koreksi molekular T₂ penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, implikasi unifikasi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Ke depan, hasilnya diteruskan ke "Mekanisme implikasi unifikasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada implikasi unifikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Metode langsung bebas-model. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme implikasi unifikasi langkah demi langkah</h3></summary>
+  <summary><h3>B. Arsitektur spektrometer raksasa KATRIN (Jerman)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi.</p>
+  <p>Mengulas sumber tritium gas berintensitas 10¹¹ peluruhan/detik yang terhubung ke spektrometer MAC-E filter selebar 10 meter.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme implikasi unifikasi langkah demi langkah dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Filter MAC-E mengubah momentum transversal menjadi longitudinal melalui medan magnet</li>
+    <li>Hanya elektron berenergi di atas ambang tegangan yang lolos ke detektor</li>
+    <li>Resolusi energi mencapai ~1 eV pada 18,6 keV</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Filter MAC-E (Magnetic Adiabatic Collimation combined with Electrostatic filter) adalah spektrometer resolusi tinggi yang menyaring elektron berdasar energi kinetik total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ΔE / E = B_min / B_max. Langkah: hitung resolusi energi dari rasio medan magnet terendah di tengah tangki terhadap medan tertinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada B_max = 6 T dan B_min = 3 × 10⁻⁴ T, maka ΔE/E = 5 × 10⁻⁵ sehingga pada E = 18,6 keV resolusinya ΔE ≈ 0,93 eV. Latihan: Mengapa tangki spektrometer KATRIN harus berdiameter 10 meter? Kunci: Untuk mempertahankan fluks magnetik Φ = B × A konstan saat B diturunkan 20.000× lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang implikasi unifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar implikasi unifikasi") dan subbab berikutnya ("Penerapan implikasi unifikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian vakum ultra-tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan implikasi unifikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada implikasi unifikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Puncak rekayasa fisika presisi. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan implikasi unifikasi pada kasus nyata</h3></summary>
+  <summary><h3>C. Besaran efektif m_β dan batas eksperimen terkini</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Pada akhir subbab, pembaca sanggup membedakan implikasi unifikasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi.</p>
+  <p>Menjelaskan arti massa efektif m_β² = ∑ |U_ei|² m_i² dan hasil terbaru KATRIN di bawah 0,45-0,8 eV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan implikasi unifikasi pada kasus nyata dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jika m_1, m_2, m_3 terpisah jauh lebih kecil dari resolusi, kurva terukur sebagai satu massa efektif m_β</li>
+    <li>KATRIN menetapkan m_β &lt; 0,8 eV (2022) lalu makin ketat mendekati 0,45 eV (2024)</li>
+    <li>Target akhir desain mendekati ~0,2-0,3 eV (90% CL)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Massa efektif kinematik m_β adalah rata-rata tertimbang kuadrat ketiga eigen massa neutrino dengan bobot probabilitas |U_ei|².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_β = √(|U_e1|² m₁² + |U_e2|² m₂² + |U_e3|² m₃²). Langkah: evaluasi batas bawah m_β untuk NO dan IO.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk urutan Inverted dengan m₃ = 0 (m₁ ≈ m₂ ≈ 0,050 eV), maka m_β ≈ 0,049 eV. Latihan: Jika KATRIN mendeteksi sinyal pasti m_β = 0,25 eV, urutan massa mana yang berlaku? Kunci: Kedua urutan menjadi hampir terdegenerasi (m₁ ≈ m₂ ≈ m₃ ≈ 0,25 eV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Ruang subbab sebelumnya ("Mekanisme implikasi unifikasi langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kaitan singkat dengan proyeksi Project 8 (CRES).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme implikasi unifikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada implikasi unifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menutup metode peluruhan beta tunggal. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang implikasi unifikasi</h3></summary>
+  <summary><h3>D. Perbandingan KATRIN vs batas kosmologi Σm_ν</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil implikasi unifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan sifat langsung berbasis laboratorium dari kendala tidak langsung berbasis model kosmologi ΛCDM.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang implikasi unifikasi dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>KATRIN mengukur kinematika langsung bebas model</li>
+    <li>CMB + BAO membatasi Σm_ν = m₁+m₂+m₃ &lt; ~0,07-0,12 eV (bergantung model)</li>
+    <li>Keduanya saling menguji secara independen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah implikasi unifikasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Batas bergantung-model berarti kesimpulan numerik berlaku selama asumsi teori dasar (seperti ΛCDM standar) benar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks implikasi unifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada implikasi unifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Σm_ν ≥ 0,059 eV (NO) dan Σm_ν ≥ 0,100 eV (IO). Langkah: bandingkan batas kosmologi terhadap batas bawah osilasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang implikasi unifikasi yang memuat implikasi unifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada implikasi unifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada implikasi unifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada implikasi unifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika survei kosmologi menekan Σm_ν &lt; 0,10 eV dengan keyakinan tinggi, urutan Inverted mulai tertekan kuat (tetapi tetap butuh verifikasi laboratorium seperti JUNO/DUNE). Latihan: Apakah Σm_ν = 0,05 eV dapat diuji oleh KATRIN generasi sekarang? Kunci: Tidak, karena target sensitivitas KATRIN sekitar 0,2-0,3 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Ruang subbab sebelumnya ("Penerapan implikasi unifikasi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas derivasi CMB lensing (Astropartikel).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan implikasi unifikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Disiplin membandingkan batas laboratorium vs kosmologi. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan implikasi unifikasi</h3></summary>
+  <summary><h3>E. Strategi masa depan: Project 8 dan penangkapan elektron (ECHo)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkenalkan singkat metode spektroskopi emisi siklotron (CRES) untuk menembus batas 0,05 eV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan implikasi unifikasi dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Project 8 mengukur frekuensi siklotron elektron tunggal secara langsung</li>
+    <li>Memungkinkan penggunaan atom tritium (bukan molekul T₂) untuk menghilangkan pelebaran rotasi/vibrasi</li>
+    <li>Menargetkan sensitivitas ~0,04 eV (menjangkau penuh wilayah IO)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — implikasi unifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang implikasi unifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frekuensi siklotron elektron dalam medan magnet B bergantung pada energi kinetiknya melalui faktor Lorentz γ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ω_c = (e B) / (γ m_e) = (e B) / (m_e + K/c²). Langkah: perhatikan bahwa pengukuran frekuensi sangat presisi dapat memetakan K dekat titik ujung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Semakin kecil energi kinetik elektron yang terukur, semakin akurat resolusi frekuensi radio. Latihan: Mengapa sumber molekul T₂ membatasi resolusi akhir? Kunci: Saat ³H dalam T₂ meluruh jadi (³HeT)⁺, sebagian energi diserap eksitasi rotasi-vibrasi molekul (~0,3-1 eV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang implikasi unifikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan masa depan ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada implikasi unifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam implikasi unifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok implikasi unifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam implikasi unifikasi dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti implikasi unifikasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — implikasi unifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur implikasi unifikasi diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi implikasi unifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus implikasi unifikasi dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada implikasi unifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data implikasi unifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang implikasi unifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan implikasi unifikasi") dan subbab berikutnya ("Sintesis sementara mengenai implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai implikasi unifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil implikasi unifikasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai implikasi unifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan implikasi unifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang implikasi unifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai implikasi unifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai implikasi unifikasi dalam sejarah perkembangan pemahaman tentang implikasi unifikasi</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: implikasi unifikasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (implikasi unifikasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang implikasi unifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada implikasi unifikasi bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal implikasi unifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang implikasi unifikasi diambil kasus yang memuat implikasi unifikasi, lalu implikasi unifikasi dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data implikasi unifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga implikasi unifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang implikasi unifikasi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam implikasi unifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam implikasi unifikasi" sebagai bekal masuk; tanpa bekal itu, implikasi unifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang implikasi unifikasi untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan PMNS matrix". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang implikasi unifikasi dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 12. Thomson (2013) Bab 13; Griffiths (2008) Bab 11</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan PMNS matrix</h2></summary>
+<summary><h2>Bab 13: Eksperimen Peluruhan Beta Ganda Tanpa Neutrino (0νββ)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian PMNS matrix dan kedudukannya dalam bab ini; Mekanisme PMNS matrix langkah demi langkah; Bukti, data, dan contoh pendukung PMNS matrix; Batas keabsahan dan kegagalan model PMNS matrix. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan PMNS matrix sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merinci teknologi detektor ultra-bersih yang memburu sinyal langka 0νββ dengan waktu paruh melampaui 10²⁶ tahun.</p>
 
   <details>
-  <summary><h3>A. Pengertian PMNS matrix dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Mengapa memilih isotop ⁷⁶Ge, ¹³⁶Xe, dan ¹³⁰Te</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian contoh penerapan gagasan PMNS matrix. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan PMNS matrix.</p>
+  <p>Menjelaskan kriteria pemilihan isotop: kelimpahan alami, Q_ββ tinggi, serta kemudahan dimurnikan menjadi detektor aktif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian PMNS matrix dalam contoh penerapan gagasan PMNS matrix</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>⁷⁶Ge: Q_ββ = 2,039 MeV; resolusi energi luar biasa (~0,1%)</li>
+    <li>¹³⁶Xe: Q_ββ = 2,458 MeV; dapat diperbanyak ke skala ton (KamLAND-Zen, nEXO)</li>
+    <li>¹³⁰Te: Q_ββ = 2,527 MeV; kelimpahan alami tinggi 34% (CUORE)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sumber = detektor adalah strategi efisiensi tinggi di mana isotop yang meluruh sekaligus berfungsi sebagai medium aktif pengukur energi elektron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sensitivitas T₁/₂ ∝ ε × a × √((M × t) / (B × ΔE)). Langkah: identifikasi mengapa resolusi tajam ΔE dan latar nol B sangat krusial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada rezim nol latar (B × ΔE × M × t &lt;&lt; 1), sensitivitas waktu paruh tumbuh linear terhadap eksposur (M × t), bukan akar kuadrat! Latihan: Mengapa Q_ββ di atas 2,6 MeV sangat diidamkan? Kunci: Karena berada di atas garis latar belakang radioaktivitas alam dominan dari ²⁰⁸Tl (2,615 MeV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan PMNS matrix. Ruang subbab berikutnya ("Mekanisme PMNS matrix langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Isotop ¹⁰⁰Mo (CUPID) disebut singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PMNS matrix meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan PMNS matrix. Ke depan, hasilnya diteruskan ke "Mekanisme PMNS matrix langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan PMNS matrix dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kriteria rekayasa detektor langka. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme PMNS matrix langkah demi langkah</h3></summary>
+  <summary><h3>B. Hasil eksperimen terkini (KamLAND-Zen, GERDA, LEGEND)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian contoh penerapan gagasan PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum batas bawah waktu paruh T₁/₂ &gt; 10²⁶ tahun dan batas atas m_ββ yang dicapai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme PMNS matrix langkah demi langkah dalam contoh penerapan gagasan PMNS matrix</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>KamLAND-Zen (¹³⁶Xe): T₁/₂ &gt; 2,3 × 10²⁶ tahun ⇒ m_ββ &lt; 36-156 meV</li>
+    <li>GERDA / Majorana / LEGEND-200 (⁷⁶Ge): latar terendah dunia, resolusi ~2,5 keV</li>
+    <li>CUORE (¹³⁰Te): bolometer kriogenik hampir 1 ton pada ~10 mK</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rentang ketidakpastian pada m_ββ (misal 36-156 meV) terutama berasal dari ketidakpastian perhitungan elemen matriks nuklir |M_0ν|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>m_ββ = m_e / (|M_0ν| √(G_0ν T₁/₂)). Langkah: periksa hubungan m_ββ ∝ 1 / √T₁/₂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk menaikkan sensitivitas m_ββ sebanyak 10× (dari 150 meV ke 15 meV), dibutuhkan peningkatan sensitivitas T₁/₂ sebanyak 100× lipat! Latihan: Mengapa semua detektor 0νββ wajib dibangun jauh di bawah tanah (misal Gran Sasso, SNOLAB)? Kunci: Untuk melindungi detektor dari aktivasi radioaktif akibat sinar kosmik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan PMNS matrix. Ruang subbab sebelumnya ("Pengertian PMNS matrix dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perbandingan kode shell model vs QRPA nuklir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PMNS matrix dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan PMNS matrix dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada PMNS matrix, kekeliruan khas pembaca adalah tertukar antara PMNS matrix dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Status terkini perburuan Majorana. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung PMNS matrix</h3></summary>
+  <summary><h3>C. Menjelajahi seluruh zona Inverted Ordering (~15-50 meV)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian contoh penerapan gagasan PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan target eksperimen skala ton generasi berikutnya seperti LEGEND-1000 dan nEXO.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan PMNS matrix</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PMNS matrix pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menuntut T₁/₂ hingga ~10²⁸ tahun</li>
+    <li>Menggunakan ~1-5 ton isotop terperkaya dan latar hampir nol</li>
+    <li>Jika tak teramati dan urutan adalah IO, sifat Majorana teruji sangat ketat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Zona Inverted Ordering adalah pita prediksi wajib m_ββ ≈ 15-50 meV yang muncul akibat struktur pencampuran PMNS jika urutan massa terbukti terbalik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>m_ββ,min(IO) ≈ cos(2θ₁₂) √|Δm²₃₂| ≈ 0,37 × 0,050 ≈ 18 meV. Langkah: verifikasi batas bawah tidak pernah jatuh ke nol pada IO.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Nilai minimum ~18 meV terjadi saat fase Majorana α₂₁ = π (interferensi destruktif parsial) karena s₁₂² ≈ 0,30 &lt; c₁₂² ≈ 0,70. Latihan: Mengapa pada Normal Ordering m_ββ dapat bernilai 0? Kunci: Karena suku m₁, m₂, dan m₃ bisa tepat saling membatalkan di ruang kompleks.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan PMNS matrix. Ruang subbab sebelumnya ("Mekanisme PMNS matrix langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proyeksi jangka panjang 2030-an.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PMNS matrix langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan PMNS matrix dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sinergi besar dengan JUNO/DUNE. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model PMNS matrix</h3></summary>
+  <summary><h3>D. Ketidakpastian elemen matriks nuklir (NME)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian contoh penerapan gagasan PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan tantangan fisika inti dalam menerjemahkan T₁/₂ yang terukur menjadi besaran fundamental m_ββ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan PMNS matrix</li>
-    <li>Pokok kegagalan model PMNS matrix pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>M_0ν menggambarkan struktur inti awal dan akhir selama pertukaran neutrino virtual</li>
+    <li>Model teoretis berbeda hingga faktor 2-3</li>
+    <li>Menyebabkan pita ketidakpastian besar pada grafik m_ββ vs m_lightest</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Elemen matriks nuklir (NME) adalah faktor probabilitas mekanika kuantum yang bergantung pada interaksi kuat di dalam inti bermuatan banyak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δm_ββ / m_ββ ≈ Δ|M_0ν| / |M_0ν|. Langkah: sadari bahwa perbaikan teori inti (ab initio / Lattice QCD) sama pentingnya dengan memperbesar detektor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika NME berbeda 2× lipat, batas T₁/₂ yang dibutuhkan untuk menguji nilai m_ββ sama akan bergeser 4× lipat. Latihan: Cara eksperimental apa yang dapat mengurangi ambiguitas NME bila 0νββ ditemukan? Kunci: Mengukur T₁/₂ 0νββ pada minimal dua atau tiga isotop berbeda (misal ⁷⁶Ge dan ¹³⁶Xe).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan PMNS matrix. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PMNS matrix") dan subbab berikutnya ("Pertanyaan terbuka terkait PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan konseptual tanpa kalkulus inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sikap kritis membaca batas m_ββ. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait PMNS matrix</h3></summary>
+  <summary><h3>E. Teorema Schechter-Valle (Kotak Hitam)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian contoh penerapan gagasan PMNS matrix. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bukti teoretis elegan bahwa setiap pengamatan 0νββ menjamin neutrino memiliki komponen massa Majorana non-nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait PMNS matrix dalam contoh penerapan gagasan PMNS matrix</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Apa pun mekanisme fisika baru yang memicu 0νββ (ΔL = 2), ia akan menghasilkan suku massa Majorana melalui diagram loop</li>
+    <li>Kontribusi loop sangat kecil tetapi tidak identik nol secara eksak</li>
+    <li>Menjamin kesimpulan kualitatif: 0νββ ditemukan ⇒ ν adalah Majorana</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Teorema kotak hitam Schechter-Valle menyatakan bahwa pelanggaran bilangan lepton ΔL = 2 pada peluruhan beta ganda secara logis menyiratkan massa Majorana neutrino.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Diagram 4-loop menghasilkan δm_ν ~ 10⁻²⁴ eV (sekadar bukti eksistensi). Langkah: bedakan bukti sifat Majorana dari identifikasi mekanisme dominan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Meski demikian, besarnya laju 0νββ masih perlu dibandingkan dengan batas osilasi dan KATRIN untuk memastikan pertukaran neutrino ringan benar-benar dominan. Latihan: Apakah penemuan 0νββ otomatis membuktikan mekanisme seesaw Tipe-I? Kunci: Tidak, ia membuktikan sifat Majorana ΔL = 2 tetapi tidak langsung mengukur M_R.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan PMNS matrix. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PMNS matrix") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 13 dengan ketelitian logis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam PMNS matrix</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian contoh penerapan gagasan PMNS matrix. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PMNS matrix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam PMNS matrix dalam contoh penerapan gagasan PMNS matrix</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan PMNS matrix. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan PMNS matrix untuk dipakai pada bab berikutnya, "Bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
+  <p>Landasan konseptual 0νββ. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</h2></summary>
+<summary><h2>Bab 14: Studi Kasus Soal Hitungan Terpadu Neutrino</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian eksperimen neutrino (T2K, NOvA, DUNE) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar eksperimen neutrino (T2K, NOvA, DUNE); Mekanisme eksperimen neutrino (T2K, NOvA, DUNE) langkah demi langkah; Batas keabsahan dan kegagalan model eksperimen neutrino (T2K, NOvA, DUNE). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih kemampuan menghitung probabilitas osilasi, panjang osilasi, efek materi MSW, seesaw, dan kinematika 0νββ.</p>
 
   <details>
-  <summary><h3>A. Pengertian eksperimen neutrino (T2K, NOvA, DUNE) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Latihan panjang osilasi dan fase Δφ/2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksperimen neutrino (T2K, NOvA, DUNE) secara tepat dalam rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Pada akhir subbab, pembaca sanggup membedakan eksperimen neutrino (T2K dari NOvA dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE).</p>
+  <p>Menghitung L_osc dan probabilitas P(ν_μ → ν_e) serta survival P(ν_μ → ν_μ) pada eksperimen T2K, NOvA, dan DUNE.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian eksperimen neutrino (T2K dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</li>
-    <li>Pokok NOvA pada subbab ini</li>
-    <li>Pokok DUNE) pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Δφ/2 = 1,267 Δm² (eV²) L (km) / E (GeV)</li>
+    <li>L_osc (km) = 2,48 E (GeV) / Δm² (eV²)</li>
+    <li>P_surv = 1 - sin²(2θ) sin²(Δφ/2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksperimen neutrino (T2K, NOvA, DUNE), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (eksperimen neutrino (T2K; NOvA; DUNE)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Δm² adalah selisih kuadrat massa (eV²); L adalah jarak tempuh neutrino (km); E adalah energi neutrino (GeV); θ adalah sudut pencampuran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksperimen neutrino (T2K, NOvA, DUNE).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksperimen neutrino (T2K, NOvA, DUNE), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah: (1) pastikan satuan eV², km, GeV; (2) hitung Δφ/2; (3) evaluasi sin²(Δφ/2) dalam radian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) yang memuat eksperimen neutrino (T2K: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada eksperimen neutrino (T2K, NOvA, DUNE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksperimen neutrino (T2K diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksperimen neutrino (T2K, NOvA, DUNE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada DUNE (L = 1.300 km, E = 2,6 GeV, Δm²₃₁ = 2,51×10⁻³ eV²), Δφ/2 = 1,267 × 2,51×10⁻³ × 1300 / 2,6 = 1,590 rad ≈ π/2 sehingga sin²(1,590) ≈ 1,000. Latihan: Hitung Δφ/2 untuk eksperimen Daya Bay (L = 1,65 km, E = 4 MeV = 0,004 GeV). Kunci: ≈ 1,312 rad; sin²(1,312) ≈ 0,934.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar eksperimen neutrino (T2K, NOvA, DUNE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 2-4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksperimen neutrino (T2K, NOvA, DUNE) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar eksperimen neutrino (T2K, NOvA, DUNE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Latihan hitungan paling esensial. Griffiths (2008) Bab 11; Thomson (2013) Bab 13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar eksperimen neutrino (T2K, NOvA, DUNE)</h3></summary>
+  <summary><h3>B. Latihan matriks PMNS dan invarian Jarlskog</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksperimen neutrino (T2K, NOvA, DUNE) secara tepat dalam rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksperimen neutrino (T2K tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung elemen |U_ei|² serta nilai maksimum J_CP dari sudut global terukur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</li>
-    <li>Pokok hubungan dasar eksperimen neutrino (T2K pada subbab ini</li>
-    <li>Pokok NOvA pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>|U_e1|² = cos² θ₁₂ cos² θ₁₃</li>
+    <li>|U_e2|² = sin² θ₁₂ cos² θ₁₃</li>
+    <li>|U_e3|² = sin² θ₁₃</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksperimen neutrino (T2K, NOvA, DUNE) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — eksperimen neutrino (T2K; NOvA; DUNE) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>U_ei adalah elemen baris pertama matriks PMNS; θ₁₂, θ₂₃, θ₁₃ adalah sudut pencampuran; δ_CP adalah fase pelanggaran CP.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksperimen neutrino (T2K, NOvA, DUNE) bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksperimen neutrino (T2K, NOvA, DUNE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah: substitusikan sudut dalam derajat lalu pastikan |U_e1|² + |U_e2|² + |U_e3|² = 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) diambil kasus yang memuat eksperimen neutrino (T2K, lalu eksperimen neutrino (T2K, NOvA, DUNE) dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksperimen neutrino (T2K dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksperimen neutrino (T2K, NOvA, DUNE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan sin² θ₁₂ = 0,303 dan sin² θ₁₃ = 0,022 (cos² θ₁₃ = 0,978), maka |U_e1|² = 0,697 × 0,978 = 0,682; |U_e2|² = 0,303 × 0,978 = 0,296; |U_e3|² = 0,022. Jumlah = 1,000. Latihan: Hitung J_CP jika sin δ_CP = -1 (δ_CP = -90°). Kunci: ≈ -0,033.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian eksperimen neutrino (T2K, NOvA, DUNE) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme eksperimen neutrino (T2K, NOvA, DUNE) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian eksperimen neutrino (T2K, NOvA, DUNE) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, eksperimen neutrino (T2K, NOvA, DUNE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme eksperimen neutrino (T2K, NOvA, DUNE) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksperimen neutrino (T2K, NOvA, DUNE), kekeliruan khas pembaca adalah tertukar antara eksperimen neutrino (T2K dan NOvA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Verifikasi unitaritas langsung. Griffiths (2008) Bab 11; Thomson (2013) Bab 13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme eksperimen neutrino (T2K, NOvA, DUNE) langkah demi langkah</h3></summary>
+  <summary><h3>C. Latihan efek materi MSW dan energi resonansi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksperimen neutrino (T2K, NOvA, DUNE) secara tepat dalam rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksperimen neutrino (T2K dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung potensial Wolfenstein V_CC dan energi resonansi E_res di dalam kerak bumi serta inti matahari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme eksperimen neutrino (T2K dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</li>
-    <li>Pokok NOvA pada subbab ini</li>
-    <li>Pokok DUNE) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>V_CC (eV) = 7,6 × 10⁻¹⁴ Y_e ρ (g/cm³)</li>
+    <li>A = 2 E V_CC (eV²)</li>
+    <li>E_res = (Δm² cos 2θ) / (2 V_CC)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksperimen neutrino (T2K, NOvA, DUNE) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (eksperimen neutrino (T2K; NOvA; DUNE)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Y_e adalah fraksi elektron per nukleon (~0,5 di bumi); ρ adalah massa jenis medium (g/cm³); E_res adalah energi resonansi MSW (eV).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksperimen neutrino (T2K, NOvA, DUNE) bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksperimen neutrino (T2K, NOvA, DUNE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah: hitung V_CC dulu dalam eV, lalu masukkan ke rumus E_res dan ubah hasil ke GeV atau MeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) diambil kasus yang memuat eksperimen neutrino (T2K, lalu eksperimen neutrino (T2K, NOvA, DUNE) dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksperimen neutrino (T2K dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksperimen neutrino (T2K, NOvA, DUNE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di inti matahari (ρ = 150 g/cm³, Y_e = 0,7), V_CC = 7,6×10⁻¹⁴ × 0,7 × 150 = 7,98 × 10⁻¹² eV. Untuk sektor surya (Δm²₂₁ = 7,4×10⁻⁵ eV², cos 2θ₁₂ = 0,39), E_res = 7,4×10⁻⁵ × 0,39 / (2 × 7,98×10⁻¹²) ≈ 1,81 MeV. Latihan: Hitung E_res sektor atmosfer di kerak bumi (ρ = 2,8 g/cm³, Y_e = 0,5, Δm² = 2,5×10⁻³ eV², cos 2θ₁₃ = 0,96). Kunci: ≈ 11,3 GeV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar eksperimen neutrino (T2K, NOvA, DUNE)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model eksperimen neutrino (T2K, NOvA, DUNE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar eksperimen neutrino (T2K, NOvA, DUNE)" sebagai bekal masuk; tanpa bekal itu, eksperimen neutrino (T2K, NOvA, DUNE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model eksperimen neutrino (T2K, NOvA, DUNE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksperimen neutrino (T2K, NOvA, DUNE), kekeliruan khas pembaca adalah tertukar antara eksperimen neutrino (T2K dan NOvA, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membedakan resonansi surya (MeV) vs bumi (GeV). Griffiths (2008) Bab 11; Thomson (2013) Bab 13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model eksperimen neutrino (T2K, NOvA, DUNE)</h3></summary>
+  <summary><h3>D. Latihan mekanisme seesaw dan operator Weinberg</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksperimen neutrino (T2K, NOvA, DUNE) secara tepat dalam rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksperimen neutrino (T2K tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung skala M_R dan sudut pencampuran aktif-steril untuk beberapa pilihan massa Dirac m_D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</li>
-    <li>Pokok kegagalan model eksperimen neutrino (T2K pada subbab ini</li>
-    <li>Pokok NOvA pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>m_ν ≈ m_D² / M_R</li>
+    <li>θ ≈ m_D / M_R</li>
+    <li>Λ ≈ v² / m_ν</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksperimen neutrino (T2K, NOvA, DUNE) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (eksperimen neutrino (T2K; NOvA; DUNE)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m_D adalah massa Dirac (GeV); M_R adalah massa Majorana tangan-kanan (GeV); v = 246 GeV adalah VEV Higgs.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksperimen neutrino (T2K, NOvA, DUNE) bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksperimen neutrino (T2K, NOvA, DUNE) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah: konversikan m_ν ke GeV (1 eV = 10⁻⁹ GeV) sebelum membagi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) diambil kasus yang memuat eksperimen neutrino (T2K, lalu eksperimen neutrino (T2K, NOvA, DUNE) dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksperimen neutrino (T2K dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksperimen neutrino (T2K, NOvA, DUNE) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika m_D setara massa elektron (5,11×10⁻⁴ GeV) dan m_ν = 0,05 eV (5×10⁻¹¹ GeV), maka M_R = (5,11×10⁻⁴)² / (5×10⁻¹¹) ≈ 5,2 TeV (dapat dicari di kolider masa depan!). Latihan: Hitung sudut pencampuran θ pada contoh tersebut. Kunci: θ = 5,11×10⁻⁴ / 5200 ≈ 9,8 × 10⁻⁸.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Ruang subbab sebelumnya ("Mekanisme eksperimen neutrino (T2K, NOvA, DUNE) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan eksperimen neutrino (T2K, NOvA, DUNE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 6 &amp; 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme eksperimen neutrino (T2K, NOvA, DUNE) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, eksperimen neutrino (T2K, NOvA, DUNE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan eksperimen neutrino (T2K, NOvA, DUNE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memetakan rentang skala seesaw. Griffiths (2008) Bab 11; Thomson (2013) Bab 13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan eksperimen neutrino (T2K, NOvA, DUNE)</h3></summary>
+  <summary><h3>E. Latihan batas massa m_β, Σm_ν, dan m_ββ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksperimen neutrino (T2K, NOvA, DUNE) secara tepat dalam rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksperimen neutrino (T2K dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung ketiga observabel massa absolut untuk kasus Normal Ordering (m₁ = 0) dan Inverted Ordering (m₃ = 0).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan eksperimen neutrino (T2K dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</li>
-    <li>Pokok NOvA pada subbab ini</li>
-    <li>Pokok DUNE) pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>m_β = √(∑ |U_ei|² m_i²)</li>
+    <li>Σm_ν = m₁ + m₂ + m₃</li>
+    <li>m_ββ = |∑ U_ei² m_i|</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksperimen neutrino (T2K, NOvA, DUNE) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (eksperimen neutrino (T2K; NOvA; DUNE)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>m₁, m₂, m₃ adalah ketiga eigen massa neutrino (eV) dengan m₂ = √(m₁² + Δm²₂₁) dan m₃ = √(m₁² + Δm²₃₁) untuk NO.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksperimen neutrino (T2K, NOvA, DUNE) diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksperimen neutrino (T2K, NOvA, DUNE) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah: evaluasi m_i terlebih dahulu lalu substitusi bobot |U_ei|² (0,682; 0,296; 0,022).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksperimen neutrino (T2K dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada eksperimen neutrino (T2K, NOvA, DUNE), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksperimen neutrino (T2K yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksperimen neutrino (T2K, NOvA, DUNE) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada NO dengan m₁ = 0, m₂ = 0,0086 eV, m₃ = 0,0501 eV: Σm_ν = 0,0587 eV dan m_β = √(0,296×0,0086² + 0,022×0,0501²) ≈ 0,0088 eV. Latihan: Hitung batas atas m_ββ pada kasus NO sama (semua fase nol). Kunci: 0,296×0,0086 + 0,022×0,0501 ≈ 0,0036 eV (3,6 meV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model eksperimen neutrino (T2K, NOvA, DUNE)") dan subbab berikutnya ("Sintesis sementara mengenai eksperimen neutrino (T2K, NOvA, DUNE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penguasaan Bab 12 &amp; 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model eksperimen neutrino (T2K, NOvA, DUNE)" sebagai bekal masuk; tanpa bekal itu, eksperimen neutrino (T2K, NOvA, DUNE) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai eksperimen neutrino (T2K, NOvA, DUNE)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksperimen neutrino (T2K, NOvA, DUNE) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada eksperimen neutrino (T2K, NOvA, DUNE) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai eksperimen neutrino (T2K, NOvA, DUNE)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksperimen neutrino (T2K, NOvA, DUNE) secara tepat dalam rangkaian bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksperimen neutrino (T2K tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai eksperimen neutrino (T2K dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE)</li>
-    <li>Pokok NOvA pada subbab ini</li>
-    <li>Pokok DUNE) pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksperimen neutrino (T2K, NOvA, DUNE), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (eksperimen neutrino (T2K; NOvA; DUNE)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksperimen neutrino (T2K, NOvA, DUNE).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksperimen neutrino (T2K, NOvA, DUNE), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) yang memuat eksperimen neutrino (T2K: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada eksperimen neutrino (T2K, NOvA, DUNE) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksperimen neutrino (T2K diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksperimen neutrino (T2K, NOvA, DUNE), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan eksperimen neutrino (T2K, NOvA, DUNE)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan eksperimen neutrino (T2K, NOvA, DUNE)" sebagai bekal masuk; tanpa bekal itu, eksperimen neutrino (T2K, NOvA, DUNE) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai eksperimen neutrino (T2K, NOvA, DUNE) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami minimal mass neutrino". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup rangkaian latihan numerik. Griffiths (2008) Bab 11; Thomson (2013) Bab 13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Perbandingan pendekatan dalam memahami minimal mass neutrino</h2></summary>
+<summary><h2>Bab 15: Neutrino Steril dan Anomali Jarak Pendek</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian minimal mass neutrino dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung minimal mass neutrino; Penerapan minimal mass neutrino pada kasus nyata; Batas keabsahan dan kegagalan model minimal mass neutrino. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami minimal mass neutrino sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas secara kritis hipotesis neutrino keempat (skala eV) beserta status pengujian eksperimental terbarunya.</p>
 
   <details>
-  <summary><h3>A. Pengertian minimal mass neutrino dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Anomali historis LSND dan MiniBooNE</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Meninjau kelebihan kejadian ν_e/ν̄_e di jarak pendek (~30-500 m) yang mendorong hipotesis Δm² ≈ 1 eV².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian minimal mass neutrino dalam perbandingan pendekatan dalam memahami minimal mass neutrino</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>LSND melaporkan kelebihan ν̄_e sekitar 3,8σ (1990-an)</li>
+    <li>MiniBooNE melihat kelebihan energi rendah ~4,8σ</li>
+    <li>Tidak dapat dijelaskan oleh skema 3 neutrino standar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (minimal mass neutrino) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami minimal mass neutrino umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Neutrino steril ν_s adalah keadaan neutrino hipotetis yang tidak berinteraksi melalui gaya kuat, elektromagnetik, maupun lemah (hanya lewat pencampuran massa).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Δm²_41 ≈ 1 eV² pada L/E ≈ 1 km/GeV ⇒ Δφ/2 ≈ 1,27 rad. Langkah: cocokkan skala anomali jarak pendek terhadap massa eV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada jarak 500 m (0,5 km) dan E = 0,5 GeV, rasio L/E = 1 km/GeV sehingga sensitif terhadap Δm² ~ 1 eV². Latihan: Mengapa Δm²₃₁ (2,5×10⁻³ eV²) tidak dapat menjelaskan anomali LSND? Kunci: Pada L/E = 1 km/GeV, fase standar hanya 0,003 rad sehingga sin²(Δφ/2) ≈ 10⁻⁵ (terlalu kecil).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dipisahkan tegas dari fisika 3-rasa terkonfirmasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, minimal mass neutrino meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
+  <p>Evaluasi anomali secara objektif. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung minimal mass neutrino</h3></summary>
+  <summary><h3>B. Ketegangan kuat antara kanal appearance vs disappearance</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan mengapa hasil negatif pencarian ν_μ disappearance di MINOS+ dan IceCube menekan keras model steril 3+1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami minimal mass neutrino</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung minimal mass neutrino pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Syarat konsistensi 3+1: sin²(2θ_μe) ≈ 4 |U_μ4|² |U_e4|²</li>
+    <li>Pencarian ν_μ disappearance membatasi |U_μ4|² sangat kecil</li>
+    <li>Ketegangan global fit antara appearance dan disappearance &gt; 4σ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (minimal mass neutrino) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami minimal mass neutrino umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Uji konsistensi internal model 3+1 menuntut seluruh kanal kemunculan (ν_μ → ν_e) dan penghilangan (ν_μ → ν_μ, ν̄_e → ν̄_e) menghasilkan sudut pencampuran yang saling cocok.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>sin²(2θ_μe) ≤ (1/4) sin²(2θ_μμ) sin²(2θ_ee) (batas perkalian kira-kira). Langkah: bandingkan hasil gabungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila sinyal LSND menuntut sin²(2θ_μe) ≈ 0,003 namun MINOS+/IceCube menekan |U_μ4|² dan Daya Bay menekan |U_e4|², tidak ada ruang parameter tersisa yang memuaskan semuanya sekaligus. Latihan: Apakah MicroBooNE menemukan kelebihan elektron serupa MiniBooNE? Kunci: Tidak pada analisis awal kanal elektron murni, menekan interpretasi osilasi ν_e sederhana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Ruang subbab sebelumnya ("Pengertian minimal mass neutrino dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan minimal mass neutrino pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model steril peluruhan eksotik rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian minimal mass neutrino dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan minimal mass neutrino pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami minimal mass neutrino dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan ketatnya uji ilmiah. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan minimal mass neutrino pada kasus nyata</h3></summary>
+  <summary><h3>C. Program SBN Fermilab (SBND, MicroBooNE, ICARUS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Pada akhir subbab, pembaca sanggup membedakan minimal mass neutrino dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami minimal mass neutrino.</p>
+  <p>Menjelaskan jaringan tiga detektor argon cair (LArTPC) di satu berkas yang dirancang menyelesaikan teka-teki anomali jarak pendek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan minimal mass neutrino pada kasus nyata dalam perbandingan pendekatan dalam memahami minimal mass neutrino</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>SBND (110 m): detektor dekat berstatistik jutaan kejadian</li>
+    <li>MicroBooNE (470 m): memisahkan e⁻ dari photon π⁰</li>
+    <li>ICARUS (600 m): detektor jauh bervolume 760 ton</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — minimal mass neutrino — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami minimal mass neutrino, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Short-Baseline Neutrino Program (SBN) adalah trio LArTPC berlokasi segaris pada berkas neutrino Booster Fermilab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sama seperti konsep ND/FD, perbandingan SBND terhadap ICARUS membatalkan error fluks dan penampang lintang. Langkah: evaluasi rasio spektrum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Resolusi milimeter LArTPC memungkinkan MicroBooNE langsung membedakan apakah &#x27;kelebihan elektron&#x27; MiniBooNE sebenarnya adalah photon tunggal dari peluruhan resonansi Δ → Nγ. Latihan: Apa keuntungan menempatkan tiga detektor yang memakai teknologi argon cair identik? Kunci: Kesalahan sistematis respons detektor dan efek nuklir saling meniadakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung minimal mass neutrino") dan subbab berikutnya ("Batas keabsahan dan kegagalan model minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian konstruksi kriostat ICARUS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada minimal mass neutrino rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pendekatan modern menyelesaikan anomali. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model minimal mass neutrino</h3></summary>
+  <summary><h3>D. Batas kosmologi terhadap neutrino steril eV</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai minimal mass neutrino — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyebut secara singkat bahwa neutrino steril eV yang termal penuh bertentangan dengan pengukuran N_eff di CMB.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami minimal mass neutrino</li>
-    <li>Pokok kegagalan model minimal mass neutrino pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Model Standar memprediksi N_eff ≈ 3,044</li>
+    <li>Neutrino steril eV tercampur penuh akan menaikkan N_eff ke ≈ 4,0</li>
+    <li>Batas CMB Planck membatasi N_eff ≈ 2,99 ± 0,17</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (minimal mass neutrino) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami minimal mass neutrino umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>N_eff adalah jumlah efektif spesies radiasi relativistik (neutrino dan sejenisnya) di alam semesta awal pada era rekombinasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔN_eff = N_eff - 3,044. Langkah: evaluasi apakah tambahan 1 generasi penuh masih konsisten dengan data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Nilai ΔN_eff = 1,0 menyimpang hampir ~6σ dari pengukuran Planck 2,99 ± 0,17. Latihan: Mekanisme apa yang bisa membuat neutrino steril tetap lolos batas N_eff jika ia ada? Kunci: Interaksi tersembunyi (secret interaction) atau sudut pencampuran yang ditekan di alam semesta awal sehingga tak mencapai kesetimbangan termal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Ruang subbab sebelumnya ("Penerapan minimal mass neutrino pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail termalisasi awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan minimal mass neutrino pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami minimal mass neutrino dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kaitan lintas disiplin. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai minimal mass neutrino</h3></summary>
+  <summary><h3>E. Ringkasan status: 3-rasa kokoh, steril tetap hipotesis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menutup bab dengan menegaskan pemisahan fakta teruji (3 neutrino aktif berosilasi) dari pencarian terbuka (steril).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai minimal mass neutrino dalam perbandingan pendekatan dalam memahami minimal mass neutrino</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Osilasi 3 neutrino aktif terkonfirmasi di puluhan eksperimen independen</li>
+    <li>Neutrino steril skala eV menghadapi ketegangan eksperimen dan kosmologi</li>
+    <li>Program SBN akan memberi jawaban definitif dalam beberapa tahun mendatang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minimal mass neutrino dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (minimal mass neutrino) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami minimal mass neutrino umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Disiplin epistemik menjaga agar buku teks tidak menyamakan indikasi anomali dengan fakta mapan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minimal mass neutrino bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minimal mass neutrino dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: gunakan kategori &#x27;terkonfirmasi&#x27;, &#x27;indikasi&#x27;, dan &#x27;tertekan&#x27; saat merangkum hasil fisika.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami minimal mass neutrino diambil kasus yang memuat minimal mass neutrino, lalu minimal mass neutrino dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minimal mass neutrino dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minimal mass neutrino harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dalam tinjauan PDG, parameter 3-rasa memiliki tabel standar global sedangkan neutrino steril tetap diklasifikasikan sebagai pencarian terbuka. Latihan: Apa perbedaan antara ν_R berat (seesaw) dan neutrino steril eV? Kunci: ν_R berat bermassa skala GeV-10¹⁵ GeV untuk menjelaskan massa kecil, sedangkan steril eV diusulkan untuk anomali jarak pendek.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model minimal mass neutrino") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi objektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami minimal mass neutrino dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada minimal mass neutrino, kekeliruan khas pembaca adalah tertukar antara minimal mass neutrino dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam minimal mass neutrino</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian perbandingan pendekatan dalam memahami minimal mass neutrino. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai minimal mass neutrino — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam minimal mass neutrino dalam perbandingan pendekatan dalam memahami minimal mass neutrino</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minimal mass neutrino, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — minimal mass neutrino — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami minimal mass neutrino, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minimal mass neutrino.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minimal mass neutrino, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami minimal mass neutrino yang memuat minimal mass neutrino: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada minimal mass neutrino baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minimal mass neutrino diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minimal mass neutrino, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami minimal mass neutrino. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami minimal mass neutrino untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang minimal mass neutrino". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 15. Thomson (2013) Bab 13 & 18</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Salah tafsir yang lazim tentang minimal mass neutrino</h2></summary>
+<summary><h2>Bab 16: Implikasi Unifikasi Besar (GUT) dan Simetri B-L</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar minimal mass neutrino; Bukti, data, dan contoh pendukung minimal mass neutrino; Penerapan minimal mass neutrino pada kasus nyata; Batas keabsahan dan kegagalan model minimal mass neutrino. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang minimal mass neutrino sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan skala massa neutrino (~0,05 eV) dengan gagasan unifikasi tiga gaya Model Standar pada energi ~10¹⁵-10¹⁶ GeV.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar minimal mass neutrino</h3></summary>
+  <summary><h3>A. Petunjuk angka ajaib skala seesaw dan skala GUT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan konvergensi luar biasa antara skala massa M_R seesaw dan skala pertemuan tiga kopling gauge Model Standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Pokok hubungan dasar minimal mass neutrino pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tiga kopling gauge (g₁, g₂, g₃) mendekati satu nilai di ~10¹⁵-10¹⁶ GeV</li>
+    <li>Skala operator Weinberg Λ = v²/m_ν ≈ 10¹⁴-10¹⁵ GeV</li>
+    <li>Memberi petunjuk kuat bahwa fisika baru berada di skala unifikasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — minimal mass neutrino — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang minimal mass neutrino. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Grand Unified Theory (GUT) adalah kerangka yang menyatukan gaya kuat, lemah, dan elektromagnetik ke dalam satu grup simetri tunggal yang lebih besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_ν ~ m_t² / M_GUT ≈ (173)² / 10¹⁵ ≈ 0,03 eV. Langkah: bandingkan orde besaran ini terhadap √|Δm²₃₁| ≈ 0,05 eV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Tanpa penyetelan angka kecil buatan, skala energi unifikasi langsung memprediksi orde massa neutrino atmosfer ~0,03-0,05 eV! Latihan: Hitung m_ν bila M_GUT = 2 × 10¹⁵ GeV dan m_D = 173 GeV. Kunci: ≈ 0,015 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang minimal mass neutrino dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model GUT supersimetrik (SUSY-GUT).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, minimal mass neutrino meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada minimal mass neutrino rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang minimal mass neutrino. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Motivasi teoretis paling indah di fisika neutrino. Thomson (2013) Bab 18; Halzen & Martin (1984) Bab 15</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung minimal mass neutrino</h3></summary>
+  <summary><h3>B. Grup SU(5) versus SO(10) dalam memprediksi ν_R</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Pada akhir subbab, pembaca sanggup membedakan minimal mass neutrino dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang minimal mass neutrino.</p>
+  <p>Membandingkan bagaimana SO(10) secara otomatis menempatkan seluruh 15 fermion SM ditambah ν_R ke dalam satu multiplet tunggal 16.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung minimal mass neutrino pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>SU(5) minimal menempatkan 1 generasi ke 10 ⊕ 5̄ (tanpa ν_R)</li>
+    <li>SO(10) memuat 15 fermion SM + 1 ν_R tepat ke dalam representasi spinor 16</li>
+    <li>SO(10) memprediksi keberadaan ν_R secara wajib</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — minimal mass neutrino — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang minimal mass neutrino. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Representasi spinor 16 adalah multiplet dasar dalam teori SO(10) yang menyatukan seluruh kuark (3 warna × 2 rasa × 2 kiralitas = 12) dan lepton (4) dalam satu generasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>12 (kuark) + 3 (e_L, e_R, ν_L) + 1 (ν_R) = 16. Langkah: hitung total derajat kebebasan fermion satu generasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dalam SO(10), kuark dan neutrino memiliki relasi massa Dirac alami sehingga m_D ~ m_u atau m_t sangat masuk akal. Latihan: Berapa jumlah partikel (belum termasuk antipartikel) dalam satu generasi SM tanpa ν_R? Kunci: 15 fermion tangan-kiri (termasuk konjugat kanan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang minimal mass neutrino. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar minimal mass neutrino") dan subbab berikutnya ("Penerapan minimal mass neutrino pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa aljabar grup Lie SO(10) formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan minimal mass neutrino pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
+  <p>Keanggunan arsitektur unifikasi. Thomson (2013) Bab 18; Halzen & Martin (1984) Bab 15</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan minimal mass neutrino pada kasus nyata</h3></summary>
+  <summary><h3>C. Simetri B - L (Barion minus Lepton)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan bagaimana simetri B-L muncul alami sebagai subgrup SO(10) dan mengendalikan massa Majorana M_R.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan minimal mass neutrino pada kasus nyata dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>B dan L masing-masing dilanggar efek kuantum (sphaleron) di Model Standar</li>
+    <li>Kombinasi B - L tetap bebas anomali dan kekal secara eksak di SM</li>
+    <li>Pematahan simetri B - L pada skala sangat tinggi menghasilkan M_R</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — minimal mass neutrino — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang minimal mass neutrino, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>B - L adalah selisih antara bilangan barion (kuark bernilai +1/3) dan bilangan lepton (lepton bernilai +1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Anomali segitiga [SU(2)_L]² U(1)_(B-L) = 0 hanya jika ν_R hadir. Langkah: periksa jumlah B-L kuark dan lepton satu generasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dalam satu generasi: 3 warna kuark × 2 rasa (u,d) × (1/3) = +2; lepton (e, ν) = -2 sehingga jumlahnya nol (bebas anomali!). Latihan: Berapa perubahan Δ(B-L) pada peluruhan proton p → e⁺ + π⁰? Kunci: Awal B=1, L=0 (B-L=1); akhir B=0, L=-1 (B-L=1) ⇒ Δ(B-L) = 0!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang minimal mass neutrino dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung minimal mass neutrino") dan subbab berikutnya ("Batas keabsahan dan kegagalan model minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas boson gauge Z&#x27;_(B-L) detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada minimal mass neutrino rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang minimal mass neutrino. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Penghubung massa neutrino ke peluruhan proton. Thomson (2013) Bab 18; Halzen & Martin (1984) Bab 15</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model minimal mass neutrino</h3></summary>
+  <summary><h3>D. Hubungan dengan pencarian peluruhan proton</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok minimal mass neutrino tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bagaimana detektor neutrino raksasa (Super-K, Hyper-K, DUNE) sekaligus menjadi garda depan menguji teori unifikasi GUT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Pokok kegagalan model minimal mass neutrino pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Saluran khas SU(5): p → e⁺ + π⁰</li>
+    <li>Saluran khas SO(10): p → K⁺ + ν̄ atau e⁺ + π⁰</li>
+    <li>Batas Super-K saat ini: τ(p → e⁺ π⁰) &gt; 2,4 × 10³⁴ tahun</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minimal mass neutrino, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — minimal mass neutrino — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang minimal mass neutrino, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waktu hidup proton τ_p dalam GUT sebanding dengan pangkat empat massa boson mediator X (τ_p ∝ M_X⁴ / (α_GUT² m_p⁵)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minimal mass neutrino.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minimal mass neutrino, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>τ_p ∝ M_X⁴. Langkah: amati bahwa menaikkan skala GUT 2× lipat menaikkan waktu hidup proton 16× lipat!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang minimal mass neutrino yang memuat minimal mass neutrino: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada minimal mass neutrino baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minimal mass neutrino diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minimal mass neutrino, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Model SU(5) minimal non-SUSY memprediksi τ_p ~ 10³⁰-10³¹ tahun sehingga telah resmi tersingkir oleh data Super-K. Latihan: Jika suatu model baru menaikkan M_GUT dari 10¹⁵ ke 10¹⁶ GeV, berapa kali lebih panjang τ_p-nya? Kunci: 10⁴ = 10.000 kali lebih panjang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang minimal mass neutrino. Ruang subbab sebelumnya ("Penerapan minimal mass neutrino pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tanpa rincian model split-SUSY.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan minimal mass neutrino pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sinergi neutrino dan uji GUT. Thomson (2013) Bab 18; Halzen & Martin (1984) Bab 15</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai minimal mass neutrino</h3></summary>
+  <summary><h3>E. Ringkasan peran neutrino sebagai jendela energi Planck/GUT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai minimal mass neutrino — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menempatkan fisika neutrino sebagai mikroskop tak langsung menuju skala energi yang mustahil dijangkau pemercepat buatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai minimal mass neutrino dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>LHC mencapai ~10⁴ GeV (skala elektrolemah)</li>
+    <li>Peluruhan proton dan seesaw menyentuh petunjuk ~10¹⁵ GeV</li>
+    <li>Neutrino menghubungkan dunia sub-eV dengan skala energi tertinggi alam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minimal mass neutrino, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — minimal mass neutrino — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang minimal mass neutrino. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efek decoupling menunjukkan bahwa fisika pada skala energi sangat tinggi Λ tetap meninggalkan jejak halus pada energi rendah melalui operator tertekan 1/Λⁿ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minimal mass neutrino.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minimal mass neutrino, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Skala logaritmik: log₁₀(m_ν / M_GUT) ≈ -10 - 15 = -25 orde magnitudo. Langkah: lihat peran ganda v dan M_GUT sebagai tuas jungkat-jungkit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang minimal mass neutrino yang memuat minimal mass neutrino: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada minimal mass neutrino baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minimal mass neutrino diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minimal mass neutrino, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Tidak ada eksperimen lain di bumi yang saat ini memberi petunjuk kuat menuju skala 10¹⁵ GeV sejelas massa neutrino kecil dan kekokohan proton. Latihan: Sebutkan dua eksperimen masa depan yang sekaligus memburu CP violation neutrino dan peluruhan proton. Kunci: DUNE dan Hyper-Kamiokande.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang minimal mass neutrino dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model minimal mass neutrino") dan subbab berikutnya ("Sejarah singkat pemahaman tentang minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup konseptual Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada minimal mass neutrino ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (U-235 + neutron termal melepas 200 MeV dan 2-3 neutron); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang minimal mass neutrino</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok minimal mass neutrino tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang minimal mass neutrino dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minimal mass neutrino, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — minimal mass neutrino — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang minimal mass neutrino. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minimal mass neutrino.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minimal mass neutrino, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang minimal mass neutrino yang memuat minimal mass neutrino: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada minimal mass neutrino baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minimal mass neutrino diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minimal mass neutrino, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang minimal mass neutrino dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai minimal mass neutrino") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan minimal mass neutrino", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan minimal mass neutrino</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minimal mass neutrino secara tepat dalam rangkaian salah tafsir yang lazim tentang minimal mass neutrino. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minimal mass neutrino dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan minimal mass neutrino dalam salah tafsir yang lazim tentang minimal mass neutrino</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minimal mass neutrino sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — minimal mass neutrino — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang minimal mass neutrino. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minimal mass neutrino diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minimal mass neutrino pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minimal mass neutrino dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada minimal mass neutrino, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minimal mass neutrino yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minimal mass neutrino dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang minimal mass neutrino. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang minimal mass neutrino") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang minimal mass neutrino" sebagai bekal masuk; tanpa bekal itu, minimal mass neutrino kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang minimal mass neutrino untuk dipakai pada bab berikutnya, "Teknik analisis terkait PMNS matrix". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minimal mass neutrino sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada minimal mass neutrino rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang minimal mass neutrino. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Puncak visi fisika fundamental. Thomson (2013) Bab 18; Halzen & Martin (1984) Bab 15</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Teknik analisis terkait PMNS matrix</h2></summary>
+<summary><h2>Bab 17: Lima Miskonsepsi Umum tentang Neutrino dan Osilasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui besaran penentu dan hubungan dasar PMNS matrix; Bukti, data, dan contoh pendukung PMNS matrix; Salah tafsir yang lazim mengenai PMNS matrix; Pertanyaan terbuka terkait PMNS matrix. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait PMNS matrix sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meluruskan kesalahpahaman populer agar pembaca memahami mekanisme kuantum osilasi secara tepat.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar PMNS matrix</h3></summary>
+  <summary><h3>A. Miskonsepsi 1: Neutrino berubah rasa karena menumbuk atom di jalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PMNS matrix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Meluruskan bahwa osilasi neutrino adalah fenomena interferensi kuantum murni yang bahkan terjadi di ruang hampa sempurna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait PMNS matrix</li>
-    <li>Pokok hubungan dasar PMNS matrix pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Superposisi eigen massa bergerak dengan fase sedikit berbeda</li>
+    <li>Perbedaan fase menghasilkan interferensi konstruktif/destruktif rasa</li>
+    <li>Materi (efek MSW) hanya memodifikasi laju osilasi, bukan penyebab utamanya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Interferensi kuantum adalah penjumlahan amplitudo probabilitas gelombang materi yang dapat saling menguatkan atau meniadakan tanpa tumbukan mekanis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>P(ν_α → ν_β) tetap non-nol pada kerapatan materi ρ = 0. Langkah: pastikan argumen sin²(Δm² L/4E) hanya membutuhkan L, E, dan Δm².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Antineutrino dari reaktor Daya Bay tetap berosilasi saat melewati batu maupun seandainya terowongan sepenuhnya vakum. Latihan: Kapan materi benar-benar mengubah pola osilasi secara drastis? Kunci: Saat kondisi resonansi MSW A = Δm² cos(2θ) terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus klarifikasi intuitif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PMNS matrix meletakkan bekal bagi seluruh rangkaian teknik analisis terkait PMNS matrix. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PMNS matrix ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (U-235 + neutron termal melepas 200 MeV dan 2-3 neutron); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Koreksi miskonsepsi paling umum. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung PMNS matrix</h3></summary>
+  <summary><h3>B. Miskonsepsi 2: Neutrino bergerak lebih cepat dari cahaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait PMNS matrix.</p>
+  <p>Menjelaskan bahwa massa kecil berarti v sedikit di bawah c, dan mengklarifikasi insiden kabel kendur OPERA 2011.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait PMNS matrix</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PMNS matrix pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kesalahan kalibrasi serat optik pada OPERA 2011 menyebabkan anomali 60 ns</li>
+    <li>Setelah diperbaiki, laju neutrino tepat konsisten dengan c dalam batas ukur</li>
+    <li>Relativitas khusus tetap kokoh sempurna</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Faktor Lorentz γ = E / m menentukan seberapa dekat kecepatan partikel bermassa terhadap kecepatan cahaya c.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1 - v/c ≈ (1/2)(m/E)². Langkah: evaluasi deviasi kecepatan neutrino terhadap cahaya pada energi MeV-GeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk neutrino m = 0,05 eV dan E = 1 GeV (10⁹ eV), 1 - v/c ≈ 0,5 × (5×10⁻¹¹)² ≈ 1,25 × 10⁻²¹ (terlambat hanya ~4×10⁻²³ detik setelah menempuh 1.000 km!). Latihan: Mengapa anomali OPERA 2011 adalah contoh baik kerja koreksi diri sains? Kunci: Kolaborasi meminta verifikasi independen, menemukan kesalahan perangkat keras kabel dan jam, lalu merevisi hasilnya secara transparan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PMNS matrix") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klarifikasi singkat tanpa dramatisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
+  <p>Literasi integritas sains. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai PMNS matrix</h3></summary>
+  <summary><h3>C. Miskonsepsi 3: Osilasi membuktikan jumlah energi hilang atau berubah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bahwa energi dan momentum total tetap kekal dalam superposisi rasa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PMNS matrix dalam teknik analisis terkait PMNS matrix</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Neutrino tetap memiliki energi E yang sama di detektor jauh</li>
+    <li>Hanya probabilitas menghasilkan e, μ, atau τ saat berinteraksi yang berubah</li>
+    <li>Tidak ada konversi partikel &#x27;berubah wujud&#x27; secara klasik sebelum diukur</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengukuran rasa terjadi saat neutrino berinteraksi lewat boson W± untuk menciptakan lepton bermuatan pasangannya (e, μ, atau τ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E_ν = E_l + E_recoil_hadron. Langkah: pastikan identitas rasa dibaca dari jenis lepton bermuatan yang keluar dari vertek lemah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Berkas ν_μ dari J-PARC menuju Super-K tidak &#x27;melepaskan massa&#x27; untuk berubah menjadi ν_e; kombinasi fasenya saja yang berputar sehingga saat menumbuk air ia memiliki peluang memproduksi elektron. Latihan: Dapatkah sebuah ν_μ berosilasi menjadi ν_τ berenergi 1 GeV menghasilkan lepton tau (m_τ = 1,777 GeV)? Kunci: Tidak, karena melanggar kekekalan energi (E_ν &lt; m_τ).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PMNS matrix") dan subbab berikutnya ("Pertanyaan terbuka terkait PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klarifikasi dasar mekanika kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait PMNS matrix dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada PMNS matrix, kekeliruan khas pembaca adalah tertukar antara PMNS matrix dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penting bagi penulis sains. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait PMNS matrix</h3></summary>
+  <summary><h3>D. Miskonsepsi 4: &#x27;Neutrino tidak pernah berinteraksi dengan apa pun&#x27;</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait PMNS matrix.</p>
+  <p>Mengoreksi bahwa penampang lintang neutrino sangat kecil, namun dengan fluks dan massa detektor besar mereka terukur jutaan kali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait PMNS matrix dalam teknik analisis terkait PMNS matrix</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Super-Kamiokande mendeteksi puluhan ribu neutrino atmosfer</li>
+    <li>NOvA, T2K, dan Daya Bay mencatat ratusan ribu hingga jutaan kejadian</li>
+    <li>Detektor raksasa dan sumber intensif mengatasi probabilitas kecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Probabilitas interaksi = σ × n_target × d; meski σ sangat kecil (~10⁻³⁸ cm²), n_target pada kiloton air sangat besar (~10³³).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>N_kejadian = Φ × σ × N_nukleon. Langkah: bandingkan hasil kali dua angka ekstrem kecil dan ekstrem besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Daya Bay mendeteksi lebih dari 300 antineutrino per hari pada masing-masing detektor dekatnya berkat daya termal gigawatt reaktor. Latihan: Mengapa ketebalan timbal 1 meter tidak mampu menghentikan neutrino GeV? Kunci: Panjang lintasan bebas rata-rata λ = 1/(n σ) pada energi 1 GeV mencapai sekitar ~1 tahun cahaya timbal!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait PMNS matrix. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PMNS matrix") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh konkret membangun intuisi skala.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait PMNS matrix dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membuat fisika neutrino lebih nyata. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang PMNS matrix</h3></summary>
+  <summary><h3>E. Miskonsepsi 5: Kita sudah tahu pasti neutrino bersifat Majorana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PMNS matrix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan bahwa hingga saat ini sifat Dirac vs Majorana masih merupakan pertanyaan terbuka terbesar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PMNS matrix dalam teknik analisis terkait PMNS matrix</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Osilasi neutrino tidak peka terhadap sifat Dirac vs Majorana</li>
+    <li>Belum ada pengamatan 0νββ yang terkonfirmasi 5σ</li>
+    <li>Eksperimen masa depan (LEGEND-1000, nEXO) dirancang untuk memutuskannya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait PMNS matrix. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fakta terkonfirmasi versus hipotesis favorit: seesaw dan sifat Majorana sangat disukai secara teoretis namun masih menunggu vonis eksperimen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: gunakan bahasa bersyarat (&#x27;jika bersifat Majorana&#x27;) saat membahas 0νββ atau leptogenesis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Membuktikan m_ν ≠ 0 lewat osilasi adalah separuh teka-teki; menentukan asal massa (Dirac vs Majorana) adalah separuh berikutnya. Latihan: Apa satu-satunya eksperimen laboratorium mapan yang dapat membedakan Dirac dari Majorana? Kunci: Peluruhan beta ganda tanpa neutrino (0νββ).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait PMNS matrix. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PMNS matrix") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga ketelitian ilmiah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait PMNS matrix dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam PMNS matrix</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PMNS matrix tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam PMNS matrix dalam teknik analisis terkait PMNS matrix</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait PMNS matrix umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait PMNS matrix yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait PMNS matrix. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PMNS matrix") dan subbab berikutnya ("Sintesis sementara mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai PMNS matrix</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian teknik analisis terkait PMNS matrix. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait PMNS matrix.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai PMNS matrix dalam teknik analisis terkait PMNS matrix</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait PMNS matrix, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait PMNS matrix diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait PMNS matrix dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait PMNS matrix untuk dipakai pada bab berikutnya, "Studi kasus: PMNS matrix pada sistem nyata". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait PMNS matrix dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 17. Griffiths (2008) Bab 11; Thomson (2013) Bab 13</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi kasus: PMNS matrix pada sistem nyata</h2></summary>
+<summary><h2>Bab 18: Studi Komparatif Eksperimen dan Parameter Terbuka</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian PMNS matrix dan kedudukannya dalam bab ini; Mekanisme PMNS matrix langkah demi langkah; Batas keabsahan dan kegagalan model PMNS matrix; Salah tafsir yang lazim mengenai PMNS matrix. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: PMNS matrix pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh parameter neutrino yang sudah terkunci versus empat pertanyaan besar yang masih terbuka.</p>
 
   <details>
-  <summary><h3>A. Pengertian PMNS matrix dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Empat parameter yang sudah terukur presisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian studi kasus: PMNS matrix pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PMNS matrix dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum status presisi θ₁₂, θ₁₃, Δm²₂₁, dan |Δm²₃₁| dari berbagai kolaborasi global.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian PMNS matrix dalam studi kasus: PMNS matrix pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>θ₁₃ ≈ 8,5° (presisi ~1-2% dari Daya Bay/RENO)</li>
+    <li>Δm²₂₁ ≈ 7,41×10⁻⁵ eV² (presisi ~2-3% dari KamLAND/SNO)</li>
+    <li>|Δm²₃₁| ≈ 2,51×10⁻³ eV² (presisi ~1-2% dari T2K/NOvA/MINOS/Daya Bay)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PMNS matrix pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Presisi relatif σ_x / x menunjukkan tingkat kematangan suatu pengukuran eksperimental.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Urutan presisi tertinggi ke terendah saat ini: |Δm²₃₁| ≈ θ₁₃ &gt; Δm²₂₁ &gt; θ₁₂ &gt; θ₂₃ &gt;&gt; δ_CP. Langkah: fokuskan strategi eksperimen pada sisi kanan urutan tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: PMNS matrix pada sistem nyata diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sudut θ₁₃ yang baru ditemukan pada tahun 2012 kini justru menjadi sudut pencampuran yang paling presisi terukur di matriks PMNS! Latihan: Mengapa Δm²₂₁ sudah diketahui tandanya positif sedangkan Δm²₃₁ belum? Kunci: Karena resonansi MSW kuat di dalam matahari langsung membuktikan Δm²₂₁ &gt; 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: PMNS matrix pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme PMNS matrix langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peta status objektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PMNS matrix meletakkan bekal bagi seluruh rangkaian studi kasus: PMNS matrix pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme PMNS matrix langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: PMNS matrix pada sistem nyata dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Evaluasi kemajuan bidang. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme PMNS matrix langkah demi langkah</h3></summary>
+  <summary><h3>B. Empat pertanyaan besar yang masih terbuka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian studi kasus: PMNS matrix pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: PMNS matrix pada sistem nyata.</p>
+  <p>Mengelompokkan agenda utama fisika neutrino modern: urutan massa, δ_CP &amp; oktan θ₂₃, massa absolut, dan sifat Dirac/Majorana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme PMNS matrix langkah demi langkah dalam studi kasus: PMNS matrix pada sistem nyata</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>1. Urutan massa: Normal atau Inverted?</li>
+    <li>2. Fase δ_CP: apakah melanggar simetri CP maksimal (~-π/2)?</li>
+    <li>3. Skala massa absolut m₁ &amp; 4. Sifat Dirac vs Majorana (0νββ)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — PMNS matrix — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PMNS matrix pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks keputusan eksperimen menghubungkan setiap pertanyaan terbuka dengan eksperimen spesifik yang akan menjawabnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>JUNO + DUNE → urutan massa; T2K + NOvA + DUNE + Hyper-K → δ_CP; KATRIN/Project 8 → m_β; LEGEND/nEXO → Majorana. Langkah: pasangkan masing-masing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika ketiga eksperimen berbeda (JUNO, DUNE, LEGEND-1000) tuntas pada dekade 2030-an, hampir seluruh teka-teki dasar matriks massa 3-neutrino akan terjawab. Latihan: Apakah menemukan nilai δ_CP otomatis memberi tahu apakah neutrino bersifat Dirac atau Majorana? Kunci: Tidak, karena fase Majorana α₂₁ dan α₃₁ terpisah dari δ_CP.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PMNS matrix pada sistem nyata. Ruang subbab sebelumnya ("Pengertian PMNS matrix dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencampur agenda neutrino kosmik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PMNS matrix dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PMNS matrix rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: PMNS matrix pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ringkasan riset masa depan. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model PMNS matrix</h3></summary>
+  <summary><h3>C. Mengapa matriks PMNS berbeda dari CKM (Flavor Puzzle)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian studi kasus: PMNS matrix pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan PMNS matrix dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: PMNS matrix pada sistem nyata.</p>
+  <p>Meninjau kembali tantangan teoretis menjelaskan asal sudut besar PMNS dan hirarki massa sangat ringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: PMNS matrix pada sistem nyata</li>
-    <li>Pokok kegagalan model PMNS matrix pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>PMNS memiliki struktur mendekati tribimaximal atau μ-τ symmetry</li>
+    <li>Tidak ada penjelasan tunggal yang disepakati mengapa m_ν &lt;&lt; m_l &lt;&lt; m_q</li>
+    <li>Menghubungkan fisika neutrino dengan misteri tiga generasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada studi kasus: PMNS matrix pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Flavor puzzle adalah pertanyaan terbuka mengapa tiga generasi fermion memiliki pola massa dan sudut pencampuran yang sangat berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio massa generasi ketiga terhadap pertama: kuark up (t/u ~ 8×10⁴), lepton bermuatan (τ/e ~ 3,5×10³), neutrino (&lt; 10²?). Langkah: bandingkan hierarki kedua sektor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: PMNS matrix pada sistem nyata yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika m₁ = 0,001 eV dan m₃ = 0,050 eV, rasio m₃/m₁ hanya 50 (jauh lebih landai daripada hierarki kuark dan lepton bermuatan!). Latihan: Apa konsekuensi jika sudut θ₂₃ tepat 45°? Kunci: Mengisyaratkan simetri pertukaran μ-τ mendasar yang masih perlu dicari asalnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: PMNS matrix pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme PMNS matrix langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uraian kualitatif seimbang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PMNS matrix langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penutup dimensi teoretis. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai PMNS matrix</h3></summary>
+  <summary><h3>D. Kontribusi neutrino pada evolusi pemahaman Model Standar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian studi kasus: PMNS matrix pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menempatkan penemuan osilasi neutrino sebagai bukti laboratorium pertama yang tidak muat di dalam Model Standar minimal 1970-an.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PMNS matrix dalam studi kasus: PMNS matrix pada sistem nyata</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Satu-satunya bukti fisika BSM terkonfirmasi di laboratorium hingga kini</li>
+    <li>Membuktikan bilangan lepton rasa tidak kekal</li>
+    <li>Menunjukkan bahwa kesederhanaan SM minimal bukan jawaban akhir alam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PMNS matrix sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada studi kasus: PMNS matrix pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Paradigma fisika efektif memandang Model Standar sebagai batas energi rendah yang sangat berhasil dari teori lebih dalam pada skala energi Λ lebih tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PMNS matrix diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PMNS matrix pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: gunakan trilogi BB27-BB28-BB29 sebagai gambaran utuh status fisika partikel modern.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PMNS matrix dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada PMNS matrix, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PMNS matrix yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PMNS matrix dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Berbeda dengan pencarian partikel gelap atau SUSY yang masih negatif di LHC, massa neutrino sudah merupakan fakta empiris nyata yang menuntut ekstensi SM. Latihan: Bagaimana BB28 (Higgs) dan BB29 (Neutrino) saling melengkapi? Kunci: Higgs menjelaskan asal massa partikel elementer SM lainnya, sementara neutrino memaksa mekanisme tambahan di luar SM minimal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PMNS matrix pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PMNS matrix") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup sintesis konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PMNS matrix sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada PMNS matrix rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: PMNS matrix pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jembatan ke Bab 19. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam PMNS matrix</h3></summary>
+  <summary><h3>E. Daftar periksa keterbacaan bagi pembaca lintas disiplin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian studi kasus: PMNS matrix pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memberi panduan membaca cepat bagian matematis versus bagian konseptual eksperimen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam PMNS matrix dalam studi kasus: PMNS matrix pada sistem nyata</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembaca populer dapat fokus pada Bab 1, 8-11, 16-17</li>
+    <li>Mahasiswa fisika dapat mendalami Bab 2-7 dan latihan Bab 14</li>
+    <li>Referensi cepat konstanta tersedia lengkap di Bab 20</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PMNS matrix, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — PMNS matrix — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: PMNS matrix pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemetaan jalur baca memudahkan pembaca berbeda latar belakang menyerap inti materi tanpa tersesat pada detail teknis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PMNS matrix.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PMNS matrix, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: pilih jalur sesuai kebutuhan belajar atau penulisan ebook.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: PMNS matrix pada sistem nyata yang memuat PMNS matrix: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada PMNS matrix baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PMNS matrix diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PMNS matrix, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Penulis yang ingin merangkum perkembangan DUNE dan Hyper-K dapat langsung merujuk Bab 10 dan Bab 11 tanpa harus menurunkan matriks seesaw. Latihan: Bab mana yang wajib dibaca sebelum menghitung probabilitas T2K? Kunci: Bab 2 (osilasi dua rasa) dan Bab 4 (desain off-axis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: PMNS matrix pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PMNS matrix") dan subbab berikutnya ("Sintesis sementara mengenai PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan editorial singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PMNS matrix", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai PMNS matrix</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PMNS matrix secara tepat dalam rangkaian studi kasus: PMNS matrix pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PMNS matrix — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai PMNS matrix dalam studi kasus: PMNS matrix pada sistem nyata</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PMNS matrix dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (PMNS matrix) diurai lebih dulu, sebab kekeliruan pada studi kasus: PMNS matrix pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PMNS matrix bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PMNS matrix dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: PMNS matrix pada sistem nyata diambil kasus yang memuat PMNS matrix, lalu PMNS matrix dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PMNS matrix dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PMNS matrix harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PMNS matrix pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam PMNS matrix") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam PMNS matrix" sebagai bekal masuk; tanpa bekal itu, PMNS matrix kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: PMNS matrix pada sistem nyata untuk dipakai pada bab berikutnya, "Bukti dan data mengenai seesaw mechanism". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: PMNS matrix pada sistem nyata dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat struktur buku. Thomson (2013) Bab 13 & 18; Griffiths (2008) Bab 11</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Bukti dan data mengenai seesaw mechanism</h2></summary>
+<summary><h2>Bab 19: Analisis Konseptual dan Studi Data Eksperimen Nyata</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian seesaw mechanism dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung seesaw mechanism; Batas keabsahan dan kegagalan model seesaw mechanism; Salah tafsir yang lazim mengenai seesaw mechanism. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai seesaw mechanism sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menafsirkan plot kontur parameter osilasi, kurva χ², dan batas eksklusi dari publikasi nyata.</p>
 
   <details>
-  <summary><h3>A. Pengertian seesaw mechanism dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Membaca plot kontur sin² θ₂₃ vs Δm²₃₁</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian bukti dan data mengenai seesaw mechanism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengajarkan cara membaca kurva tingkat kepercayaan 68%, 90%, dan 99% serta perbandingan antar eksperimen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian seesaw mechanism dalam bukti dan data mengenai seesaw mechanism</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Titik bintang/salib menandai nilai best-fit (minimum χ²)</li>
+    <li>Semakin sempit area kontur, semakin tinggi presisi eksperimen</li>
+    <li>Tumpang tindih antar kontur menguji konsistensi global</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kontur tingkat kepercayaan Δχ² adalah batas ruang parameter di mana kecocokan teori terhadap data masih dapat diterima pada peluang tertentu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk 2 parameter: Δχ² = 2,30 (68% CL / 1σ), 4,61 (90% CL), 6,18 (95% CL), 11,83 (3σ). Langkah: gunakan ambang ini untuk membaca kekuatan eksklusi pada grafik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai seesaw mechanism yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika suatu model berada pada Δχ² = 12 di luar kontur best-fit, model tersebut ditolak lebih kuat dari 3σ. Latihan: Mengapa kontur T2K sering tampak simetris kiri-kanan di sekitar sin² θ₂₃ = 0,5? Kunci: Efek degenerasi oktan pada kanal disappearance ν_μ → ν_μ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai seesaw mechanism. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membutuhkan kode plot Python.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seesaw mechanism meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai seesaw mechanism. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Keterampilan literasi jurnal. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung seesaw mechanism</h3></summary>
+  <summary><h3>B. Membaca grafik elips bi-probabilitas P(ν_μ→ν_e) vs P(ν̄_μ→ν̄_e)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian bukti dan data mengenai seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami visualisasi elegan yang memisahkan efek δ_CP (memutari elips) dari urutan massa (menggeser pusat elips).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai seesaw mechanism</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sumbu x: probabilitas kemunculan mode neutrino</li>
+    <li>Sumbu y: probabilitas kemunculan mode antineutrino</li>
+    <li>NO dan IO membentuk dua elips berbeda yang makin terpisah di baseline panjang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Plot bi-probabilitas memetakan seluruh rentang nilai δ_CP ∈ [0, 2π) pada satu energi tetap menjadi kurva tertutup menyerupai elips.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada DUNE (1.300 km), pemisahan antara elips NO dan IO sangat lebar tanpa tumpang tindih. Langkah: periksa letak titik data eksperimen relatif terhadap kedua elips.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada T2K (295 km), kedua elips NO dan IO sedikit tumpang tindih sehingga ada ruang parameter yang ambigu; pada DUNE keduanya terpisah bersih. Latihan: Apa arti titik yang jatuh tepat pada garis diagonal tengah elips? Kunci: Nilai δ_CP pengonservasi CP (0° atau 180°) pada vakum.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai seesaw mechanism. Ruang subbab sebelumnya ("Pengertian seesaw mechanism dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Visualisasi sangat efektif untuk buku populer/semi-teknis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian seesaw mechanism dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Membantu memahami sinergi T2K/NOvA/DUNE. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model seesaw mechanism</h3></summary>
+  <summary><h3>C. Membaca kurva spektrum L/E dan lembah osilasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian bukti dan data mengenai seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan cara memverifikasi bahwa kekurangan kejadian benar-benar berbentuk gelombang sinusoid, bukan peluruhan eksponensial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai seesaw mechanism</li>
-    <li>Pokok kegagalan model seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Sumbu x: rasio L/E (km/GeV); sumbu y: rasio data/tanpa-osilasi</li>
+    <li>Kurva osilasi turun ke lembah minimum pertama lalu bangkit kembali</li>
+    <li>Menyingkirkan hipotesis alternatif seperti peluruhan neutrino atau dekoherensi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio data terhadap ekspektasi tanpa-osilasi secara langsung menampakkan bentuk gelombang probabilitas survival P(L/E).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Lembah pertama di L/E ≈ 500 km/GeV; puncak pemulihan pertama di L/E ≈ 1.000 km/GeV. Langkah: periksa apakah titik data naik kembali setelah lembah pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: KamLAND dan Super-K secara tegas menunjukkan kenaikan kembali rasio setelah lembah pertama, menyingkirkan model peluruhan neutrino sederhana. Latihan: Hipotesis mana yang gagal bila kurva data naik kembali menuju 1? Kunci: Peluruhan neutrino (karena peluruhan hanya bisa turun monoton ke nol).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai seesaw mechanism. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung seesaw mechanism") dan subbab berikutnya ("Salah tafsir yang lazim mengenai seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti visual paling gamblang osilasi kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
+  <p>Memahami data asli Super-K/KamLAND. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai seesaw mechanism</h3></summary>
+  <summary><h3>D. Membaca plot lobster m_ββ versus m_lightest</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian bukti dan data mengenai seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan pita merah (Inverted Ordering) dari pita biru/hijau (Normal Ordering) pada grafik pencarian 0νββ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai seesaw mechanism dalam bukti dan data mengenai seesaw mechanism</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Di kanan (m_lightest &gt; 0,1 eV), pita NO dan IO menyatu (kuasi-degenerasi)</li>
+    <li>Di tengah (0,01-0,05 eV), pita IO mendatar pada 15-50 meV</li>
+    <li>Di kiri (m_lightest &lt; 0,01 eV), pita NO turun jauh hingga membentuk &#x27;sumur&#x27; interferensi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Plot lobster adalah grafik log-log massa efektif Majorana m_ββ terhadap massa neutrino teringan yang menjadi standar komunitas 0νββ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Batas horizontal atas mewakili hasil eksperimen KamLAND-Zen/GERDA; pita vertikal kanan mewakili batas kosmologi/KATRIN. Langkah: periksa bagian mana dari kedua pita yang sudah dicoret.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Garis horizontal 36-156 meV dari KamLAND-Zen kini telah menyentuh tepi atas wilayah kuasi-degenerasi dan mendekati pita IO. Latihan: Bila batas kosmologi dan 0νββ terus turun tanpa sinyal dan urutan terbukti IO, kesimpulan apa yang muncul? Kunci: Neutrino bukan partikel Majorana (berarti bersifat Dirac).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model seesaw mechanism") dan subbab berikutnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peta navigasi utama Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Keterampilan membaca batas riset terkini. Thomson (2013) Bab 13</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait seesaw mechanism</h3></summary>
+  <summary><h3>E. Daftar periksa menghindari salah tafsir rilis pers neutrino</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian bukti dan data mengenai seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum tiga pertanyaan kritis saat membaca berita klaim &#x27;penemuan CP violation&#x27; atau &#x27;sinyal baru&#x27;.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait seesaw mechanism dalam bukti dan data mengenai seesaw mechanism</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>1. Berapa signifikansi σ dan apakah sudah ≥ 5σ atau masih 2-3σ?</li>
+    <li>2. Apakah sudah dikonfirmasi eksperimen independen (mis. T2K vs NOvA)?</li>
+    <li>3. Apakah hasil bergantung asumsi urutan massa atau model kosmologi?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Verifikasi kritis rilis pers menjaga agar informasi ilmiah akurat tanpa melebih-lebihkan indikasi statistik awal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ambang baku: &lt; 3σ = petunjuk lemah; 3-4,9σ = evidence; ≥ 5σ = discovery. Langkah: selalu baca makalah primer atau rilis resmi kolaborasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Berita tentang T2K yang &#x27;membuktikan mengapa alam semesta ada&#x27; sering melompat terlalu jauh dari indikasi ~2-3σ CP violation menuju leptogenesis yang belum teruji. Latihan: Mengapa membedakan &#x27;pelanggaran CP lepton&#x27; dari &#x27;bukti leptogenesis&#x27; sangat penting? Kunci: Leptogenesis membutuhkan banyak parameter tambahan di skala energi tinggi yang tak terukur langsung di osilasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai seesaw mechanism") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup analitis Bab 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan seesaw mechanism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian bukti dan data mengenai seesaw mechanism. Pada akhir subbab, pembaca sanggup membedakan seesaw mechanism dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai seesaw mechanism.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan seesaw mechanism dalam bukti dan data mengenai seesaw mechanism</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai seesaw mechanism untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang seesaw mechanism". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menumbuhkan sikap ilmiah dewasa. Thomson (2013) Bab 13</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 20: Sejarah perkembangan pemahaman tentang seesaw mechanism</h2></summary>
+<summary><h2>Bab 20: Referensi Konstanta, Glosarium, dan Penutup Produksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian seesaw mechanism dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar seesaw mechanism; Mekanisme seesaw mechanism langkah demi langkah; Penerapan seesaw mechanism pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang seesaw mechanism sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menghimpun seluruh angka jangkar neutrino, glosarium baku, serta panduan akhir produksi ebook BB29.</p>
 
   <details>
-  <summary><h3>A. Pengertian seesaw mechanism dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Tabel ringkas parameter osilasi global (PDG/NuFIT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghimpun nilai acuan θ₁₂, θ₂₃, θ₁₃, Δm²₂₁, |Δm²₃₁|, dan batas m_β, m_ββ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian seesaw mechanism dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Δm²₂₁ = 7,41 × 10⁻⁵ eV²; |Δm²₃₁| = 2,51 × 10⁻³ eV²</li>
+    <li>sin² θ₁₂ = 0,303; sin² θ₁₃ = 0,022; sin² θ₂₃ ≈ 0,53-0,57</li>
+    <li>Faktor konversi fase osilasi: 1,267 (eV², km, GeV)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Nilai acuan global fit merangkum kombinasi statistik terbaru seluruh eksperimen dunia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan konsistensi satuan eV², km, GeV untuk fase 1,267 Δm² L/E. Langkah: selalu cantumkan ketidakpastian jika membandingkan dua model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Rasio skala massa |Δm²₃₁| / Δm²₂₁ ≈ 33,9. Latihan: Hitung L_osc pada E = 1 GeV untuk Δm²₃₁ = 2,51×10⁻³ eV². Kunci: 2,48 / 2,51×10⁻³ ≈ 988 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Angka representatif untuk pembelajaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seesaw mechanism meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang seesaw mechanism dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Lembar contekan utama. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar seesaw mechanism</h3></summary>
+  <summary><h3>B. Perbandingan cepat eksperimen kunci dunia</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil seesaw mechanism dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyajikan ringkasan jarak L, energi E, target detektor, dan tujuan utama dari SNO hingga DUNE dan LEGEND.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Pokok hubungan dasar seesaw mechanism pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Daya Bay: ~1,6 km, ~4 MeV → θ₁₃</li>
+    <li>T2K (295 km) &amp; NOvA (810 km) → δ_CP, θ₂₃, Δm²₃₁</li>
+    <li>JUNO (53 km), DUNE (1.300 km), Hyper-K (295 km) → urutan massa &amp; CP &gt; 5σ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tabel perbandingan ringkas membantu pembaca melihat peran unik setiap fasilitas dalam teka-teki neutrino global.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pengecekan L/E: T2K ≈ 492, NOvA ≈ 426, DUNE (puncak 1) ≈ 500 km/GeV. Langkah: perhatikan mengapa ketiganya sengaja dirancang di sekitar ~450-500 km/GeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Rasio ~500 km/GeV adalah titik manis di mana sin²(1,267 × 2,5×10⁻³ × L/E) mencapai puncak pertama 1,0. Latihan: Mengapa Daya Bay memilih L ≈ 1,6 km untuk E = 4 MeV? Kunci: 1,6 / 0,004 = 400 km/GeV (tepat dekat puncak pertama θ₁₃).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Ruang subbab sebelumnya ("Pengertian seesaw mechanism dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme seesaw mechanism langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkas tanpa duplikasi rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian seesaw mechanism dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme seesaw mechanism langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Alat navigasi lintas bab. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme seesaw mechanism langkah demi langkah</h3></summary>
+  <summary><h3>C. Glosarium istilah inti fisika neutrino</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan ulang istilah baku seperti PMNS, MSW, seesaw, Dirac, Majorana, 0νββ, off-axis, dan N_eff.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme seesaw mechanism langkah demi langkah dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>PMNS: matriks pencampuran lepton 3×3</li>
+    <li>MSW: resonansi efek materi Wolfenstein</li>
+    <li>0νββ: peluruhan beta ganda tanpa neutrino (ΔL = 2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seesaw mechanism sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Glosarium seragam menjaga konsistensi terminologi Bahasa Indonesia dan Inggris sepanjang buku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seesaw mechanism diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seesaw mechanism pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: rujuk definisi saat meninjau soal lintas bab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seesaw mechanism dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada seesaw mechanism, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seesaw mechanism yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seesaw mechanism dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: &#x27;Majorana fermion&#x27; adalah fermion netral spin-1/2 yang identik dengan antipartikelnya sendiri. Latihan: Apa kepanjangan dari LArTPC? Kunci: Liquid Argon Time Projection Chamber.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar seesaw mechanism") dan subbab berikutnya ("Penerapan seesaw mechanism pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Glosarium selektif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan seesaw mechanism pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seesaw mechanism sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada seesaw mechanism rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Rujukan kilat pembaca. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan seesaw mechanism pada kasus nyata</h3></summary>
+  <summary><h3>D. Daftar rujukan primer buku teks terverifikasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seesaw mechanism tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencantumkan tiga buku teks utama yang digunakan sebagai jangkar materi seluruh 20 bab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan seesaw mechanism pada kasus nyata dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Griffiths (2008): Bab 1 &amp; 11 (sifat neutrino dan osilasi dasar)</li>
+    <li>Thomson (2013): Bab 11-13 (matriks PMNS, MSW, eksperimen modern)</li>
+    <li>Halzen &amp; Martin (1984): Bab 12 (interaksi lemah dan neutrino)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — seesaw mechanism — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rujukan terverifikasi menjamin setiap persamaan dan klaim eksperimen dapat ditelusuri kembali ke literatur standar universitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tidak ada rumus baru. Langkah: cocokkan bab blueprint terhadap bab buku teks acuan saat penulisan naskah penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk menurunkan potensial Wolfenstein MSW secara matematis lengkap, penulis dapat merujuk Thomson (2013) Bab 13. Latihan: Mengapa tautan fiktif tidak boleh dimasukkan dalam daftar rujukan? Kunci: Integritas akademik mewajibkan hanya buku dan publikasi nyata yang diverifikasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Ruang subbab sebelumnya ("Mekanisme seesaw mechanism langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Daftar rujukan terverifikasi tanpa tautan fiktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme seesaw mechanism langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang seesaw mechanism dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada seesaw mechanism, kekeliruan khas pembaca adalah tertukar antara seesaw mechanism dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup aspek referensi. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai seesaw mechanism</h3></summary>
+  <summary><h3>E. Alur kerja penulisan dan verifikasi akhir BB29</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menutup blueprint dengan daftar periksa akhir konsistensi notasi, satuan, dan batas cakupan neutrino kosmik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai seesaw mechanism dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pastikan konsistensi parameter global, satuan eV²/km/GeV, dan pembedaan fakta vs hipotesis</li>
+    <li>Verifikasi tidak ada bab yang melompat ke pembahasan neutrino kosmik IceCube/CMB rinci</li>
+    <li>Total struktur blueprint: 20 bab, 101 subbab</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (seesaw mechanism) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang seesaw mechanism umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Verifikasi akhir memastikan kualitas struktural dan keutuhan batas cakupan sebelum naskah masuk ke tahap penulisan dan penyuntingan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bab 1 memuat 6 subbab (A-F); Bab 2-20 masing-masing 5 subbab (A-E) ⇒ 6 + 19×5 = 101 subbab. Langkah: audit lokal 0 ERROR dan 0 WARN sebelum commit ke main.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika ada tambahan bab tentang detektor neutrino kosmik IceCube berenergi PeV, editor wajib memindahkannya ke cabang Astropartikel. Latihan: Berapa variasi jumlah bab antar BB27, BB28, dan BB29? Kunci: BB27 = 18 bab (91 subbab), BB28 = 19 bab (96 subbab), BB29 = 20 bab (101 subbab).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang seesaw mechanism. Ruang subbab sebelumnya ("Penerapan seesaw mechanism pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas neutrino kosmik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan seesaw mechanism pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang seesaw mechanism dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada seesaw mechanism, kekeliruan khas pembaca adalah tertukar antara seesaw mechanism dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait seesaw mechanism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait seesaw mechanism dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seesaw mechanism dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seesaw mechanism bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seesaw mechanism dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang seesaw mechanism diambil kasus yang memuat seesaw mechanism, lalu seesaw mechanism dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seesaw mechanism dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seesaw mechanism harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai seesaw mechanism") dan subbab berikutnya ("Sintesis sementara mengenai seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai seesaw mechanism", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang seesaw mechanism dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai seesaw mechanism</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seesaw mechanism secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang seesaw mechanism. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai seesaw mechanism — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai seesaw mechanism dalam sejarah perkembangan pemahaman tentang seesaw mechanism</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seesaw mechanism, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — seesaw mechanism — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang seesaw mechanism, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seesaw mechanism.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seesaw mechanism, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang seesaw mechanism yang memuat seesaw mechanism: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada seesaw mechanism baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seesaw mechanism diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seesaw mechanism, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang seesaw mechanism dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait seesaw mechanism") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait seesaw mechanism" sebagai bekal masuk; tanpa bekal itu, seesaw mechanism kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang seesaw mechanism untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Neutrino Massa dan Oscillation: Melampaui Model Standar" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Fisika Partikel dan Model Standar). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Partikel dan Model Standar. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: neutrino Massa dan Oscillation: Melampaui Model Standar dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penutup produksi BB29. Griffiths (2008) Bab 1 & 11; Thomson (2013) Bab 11-13; Halzen & Martin (1984) Bab 12</p>
 
   </details>
 
