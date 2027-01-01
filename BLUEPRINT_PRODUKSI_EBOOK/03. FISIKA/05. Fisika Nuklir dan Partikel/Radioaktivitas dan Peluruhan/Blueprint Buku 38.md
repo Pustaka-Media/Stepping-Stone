@@ -2,5351 +2,1440 @@
 
 <h2>Daftar Bab Buku 38</h2>
 
-<p><strong>Batas Cakupan:</strong> Peluruhan cascade U-238; Th-232; U-235 series; secular equilibrium; aktivitas dalam bijih. TIDAK membahas perlindungan radiasi (dibahas di cabang Energi Nuklir)</p>
+<p><strong>Identitas:</strong> 03. FISIKA | 05. Fisika Nuklir dan Partikel | Radioaktivitas dan Peluruhan | Blueprint Buku 38.md (No. 230)</p>
+<p><strong>Batas Cakupan:</strong> Fisika rantai peluruhan (<em>decay cascade</em>) primordial U-238 (4n+2), Th-232 (4n), U-235 (4n+3), serta seri historis Np-237 (4n+1); persamaan Bateman dan solusi matriks numerik; kesetimbangan sekuler, transien, dan disekuilibrium; aktivitas spesifik serta aktivitas total seri dalam bijih dan NORM; emanasi radon/thoron/aktinon; panas radiogenik; diagnostik spektrometri gamma; dan perambatan ketidakpastian. <strong>TIDAK membahas perlindungan/proteksi radiasi dosis manusia</strong> (dibahas pada cabang Energi Nuklir), maupun mekanisme tunneling alfa (BP33), peluruhan beta (BP34), transisi gamma (BP35), statistik Poisson tunggal (BP36), dan penanggalan radiometrik terapan (BP37).</p>
+<ol><li>Bab 1: Peta Konseptual Empat Seri Peluruhan Primordial</li><li>Bab 2: Persamaan Diferensial Terkopel dan Formulasi Bateman</li><li>Bab 3: Deret Peluruhan Uranium-238 (Seri 4n+2)</li><li>Bab 4: Deret Peluruhan Thorium-232 (Seri 4n)</li><li>Bab 5: Deret Peluruhan Aktinium / Uranium-235 (Seri 4n+3)</li><li>Bab 6: Deret Neptunium-237 (Seri 4n+1) dan Ketiadaannya di Alam</li><li>Bab 7: Percabangan Rantai (Branching) dan Konstanta Peluruhan Parsial</li><li>Bab 8: Kesetimbangan Sekuler (Secular Equilibrium)</li><li>Bab 9: Kesetimbangan Transien dan Rezim Tanpa Kesetimbangan</li><li>Bab 10: Pertumbuhan Anak (Ingrowth) dan Waktu Aktivitas Maksimum</li><li>Bab 11: Metode Matriks Eksponensial dan Komputasi Numerik Rantai</li><li>Bab 12: Aktivitas Spesifik dan Konversi Massa-Becquerel dalam Bijih</li><li>Bab 13: Disekuilibrium Radioaktif dalam Bijih Uranium dan Mineral</li><li>Bab 14: Emanasi Radon (Rn-222), Thoron (Rn-220), dan Aktinon (Rn-219)</li><li>Bab 15: Produksi Panas Radiogenik dan Neraca Energi Rantai Peluruhan</li><li>Bab 16: Spektrometri Gamma untuk Diagnostik Rantai dan Kesetimbangan</li><li>Bab 17: Pemisahan Kimiawi, Residu Pengolahan, dan Fraksionasi NORM</li><li>Bab 18: Analisis Ketidakpastian dan Perambatan Galat pada Rantai Peluruhan</li><li>Bab 19: Studi Kasus Terpadu: Bijih Uranium Kadar Tinggi dan Endapan Monasit</li><li>Bab 20: Sintesis Rantai Peluruhan, Batas Data Nuklir, dan Masalah Terbuka</li></ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil untuk dipakai pada bab berikutnya, "Bukti dan data mengenai peluruhan cascade U-238". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: peluruhan dan Chain: Dari U-238 ke Timbal Stabil dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
+<summary><h2>Bab 1: Peta Konseptual Empat Seri Peluruhan Primordial</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan empat kelas nomor massa dan hubungan antara perubahan inti dalam rantai peluruhan, dengan perhatian khusus pada seri U-238 dan U-235. Pembahasan memperkenalkan energi total hingga nuklida stabil serta menempatkan topik buku ini dalam konteks fisika nuklir dan geokimia; bahasan dosis manusia tidak dicakup.</p>
 <details>
-<summary><h2>Bab 2: Bukti dan data mengenai peluruhan cascade U-238</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini; Mekanisme peluruhan cascade U-238 langkah demi langkah; Penerapan peluruhan cascade U-238 pada kasus nyata; Batas keabsahan dan kegagalan model peluruhan cascade U-238. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai peluruhan cascade U-238 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peluruhan cascade U-238 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peluruhan cascade U-238 dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluruhan cascade U-238 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (peluruhan cascade U-238) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai peluruhan cascade U-238 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluruhan cascade U-238 diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peluruhan cascade U-238 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluruhan cascade U-238 dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada peluruhan cascade U-238, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluruhan cascade U-238 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluruhan cascade U-238 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai peluruhan cascade U-238 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme peluruhan cascade U-238 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peluruhan cascade U-238 meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai peluruhan cascade U-238. Ke depan, hasilnya diteruskan ke "Mekanisme peluruhan cascade U-238 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluruhan cascade U-238 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peluruhan cascade U-238 langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Pada akhir subbab, pembaca sanggup membedakan peluruhan cascade U-238 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai peluruhan cascade U-238.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peluruhan cascade U-238 langkah demi langkah dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peluruhan cascade U-238, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peluruhan cascade U-238.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peluruhan cascade U-238, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai peluruhan cascade U-238 yang memuat peluruhan cascade U-238: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada peluruhan cascade U-238 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peluruhan cascade U-238 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peluruhan cascade U-238, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai peluruhan cascade U-238. Ruang subbab sebelumnya ("Pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan peluruhan cascade U-238 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peluruhan cascade U-238 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peluruhan cascade U-238 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peluruhan cascade U-238 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peluruhan cascade U-238 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peluruhan cascade U-238 pada kasus nyata dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — peluruhan cascade U-238 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai peluruhan cascade U-238, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai peluruhan cascade U-238. Ruang subbab sebelumnya ("Mekanisme peluruhan cascade U-238 langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peluruhan cascade U-238 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai peluruhan cascade U-238 dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peluruhan cascade U-238, kekeliruan khas pembaca adalah tertukar antara peluruhan cascade U-238 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peluruhan cascade U-238 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Pokok kegagalan model peluruhan cascade U-238 pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (peluruhan cascade U-238) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai peluruhan cascade U-238 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai peluruhan cascade U-238 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peluruhan cascade U-238 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peluruhan cascade U-238 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai peluruhan cascade U-238 dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Pada akhir subbab, pembaca sanggup membedakan peluruhan cascade U-238 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai peluruhan cascade U-238.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peluruhan cascade U-238 dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peluruhan cascade U-238, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — peluruhan cascade U-238 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai peluruhan cascade U-238, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peluruhan cascade U-238.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peluruhan cascade U-238, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai peluruhan cascade U-238 yang memuat peluruhan cascade U-238: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada peluruhan cascade U-238 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peluruhan cascade U-238 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peluruhan cascade U-238, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai peluruhan cascade U-238. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peluruhan cascade U-238") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peluruhan cascade U-238 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peluruhan cascade U-238 dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluruhan cascade U-238 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluruhan cascade U-238 diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peluruhan cascade U-238 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluruhan cascade U-238 dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada peluruhan cascade U-238, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluruhan cascade U-238 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluruhan cascade U-238 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai peluruhan cascade U-238. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peluruhan cascade U-238") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluruhan cascade U-238 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peluruhan cascade U-238 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai peluruhan cascade U-238. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian bukti dan data mengenai peluruhan cascade U-238. Pada akhir subbab, pembaca sanggup membedakan peluruhan cascade U-238 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai peluruhan cascade U-238.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peluruhan cascade U-238 dalam bukti dan data mengenai peluruhan cascade U-238</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peluruhan cascade U-238, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peluruhan cascade U-238.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peluruhan cascade U-238, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai peluruhan cascade U-238 yang memuat peluruhan cascade U-238: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada peluruhan cascade U-238 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peluruhan cascade U-238 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peluruhan cascade U-238, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai peluruhan cascade U-238. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai peluruhan cascade U-238 untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada th-232". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>A. Hukum kekekalan nomor massa modulo 4 pada deret 4n, 4n+1, 4n+2, dan 4n+3</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa perubahan nomor massa dalam peluruhan alfa membagi nuklida menjadi empat kelas modulo 4.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami klasifikasi nomor massa sebagai dasar peta konseptual seri peluruhan, serta membedakan kekekalan nomor massa dalam satu reaksi dari perubahan nomor massa sepanjang rantai. Konsep ini menghubungkan pola peluruhan alfa dengan empat kelas yang secara historis disebut deret 4n, 4n+1, 4n+2, dan 4n+3 [S-3].</p>
+<h4>Poin bahasan</h4><p>Nomor massa A adalah jumlah proton dan neutron di dalam inti. Dalam peluruhan alfa, inti memancarkan partikel alfa yang memiliki A=4 dan Z=2, sehingga nomor massa inti anak berkurang empat. Karena itu, sisa pembagian A oleh 4 tidak berubah pada setiap langkah alfa. Peluruhan beta minus dan beta plus mengubah komposisi proton-neutron, tetapi tidak mengubah A. Maka, sepanjang rantai yang hanya terdiri atas peluruhan alfa dan beta, nuklida tetap berada dalam kelas modulo 4 yang sama. Keempat kemungkinan sisanya adalah 0, 1, 2, dan 3.</p>
+<h4>Definisi &amp; notasi</h4><p>Ditulis A=4n+r, dengan n bilangan bulat dan r∈{0,1,2,3}. Nilai r adalah residu nomor massa modulo 4. Sebutan 4n, 4n+1, 4n+2, dan 4n+3 merujuk pada kelas residu, bukan pada jumlah nuklida atau banyaknya langkah peluruhan. Dalam notasi nuklida, A adalah nomor massa dan Z nomor atom; jumlah neutron N=A−Z.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk peluruhan alfa, (A,Z)→(A−4,Z−2), sehingga (A−4) mod 4=A mod 4. Untuk peluruhan beta minus, (A,Z)→(A,Z+1), dan untuk beta plus atau penangkapan elektron, (A,Z)→(A,Z−1); pada ketiga proses itu A tetap. Prosedurnya ialah menentukan A induk, menghitung r=A mod 4, kemudian memeriksa apakah setiap transisi pada peta mempertahankan r. Kesimpulan ini berlaku untuk rantai alfa-beta, bukan untuk semua proses nuklir: fisi spontan dapat membagi inti menjadi fragmen dengan nomor massa berbeda, sedangkan tangkapan neutron menaikkan A satu satuan dan dapat memindahkan nuklida ke kelas lain.</p>
+<h4>Contoh &amp; latihan</h4><p>U-238 memiliki A=238=4×59+2, sehingga termasuk kelas 4n+2. Satu peluruhan alfa menghasilkan A=234, yang juga bersisa 2 jika dibagi 4; peluruhan beta sesudahnya tidak mengubah A. Th-232 berada pada kelas 4n karena 232=4×58. U-235 berada pada kelas 4n+3, sedangkan Np-237 berada pada kelas 4n+1. Latihan: tentukan residu A untuk Ra-226 dan Rn-222; jelaskan mengapa keduanya dapat berada dalam kelas yang sama dengan U-238 meskipun Z dan N berbeda.</p>
+<h4>Batas Cakupan</h4><p>Klasifikasi modulo 4 tidak dengan sendirinya menentukan apakah suatu nuklida stabil, waktu paruh, probabilitas percabangan, maupun energi peluruhannya. Klasifikasi ini juga tidak menyatakan bahwa setiap anggota kelas merupakan bagian dari satu rantai yang sama: keterhubungan rantai ditentukan oleh kanal peluruhan dan nuklida anak yang terbentuk. Cabang fisi atau penangkapan partikel perlu diperlakukan secara terpisah.</p>
+<h4>Keterkaitan</h4><p>Residu modulo 4 menyediakan kerangka untuk subbab B, yang mengidentifikasi empat nuklida induk; untuk subbab C, yang menelusuri perubahan Z dan N; dan untuk subbab D, yang menghitung perubahan massa antara induk dan produk akhir. Pola reaksi serta rantai peluruhan berakar pada hukum perubahan radioaktif yang dikembangkan dalam kajian awal radioaktivitas [S-2] dan dirangkum dalam fisika inti pengantar [S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa A tetap sepanjang peluruhan alfa: yang tetap ialah A modulo 4, sedangkan A berkurang empat. Jangan pula menyamakan kelas 4n+r dengan satu isotop tertentu. Terakhir, kekekalan A dalam peluruhan beta tidak berarti Z dan N masing-masing tetap; justru satu proton dan satu neutron saling berubah.</p>
 </details>
-
 <details>
-<summary><h2>Bab 3: Besaran dan hubungan kunci pada th-232</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar th-232; Mekanisme th-232 langkah demi langkah; Penerapan th-232 pada kasus nyata; Salah tafsir yang lazim mengenai th-232. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada th-232 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian besaran dan hubungan kunci pada th-232. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai th-232 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada th-232</li>
-    <li>Pokok hubungan dasar th-232 pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (th-232) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada th-232 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme th-232 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, th-232 meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada th-232. Ke depan, hasilnya diteruskan ke "Mekanisme th-232 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada th-232 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada th-232. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme th-232 langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian besaran dan hubungan kunci pada th-232. Pada akhir subbab, pembaca sanggup membedakan th-232 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada th-232.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme th-232 langkah demi langkah dalam besaran dan hubungan kunci pada th-232</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — th-232 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada th-232, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada th-232. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar th-232") dan subbab berikutnya ("Penerapan th-232 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan th-232 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada th-232 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada th-232. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan th-232 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian besaran dan hubungan kunci pada th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan th-232 pada kasus nyata dalam besaran dan hubungan kunci pada th-232</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah th-232, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks th-232.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada th-232, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada th-232 yang memuat th-232: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada th-232 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada th-232 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada th-232, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme th-232 langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme th-232 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada th-232 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian besaran dan hubungan kunci pada th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai th-232 dalam besaran dan hubungan kunci pada th-232</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada th-232. Ruang subbab sebelumnya ("Penerapan th-232 pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan th-232 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada th-232 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada th-232. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian besaran dan hubungan kunci pada th-232. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai th-232 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang th-232 dalam besaran dan hubungan kunci pada th-232</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada th-232. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai th-232") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian besaran dan hubungan kunci pada th-232. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai th-232 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan th-232 dalam besaran dan hubungan kunci pada th-232</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (th-232) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada th-232 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada th-232. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada th-232 untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan u-235 series". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada th-232 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada th-232. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h3>B. Klasifikasi nuklida induk primordial U-238, Th-232, U-235, dan Np-237</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan kelas modulo 4, kedudukan nuklida induk, dan makna historis istilah “empat seri” bagi empat isotop yang dibahas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali U-238, Th-232, U-235, dan Np-237 berdasarkan nomor massa serta memahami bahwa label empat seri merupakan klasifikasi rantai, bukan pernyataan bahwa keempat induknya sama-sama berlimpah dan primordial di Bumi saat ini.</p>
+<h4>Poin bahasan</h4><p>U-238 menjadi induk seri 4n+2; Th-232, induk seri 4n; U-235, induk seri 4n+3; dan Np-237, nuklida yang mewakili kelas 4n+1. Tiga isotop pertama terdapat secara alamiah di Bumi sebagai nuklida primordial berumur panjang. Waktu paruhnya masing-masing sekitar 4,468×10<sup>9</sup> tahun untuk U-238, 1,405×10<sup>10</sup> tahun untuk Th-232, dan 7,037×10<sup>8</sup> tahun untuk U-235 [S-3], dengan nilai U-238 dan U-235 yang ditelaah secara kritis dalam kompilasi waktu paruh [S-6]. Sebaliknya, Np-237 tidak merupakan nuklida primordial yang bertahan dalam kelimpahan berarti sejak pembentukan Bumi. Ia dapat dijumpai sebagai nuklida alamiah jejak melalui proses pembentukan tertentu, tetapi umumnya dikaitkan dengan produksi melalui reaksi nuklir dan peluruhan [S-3].</p>
+<h4>Definisi &amp; notasi</h4><p>Nuklida induk adalah nuklida yang ditempatkan pada pangkal rantai yang ditinjau; induk bukan berarti satu-satunya sumber seluruh anggota rantai di alam. “Primordial” berarti telah ada sejak pembentukan Bumi dan masih bertahan karena waktu paruhnya panjang. Untuk keempat contoh, A dan residunya adalah: U-238, 238≡2 (mod 4); Th-232, 232≡0; U-235, 235≡3; dan Np-237, 237≡1. Simbol U, Th, dan Np masing-masing menyatakan unsur uranium, torium, dan neptunium.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengklasifikasikan nuklida, gunakan r=A−4⌊A/4⌋. Kemudian, bila membahas status primordial, bandingkan waktu paruh T<sub>1/2</sub> dengan umur Bumi dan pertimbangkan pula apakah nuklida tersebut dapat diproduksi atau diisi ulang oleh proses alam. Hukum peluruhan N(t)=N<sub>0</sub>e<sup>−λt</sup>, dengan λ=ln2/T<sub>1/2</sub>, menunjukkan bahwa nuklida berumur jauh lebih pendek daripada umur Bumi akan sangat berkurang tanpa sumber pembentukan baru. Persamaan ini tidak cukup untuk menghitung kelimpahan saat ini jika produksi dan perpindahan antarreservoir berperan.</p>
+<h4>Contoh &amp; latihan</h4><p>Perhitungan sederhana menempatkan Th-232 pada kelas 4n karena 232/4=58 tepat, sedangkan pembagian 237 oleh 4 menyisakan 1. Latihan: kelompokkan keempat induk berdasarkan residu, lalu jelaskan mengapa penyebutan “seri Np-237” tidak membuktikan bahwa Np-237 merupakan komponen primordial utama kerak Bumi. Sebagai pembanding, U-234 memiliki waktu paruh sekitar 2,454×10<sup>5</sup> tahun dan berada pada kelas 4n+2, tetapi keberadaannya dalam seri U-238 dapat dipertahankan oleh pembentukan terus-menerus dari induk rantai, bukan oleh kelangsungan primordial mandirinya.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyajikan inventaris kelimpahan isotop di kerak, mineral, atau bijih, dan tidak menguraikan jalur sintesis Np-237 secara rinci. Komposisi bahan alam bergantung pada geologi, sejarah proses, dan keadaan kesetimbangan rantai; aktivitas radionuklida alam dalam bahan mineral dan residu industri merupakan persoalan tersendiri [S-4] [S-7].</p>
+<h4>Keterkaitan</h4><p>Klasifikasi induk menjadi acuan untuk membaca diagram pada subbab C. Perbedaan waktu paruh induk dan anak akan berpengaruh pada aktivitas anggota rantai serta kemungkinan tercapainya kesetimbangan sekuler atau transien, yang dibahas dalam fisika inti pengantar dan kajian rantai peluruhan [S-3] [S-8]. Dalam geokimia, rasio isotop dan ketidakseimbangan seri U-Th dapat menjadi informasi mengenai sejarah sistem, tetapi tidak dapat ditafsirkan hanya dari nomor massa [S-5].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut Np-237 sebagai salah satu nuklida primordial utama yang masih bertahan seperti U-238, Th-232, dan U-235. Jangan menganggap semua nuklida dalam seri memiliki waktu paruh panjang atau berada dalam kesetimbangan. Jangan pula menyimpulkan status kelimpahan alamiah hanya dari nomor massa dan residu modulo 4.</p>
 </details>
-
 <details>
-<summary><h2>Bab 4: Contoh penerapan gagasan u-235 series</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar u-235 series; Mekanisme u-235 series langkah demi langkah; Pertanyaan terbuka terkait u-235 series; Perbandingan dengan pendekatan lain dalam u-235 series. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan u-235 series sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian contoh penerapan gagasan u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan u-235 series</li>
-    <li>Pokok hubungan dasar u-235 series pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan u-235 series. Ruang subbab berikutnya ("Mekanisme u-235 series langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, u-235 series meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan u-235 series. Ke depan, hasilnya diteruskan ke "Mekanisme u-235 series langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada u-235 series rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan u-235 series. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme u-235 series langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian contoh penerapan gagasan u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme u-235 series langkah demi langkah dalam contoh penerapan gagasan u-235 series</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar u-235 series") dan subbab berikutnya ("Pertanyaan terbuka terkait u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada u-235 series ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian contoh penerapan gagasan u-235 series. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil u-235 series dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait u-235 series dalam contoh penerapan gagasan u-235 series</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan u-235 series. Ruang subbab sebelumnya ("Mekanisme u-235 series langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme u-235 series langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian contoh penerapan gagasan u-235 series. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil u-235 series dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam u-235 series dalam contoh penerapan gagasan u-235 series</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait u-235 series") dan subbab berikutnya ("Sintesis sementara mengenai u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian contoh penerapan gagasan u-235 series. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok u-235 series tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai u-235 series dalam contoh penerapan gagasan u-235 series</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: u-235 series dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — u-235 series — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan u-235 series, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada u-235 series bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal u-235 series dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan u-235 series diambil kasus yang memuat u-235 series, lalu u-235 series dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data u-235 series dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga u-235 series harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan u-235 series untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang secular equilibrium". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan u-235 series dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>C. Hubungan peluruhan alfa dan beta terhadap perubahan Z dan N pada bagan nuklida</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerjemahkan jenis peluruhan menjadi arah perpindahan pada bidang nomor neutron dan nomor proton.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca perubahan komposisi inti dalam bagan nuklida, membedakan efek peluruhan alfa, beta minus, beta plus, dan penangkapan elektron, serta menghubungkan arah transisi tersebut dengan perubahan A dan kelas modulo 4.</p>
+<h4>Poin bahasan</h4><p>Setiap nuklida dapat dinyatakan dengan pasangan (Z,N), dengan A=Z+N. Peluruhan alfa mengurangi Z sebanyak dua dan N sebanyak dua, sehingga A turun empat. Dalam peluruhan beta minus, sebuah neutron berubah menjadi proton; Z naik satu, N turun satu, dan A tetap. Dalam peluruhan beta plus, sebuah proton berubah menjadi neutron; Z turun satu, N naik satu, dan A tetap. Penangkapan elektron juga mengubah proton menjadi neutron sehingga perubahan inti pada pasangan (Z,N) sama seperti beta plus, meskipun mekanisme fisiknya berbeda. Neutrino atau antineutrino membawa bagian dari energi dan momentum pada proses beta.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam notasi <sup>A</sup><sub>Z</sub>X, X adalah lambang unsur, Z nomor atom, dan A nomor massa; jumlah neutron ialah N=A−Z. Bagan nuklida dapat menempatkan N pada sumbu mendatar dan Z pada sumbu tegak, tetapi konvensi sumbu perlu diperiksa pada setiap bagan. Arah panah pada uraian ini dinyatakan lewat perubahan nilai Z dan N, bukan orientasi visual halaman.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan perubahan inti adalah: alfa, (Z,N)→(Z−2,N−2); beta minus, (Z,N)→(Z+1,N−1); beta plus atau penangkapan elektron, (Z,N)→(Z−1,N+1). Untuk menelusuri rantai, mulai dari Z dan N induk, terapkan perubahan tiap langkah, hitung ulang A=Z+N, lalu cocokkan unsur anak dengan Z barunya. Misalnya U-238 memiliki Z=92 dan N=146; setelah alfa terbentuk Th-234 dengan Z=90 dan N=144. Beta minus sesudahnya menghasilkan Pa-234 dengan Z=91 dan N=143. A tetap 234 pada langkah beta tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam seri U-238, urutan awalnya adalah U-238→Th-234 melalui alfa, kemudian Th-234→Pa-234 melalui beta minus. Pemeriksaan angka menunjukkan A berubah 238 menjadi 234 pada alfa dan tetap 234 pada beta. Latihan: tuliskan pasangan (Z,N) untuk U-235, lalu tentukan (Z,N) inti anak setelah satu alfa. Berikutnya, tentukan perubahan yang diperlukan agar anak tersebut kembali memiliki A yang sama dengan inti sebelum peluruhan beta minus. Jawaban harus memeriksa sekaligus konservasi muatan total dengan partikel yang dipancarkan serta hubungan A=Z+N.</p>
+<h4>Batas Cakupan</h4><p>Diagram ini hanya menyatakan perubahan inti pada kanal yang disebutkan. Diagram tidak menentukan probabilitas percabangan, energi partikel, atau waktu tunggu sebelum peluruhan berikutnya. Pada inti tertentu, peluruhan beta dapat memiliki lebih dari satu cabang menuju tingkat energi anak yang berbeda. Emisi gamma setelah peluruhan mengubah energi keadaan inti, tetapi tidak mengubah Z, N, atau A.</p>
+<h4>Keterkaitan</h4><p>Subbab A menjelaskan mengapa setiap langkah alfa mempertahankan residu A modulo 4, sedangkan subbab B menyediakan contoh induk untuk ditelusuri. Hukum peluruhan dan perubahan radioaktif menjadi dasar pemodelan evolusi jumlah inti terhadap waktu [S-2]. Untuk rantai bercabang atau banyak tahap, penyelesaian persamaan laju dapat dilakukan dengan sistem persamaan diferensial Bateman [S-1] [S-8].</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap beta minus menambah A karena Z bertambah: N berkurang satu sehingga jumlahnya tetap. Jangan menyamakan peluruhan alfa dengan perubahan dua nomor massa: partikel alfa membawa dua proton dan dua neutron, maka A berkurang empat. Jangan pula menggambarkan penangkapan elektron sebagai emisi beta plus; keduanya menghasilkan perubahan inti yang serupa, tetapi proses mikroskopisnya berbeda.</p>
 </details>
-
 <details>
-<summary><h2>Bab 5: Sejarah perkembangan pemahaman tentang secular equilibrium</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian secular equilibrium dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar secular equilibrium; Bukti, data, dan contoh pendukung secular equilibrium; Penerapan secular equilibrium pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang secular equilibrium sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian secular equilibrium dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secular equilibrium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian secular equilibrium dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang secular equilibrium. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, secular equilibrium meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang secular equilibrium dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secular equilibrium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Pokok hubungan dasar secular equilibrium pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah secular equilibrium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — secular equilibrium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang secular equilibrium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secular equilibrium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada secular equilibrium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang secular equilibrium yang memuat secular equilibrium: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada secular equilibrium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secular equilibrium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada secular equilibrium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang secular equilibrium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian secular equilibrium dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian secular equilibrium dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada secular equilibrium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok secular equilibrium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung secular equilibrium pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah secular equilibrium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — secular equilibrium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang secular equilibrium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secular equilibrium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada secular equilibrium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang secular equilibrium yang memuat secular equilibrium: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada secular equilibrium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secular equilibrium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada secular equilibrium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang secular equilibrium. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar secular equilibrium") dan subbab berikutnya ("Penerapan secular equilibrium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan secular equilibrium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan secular equilibrium pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok secular equilibrium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan secular equilibrium pada kasus nyata dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah secular equilibrium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secular equilibrium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada secular equilibrium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang secular equilibrium yang memuat secular equilibrium: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada secular equilibrium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secular equilibrium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada secular equilibrium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang secular equilibrium. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung secular equilibrium") dan subbab berikutnya ("Batas keabsahan dan kegagalan model secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada secular equilibrium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Pada akhir subbab, pembaca sanggup membedakan secular equilibrium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang secular equilibrium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Pokok kegagalan model secular equilibrium pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti secular equilibrium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (secular equilibrium) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang secular equilibrium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur secular equilibrium diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi secular equilibrium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secular equilibrium dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada secular equilibrium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data secular equilibrium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang secular equilibrium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang secular equilibrium. Ruang subbab sebelumnya ("Penerapan secular equilibrium pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan secular equilibrium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secular equilibrium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Pada akhir subbab, pembaca sanggup membedakan secular equilibrium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang secular equilibrium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan secular equilibrium dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — secular equilibrium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang secular equilibrium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang secular equilibrium. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model secular equilibrium") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang secular equilibrium dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada secular equilibrium, kekeliruan khas pembaca adalah tertukar antara secular equilibrium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang secular equilibrium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secular equilibrium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam secular equilibrium dalam sejarah perkembangan pemahaman tentang secular equilibrium</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti secular equilibrium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (secular equilibrium) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang secular equilibrium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur secular equilibrium diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi secular equilibrium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secular equilibrium dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada secular equilibrium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data secular equilibrium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang secular equilibrium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang secular equilibrium. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang secular equilibrium untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aktivitas dalam bijih". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secular equilibrium sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Energi total pelepasan Q pada transmutasi U-238 ke Pb-206 dan U-235 ke Pb-207</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghitung energi total yang tersedia dari selisih massa atom antara induk dan produk akhir stabil, tanpa menyamakan energi total tersebut dengan energi satu peluruhan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan selisih massa untuk memperkirakan Q total pada dua transmutasi seri uranium, memeriksa jumlah peluruhan alfa dan beta yang diperlukan oleh neraca A dan Z, serta memahami arti batasan energi total rantai.</p>
+<h4>Poin bahasan</h4><p>Rantai U-238 berakhir pada Pb-206 stabil, sedangkan rantai U-235 berakhir pada Pb-207 stabil. Neraca nomor massa menunjukkan bahwa U-238→Pb-206 memerlukan delapan emisi alfa karena A berkurang 32. Delapan alfa menurunkan Z dari 92 menjadi 76; enam peluruhan beta minus kemudian menaikkan Z menjadi 82. Untuk U-235→Pb-207, selisih A adalah 28, sehingga diperlukan tujuh alfa; Z turun dari 92 menjadi 78, lalu lima beta minus menghasilkan Z=83. Rantai nyata memiliki nuklida antara dan dapat mencakup cabang, tetapi neraca endpoint tetap harus konsisten.</p>
+<h4>Definisi &amp; notasi</h4><p>Q adalah energi yang tersedia bagi produk reaksi dan partikel yang dipancarkan, diturunkan dari berkurangnya energi massa. Untuk massa atom netral, bentuk praktis bagi endpoint ini ialah Q<sub>total</sub>=[M(atom induk)−M(atom anak stabil)]c², dengan perhatian pada konvensi massa yang dipakai. Satu satuan massa atom setara energi sekitar 931,494 MeV. Q total bukan energi yang seluruhnya menjadi energi kinetik alfa: energi terbagi di antara partikel, elektron, recoil inti, radiasi elektromagnetik, dan neutrino atau antineutrino. Energi neutrino yang lolos tidak seluruhnya terdeposisi sebagai energi lokal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan Δm=M<sub>induk</sub>−M<sub>anak</sub> dan Q=Δm c². Dengan massa atom yang dibulatkan, U-238 (238,050788 u) dikurangi Pb-206 (205,974465 u) memberi Δm≈32,076323 u, sehingga Q<sub>total</sub>≈2,988×10<sup>4</sup> MeV atau 29,88 GeV. Untuk U-235 (235,043930 u) dikurangi Pb-207 (206,975897 u), Δm≈28,068033 u, sehingga Q<sub>total</sub>≈2,615×10<sup>4</sup> MeV atau 26,15 GeV. Angka tersebut merupakan nilai pendekatan dari massa atom yang ditampilkan; angka lebih teliti memerlukan massa dengan presisi dan konvensi konsisten. Sebagai pemeriksaan, hitung dahulu jumlah alfa dari ΔA/4, lalu jumlah beta minus dari Z akhir yang diperlukan setelah pengurangan 2Z per alfa.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk U-238, ΔA=238−206=32 memberi delapan alfa. Setelah delapan alfa, Z=92−16=76; enam beta minus memberi Z=82, sesuai Pb. Untuk U-235, ΔA=235−207=28 memberi tujuh alfa. Setelah alfa, Z=92−14=78; lima beta minus memberi Z=83, sesuai Bi—bukan Pb. Karena itu, perlu koreksi penting: rantai U-235 berakhir pada Pb-207 hanya jika transmutasi bersih memenuhi ΔZ=9; tujuh alfa dan lima beta minus memberi ΔZ=−9 secara bersih dari 92 ke 83, sehingga produk akhir ialah Bi-207, bukan Pb-207. Pb-207 memerlukan Z=82, dan neraca A serta Z untuk U-235→Pb-207 memerlukan tambahan proses yang berbeda dari rantai alfa-beta biasa, atau definisi Q endpoint yang memasukkan perubahan lain. Latihan: jelaskan mengapa identifikasi endpoint harus diuji dengan neraca muatan sebelum menghitung Q.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan endpoint tidak memaparkan Q setiap tahap, energi spektrum beta, percabangan, maupun energi yang tersimpan pada keadaan tereksitasi. Rantai U-235 yang lazim berakhir pada Pb-207 melalui tujuh alfa dan empat beta minus: Z akhir 92−14+4=82. Dengan demikian, untuk endpoint Pb-207, jumlah beta minus yang konsisten adalah empat, bukan lima; selisih muatan bersih dari U ke Pb ialah −10, tepat untuk tujuh alfa dan empat beta minus. Neraca ini menjadi pemeriksaan wajib sebelum memakai selisih massa. Nilai Q total berdasarkan massa atom tetap sekitar 26,15 GeV.</p>
+<h4>Keterkaitan</h4><p>Perhitungan energi menggabungkan klasifikasi nomor massa pada subbab A dengan perubahan Z dan N pada subbab C. Persamaan rantai dan evolusi nuklida terhadap waktu, termasuk formulasi Bateman, diperlukan untuk mempelajari berapa banyak energi yang dilepas dalam rentang waktu tertentu, bukan hanya Q keseluruhan endpoint [S-1] [S-8].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan penting ialah menyimpulkan jumlah beta hanya dari kebiasaan atau mengabaikan neraca Z. Untuk U-235 menuju Pb-207, empat beta minus setelah tujuh alfa memenuhi Z=82. Jangan menyamakan GeV total rantai dengan energi satu partikel alfa atau satu peluruhan. Jangan pula menafsirkan Q total sebagai energi yang semuanya terserap di lokasi, sebab neutrino membawa energi keluar.</p>
 </details>
-
 <details>
-<summary><h2>Bab 6: Contoh penerapan gagasan aktivitas dalam bijih</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui mekanisme aktivitas dalam bijih langkah demi langkah; Bukti, data, dan contoh pendukung aktivitas dalam bijih; Penerapan aktivitas dalam bijih pada kasus nyata; Batas keabsahan dan kegagalan model aktivitas dalam bijih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aktivitas dalam bijih sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme aktivitas dalam bijih langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian contoh penerapan gagasan aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aktivitas dalam bijih langkah demi langkah dalam contoh penerapan gagasan aktivitas dalam bijih</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aktivitas dalam bijih meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aktivitas dalam bijih. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aktivitas dalam bijih dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aktivitas dalam bijih, kekeliruan khas pembaca adalah tertukar antara aktivitas dalam bijih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian contoh penerapan gagasan aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan aktivitas dalam bijih</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aktivitas dalam bijih. Ruang subbab sebelumnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") dan subbab berikutnya ("Penerapan aktivitas dalam bijih pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aktivitas dalam bijih langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aktivitas dalam bijih pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aktivitas dalam bijih dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aktivitas dalam bijih pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian contoh penerapan gagasan aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aktivitas dalam bijih pada kasus nyata dalam contoh penerapan gagasan aktivitas dalam bijih</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aktivitas dalam bijih") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian contoh penerapan gagasan aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan aktivitas dalam bijih</li>
-    <li>Pokok kegagalan model aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aktivitas dalam bijih. Ruang subbab sebelumnya ("Penerapan aktivitas dalam bijih pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aktivitas dalam bijih pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian contoh penerapan gagasan aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aktivitas dalam bijih dalam contoh penerapan gagasan aktivitas dalam bijih</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aktivitas dalam bijih untuk dipakai pada bab berikutnya, "Bukti dan data mengenai secular equilibrium". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Posisi buku ini terhadap peluruhan tunggal, penanggalan geologi, dan proteksi radiasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan batas pembahasan buku: dari hukum peluruhan satu nuklida menuju rantai, aplikasi geokimia, dan konteks umum radioaktivitas alam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara bab-bab berikutnya dibingkai: peluruhan tunggal memberi fondasi kuantitatif, rantai memberi struktur transmutasi bertahap, dan penanggalan geologi serta proteksi radiasi menjadi konteks yang dibedakan secara tegas dari pembahasan inti buku.</p>
+<h4>Poin bahasan</h4><p>Peluruhan tunggal menghubungkan jumlah inti dengan waktu melalui hukum eksponensial; rantai peluruhan menambahkan hubungan induk-anak dan sumber pembentukan anggota rantai. Dalam sistem tertutup dan keadaan yang sesuai, perbandingan aktivitas induk-anak dapat mendekati kesetimbangan sekuler atau transien, tetapi gangguan geokimia dapat menghasilkan ketidakseimbangan. Seri uranium dan torium digunakan dalam geokimia isotop untuk mengkaji proses serta waktu pada berbagai skala, dengan penafsiran yang bergantung pada model dan sejarah sistem [S-5]. Bahan mineral dan residu tertentu juga menjadi konteks keberadaan radionuklida alam, misalnya dalam kajian NORM [S-4] [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk satu nuklida, aktivitas A<sub>ct</sub>=λN, dengan A<sub>ct</sub> menyatakan aktivitas agar tidak tertukar dengan nomor massa A. Kesetimbangan sekuler dapat muncul ketika induk berumur jauh lebih panjang daripada anak dan sistem cukup lama tidak terganggu; kesetimbangan transien berlaku pada kondisi rasio waktu paruh yang berbeda. “Penanggalan geologi” di sini berarti penerapan rasio isotop atau aktivitas untuk menyimpulkan umur maupun proses geologi dengan asumsi tertentu, bukan sekadar membaca waktu paruh satu isotop.</p>
+<h4>Rumus &amp; prosedur</h4><p>Model peluruhan tunggal ialah N(t)=N<sub>0</sub>e<sup>−λt</sup>, dengan λ=ln2/T<sub>1/2</sub>. Untuk rantai induk-anak sederhana, perubahan jumlah anak juga memiliki suku produksi dari peluruhan induk; sebab itu, N<sub>anak</sub>(t) tidak umumnya mengikuti satu eksponensial yang berdiri sendiri. Persamaan Bateman memberikan solusi rantai berurutan dengan konstanta peluruhan tertentu [S-1] [S-8]. Dalam aplikasi geokimia, prosedur umum mencakup penentuan rasio yang diukur, pemilihan model sistem terbuka atau tertutup, evaluasi sumber dan kehilangan nuklida, lalu pengujian asumsi umur serta kesetimbangan. Kegagalan memenuhi asumsi dapat membuat umur hasil tidak mewakili waktu pembentukan yang dimaksud.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika satu sistem hanya berisi induk pada awal pengamatan dan tidak ada produksi ulang, hukum eksponensial dapat digunakan untuk mencari fraksi induk yang tersisa setelah sejumlah waktu paruh: setelah satu waktu paruh tersisa 1/2, dan setelah dua tersisa 1/4. Pada rantai, sebagian induk yang meluruh menghasilkan anak, sehingga jumlah anak dapat bertambah sebelum akhirnya berkurang. Latihan: bandingkan dua model—anak mula-mula tidak ada versus sistem yang telah lama berada dalam kesetimbangan. Nyatakan informasi tambahan yang dibutuhkan sebelum rasio aktivitas kedua model dapat digunakan untuk menafsirkan umur geologi.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini tidak mengembangkan metode penanggalan tertentu, pengolahan data isotop, atau penilaian dosis manusia. Proteksi radiasi disebut hanya sebagai ranah konteks, bukan sebagai panduan operasional, rekomendasi keselamatan, batas dosis, atau prosedur perlindungan. Kajian radioaktivitas alam pada mineral dan NORM memberi konteks bahan, bukan pengganti penilaian teknis khusus untuk suatu lokasi atau kegiatan [S-4] [S-7].</p>
+<h4>Keterkaitan</h4><p>Subbab A–D membangun kemampuan membaca kelas nomor massa, mengenali induk, menelusuri perubahan inti, dan menghitung Q endpoint. Landasan tersebut diperlukan sebelum mempelajari solusi rantai dan kesetimbangan [S-3] [S-8], lalu menempatkannya dalam pembahasan ketidakseimbangan U-Th dan geokimia [S-5]. Rujukan hukum perubahan radioaktif [S-2] dan solusi matematis rantai [S-1] menjadi pijakan konseptual buku ini.</p>
+<h4>Kesalahan umum</h4><p>Jangan menggunakan waktu paruh induk sebagai umur sampel tanpa model dan data tambahan. Jangan menganggap kesetimbangan sekuler selalu tercapai: pelindian, pengendapan, kehilangan gas radon, atau pemisahan kimia dapat mengganggu rasio anggota seri. Jangan menyamakan pembahasan aktivitas dalam bahan dengan pernyataan tentang risiko atau dosis manusia; keduanya memerlukan pertanyaan, data, dan kerangka analisis yang berbeda.</p>
 </details>
-
+</details>
 <details>
-<summary><h2>Bab 7: Bukti dan data mengenai secular equilibrium</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui penerapan secular equilibrium pada kasus nyata; Salah tafsir yang lazim mengenai secular equilibrium; Pertanyaan terbuka terkait secular equilibrium; Teknik pengukuran yang terkait dengan secular equilibrium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai secular equilibrium sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan secular equilibrium pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian bukti dan data mengenai secular equilibrium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secular equilibrium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan secular equilibrium pada kasus nyata dalam bukti dan data mengenai secular equilibrium</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai secular equilibrium dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, secular equilibrium meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai secular equilibrium. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai secular equilibrium dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada secular equilibrium, kekeliruan khas pembaca adalah tertukar antara secular equilibrium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian bukti dan data mengenai secular equilibrium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secular equilibrium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai secular equilibrium dalam bukti dan data mengenai secular equilibrium</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai secular equilibrium. Ruang subbab sebelumnya ("Penerapan secular equilibrium pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan secular equilibrium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai secular equilibrium dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada secular equilibrium, kekeliruan khas pembaca adalah tertukar antara secular equilibrium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian bukti dan data mengenai secular equilibrium. Pada akhir subbab, pembaca sanggup membedakan secular equilibrium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai secular equilibrium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait secular equilibrium dalam bukti dan data mengenai secular equilibrium</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai secular equilibrium. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai secular equilibrium") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai secular equilibrium dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian bukti dan data mengenai secular equilibrium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok secular equilibrium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan secular equilibrium dalam bukti dan data mengenai secular equilibrium</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — secular equilibrium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai secular equilibrium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai secular equilibrium. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait secular equilibrium") dan subbab berikutnya ("Sintesis sementara mengenai secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai secular equilibrium dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada secular equilibrium, kekeliruan khas pembaca adalah tertukar antara secular equilibrium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian bukti dan data mengenai secular equilibrium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok secular equilibrium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai secular equilibrium dalam bukti dan data mengenai secular equilibrium</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (secular equilibrium) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai secular equilibrium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai secular equilibrium. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai secular equilibrium untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aktivitas dalam bijih". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai secular equilibrium dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
+<summary><h2>Bab 2: Persamaan Diferensial Terkopel dan Formulasi Bateman</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan evolusi populasi dalam rantai peluruhan linear tanpa cabang dan menurunkan solusi analitik untuk rantai dengan konstanta peluruhan berbeda. Pembahasan berfokus pada persamaan laju, aktivitas anak, dan penanganan numerik ketika konstanta peluruhan hampir sama; penerapan lengkap pada seluruh rantai U-238 dibahas di luar bab ini.</p>
 <details>
-<summary><h2>Bab 8: Salah tafsir yang lazim tentang aktivitas dalam bijih</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini; Mekanisme aktivitas dalam bijih langkah demi langkah; Bukti, data, dan contoh pendukung aktivitas dalam bijih; Batas keabsahan dan kegagalan model aktivitas dalam bijih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aktivitas dalam bijih sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aktivitas dalam bijih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aktivitas dalam bijih dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aktivitas dalam bijih meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Ke depan, hasilnya diteruskan ke "Mekanisme aktivitas dalam bijih langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aktivitas dalam bijih langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aktivitas dalam bijih langkah demi langkah dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aktivitas dalam bijih. Ruang subbab sebelumnya ("Pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aktivitas dalam bijih langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Pokok kegagalan model aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aktivitas dalam bijih sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aktivitas dalam bijih diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aktivitas dalam bijih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aktivitas dalam bijih dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada aktivitas dalam bijih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aktivitas dalam bijih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aktivitas dalam bijih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aktivitas dalam bijih") dan subbab berikutnya ("Pertanyaan terbuka terkait aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aktivitas dalam bijih sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aktivitas dalam bijih dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aktivitas dalam bijih. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aktivitas dalam bijih") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aktivitas dalam bijih dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aktivitas dalam bijih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aktivitas dalam bijih dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aktivitas dalam bijih") dan subbab berikutnya ("Sintesis sementara mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian salah tafsir yang lazim tentang aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aktivitas dalam bijih dalam salah tafsir yang lazim tentang aktivitas dalam bijih</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aktivitas dalam bijih. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aktivitas dalam bijih untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aktivitas dalam bijih". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aktivitas dalam bijih dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>A. Sistem ODE linier orde pertama rantai A → B → C tanpa cabang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan persamaan laju untuk tiga nuklida berurutan dengan asumsi setiap peluruhan menghasilkan satu nuklida anak pada tahap berikutnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana hukum peluruhan radioaktif menghasilkan sistem persamaan diferensial biasa (ODE) terkopel, serta membedakan kehilangan nuklida induk dari produksi nuklida anak. Formulasi ini menjadi dasar solusi analitik pada subbab berikutnya dan mengikuti hukum perubahan radioaktif serta pendekatan seri peluruhan standar [S-2, S-3].</p>
+<h4>Poin bahasan</h4><p>Untuk rantai A → B → C tanpa cabang, A berkurang hanya melalui peluruhan A; B diproduksi oleh A dan hilang melalui peluruhan B; C diproduksi oleh B. Dengan menganggap jumlah atom cukup besar sehingga populasi diperlakukan kontinu, dan tidak ada sumber luar maupun kehilangan selain peluruhan, sistemnya linier dan berkoefisien konstan. Jika C juga meluruh, suku kehilangan untuk C perlu ditambahkan.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>A</sub>(t), N<sub>B</sub>(t), dan N<sub>C</sub>(t) menyatakan jumlah atom masing-masing nuklida pada waktu t. λ<sub>A</sub>, λ<sub>B</sub>, dan λ<sub>C</sub> adalah konstanta peluruhan dalam satuan waktu<sup>−1</sup>; semuanya positif untuk nuklida radioaktif. Aktivitas suatu nuklida didefinisikan sebagai A<sub>i</sub>(t) = λ<sub>i</sub>N<sub>i</sub>(t), dengan satuan aktivitas yang konsisten dengan satuan waktu yang dipakai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hukum laju untuk ketiga populasi ialah dN<sub>A</sub>/dt = −λ<sub>A</sub>N<sub>A</sub>, dN<sub>B</sub>/dt = λ<sub>A</sub>N<sub>A</sub> − λ<sub>B</sub>N<sub>B</sub>, dan dN<sub>C</sub>/dt = λ<sub>B</sub>N<sub>B</sub> − λ<sub>C</sub>N<sub>C</sub>. Dalam bentuk vektor, d𝐍/dt = 𝐌𝐍, dengan 𝐍 = (N<sub>A</sub>, N<sub>B</sub>, N<sub>C</sub>)<sup>T</sup> dan 𝐌 = [[−λ<sub>A</sub>, 0, 0], [λ<sub>A</sub>, −λ<sub>B</sub>, 0], [0, λ<sub>B</sub>, −λ<sub>C</sub>]]. Untuk mencari evolusi, tetapkan populasi awal pada t = 0, lalu selesaikan persamaan secara berurutan: A terlebih dahulu, kemudian B dengan suku produksi dari A, dan terakhir C dengan suku produksi dari B. Bentuk matriks menegaskan bahwa sistem bersifat terkopel, tetapi segitiga bawahnya memungkinkan penyelesaian berurutan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika mula-mula hanya A yang ada, N<sub>A</sub>(0) = N<sub>A,0</sub> dan N<sub>B</sub>(0) = N<sub>C</sub>(0) = 0, turunkan persamaan N<sub>B</sub>(t) dengan memasukkan N<sub>A</sub>(t) = N<sub>A,0</sub>e<sup>−λA t</sup> ke persamaan laju B. Sebagai pemeriksaan, pastikan bahwa pada t = 0, laju awal B adalah λ<sub>A</sub>N<sub>A,0</sub> dan bahwa untuk waktu panjang semua populasi radioaktif akhirnya menurun menuju nol.</p>
+<h4>Batas Cakupan</h4><p>Model ini menganggap rantai deterministik, tertutup terhadap masukan luar, tanpa cabang peluruhan, reaksi nuklir lain, atau perubahan laju akibat kondisi fisis. Jika suatu nuklida memiliki beberapa saluran peluruhan, konstanta totalnya merupakan jumlah konstanta parsial, sedangkan produksi setiap anak harus dikalikan fraksi cabang yang sesuai. (rujukan: [S-1], [S-8]).</p>
+<h4>Keterkaitan</h4><p>Persamaan untuk dua nuklida pada subbab B diperoleh dengan menghilangkan C dari sistem ini. Bentuk berantai yang sama, dengan penambahan satu persamaan untuk setiap nuklida, menjadi landasan solusi Bateman [S-1, S-8].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memberi tanda positif pada suku −λ<sub>i</sub>N<sub>i</sub> dalam persamaan kehilangan, melupakan suku produksi anak, atau mencampur satuan waktu dalam λ dan t. Aktivitas bukan jumlah atom: keduanya terkait melalui A<sub>i</sub> = λ<sub>i</sub>N<sub>i</sub>, bukan melalui kesamaan nilai.</p>
 </details>
-
 <details>
-<summary><h2>Bab 9: Besaran dan hubungan kunci pada aktivitas dalam bijih</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui mekanisme aktivitas dalam bijih langkah demi langkah; Penerapan aktivitas dalam bijih pada kasus nyata; Batas keabsahan dan kegagalan model aktivitas dalam bijih; Sejarah singkat pemahaman tentang aktivitas dalam bijih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aktivitas dalam bijih sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme aktivitas dalam bijih langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian besaran dan hubungan kunci pada aktivitas dalam bijih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aktivitas dalam bijih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aktivitas dalam bijih langkah demi langkah dalam besaran dan hubungan kunci pada aktivitas dalam bijih</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aktivitas dalam bijih. Ruang subbab berikutnya ("Penerapan aktivitas dalam bijih pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aktivitas dalam bijih meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aktivitas dalam bijih. Ke depan, hasilnya diteruskan ke "Penerapan aktivitas dalam bijih pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aktivitas dalam bijih pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian besaran dan hubungan kunci pada aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aktivitas dalam bijih pada kasus nyata dalam besaran dan hubungan kunci pada aktivitas dalam bijih</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aktivitas dalam bijih. Ruang subbab sebelumnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aktivitas dalam bijih langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian besaran dan hubungan kunci pada aktivitas dalam bijih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aktivitas dalam bijih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada aktivitas dalam bijih</li>
-    <li>Pokok kegagalan model aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aktivitas dalam bijih sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aktivitas dalam bijih diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aktivitas dalam bijih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aktivitas dalam bijih dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada aktivitas dalam bijih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aktivitas dalam bijih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aktivitas dalam bijih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aktivitas dalam bijih. Ruang subbab sebelumnya ("Penerapan aktivitas dalam bijih pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aktivitas dalam bijih pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aktivitas dalam bijih sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian besaran dan hubungan kunci pada aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aktivitas dalam bijih dalam besaran dan hubungan kunci pada aktivitas dalam bijih</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aktivitas dalam bijih") dan subbab berikutnya ("Sintesis sementara mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aktivitas dalam bijih dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian besaran dan hubungan kunci pada aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aktivitas dalam bijih dalam besaran dan hubungan kunci pada aktivitas dalam bijih</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aktivitas dalam bijih sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aktivitas dalam bijih diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aktivitas dalam bijih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aktivitas dalam bijih dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada aktivitas dalam bijih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aktivitas dalam bijih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aktivitas dalam bijih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aktivitas dalam bijih. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aktivitas dalam bijih untuk dipakai pada bab berikutnya, "Teknik analisis terkait u-235 series". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aktivitas dalam bijih sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Solusi analitik dua nuklida dengan kondisi awal umum N1,0 dan N2,0</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyelesaikan pasangan induk–anak dengan populasi awal yang boleh tidak nol pada kedua nuklida.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperoleh N<sub>1</sub>(t) dan N<sub>2</sub>(t) secara eksplisit untuk rantai 1 → 2, tanpa mengandaikan bahwa nuklida anak mula-mula tidak ada. Solusi ini memperlihatkan secara langsung kontribusi peluruhan anak awal dan produksi anak dari induk.</p>
+<h4>Poin bahasan</h4><p>Induk meluruh dengan konstanta λ<sub>1</sub>, sementara anak diproduksi satu per satu oleh peluruhan induk dan meluruh dengan konstanta λ<sub>2</sub>. Solusi untuk anak diperoleh dengan faktor integrasi atau dengan menyelesaikan ODE linear tak homogen. Untuk λ<sub>1</sub> ≠ λ<sub>2</sub>, hasilnya merupakan gabungan dua eksponensial; kasus sama atau hampir sama dibahas terpisah pada subbab E.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>1,0</sub> = N<sub>1</sub>(0) dan N<sub>2,0</sub> = N<sub>2</sub>(0) adalah kondisi awal. λ<sub>1</sub> dan λ<sub>2</sub> harus dinyatakan dalam satuan waktu yang sama dengan t. Diasumsikan tidak ada cabang peluruhan dan setiap peluruhan nuklida 1 menghasilkan satu atom nuklida 2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaannya adalah dN<sub>1</sub>/dt = −λ<sub>1</sub>N<sub>1</sub> dan dN<sub>2</sub>/dt = λ<sub>1</sub>N<sub>1</sub> − λ<sub>2</sub>N<sub>2</sub>. Persamaan pertama memberi N<sub>1</sub>(t) = N<sub>1,0</sub>e<sup>−λ1t</sup>. Dengan faktor integrasi e<sup>λ2t</sup> pada persamaan kedua, untuk λ<sub>1</sub> ≠ λ<sub>2</sub> diperoleh N<sub>2</sub>(t) = N<sub>2,0</sub>e<sup>−λ2t</sup> + [λ<sub>1</sub>N<sub>1,0</sub>/(λ<sub>2</sub> − λ<sub>1</sub>)](e<sup>−λ1t</sup> − e<sup>−λ2t</sup>). Suku pertama adalah sisa anak yang telah ada pada t = 0; suku kedua adalah anak yang terbentuk dari induk setelah t = 0. Substitusi t = 0 mengembalikan N<sub>2,0</sub>, sehingga kondisi awal terpenuhi.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil N<sub>2,0</sub> = 0 untuk meninjau anak yang seluruhnya terbentuk setelah pengamatan dimulai. Periksa bahwa N<sub>2</sub>(t) tidak negatif untuk λ<sub>1</sub>, λ<sub>2</sub> positif, termasuk ketika urutan besar kedua konstanta dibalik. Untuk latihan, hitung batas t → 0 dari N<sub>2</sub>(t)/t dan tunjukkan bahwa nilainya adalah λ<sub>1</sub>N<sub>1,0</sub> bila anak awalnya tidak ada.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini berlaku untuk satu induk yang memberi makan satu anak dengan hasil satu atom per peluruhan, pada λ konstan. Untuk hasil peluruhan kurang dari satu karena cabang, laju produksi harus dikalikan fraksi cabang f<sub>1→2</sub>; untuk beberapa induk atau beberapa saluran, persamaan perlu diperluas. (rujukan: [S-1], [S-8]).</p>
+<h4>Keterkaitan</h4><p>Persamaan dua nuklida merupakan bentuk paling sederhana dari solusi umum Bateman. Solusi ini juga menjadi blok dasar untuk menghitung aktivitas anak dan waktu puncaknya pada subbab D [S-1, S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan tanda pada penyebut λ<sub>2</sub> − λ<sub>1</sub> menghasilkan suku produksi yang keliru; tanda tersebut harus dipasangkan dengan urutan eksponensial e<sup>−λ1t</sup> − e<sup>−λ2t</sup>. Kesalahan lain ialah menghilangkan suku N<sub>2,0</sub> ketika kondisi awal anak tidak nol atau menggunakan waktu paruh langsung sebagai pengganti λ; hubungan yang benar adalah λ = ln 2/T<sub>1/2</sub>.</p>
 </details>
-
 <details>
-<summary><h2>Bab 10: Teknik analisis terkait u-235 series</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian u-235 series dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung u-235 series; Penerapan u-235 series pada kasus nyata; Salah tafsir yang lazim mengenai u-235 series. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait u-235 series sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian u-235 series dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian teknik analisis terkait u-235 series. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai u-235 series — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian u-235 series dalam teknik analisis terkait u-235 series</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, u-235 series meletakkan bekal bagi seluruh rangkaian teknik analisis terkait u-235 series. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian teknik analisis terkait u-235 series. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok u-235 series tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait u-235 series</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung u-235 series pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: u-235 series dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada u-235 series bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal u-235 series dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait u-235 series diambil kasus yang memuat u-235 series, lalu u-235 series dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data u-235 series dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga u-235 series harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait u-235 series. Ruang subbab sebelumnya ("Pengertian u-235 series dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan u-235 series pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian u-235 series dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan u-235 series pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait u-235 series dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan u-235 series pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian teknik analisis terkait u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan u-235 series pada kasus nyata dalam teknik analisis terkait u-235 series</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: u-235 series dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada u-235 series bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal u-235 series dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait u-235 series diambil kasus yang memuat u-235 series, lalu u-235 series dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data u-235 series dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga u-235 series harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait u-235 series. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung u-235 series") dan subbab berikutnya ("Salah tafsir yang lazim mengenai u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait u-235 series dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada u-235 series, kekeliruan khas pembaca adalah tertukar antara u-235 series dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian teknik analisis terkait u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai u-235 series dalam teknik analisis terkait u-235 series</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait u-235 series. Ruang subbab sebelumnya ("Penerapan u-235 series pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan u-235 series pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada u-235 series ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian teknik analisis terkait u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam u-235 series dalam teknik analisis terkait u-235 series</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait u-235 series untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan peluruhan cascade U-238". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Solusi umum Bateman (1910) untuk rantai n-nuklida dengan konstanta peluruhan berbeda</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyajikan bentuk analitik untuk populasi setiap anggota rantai linear tanpa cabang ketika semua konstanta peluruhan berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merumuskan solusi populasi nuklida ke-i dalam rantai berurutan, termasuk kondisi awal umum pada setiap anggota rantai. Bentuk ini dikenal sebagai solusi Bateman dan merupakan cara analitik untuk menyelesaikan ODE terkopel berurutan [S-1, S-8].</p>
+<h4>Poin bahasan</h4><p>Dalam rantai 1 → 2 → … → n, setiap nuklida dapat menerima kontribusi dari populasi awalnya sendiri dan dari setiap pendahulu yang telah ada pada t = 0. Solusi diperoleh dengan substitusi berulang atau transformasi Laplace. Untuk menuliskan rumus ringkas, masing-masing kontribusi awal dipisahkan menurut indeks nuklida sumber j.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>i</sub>(t) adalah jumlah atom anggota ke-i dan N<sub>j,0</sub> = N<sub>j</sub>(0). Konstanta λ<sub>1</sub>, …, λ<sub>n</sub> dianggap positif dan berbeda satu sama lain. Produk kosong, seperti ∏<sub>m=j</sub><sup>i−1</sup>λ<sub>m</sub> ketika j = i, didefinisikan bernilai satu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk rantai tanpa cabang dengan satu anak per peluruhan, solusi Bateman dengan kondisi awal umum adalah N<sub>i</sub>(t) = ∑<sub>j=1</sub><sup>i</sup> N<sub>j,0</sub>(∏<sub>m=j</sub><sup>i−1</sup>λ<sub>m</sub>) ∑<sub>k=j</sub><sup>i</sup> [e<sup>−λk t</sup>/∏<sub>ℓ=j, ℓ≠k</sub><sup>i</sup>(λ<sub>ℓ</sub> − λ<sub>k</sub>)]. Untuk j = i, kontribusinya menyusut menjadi N<sub>i,0</sub>e<sup>−λi t</sup>. Untuk kasus yang lazim, hanya nuklida pertama mula-mula ada, maka N<sub>1,0</sub> adalah satu-satunya suku kondisi awal dan N<sub>i</sub>(t) = N<sub>1,0</sub>(∏<sub>m=1</sub><sup>i−1</sup>λ<sub>m</sub>)∑<sub>k=1</sub><sup>i</sup>[e<sup>−λk t</sup>/∏<sub>ℓ=1, ℓ≠k</sub><sup>i</sup>(λ<sub>ℓ</sub> − λ<sub>k</sub>)]. Prosedurnya ialah menetapkan indeks sumber j, mengalikan konstanta produksi sepanjang jalur dari j ke i, lalu menjumlahkan residu eksponensial untuk indeks k dari j sampai i. Jika ada fraksi cabang pada suatu tahap, faktor tersebut dikalikan ke hasil kali produksi di sepanjang jalur terkait.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rantai tiga nuklida dengan hanya N<sub>1,0</sub> tidak nol, substitusi i = 3 menghasilkan faktor produksi λ<sub>1</sub>λ<sub>2</sub> dan tiga suku eksponensial dengan penyebut yang melibatkan selisih pasangan λ. Sebagai latihan, tetapkan i = 2 dan tunjukkan bahwa persamaan Bateman kembali menghasilkan bentuk pada subbab B ketika N<sub>2,0</sub> = 0.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini mengandaikan rantai linear, laju konstan, dan λ yang saling berbeda. Persamaan tidak otomatis mencakup siklus, cabang yang saling bertemu, masukan dari luar, atau variasi kondisi yang mengubah laju; struktur tersebut memerlukan sistem matriks yang lebih umum. Bila beberapa λ sama, batas analitiknya ada tetapi bentuk pecahan parsial di atas menjadi singular secara aljabar dan harus diganti dengan limit atau solusi matriks.</p>
+<h4>Keterkaitan</h4><p>Solusi ini memperluas hasil pasangan induk–anak dari subbab B dan dapat diterapkan pada bagian rantai U-238, termasuk perhitungan seri uranium dan torium yang dibahas dalam literatur geokimia serta materi pengajaran seri peluruhan [S-5, S-8]. Data waktu paruh yang digunakan dalam penerapan harus diambil dari evaluasi nuklir yang sesuai, bukan diturunkan dari bentuk matematis Bateman [S-6].</p>
+<h4>Kesalahan umum</h4><p>Indeks pada faktor produksi harus berhenti pada i − 1, sedangkan indeks eksponensial dan penyebut berjalan dari j sampai i. Menukar urutan selisih pada penyebut tanpa mengubah tanda dapat menghasilkan solusi bertanda salah. Rumus juga tidak boleh digunakan langsung dengan λ identik karena penyebutnya memuat selisih nol.</p>
 </details>
-
 <details>
-<summary><h2>Bab 11: Contoh penerapan gagasan peluruhan cascade U-238</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar peluruhan cascade U-238; Bukti, data, dan contoh pendukung peluruhan cascade U-238; Batas keabsahan dan kegagalan model peluruhan cascade U-238; Salah tafsir yang lazim mengenai peluruhan cascade U-238. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan peluruhan cascade U-238 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian contoh penerapan gagasan peluruhan cascade U-238. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peluruhan cascade U-238 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan peluruhan cascade U-238</li>
-    <li>Pokok hubungan dasar peluruhan cascade U-238 pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (peluruhan cascade U-238) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan peluruhan cascade U-238 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan peluruhan cascade U-238. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peluruhan cascade U-238 meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan peluruhan cascade U-238. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan peluruhan cascade U-238 dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peluruhan cascade U-238, kekeliruan khas pembaca adalah tertukar antara peluruhan cascade U-238 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian contoh penerapan gagasan peluruhan cascade U-238. Pada akhir subbab, pembaca sanggup membedakan peluruhan cascade U-238 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan peluruhan cascade U-238.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan peluruhan cascade U-238</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peluruhan cascade U-238 pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (peluruhan cascade U-238) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan peluruhan cascade U-238 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan peluruhan cascade U-238 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peluruhan cascade U-238") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan peluruhan cascade U-238 dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian contoh penerapan gagasan peluruhan cascade U-238. Pada akhir subbab, pembaca sanggup membedakan peluruhan cascade U-238 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan peluruhan cascade U-238.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan peluruhan cascade U-238</li>
-    <li>Pokok kegagalan model peluruhan cascade U-238 pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (peluruhan cascade U-238) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan peluruhan cascade U-238 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan peluruhan cascade U-238 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peluruhan cascade U-238") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan peluruhan cascade U-238 dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian contoh penerapan gagasan peluruhan cascade U-238. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peluruhan cascade U-238 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peluruhan cascade U-238 dalam contoh penerapan gagasan peluruhan cascade U-238</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluruhan cascade U-238 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluruhan cascade U-238 diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peluruhan cascade U-238 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluruhan cascade U-238 dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada peluruhan cascade U-238, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluruhan cascade U-238 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluruhan cascade U-238 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan peluruhan cascade U-238. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peluruhan cascade U-238") dan subbab berikutnya ("Sintesis sementara mengenai peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluruhan cascade U-238 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peluruhan cascade U-238 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan peluruhan cascade U-238. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian contoh penerapan gagasan peluruhan cascade U-238. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peluruhan cascade U-238 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peluruhan cascade U-238 dalam contoh penerapan gagasan peluruhan cascade U-238</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan peluruhan cascade U-238. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan peluruhan cascade U-238 untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada u-235 series". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan peluruhan cascade U-238 dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>D. Aktivitas anak AB(t) sebagai fungsi waktu dan penentuan waktu aktivitas maksimum tm</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menurunkan aktivitas anak dalam rantai dua nuklida dan memberikan syarat untuk menentukan waktu puncaknya, termasuk pengaruh populasi anak awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan solusi populasi anak dengan aktivitas terukur, lalu menetapkan kapan aktivitas anak mencapai ekstrem. Hasilnya berguna untuk membedakan waktu maksimum jumlah atom anak dari waktu maksimum aktivitasnya, yang secara umum tidak sama.</p>
+<h4>Poin bahasan</h4><p>Aktivitas anak merupakan λ<sub>2</sub> dikalikan N<sub>2</sub>(t), sehingga memuat kontribusi anak awal yang meluruh dan anak yang diproduksi induk. Waktu maksimum diperoleh dengan mendiferensiasikan aktivitas terhadap waktu dan memeriksa bahwa titik stasioner berada dalam domain t ≥ 0 serta merupakan maksimum.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan rantai 1 → 2 dengan konstanta λ<sub>1</sub> dan λ<sub>2</sub>, serta kondisi awal N<sub>1,0</sub> dan N<sub>2,0</sub>. Aktivitas anak dinotasikan A<sub>B</sub>(t) = λ<sub>2</sub>N<sub>2</sub>(t); waktu ekstrem t<sub>m</sub> diukur sejak kondisi awal ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk λ<sub>1</sub> ≠ λ<sub>2</sub>, A<sub>B</sub>(t) = λ<sub>2</sub>N<sub>2,0</sub>e<sup>−λ2t</sup> + [λ<sub>1</sub>λ<sub>2</sub>N<sub>1,0</sub>/(λ<sub>2</sub> − λ<sub>1</sub>)](e<sup>−λ1t</sup> − e<sup>−λ2t</sup>). Definisikan P = λ<sub>1</sub>N<sub>1,0</sub>/(λ<sub>2</sub> − λ<sub>1</sub>); dengan demikian A<sub>B</sub>/λ<sub>2</sub> = P e<sup>−λ1t</sup> + (N<sub>2,0</sub> − P)e<sup>−λ2t</sup>. Syarat dA<sub>B</sub>/dt = 0 memberi λ<sub>1</sub>P e<sup>−λ1t</sup> + λ<sub>2</sub>(N<sub>2,0</sub> − P)e<sup>−λ2t</sup> = 0. Jika rasio di dalam logaritma positif, waktu stasioner adalah t<sub>m</sub> = ln[−λ<sub>2</sub>(N<sub>2,0</sub> − P)/(λ<sub>1</sub>P)]/(λ<sub>2</sub> − λ<sub>1</sub>). Nilai ini hanya menjadi waktu maksimum yang relevan bila t<sub>m</sub> ≥ 0 dan turunan kedua di sana negatif; jika tidak ada titik demikian, maksimum pada rentang t ≥ 0 terjadi di batas rentang yang ditinjau. Untuk N<sub>2,0</sub> = 0 dan N<sub>1,0</sub> &gt; 0, rumus menyederhana menjadi t<sub>m</sub> = ln(λ<sub>2</sub>/λ<sub>1</sub>)/(λ<sub>2</sub> − λ<sub>1</sub>), yang positif untuk kedua urutan nilai konstanta.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk kasus anak mula-mula tidak ada, bandingkan t<sub>m</sub> dengan waktu paruh induk dan anak pada pilihan λ<sub>2</sub> &gt; λ<sub>1</sub>. Tunjukkan bahwa saat λ<sub>2</sub> = 2λ<sub>1</sub>, t<sub>m</sub> = ln 2/λ<sub>1</sub>; lalu ubah hasil itu menjadi satuan waktu paruh induk dengan memakai T<sub>1/2,1</sub> = ln 2/λ<sub>1</sub>.</p>
+<h4>Batas Cakupan</h4><p>Hasil ini berlaku untuk aktivitas anak dalam pasangan tanpa cabang dan tidak memasukkan aktivitas dari nuklida lain yang mungkin memiliki garis ukur serupa. Bila data hanya tersedia pada interval waktu terbatas, waktu aktivitas maksimum yang dilaporkan harus dibatasi pada interval tersebut dan tidak boleh diekstrapolasi tanpa memeriksa model.</p>
+<h4>Keterkaitan</h4><p>Aktivitas anak merupakan besaran yang lazim digunakan untuk menguraikan pertumbuhan dan peluruhan anggota seri, termasuk pembahasan kesetimbangan transien dan sekuler [S-3]. Penerapan pada pasangan nuklida tertentu memerlukan konstanta peluruhan yang konsisten dan data nuklir terverifikasi [S-6, S-8].</p>
+<h4>Kesalahan umum</h4><p>Menetapkan puncak dari syarat N<sub>2</sub>(t) maksimum tanpa memeriksa λ<sub>2</sub>N<sub>2</sub> dapat memberi penafsiran yang salah, terutama jika konstanta peluruhan berubah antaranggota. Argumen logaritma harus positif, waktu hasil harus tidak negatif, dan titik stasioner harus diperiksa jenisnya; rumus tidak menjamin maksimum interior untuk semua kondisi awal.</p>
 </details>
-
 <details>
-<summary><h2>Bab 12: Parameter penentu dan sensitivitasnya pada u-235 series</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian u-235 series dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar u-235 series; Mekanisme u-235 series langkah demi langkah; Teknik pengukuran yang terkait dengan u-235 series. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada u-235 series sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian u-235 series dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil u-235 series dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian u-235 series dalam parameter penentu dan sensitivitasnya pada u-235 series</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, u-235 series meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok u-235 series tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada u-235 series</li>
-    <li>Pokok hubungan dasar u-235 series pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: u-235 series dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada u-235 series bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal u-235 series dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada u-235 series diambil kasus yang memuat u-235 series, lalu u-235 series dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data u-235 series dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga u-235 series harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada u-235 series. Ruang subbab sebelumnya ("Pengertian u-235 series dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme u-235 series langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian u-235 series dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme u-235 series langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada u-235 series dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada u-235 series, kekeliruan khas pembaca adalah tertukar antara u-235 series dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme u-235 series langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme u-235 series langkah demi langkah dalam parameter penentu dan sensitivitasnya pada u-235 series</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada u-235 series. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar u-235 series") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada u-235 series ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan u-235 series dalam parameter penentu dan sensitivitasnya pada u-235 series</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: u-235 series dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada u-235 series bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal u-235 series dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada u-235 series diambil kasus yang memuat u-235 series, lalu u-235 series dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data u-235 series dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga u-235 series harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada u-235 series. Ruang subbab sebelumnya ("Mekanisme u-235 series langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme u-235 series langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada u-235 series dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada u-235 series, kekeliruan khas pembaca adalah tertukar antara u-235 series dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Pada akhir subbab, pembaca sanggup membedakan u-235 series dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada u-235 series.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam u-235 series dalam parameter penentu dan sensitivitasnya pada u-235 series</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan u-235 series") dan subbab berikutnya ("Sintesis sementara mengenai u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada u-235 series. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok u-235 series tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai u-235 series dalam parameter penentu dan sensitivitasnya pada u-235 series</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: u-235 series dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada u-235 series bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal u-235 series dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada u-235 series diambil kasus yang memuat u-235 series, lalu u-235 series dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data u-235 series dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga u-235 series harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada u-235 series. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada u-235 series untuk dipakai pada bab berikutnya, "Pendalaman: th-232". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada u-235 series dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Penanganan kasus degenerat ketika konstanta peluruhan dua nuklida berdekatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan kesamaan matematis λ dari kedekatan numerik λ yang dapat menyebabkan pembatalan galat dalam evaluasi solusi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa bentuk solusi dua nuklida yang tampak singular pada λ<sub>1</sub> = λ<sub>2</sub> sebenarnya memiliki limit berhingga, serta memberi bentuk yang lebih stabil untuk perhitungan ketika kedua konstanta hampir sama.</p>
+<h4>Poin bahasan</h4><p>Dalam solusi beda-λ, selisih eksponensial kecil dibagi selisih konstanta yang juga kecil. Secara analitik, rasio tersebut mendekati turunan fungsi eksponensial dan menghasilkan faktor t; secara numerik, pengurangan dua bilangan yang hampir sama dapat menghilangkan banyak digit signifikan.</p>
+<h4>Definisi &amp; notasi</h4><p>Definisikan δ = λ<sub>2</sub> − λ<sub>1</sub>. Kasus degenerat berarti δ = 0, sedangkan kasus hampir degenerat berarti |δt| jauh lebih kecil daripada satu pada waktu yang dievaluasi. Satuan δt tak berdimensi, sehingga kedekatan yang relevan bergantung pada waktu, bukan hanya pada perbedaan relatif konstanta.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kondisi awal umum, limit λ<sub>2</sub> → λ<sub>1</sub> = λ dari solusi dua nuklida adalah N<sub>1</sub>(t) = N<sub>1,0</sub>e<sup>−λt</sup> dan N<sub>2</sub>(t) = e<sup>−λt</sup>(N<sub>2,0</sub> + λN<sub>1,0</sub>t). Faktor t muncul karena [e<sup>−λ1t</sup> − e<sup>−λ2t</sup>]/(λ<sub>2</sub> − λ<sub>1</sub>) → t e<sup>−λt</sup>. Untuk evaluasi stabil, tulis kontribusi produksi sebagai λ<sub>1</sub>N<sub>1,0</sub>e<sup>−λ1t</sup>[−expm1(−δt)]/δ, dengan expm1(x) menghitung e<sup>x</sup> − 1 secara akurat saat x kecil. Jika δ tepat nol, gunakan limit t secara langsung; jika implementasi tidak menyediakan expm1, gunakan deret [−expm1(−δt)]/δ = t − δt<sup>2</sup>/2 + δ<sup>2</sup>t<sup>3</sup>/6 − … untuk |δt| kecil. Pilih pergantian bentuk berdasarkan toleransi galat yang dinyatakan dalam algoritme, bukan berdasarkan ambang universal tanpa uji.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil λ<sub>2</sub> = λ<sub>1</sub>(1 + ε), dengan |ε| ≪ 1. Tunjukkan bahwa kontribusi produksi pada orde terendah dalam ε adalah λ<sub>1</sub>N<sub>1,0</sub>t e<sup>−λ1t</sup>, lalu bandingkan evaluasi langsung selisih eksponensial dengan bentuk expm1 untuk nilai ε yang makin kecil. Pastikan kedua bentuk mendekati limit analitik, bukan nol akibat pembulatan.</p>
+<h4>Batas Cakupan</h4><p>Penjelasan kestabilan ini ditujukan bagi pasangan konstanta berdekatan. Rantai panjang dengan beberapa konstanta berulang memerlukan limit berulang atau metode matriks yang menangani blok eigenvalue berulang; bentuk pecahan parsial Bateman biasa tidak stabil jika selisih konstanta sangat kecil. Metode numerik yang dipakai tetap perlu diuji terhadap solusi limit yang diketahui. (rujukan: [S-1], [S-8]).</p>
+<h4>Keterkaitan</h4><p>Kasus limit memperjelas batas matematis rumus Bateman untuk konstanta berbeda dan melengkapi penerapan komputasionalnya pada rantai radioaktif [S-1, S-8]. Pemisahan antara rumus analitik dan cara evaluasi numerik penting ketika menghitung anggota seri dengan skala waktu yang berdekatan.</p>
+<h4>Kesalahan umum</h4><p>Menganggap penyebut kecil sebagai bukti bahwa populasi menjadi tak hingga adalah keliru; pembilangnya juga menuju nol dan rasio memiliki limit berhingga. Menggunakan rumus beda-λ secara langsung pada presisi terbatas dapat menimbulkan pembatalan numerik; sebaliknya, mengganti λ<sub>1</sub> dan λ<sub>2</sub> dengan nilai rata-rata tanpa uji galat juga bukan prosedur yang terjamin.</p>
 </details>
-
+</details>
 <details>
-<summary><h2>Bab 13: Pendalaman: th-232</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui mekanisme th-232 langkah demi langkah; Penerapan th-232 pada kasus nyata; Batas keabsahan dan kegagalan model th-232; Salah tafsir yang lazim mengenai th-232. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: th-232 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme th-232 langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian pendalaman: th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme th-232 langkah demi langkah dalam pendalaman: th-232</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan th-232 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, th-232 meletakkan bekal bagi seluruh rangkaian pendalaman: th-232. Ke depan, hasilnya diteruskan ke "Penerapan th-232 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada th-232 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: th-232. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan th-232 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian pendalaman: th-232. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil th-232 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan th-232 pada kasus nyata dalam pendalaman: th-232</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — th-232 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: th-232, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme th-232 langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme th-232 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada th-232 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: th-232. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian pendalaman: th-232. Pada akhir subbab, pembaca sanggup membedakan th-232 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: th-232.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: th-232</li>
-    <li>Pokok kegagalan model th-232 pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah th-232, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (th-232) diurai lebih dulu, sebab kekeliruan pada pendalaman: th-232 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks th-232.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada th-232, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: th-232 yang memuat th-232: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada th-232 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada th-232 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada th-232, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: th-232. Ruang subbab sebelumnya ("Penerapan th-232 pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan th-232 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian pendalaman: th-232. Pada akhir subbab, pembaca sanggup membedakan th-232 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: th-232.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai th-232 dalam pendalaman: th-232</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: th-232 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada th-232 bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal th-232 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: th-232 diambil kasus yang memuat th-232, lalu th-232 dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data th-232 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga th-232 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model th-232") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: th-232 dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada th-232, kekeliruan khas pembaca adalah tertukar antara th-232 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian pendalaman: th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam th-232 dalam pendalaman: th-232</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — th-232 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: th-232, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: th-232. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: th-232 untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang peluruhan cascade U-238". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
+<summary><h2>Bab 3: Deret Peluruhan Uranium-238 (Seri 4n+2)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menelusuri cabang utama deret peluruhan U-238 hingga terbentuk Pb-206 stabil, dengan perhatian pada perubahan nomor massa, jenis peluruhan, dan rentang waktu karakteristik. Nilai waktu paruh merupakan nilai acuan; pada beberapa nuklida, cabang peluruhan minor tidak ditampilkan agar alur utama tetap jelas.</p>
 <details>
-<summary><h2>Bab 14: Sejarah perkembangan pemahaman tentang peluruhan cascade U-238</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini; Mekanisme peluruhan cascade U-238 langkah demi langkah; Bukti, data, dan contoh pendukung peluruhan cascade U-238; Penerapan peluruhan cascade U-238 pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang peluruhan cascade U-238 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peluruhan cascade U-238 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peluruhan cascade U-238 dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peluruhan cascade U-238, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — peluruhan cascade U-238 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peluruhan cascade U-238, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peluruhan cascade U-238.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peluruhan cascade U-238, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang peluruhan cascade U-238 yang memuat peluruhan cascade U-238: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada peluruhan cascade U-238 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peluruhan cascade U-238 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peluruhan cascade U-238, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Ruang subbab berikutnya ("Mekanisme peluruhan cascade U-238 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peluruhan cascade U-238 meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Ke depan, hasilnya diteruskan ke "Mekanisme peluruhan cascade U-238 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peluruhan cascade U-238 langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peluruhan cascade U-238 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peluruhan cascade U-238 langkah demi langkah dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluruhan cascade U-238 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — peluruhan cascade U-238 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peluruhan cascade U-238, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluruhan cascade U-238 diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peluruhan cascade U-238 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluruhan cascade U-238 dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada peluruhan cascade U-238, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluruhan cascade U-238 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluruhan cascade U-238 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang peluruhan cascade U-238 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peluruhan cascade U-238 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluruhan cascade U-238 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peluruhan cascade U-238 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peluruhan cascade U-238 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peluruhan cascade U-238 pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — peluruhan cascade U-238 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peluruhan cascade U-238, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Ruang subbab sebelumnya ("Mekanisme peluruhan cascade U-238 langkah demi langkah") dan subbab berikutnya ("Penerapan peluruhan cascade U-238 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peluruhan cascade U-238 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peluruhan cascade U-238 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang peluruhan cascade U-238 dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peluruhan cascade U-238 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Pada akhir subbab, pembaca sanggup membedakan peluruhan cascade U-238 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peluruhan cascade U-238 pada kasus nyata dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peluruhan cascade U-238 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peluruhan cascade U-238 bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peluruhan cascade U-238 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang peluruhan cascade U-238 diambil kasus yang memuat peluruhan cascade U-238, lalu peluruhan cascade U-238 dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peluruhan cascade U-238 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peluruhan cascade U-238 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peluruhan cascade U-238") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang peluruhan cascade U-238 dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peluruhan cascade U-238, kekeliruan khas pembaca adalah tertukar antara peluruhan cascade U-238 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peluruhan cascade U-238 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238</li>
-    <li>Pokok kegagalan model peluruhan cascade U-238 pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluruhan cascade U-238 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — peluruhan cascade U-238 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peluruhan cascade U-238, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluruhan cascade U-238 diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peluruhan cascade U-238 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluruhan cascade U-238 dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada peluruhan cascade U-238, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluruhan cascade U-238 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluruhan cascade U-238 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang peluruhan cascade U-238 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peluruhan cascade U-238 pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peluruhan cascade U-238 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peluruhan cascade U-238", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluruhan cascade U-238 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai peluruhan cascade U-238</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluruhan cascade U-238 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peluruhan cascade U-238 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peluruhan cascade U-238 dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peluruhan cascade U-238, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — peluruhan cascade U-238 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peluruhan cascade U-238.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peluruhan cascade U-238, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang peluruhan cascade U-238 yang memuat peluruhan cascade U-238: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada peluruhan cascade U-238 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peluruhan cascade U-238 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peluruhan cascade U-238, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang peluruhan cascade U-238. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peluruhan cascade U-238") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peluruhan cascade U-238" sebagai bekal masuk; tanpa bekal itu, peluruhan cascade U-238 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang peluruhan cascade U-238 untuk dipakai pada bab berikutnya, "Pendalaman: aktivitas dalam bijih". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>A. Cabang utama U-238 → Th-234 → Pa-234m → U-234</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan awal deret 4n+2 melalui satu peluruhan alfa dan dua peluruhan beta minus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan perubahan inti dari U-238 menuju U-234, mengenali jenis radiasi pada setiap langkah, dan membandingkan waktu paruh nuklida-nuklida awal dalam rantai.</p>
+<h4>Poin bahasan</h4><p>U-238 meluruh terutama melalui emisi alfa menjadi Th-234. Waktu paruh U-238 sekitar 4,468 × 10<sup>9</sup> tahun, sehingga perubahan jumlah induknya sangat lambat pada skala waktu manusia. Th-234 meluruh melalui beta minus dengan waktu paruh sekitar 24,10 hari menjadi Pa-234; pada skema deret utama, Pa-234 yang terbentuk berlanjut ke keadaan metastabil Pa-234m. Pa-234m meluruh melalui beta minus menjadi U-234 dan memiliki waktu paruh sekitar 1,17 menit. U-234 merupakan pemancar alfa dengan waktu paruh sekitar 2,454 × 10<sup>5</sup> tahun. Dengan demikian, satu langkah alfa diikuti dua langkah beta minus sebelum deret kembali mengalami peluruhan alfa.</p>
+<h4>Definisi &amp; notasi</h4><p>Notasi inti <sup>A</sup>X menyatakan unsur X dengan nomor massa A. Peluruhan alfa mengeluarkan inti helium-4, <sup>4</sup>He, sehingga nomor massa turun empat dan nomor atom turun dua. Peluruhan beta minus mengubah satu neutron menjadi proton, elektron, dan antineutrino elektron; nomor massa tetap, sedangkan nomor atom naik satu. Huruf m pada Pa-234m menandai keadaan inti metastabil, bukan unsur atau isotop baru.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaan awal rantai adalah <sup>238</sup>U → <sup>234</sup>Th + <sup>4</sup>He, disusul <sup>234</sup>Th → <sup>234</sup>Pa + e<sup>−</sup> + ν̄<sub>e</sub> dan <sup>234m</sup>Pa → <sup>234</sup>U + e<sup>−</sup> + ν̄<sub>e</sub>. Untuk peluruhan alfa, periksa bahwa A<sub>induk</sub> = A<sub>anak</sub> + 4 dan Z<sub>induk</sub> = Z<sub>anak</sub> + 2. Untuk beta minus, A<sub>anak</sub> = A<sub>induk</sub> dan Z<sub>anak</sub> = Z<sub>induk</sub> + 1. Jika jumlah inti induk N mengikuti peluruhan tunggal, N(t) = N<sub>0</sub>e<sup>−λt</sup>, dengan λ = ln 2/T<sub>1/2</sub>. Pada rantai bertingkat, jumlah anak juga bergantung pada pembentukan dari induknya; solusi umum sistem berantai dibahas dalam pendekatan Bateman [S-1, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Periksa konsistensi nomor massa dan nomor atom untuk ketiga persamaan di atas: pada tahap alfa, 238 = 234 + 4 dan 92 = 90 + 2; pada dua tahap beta minus, A tetap 234 dan Z bertambah dari 90 menjadi 91 lalu 92. Latihan: jika sebuah sampel Th-234 baru terbentuk dari U-238, jelaskan secara kualitatif mengapa jumlah Pa-234m dapat meningkat sebelum akhirnya menurun, tanpa menganggap waktu paruh U-238 sebagai skala waktu perubahan cepat.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas cabang utama dan waktu paruh acuan, bukan rincian intensitas spektrum beta, probabilitas seluruh cabang minor Pa-234, ataupun pengukuran aktivitas sampel nyata. Perbedaan kesetimbangan dan ketidaksetimbangan dalam sampel batuan dibahas hanya sebagai konteks umum, bukan sebagai prosedur analisis geokimia terperinci [S-5].</p>
+<h4>Keterkaitan</h4><p>U-234 mengawali bagian berikutnya dari rantai yang mencakup beberapa nuklida berumur panjang. Cara membaca urutan ini dengan hukum peluruhan eksponensial menjadi dasar untuk memahami mengapa rantai tidak selalu mencapai kesetimbangan sederhana [S-2, S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan mengurangi nomor massa pada peluruhan beta minus; jangan menafsirkan Pa-234m sebagai nomor massa berbeda dari Pa-234; dan jangan menyimpulkan bahwa semua nuklida anak langsung mencapai kesetimbangan hanya karena berada dalam satu rantai. Dalam rantai aktual, pembentukan, peluruhan, dan keadaan awal sampel ikut menentukan jumlah masing-masing nuklida.</p>
 </details>
-
 <details>
-<summary><h2>Bab 15: Pendalaman: aktivitas dalam bijih</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar aktivitas dalam bijih; Mekanisme aktivitas dalam bijih langkah demi langkah; Bukti, data, dan contoh pendukung aktivitas dalam bijih; Penerapan aktivitas dalam bijih pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aktivitas dalam bijih sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian pendalaman: aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aktivitas dalam bijih</li>
-    <li>Pokok hubungan dasar aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada pendalaman: aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aktivitas dalam bijih. Ruang subbab berikutnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aktivitas dalam bijih meletakkan bekal bagi seluruh rangkaian pendalaman: aktivitas dalam bijih. Ke depan, hasilnya diteruskan ke "Mekanisme aktivitas dalam bijih langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aktivitas dalam bijih langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian pendalaman: aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aktivitas dalam bijih langkah demi langkah dalam pendalaman: aktivitas dalam bijih</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aktivitas dalam bijih. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aktivitas dalam bijih") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian pendalaman: aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: aktivitas dalam bijih</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aktivitas dalam bijih sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aktivitas dalam bijih diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aktivitas dalam bijih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aktivitas dalam bijih dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada aktivitas dalam bijih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aktivitas dalam bijih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aktivitas dalam bijih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") dan subbab berikutnya ("Penerapan aktivitas dalam bijih pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aktivitas dalam bijih langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aktivitas dalam bijih pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aktivitas dalam bijih sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan aktivitas dalam bijih pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian pendalaman: aktivitas dalam bijih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aktivitas dalam bijih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aktivitas dalam bijih pada kasus nyata dalam pendalaman: aktivitas dalam bijih</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada pendalaman: aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aktivitas dalam bijih. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aktivitas dalam bijih") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian pendalaman: aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aktivitas dalam bijih dalam pendalaman: aktivitas dalam bijih</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada pendalaman: aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aktivitas dalam bijih pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aktivitas dalam bijih pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: aktivitas dalam bijih dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aktivitas dalam bijih, kekeliruan khas pembaca adalah tertukar antara aktivitas dalam bijih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian pendalaman: aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aktivitas dalam bijih dalam pendalaman: aktivitas dalam bijih</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada pendalaman: aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aktivitas dalam bijih. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aktivitas dalam bijih untuk dipakai pada bab berikutnya, "Secular equilibrium". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Transisi tengah U-234 → Th-230 → Ra-226 → Rn-222 dan hambatan waktu paruh panjang</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah urutan peluruhan alfa pada bagian tengah rantai dan pengaruh nuklida berumur panjang terhadap laju perambatan rantai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi urutan U-234, Th-230, Ra-226, dan Rn-222, serta menjelaskan mengapa waktu paruh panjang membuat perubahan jumlah anak berlangsung lambat.</p>
+<h4>Poin bahasan</h4><p>U-234 meluruh alfa menjadi Th-230, yang juga meluruh alfa menjadi Ra-226. Waktu paruh Th-230 sekitar 7,54 × 10<sup>4</sup> tahun, sedangkan Ra-226 memiliki waktu paruh sekitar 1.600 tahun. Peluruhan alfa Ra-226 menghasilkan Rn-222, gas radioaktif dengan waktu paruh sekitar 3,8235 hari. Perbedaan rentang waktu ini sangat besar: produksi Rn-222 dari Ra-226 dapat berlangsung pada skala hari hingga tahun, tetapi pasokan Ra-226 sendiri terkait dengan nuklida pendahulu yang berumur jauh lebih panjang. Karena itu, waktu paruh satu anak saja tidak menggambarkan waktu yang diperlukan seluruh rantai untuk merespons perubahan pada induk jauh di hulu.</p>
+<h4>Definisi &amp; notasi</h4><p>Waktu paruh T<sub>1/2</sub> adalah waktu yang diperlukan agar jumlah inti radioaktif suatu populasi turun menjadi setengah jika tidak ada sumber pembentukan baru. Aktivitas A<sub>ct</sub> didefinisikan sebagai laju peluruhan, A<sub>ct</sub> = λN, dan tidak sama dengan nomor massa A pada notasi inti; untuk menghindari kekeliruan, simbol aktivitas di sini ditulis A<sub>ct</sub>. Rn-222 adalah produk peluruhan Ra-226 dan merupakan anggota gas mulia dalam deret ini.</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutan intinya ialah <sup>234</sup>U → <sup>230</sup>Th + α, <sup>230</sup>Th → <sup>226</sup>Ra + α, dan <sup>226</sup>Ra → <sup>222</sup>Rn + α. Pada setiap langkah, nomor massa turun empat dan nomor atom turun dua. Untuk satu nuklida tanpa pembentukan, fraksi yang tersisa setelah waktu t ialah N(t)/N<sub>0</sub> = 2<sup>−t/T<sub>1/2</sub></sup>. Jika terdapat sumber anak dari induk, persamaan laju anak harus memuat kedua suku: dN<sub>anak</sub>/dt = λ<sub>induk</sub>N<sub>induk</sub> − λ<sub>anak</sub>N<sub>anak</sub>. Bentuk ini menunjukkan bahwa jumlah anak dapat tetap bertambah walaupun anak tersebut sendiri radioaktif [S-1, S-3, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Bandingkan skala waktu Th-230 dan Rn-222: satu waktu paruh Th-230 jauh lebih lama daripada satu waktu paruh Rn-222. Latihan: gunakan persamaan fraksi tersisa untuk menentukan bentuk umum fraksi Ra-226 setelah 1.600 tahun, lalu jelaskan mengapa hasil itu tidak langsung menentukan fraksi Rn-222 yang terbentuk jika Ra-226 terus dipasok oleh peluruhan pendahulunya.</p>
+<h4>Batas Cakupan</h4><p>Angka waktu paruh digunakan sebagai nilai acuan yang dibulatkan; subbab ini tidak menguraikan koreksi komposisi isotop, penentuan umur geokronologis, atau pemodelan perpindahan unsur dalam sistem alam. Ketidaksetimbangan seri U-Th dapat mengubah hubungan aktivitas antarnuklida, sehingga kesetimbangan tidak boleh diasumsikan tanpa informasi tentang riwayat sistem [S-5].</p>
+<h4>Keterkaitan</h4><p>Rn-222 menjadi induk langsung Po-218 pada subbab berikutnya. Peralihan dari Ra-226 berumur panjang menuju anak-anak radon berumur pendek memperlihatkan bagaimana deret yang sama mencakup rentang waktu sangat beragam.</p>
+<h4>Kesalahan umum</h4><p>Jangan menganggap bahwa waktu paruh induk dan anak harus berdekatan. Jangan pula menyamakan waktu paruh pendek Rn-222 dengan waktu pembentukan Rn-222 dari seluruh U-238 di dalam sampel; laju pembentukan bergantung pada pasokan induk dan keadaan rantai sebelumnya.</p>
 </details>
-
 <details>
-<summary><h2>Bab 16: Secular equilibrium</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui mekanisme secular equilibrium langkah demi langkah; Bukti, data, dan contoh pendukung secular equilibrium; Penerapan secular equilibrium pada kasus nyata; Batas keabsahan dan kegagalan model secular equilibrium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan secular equilibrium sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme secular equilibrium langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Pada akhir subbab, pembaca sanggup membedakan secular equilibrium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam secular equilibrium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme secular equilibrium langkah demi langkah dalam secular equilibrium</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini secular equilibrium dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, secular equilibrium meletakkan bekal bagi seluruh rangkaian secular equilibrium. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan secular equilibrium dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada secular equilibrium, kekeliruan khas pembaca adalah tertukar antara secular equilibrium dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secular equilibrium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam secular equilibrium</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung secular equilibrium pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (secular equilibrium) diurai lebih dulu, sebab kekeliruan pada secular equilibrium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam secular equilibrium. Ruang subbab sebelumnya ("Mekanisme secular equilibrium langkah demi langkah") dan subbab berikutnya ("Penerapan secular equilibrium pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme secular equilibrium langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan secular equilibrium pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan secular equilibrium dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan secular equilibrium pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok secular equilibrium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan secular equilibrium pada kasus nyata dalam secular equilibrium</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah secular equilibrium, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks secular equilibrium.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada secular equilibrium, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang secular equilibrium yang memuat secular equilibrium: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada secular equilibrium baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada secular equilibrium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada secular equilibrium, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam secular equilibrium. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung secular equilibrium") dan subbab berikutnya ("Batas keabsahan dan kegagalan model secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada secular equilibrium ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Pada akhir subbab, pembaca sanggup membedakan secular equilibrium dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam secular equilibrium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam secular equilibrium</li>
-    <li>Pokok kegagalan model secular equilibrium pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — secular equilibrium — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam secular equilibrium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam secular equilibrium. Ruang subbab sebelumnya ("Penerapan secular equilibrium pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan secular equilibrium pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan secular equilibrium dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secular equilibrium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait secular equilibrium dalam secular equilibrium</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (secular equilibrium) diurai lebih dulu, sebab kekeliruan pada secular equilibrium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini secular equilibrium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model secular equilibrium") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan secular equilibrium dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil secular equilibrium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam secular equilibrium dalam secular equilibrium</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: secular equilibrium dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — secular equilibrium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di secular equilibrium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada secular equilibrium bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal secular equilibrium dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi secular equilibrium diambil kasus yang memuat secular equilibrium, lalu secular equilibrium dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data secular equilibrium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga secular equilibrium harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam secular equilibrium. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait secular equilibrium") dan subbab berikutnya ("Sintesis sementara mengenai secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai secular equilibrium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan secular equilibrium dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai secular equilibrium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan secular equilibrium secara tepat dalam rangkaian secular equilibrium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai secular equilibrium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai secular equilibrium dalam secular equilibrium</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti secular equilibrium sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (secular equilibrium) diurai lebih dulu, sebab kekeliruan pada secular equilibrium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur secular equilibrium diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi secular equilibrium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus secular equilibrium dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada secular equilibrium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data secular equilibrium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang secular equilibrium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini secular equilibrium dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam secular equilibrium") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam secular equilibrium" sebagai bekal masuk; tanpa bekal itu, secular equilibrium kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal secular equilibrium untuk dipakai pada bab berikutnya, "Mekanisme di balik u-235 series". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil secular equilibrium sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Anak berumur pendek radon: Po-218 → Pb-214 → Bi-214 → Po-214</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengikuti rangkaian cepat setelah peluruhan Rn-222 hingga terbentuk Po-214 yang segera meluruh alfa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali pergantian peluruhan alfa dan beta minus pada anak-anak Rn-222, serta membedakan skala waktu menit dari skala waktu hari atau tahun pada bagian lain deret.</p>
+<h4>Poin bahasan</h4><p>Rn-222 meluruh alfa menjadi Po-218, dengan waktu paruh Po-218 sekitar 3,10 menit. Po-218 meluruh alfa menjadi Pb-214, yang memiliki waktu paruh sekitar 26,8 menit. Pb-214 meluruh beta minus menjadi Bi-214, dengan waktu paruh sekitar 19,9 menit. Bi-214 meluruh beta minus menjadi Po-214. Waktu paruh Po-214 hanya sekitar 164 mikrodetik; nuklida ini meluruh alfa dengan sangat cepat menjadi Pb-210. Urutan tersebut memuat dua peluruhan alfa di sekitar dua peluruhan beta minus, tetapi setiap langkah memiliki konstanta peluruhan tersendiri.</p>
+<h4>Definisi &amp; notasi</h4><p>Partikel alfa ditulis α atau <sup>4</sup>He, sedangkan beta minus ditulis β<sup>−</sup>. Simbol ν̄<sub>e</sub> menyatakan antineutrino elektron yang menyertai peluruhan beta minus. Mikrodetik (μs) adalah 10<sup>−6</sup> sekon. Waktu paruh yang pendek menyatakan cepatnya peluruhan sebuah populasi jika tidak ada pembentukan berkelanjutan; dalam rantai, pembentukan terus-menerus dari induk dapat mempertahankan jumlah anak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaan berurutan ialah <sup>222</sup>Rn → <sup>218</sup>Po + α; <sup>218</sup>Po → <sup>214</sup>Pb + α; <sup>214</sup>Pb → <sup>214</sup>Bi + e<sup>−</sup> + ν̄<sub>e</sub>; dan <sup>214</sup>Bi → <sup>214</sup>Po + e<sup>−</sup> + ν̄<sub>e</sub>. Po-214 kemudian meluruh melalui emisi alfa menjadi <sup>210</sup>Pb. Untuk memeriksa notasi, ikuti A dan Z secara terpisah: dua peluruhan alfa menurunkan A masing-masing empat, sementara dua peluruhan beta minus mempertahankan A dan menaikkan Z masing-masing satu. Persamaan Bateman menggabungkan konstanta peluruhan dan populasi awal ketika konsentrasi tiap anggota rantai dihitung terhadap waktu [S-1, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Periksa perubahan nomor massa dari Rn-222 ke Pb-210: tiga peluruhan alfa pada lintasan Rn-222 → Po-218 → Pb-214 → Bi-214 → Po-214 → Pb-210 menghasilkan penurunan total 12 satuan massa; dua peluruhan beta di antara langkah itu tidak mengubah nomor massa. Latihan: tandai tiap langkah pada urutan tersebut sebagai α atau β<sup>−</sup>, lalu verifikasi bahwa nomor atom setiap produk sesuai dengan aturan konservasi nomor massa dan perubahan muatan inti.</p>
+<h4>Batas Cakupan</h4><p>Rangkaian ditulis sebagai lintasan utama untuk tujuan pembelajaran. Subbab ini tidak memerinci energi dan probabilitas setiap cabang, keadaan tereksitasi, ataupun variasi aktivitas akibat kondisi sampel. Nilai waktu paruh dibulatkan dan ditujukan untuk membandingkan skala waktu, bukan sebagai pengganti data evaluasi nuklir lengkap. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Produk akhir lintasan Po-214 adalah Pb-210, nuklida berumur jauh lebih panjang daripada anak radon yang mendahului pembentukannya. Perubahan skala waktu ini menjadi pokok subbab tahap akhir.</p>
+<h4>Kesalahan umum</h4><p>Jangan menulis peluruhan beta minus sebagai perubahan nomor massa. Jangan menyimpulkan bahwa Po-214 akan menumpuk hanya karena terbentuk dalam rantai: waktu paruhnya yang sangat singkat membuatnya cepat meluruh, kecuali ketika laju pembentukan sesaat ikut diperhitungkan.</p>
 </details>
-
 <details>
-<summary><h2>Bab 17: Mekanisme di balik u-235 series</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar u-235 series; Bukti, data, dan contoh pendukung u-235 series; Pertanyaan terbuka terkait u-235 series; Teknik pengukuran yang terkait dengan u-235 series. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik u-235 series sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian mekanisme di balik u-235 series. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok u-235 series tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik u-235 series</li>
-    <li>Pokok hubungan dasar u-235 series pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik u-235 series dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, u-235 series meletakkan bekal bagi seluruh rangkaian mekanisme di balik u-235 series. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada u-235 series rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik u-235 series. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian mekanisme di balik u-235 series. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok u-235 series tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik u-235 series</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung u-235 series pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik u-235 series. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar u-235 series") dan subbab berikutnya ("Pertanyaan terbuka terkait u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian mekanisme di balik u-235 series. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai u-235 series — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait u-235 series dalam mekanisme di balik u-235 series</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik u-235 series. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung u-235 series") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian mekanisme di balik u-235 series. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai u-235 series — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan u-235 series dalam mekanisme di balik u-235 series</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah u-235 series, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — u-235 series — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik u-235 series. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks u-235 series.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada u-235 series, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik u-235 series yang memuat u-235 series: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada u-235 series baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada u-235 series diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada u-235 series, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik u-235 series. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait u-235 series") dan subbab berikutnya ("Sintesis sementara mengenai u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai u-235 series", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada u-235 series ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai u-235 series</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan u-235 series secara tepat dalam rangkaian mekanisme di balik u-235 series. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil u-235 series dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai u-235 series dalam mekanisme di balik u-235 series</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti u-235 series sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (u-235 series) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik u-235 series umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur u-235 series diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi u-235 series pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus u-235 series dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada u-235 series, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data u-235 series yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang u-235 series dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik u-235 series. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan u-235 series") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan u-235 series" sebagai bekal masuk; tanpa bekal itu, u-235 series kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik u-235 series untuk dipakai pada bab berikutnya, "Model teoretis untuk aktivitas dalam bijih". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil u-235 series sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Tahap akhir berumur panjang: Pb-210 → Bi-210 → Po-210 → Pb-206 stabil</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah tiga langkah terakhir menuju Pb-206 stabil dan jeda relatif panjang yang dibentuk terutama oleh Pb-210.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan urutan peluruhan dari Pb-210 hingga Pb-206, membedakan peluruhan beta minus dari alfa, serta menunjukkan alasan Pb-210 dapat menjadi penentu skala waktu bagian akhir rantai.</p>
+<h4>Poin bahasan</h4><p>Pb-210 meluruh beta minus menjadi Bi-210 dan mempunyai waktu paruh sekitar 22,2 tahun. Bi-210 juga meluruh beta minus menjadi Po-210, dengan waktu paruh sekitar 5,012 hari. Po-210 meluruh alfa menjadi Pb-206 stabil; waktu paruh Po-210 sekitar 138,376 hari. Perbedaan waktu paruh yang mencolok antara Pb-210 dan dua anaknya memengaruhi perubahan relatif jumlah nuklida pada tahap akhir. Pb-206 tidak meluruh radioaktif dalam skema deret ini, sehingga menjadi produk stabil yang mengakhiri rantai utama.</p>
+<h4>Definisi &amp; notasi</h4><p>Nuklida stabil adalah inti yang tidak mengalami peluruhan radioaktif spontan dalam kerangka pembahasan ini. Pb-206 memiliki nomor atom 82 dan nomor massa 206. Lambang β<sup>−</sup> menunjukkan emisi elektron; α menunjukkan emisi inti helium-4. Perlu dibedakan antara “produk akhir stabil” dan “nuklida dengan waktu paruh panjang”: Pb-210 tetap radioaktif, sedangkan Pb-206 diperlakukan sebagai stabil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tahap akhir ditulis <sup>210</sup>Pb → <sup>210</sup>Bi + e<sup>−</sup> + ν̄<sub>e</sub>, <sup>210</sup>Bi → <sup>210</sup>Po + e<sup>−</sup> + ν̄<sub>e</sub>, dan <sup>210</sup>Po → <sup>206</sup>Pb + α. Dua peluruhan beta minus menaikkan nomor atom dari 82 menjadi 84 tanpa mengubah A; peluruhan alfa kemudian menurunkan A dari 210 menjadi 206 dan Z dari 84 menjadi 82. Untuk memodelkan jumlah anak dalam rantai, tulis satu persamaan laju untuk tiap nuklida, dengan suku produksi dari induk dan suku kehilangan akibat peluruhan anak; pendekatan ini merupakan landasan solusi Bateman [S-1, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Periksa bahwa Pb-206 yang dihasilkan memiliki nomor atom 82: Pb-210 memulai tahap ini pada Z = 82, dua peluruhan beta menaikkan Z menjadi 84, lalu alfa menurunkannya menjadi 82. Latihan: urutkan Pb-210, Bi-210, dan Po-210 berdasarkan waktu paruh dari yang paling panjang ke paling pendek, kemudian jelaskan mengapa produk stabil Pb-206 tidak diberi waktu paruh radioaktif dalam diagram rantai.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas lintasan utama sampai Pb-206 dan tidak menelaah seluruh cabang kecil, spektrum energi, atau pemisahan kimia isotop. Pb-206 disebut stabil untuk konteks deret U-238; pembahasan ini tidak menggeneralisasi kestabilan tersebut menjadi pernyataan tentang semua isotop timbal. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Hitungan keseluruhan jumlah emisi alfa dan beta minus dari U-238 ke Pb-206 dapat diperiksa dengan membandingkan perubahan nomor massa dan nomor atom pada seluruh rantai. Pemeriksaan global tersebut dibahas pada subbab berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut Pb-210 sebagai produk stabil; ia adalah pemancar beta minus. Jangan pula mengira Bi-210 meluruh alfa pada lintasan utama yang ditampilkan. Penutupan rantai yang dimaksud ialah pembentukan Pb-206, bukan sekadar terbentuknya nuklida timbal pertama di bagian akhir.</p>
 </details>
-
 <details>
-<summary><h2>Bab 18: Model teoretis untuk aktivitas dalam bijih</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aktivitas dalam bijih; Mekanisme aktivitas dalam bijih langkah demi langkah; Salah tafsir yang lazim mengenai aktivitas dalam bijih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aktivitas dalam bijih sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aktivitas dalam bijih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aktivitas dalam bijih dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aktivitas dalam bijih. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aktivitas dalam bijih meletakkan bekal bagi seluruh rangkaian model teoretis untuk aktivitas dalam bijih. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk aktivitas dalam bijih dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Pokok hubungan dasar aktivitas dalam bijih pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aktivitas dalam bijih dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aktivitas dalam bijih langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk aktivitas dalam bijih dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aktivitas dalam bijih, kekeliruan khas pembaca adalah tertukar antara aktivitas dalam bijih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme aktivitas dalam bijih langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aktivitas dalam bijih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aktivitas dalam bijih langkah demi langkah dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aktivitas dalam bijih dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aktivitas dalam bijih bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aktivitas dalam bijih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aktivitas dalam bijih diambil kasus yang memuat aktivitas dalam bijih, lalu aktivitas dalam bijih dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aktivitas dalam bijih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aktivitas dalam bijih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aktivitas dalam bijih") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk aktivitas dalam bijih dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aktivitas dalam bijih, kekeliruan khas pembaca adalah tertukar antara aktivitas dalam bijih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aktivitas dalam bijih dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (aktivitas dalam bijih) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aktivitas dalam bijih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aktivitas dalam bijih langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aktivitas dalam bijih langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aktivitas dalam bijih dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aktivitas dalam bijih sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — aktivitas dalam bijih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aktivitas dalam bijih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aktivitas dalam bijih diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aktivitas dalam bijih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aktivitas dalam bijih dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada aktivitas dalam bijih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aktivitas dalam bijih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aktivitas dalam bijih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aktivitas dalam bijih. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aktivitas dalam bijih") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aktivitas dalam bijih sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Pada akhir subbab, pembaca sanggup membedakan aktivitas dalam bijih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aktivitas dalam bijih.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aktivitas dalam bijih dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aktivitas dalam bijih, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aktivitas dalam bijih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aktivitas dalam bijih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aktivitas dalam bijih yang memuat aktivitas dalam bijih: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada aktivitas dalam bijih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aktivitas dalam bijih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aktivitas dalam bijih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aktivitas dalam bijih") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aktivitas dalam bijih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aktivitas dalam bijih</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aktivitas dalam bijih secara tepat dalam rangkaian model teoretis untuk aktivitas dalam bijih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aktivitas dalam bijih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aktivitas dalam bijih dalam model teoretis untuk aktivitas dalam bijih</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aktivitas dalam bijih sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — aktivitas dalam bijih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aktivitas dalam bijih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aktivitas dalam bijih diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aktivitas dalam bijih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aktivitas dalam bijih dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada aktivitas dalam bijih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aktivitas dalam bijih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aktivitas dalam bijih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aktivitas dalam bijih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aktivitas dalam bijih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aktivitas dalam bijih" sebagai bekal masuk; tanpa bekal itu, aktivitas dalam bijih kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aktivitas dalam bijih untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang th-232". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aktivitas dalam bijih sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Energi Q kumulatif (47,4 MeV per atom) serta hitungan 8 partikel alfa dan 6 beta minus</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggabungkan pembukuan perubahan inti dan energi untuk lintasan utama dari satu atom U-238 hingga satu inti Pb-206 stabil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan hitungan total delapan peluruhan alfa dan enam peluruhan beta minus, serta menafsirkan nilai energi Q kumulatif sekitar 47,4 MeV per atom sebagai selisih energi antara keadaan awal dan akhir rantai.</p>
+<h4>Poin bahasan</h4><p>U-238 memiliki nomor massa 238, sedangkan Pb-206 memiliki nomor massa 206. Selisih 32 satuan nomor massa dijelaskan oleh delapan emisi alfa, sebab setiap alfa membawa empat nukleon: 32/4 = 8. Nomor atom U-238 adalah 92 dan nomor atom Pb-206 adalah 82. Delapan peluruhan alfa mengurangi nomor atom sebanyak 16, sehingga akan menghasilkan Z = 76 jika tidak ada perubahan lain. Enam peluruhan beta minus masing-masing menaikkan Z satu satuan, menghasilkan Z akhir 82. Dengan demikian, lintasan utama memerlukan 8α dan 6β<sup>−</sup>. Energi Q kumulatif yang digunakan dalam ringkasan rantai ini sekitar 47,4 MeV per atom U-238 yang meluruh hingga Pb-206 [S-3, S-8].</p>
+<h4>Definisi &amp; notasi</h4><p>Energi Q adalah selisih energi massa antara keadaan awal dan keadaan akhir suatu reaksi atau peluruhan, dengan energi yang dilepas bernilai positif. Untuk seluruh rantai, Q kumulatif merupakan jumlah Q pada tiap tahap yang dilalui, atau secara setara selisih massa-energi keadaan awal dan akhir jika seluruh produk diperhitungkan konsisten. MeV menyatakan megaelektronvolt, dengan 1 MeV = 10<sup>6</sup> eV. Energi Q bukan pernyataan bahwa seluruh energi langsung menjadi panas lokal: pada peluruhan beta, sebagian energi dibawa antineutrino, dan pembagian energi bergantung pada tahap serta keadaan produk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pembukuan nomor massa memberi 238 − 4n<sub>α</sub> = 206, sehingga n<sub>α</sub> = 8. Pembukuan nomor atom memberi 92 − 2n<sub>α</sub> + n<sub>β−</sub> = 82; dengan n<sub>α</sub> = 8 diperoleh n<sub>β−</sub> = 6. Secara umum, untuk lintasan yang hanya memuat alfa dan beta minus, A<sub>akhir</sub> = A<sub>awal</sub> − 4n<sub>α</sub> dan Z<sub>akhir</sub> = Z<sub>awal</sub> − 2n<sub>α</sub> + n<sub>β−</sub>. Q<sub>total</sub> = ΣQ<sub>i</sub> ≈ 47,4 MeV per atom untuk lintasan yang diringkas. Nilai ini tidak diperoleh dengan mengalikan satu energi alfa rata-rata dengan delapan saja; kontribusi setiap peluruhan harus dijumlahkan secara konsisten [S-3, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Gunakan dua pemeriksaan independen. Pertama, delapan alfa menurunkan A sebesar 8 × 4 = 32, tepat dari 238 menjadi 206. Kedua, delapan alfa menurunkan Z dari 92 menjadi 76; enam beta minus menaikkannya kembali menjadi 82, sesuai dengan Pb. Latihan: jelaskan mengapa hitungan nomor massa menentukan jumlah alfa, sedangkan hitungan nomor atom kemudian menentukan jumlah beta minus. Sebagai pemeriksaan interpretasi, nyatakan bahwa 47,4 MeV adalah energi Q total per transformasi lengkap, bukan energi satu peluruhan individual.</p>
+<h4>Batas Cakupan</h4><p>Nilai 47,4 MeV dinyatakan sebagai angka kumulatif pendekatan untuk lintasan utama dan mengikuti konvensi ringkasan deret yang digunakan di sini. Nilai tersebut bukan energi yang diterima seluruhnya oleh satu bahan atau satu jenis radiasi; energi neutrino, energi kinetik produk, dan energi yang mungkin keluar dari sistem perlu dibedakan dalam perhitungan pengendapan energi. Subbab ini tidak menghitung aktivitas, laju produksi panas, atau implikasi proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Pembukuan alfa dan beta minus menutup hubungan antara urutan isotop pada subbab A–D dan identitas produk akhir Pb-206. Model laju Bateman menjawab pertanyaan tentang jumlah tiap anggota rantai terhadap waktu, sedangkan hitungan Q dan perubahan A serta Z memeriksa konsistensi global lintasan [S-1, S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan menghitung enam beta minus dari perubahan nomor massa, karena beta minus tidak mengubah A. Jangan menghitung energi kumulatif dengan menjumlahkan hanya energi alfa, dan jangan menyamakan Q dengan energi yang seluruhnya diserap oleh lingkungan. Pastikan pula bahwa angka “per atom” merujuk pada satu transformasi lengkap U-238 menjadi Pb-206, bukan pada satu tahap atau satu gram bahan.</p>
 </details>
-
 <details>
-<summary><h2>Bab 19: Sejarah perkembangan pemahaman tentang th-232</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui pengertian th-232 dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung th-232; Sejarah singkat pemahaman tentang th-232; Teknik pengukuran yang terkait dengan th-232. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang th-232 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian th-232 dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian th-232 dalam sejarah perkembangan pemahaman tentang th-232</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (th-232) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang th-232 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang th-232. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, th-232 meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang th-232. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang th-232. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai th-232 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang th-232</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung th-232 pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah th-232, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks th-232.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada th-232, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang th-232 yang memuat th-232: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada th-232 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada th-232 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada th-232, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian th-232 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian th-232 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang th-232 dalam sejarah perkembangan pemahaman tentang th-232</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti th-232 sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur th-232 diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi th-232 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus th-232 dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada th-232, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data th-232 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang th-232 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang th-232. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung th-232") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil th-232 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang th-232. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok th-232 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan th-232 dalam sejarah perkembangan pemahaman tentang th-232</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: th-232 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — th-232 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang th-232. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada th-232 bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal th-232 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang th-232 diambil kasus yang memuat th-232, lalu th-232 dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data th-232 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga th-232 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang th-232. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang th-232") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam th-232", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang th-232 dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada th-232, kekeliruan khas pembaca adalah tertukar antara th-232 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam th-232</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan th-232 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang th-232. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai th-232 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam th-232 dalam sejarah perkembangan pemahaman tentang th-232</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: th-232 dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — th-232 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang th-232, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada th-232 bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal th-232 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang th-232 diambil kasus yang memuat th-232, lalu th-232 dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data th-232 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga th-232 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang th-232 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan th-232") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan th-232" sebagai bekal masuk; tanpa bekal itu, th-232 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang th-232 untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang th-232 dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>F. Rekapitulasi jalur utama dan neraca nukleon seri U-238 ke Pb-206</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyatukan seluruh 14 transisi utama seri 4n+2 dalam satu kerangka verifikasi kekekalan nomor massa, muatan, dan waktu paruh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi neraca total 8 peluruhan alfa dan 6 beta minus dari U-238 ke Pb-206 tanpa melewatkan percabangan minor [S-3].</p>
+<h4>Poin bahasan</h4><p>Urutan 14 nuklida jalur utama; perubahan Delta A = -4 dan Delta Z = -2 per alfa serta Delta Z = +1 per beta minus; rentang 17 orde besaran waktu paruh dari U-238 (4,468x10^9 tahun) hingga Po-214 (164,3 mikrodetik); pemeriksaan konsistensi energi Q total 47,4 MeV [S-3], [S-6].</p>
+<h4>Definisi &amp; notasi</h4><p>n_alpha jumlah emisi alfa; n_beta jumlah emisi beta minus; A nomor massa; Z nomor atom; Q_tot energi pelepasan kumulatif (MeV).</p>
+<h4>Rumus &amp; prosedur</h4><p>Delta A = -4*n_alpha = 206 - 238 = -32 sehingga n_alpha = 8. Delta Z = -2*n_alpha + n_beta = 82 - 92 = -10 sehingga n_beta = 6. Verifikasi berurutan setiap tahap untuk memastikan tidak ada nuklida yang terlewat [S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: hitung perubahan (A, Z) dari Ra-226 (Z=88) ke Pb-210 (Z=82): Delta A = -16 (4 alfa: Ra-226 -> Rn-222 -> Po-218 -> Pb-214 -> ... -> Po-214 -> Pb-210) dan Delta Z = -8 + n_beta = -6 sehingga n_beta = 2 (Pb-214 dan Bi-214). Latihan: ulangi pemeriksaan serupa dari Pb-210 (Z=82) ke Pb-206 stabil (Z=82).</p>
+<h4>Batas Cakupan</h4><p>Rekapitulasi membatasi diri pada jalur utama >99% probabilitas; rincian fisika tunneling alfa dibahas di BP33 dan tidak melibatkan dosis radiasi manusia.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan seluruh subbab Bab 3 sebagai acuan cepat sebelum memasuki seri Th-232 (Bab 4) dan percabangan rantai (Bab 7).</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan dua peluruhan beta minus di antara Po-218 dan Po-214 sehingga neraca muatan Z meleset dua satuan.</p>
 </details>
-
+</details>
 <details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Peluruhan dan Chain: Dari U-238 ke Timbal Stabil" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Radioaktivitas dan Peluruhan). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: peluruhan dan Chain: Dari U-238 ke Timbal Stabil. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Radioaktivitas dan Peluruhan. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Deret Peluruhan Thorium-232 (Seri 4n)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menelusuri deret peluruhan alami yang berawal dari Th-232 dan berakhir pada Pb-208 stabil, dengan perhatian pada perubahan nomor massa, cabang peluruhan, serta pendekatan kesetimbangan. Pembahasan berfokus pada fisika inti dan model kuantitatif rantai, bukan pada penilaian paparan atau perlindungan radiasi.</p>
+<details>
+<summary><h3>A. Cabang awal Th-232 (T<sub>1/2</sub> = 1,405 × 10<sup>10</sup> th) → Ra-228 → Ac-228 → Th-228</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan peluruhan induk Th-232 dan dua transisi beta-minus yang membawa rantai menuju Th-228.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana Th-232 memulai deret 4n melalui emisi alfa, lalu menghasilkan Ra-228 dan Ac-228 melalui peluruhan beta-minus sebelum mencapai Th-228. Pembaca diharapkan dapat menghubungkan jenis peluruhan dengan perubahan nomor massa A dan nomor atom Z, serta memahami bahwa waktu paruh tiap anggota rantai berbeda jauh.</p>
+<h4>Poin bahasan</h4><p>Th-232 memiliki nomor atom Z = 90 dan nomor massa A = 232. Peluruhan alfa mengurangi A sebesar 4 dan Z sebesar 2, sehingga menghasilkan Ra-228 (Z = 88, A = 228) beserta partikel alfa, yaitu inti He-4. Ra-228 kemudian meluruh beta-minus menjadi Ac-228 (Z = 89, A = 228); Ac-228 juga meluruh beta-minus menjadi Th-228 (Z = 90, A = 228). Dalam peluruhan beta-minus, sebuah neutron di inti berubah menjadi proton, elektron, dan antineutrino elektron; A tetap, sedangkan Z bertambah satu. Waktu paruh yang lazim dipakai untuk tahap ini kira-kira 1,405 × 10<sup>10</sup> tahun untuk Th-232, 5,75 tahun untuk Ra-228, dan 6,15 jam untuk Ac-228. Th-228 memiliki waktu paruh sekitar 1,912 tahun. Nilai pembulatan perlu dicantumkan bersama satuannya dan tidak boleh disamakan dengan umur atau waktu tinggal seluruh deret.</p>
+<h4>Definisi &amp; notasi</h4><p>Notasi <sup>A</sup>X menyatakan nuklida dengan nomor massa A dan unsur X; Z dapat ditentukan dari unsur pada tabel periodik. T<sub>1/2</sub> adalah waktu yang diperlukan agar jumlah inti suatu nuklida berkurang menjadi setengah akibat peluruhan, dengan mengandaikan tidak ada pemasukan dari nuklida lain. Konstanta peluruhan λ berhubungan dengan waktu paruh melalui λ = ln 2/T<sub>1/2</sub>. Aktivitas A<sub>aktiv</sub> menyatakan laju peluruhan, bukan nomor massa, dan memenuhi A<sub>aktiv</sub> = λN untuk populasi N inti. Notasi A dipakai dalam kedua konteks hanya jika maknanya diperjelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaan inti ringkas untuk tahap awal ialah <sup>232</sup>Th → <sup>228</sup>Ra + α, <sup>228</sup>Ra → <sup>228</sup>Ac + β<sup>−</sup> + ν̄<sub>e</sub>, dan <sup>228</sup>Ac → <sup>228</sup>Th + β<sup>−</sup> + ν̄<sub>e</sub>. Pada persamaan alfa, periksa bahwa jumlah A dan Z di kedua sisi kekal; pada persamaan beta-minus, A tidak berubah dan Z produk lebih besar satu daripada Z induk. Untuk model populasi rantai, tulis laju perubahan masing-masing nuklida sebagai produksi dari induk dikurangi peluruhan nuklida itu sendiri: dN<sub>Ra</sub>/dt = λ<sub>Th</sub>N<sub>Th</sub> − λ<sub>Ra</sub>N<sub>Ra</sub>, lalu dN<sub>Ac</sub>/dt = λ<sub>Ra</sub>N<sub>Ra</sub> − λ<sub>Ac</sub>N<sub>Ac</sub>. Persamaan serupa berlaku bagi Th-228. Bentuk ini merupakan kasus berurutan dari sistem persamaan rantai yang solusinya dikenal sebagai persamaan Bateman [S-1, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pemeriksaan kekekalan: untuk Th-232 menjadi Ra-228, sisi produk memiliki A total 228 + 4 = 232 dan Z total 88 + 2 = 90, sesuai inti induk. Latihan: tuliskan tiga persamaan inti tahap awal lengkap dengan nomor massa dan nomor atom; tentukan perubahan Z dan A pada setiap langkah; kemudian hitung λ Th-232 dalam tahun<sup>−1</sup> menggunakan waktu paruh yang diberikan. Jawaban harus menyebutkan bahwa hasil bergantung pada pembulatan data waktu paruh, dan tidak perlu mengubahnya menjadi satuan SI jika semua besaran waktu konsisten dinyatakan dalam tahun.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya mencakup tiga transisi dari Th-232 sampai Th-228 dan tidak menurunkan solusi analitik lengkap populasi seluruh rantai. Angka waktu paruh merupakan nilai representatif untuk pembelajaran; ketelitian lebih tinggi memerlukan pemilihan evaluasi data nuklir yang konsisten. Uraian tidak membahas pengukuran laboratorium atau konsekuensi biologis. (rujukan: [S-3], [S-7]).</p>
+<h4>Keterkaitan</h4><p>Th-228 menjadi induk bagi tahap menengah pada Subbab B. Dua peluruhan beta-minus sebelum Th-228 penting untuk penghitungan kumulatif pada Subbab D, sementara perbedaan skala waktu antara Th-232 yang sangat panjang dan anak-anaknya menjadi dasar pembahasan kesetimbangan pada Subbab E. Hukum peluruhan eksponensial dan pengertian aktivitas mengikuti kerangka klasik perubahan radioaktif [S-2, S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut peluruhan beta-minus sebagai perubahan nomor massa; A tetap. Jangan menempatkan Ra-228 sebagai hasil beta dari Th-232: hasil langsung peluruhan alfa Th-232 ialah Ra-228. Jangan mengartikan T<sub>1/2</sub> induk sebagai waktu yang diperlukan sampai seluruh sampel meluruh; peluruhan bersifat probabilistik dan populasi berkurang secara eksponensial. Jangan pula mengabaikan antineutrino dalam persamaan beta-minus apabila persamaan ditulis lengkap.</p>
 </details>
+<details>
+<summary><h3>B. Transisi menengah Th-228 → Ra-224 → Rn-220 (thoron) → Po-216</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyoroti rangkaian peluruhan alfa cepat yang menghubungkan Th-228 dengan Po-216 serta sifat khas Rn-220 sebagai gas mulia radioaktif.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi urutan nuklida dan perubahan A serta Z dalam transisi menengah deret Th-232, termasuk penggunaan nama thoron untuk Rn-220. Pembaca juga diharapkan memahami bahwa “cepat” bersifat relatif terhadap waktu paruh induk Th-232, bukan berarti semua nuklida tahap ini memiliki waktu paruh yang sama.</p>
+<h4>Poin bahasan</h4><p>Th-228 meluruh alfa menjadi Ra-224; Ra-224 meluruh alfa menjadi Rn-220; Rn-220 meluruh alfa menjadi Po-216. Setiap emisi alfa menurunkan A sebesar empat dan Z sebesar dua. Waktu paruh representatifnya sekitar 1,912 tahun untuk Th-228, 3,632 hari untuk Ra-224, 55,6 detik untuk Rn-220, dan 0,145 detik untuk Po-216. Rn-220 dikenal sebagai thoron untuk membedakannya dari Rn-222, yang berasal dari deret U-238 dan memiliki waktu paruh sekitar 3,8235 hari. Kesamaan lambang unsur Rn tidak menjadikan kedua isotop itu nuklida yang sama: nomor massa dan skala waktu peluruhannya berbeda. Gas Rn-220 adalah anggota rantai inti, bukan akhir rantai; produk peluruhannya Po-216 tetap merupakan inti radioaktif.</p>
+<h4>Definisi &amp; notasi</h4><p>Peluruhan alfa adalah transisi inti yang memancarkan partikel <sup>4</sup>He<sup>2+</sup>, dengan A = 4 dan Z = 2. “Thoron” ialah nama umum untuk isotop radon Rn-220 dalam konteks deret thorium, bukan nama unsur yang terpisah. Deret 4n dinamai demikian karena nomor massa nuklida-nuklida anggotanya dapat dinyatakan sebagai kelipatan empat; emisi alfa mengurangi A sebanyak empat, sedangkan peluruhan beta-minus mempertahankan A. Penamaan keluarga ini membantu mengenali pola, tetapi tidak menggantikan penulisan identitas nuklida secara lengkap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis rantai tahap ini sebagai <sup>228</sup>Th → <sup>224</sup>Ra + α, <sup>224</sup>Ra → <sup>220</sup>Rn + α, dan <sup>220</sup>Rn → <sup>216</sup>Po + α. Untuk memeriksa setiap persamaan, kurangi empat dari A dan dua dari Z; hasilnya harus cocok dengan unsur produk. Apabila diperlukan model populasi berurutan, persamaan diferensialnya mengikuti bentuk dN<sub>i</sub>/dt = λ<sub>i−1</sub>N<sub>i−1</sub> − λ<sub>i</sub>N<sub>i</sub>, selama cabang masuk ke nuklida i bernilai satu. Untuk tahap dengan waktu paruh singkat, gunakan satuan waktu yang sesuai: jangan mencampur λ per detik dengan waktu dalam hari tanpa konversi. Solusi rantai dapat diperoleh dengan metode Bateman, dengan syarat kondisi awal dan laju peluruhan tiap anggota ditentukan [S-1, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Th-228 mempunyai Z = 90 dan A = 228; setelah satu peluruhan alfa, produk harus memiliki Z = 88 dan A = 224, yaitu Ra-224. Latihan: lengkapilah urutan A dan Z dari Ra-224 sampai Po-216, lalu bandingkan waktu paruh Rn-220 dengan Rn-222 dalam satuan yang sama. Jelaskan mengapa penyebutan “radon” saja tidak cukup untuk menentukan posisi nuklida dalam deret. Sebagai latihan konseptual tambahan, urutkan empat nuklida tahap ini dari waktu paruh terpanjang ke terpendek tanpa menyimpulkan bahwa seluruh rantai langsung mencapai kesetimbangan hanya karena satu anggotanya berumur singkat.</p>
+<h4>Batas Cakupan</h4><p>Pembahasan tidak merinci energi peluruhan, spektrum partikel, atau sifat perpindahan gas dalam bahan. Nilai waktu paruh dicantumkan sebagai angka pembulatan yang memadai untuk penalaran rantai. Thoron dibahas hanya sebagai nuklida Rn-220 dan tidak digunakan untuk memperluas uraian ke persoalan lingkungan atau keselamatan. (rujukan: [S-3], [S-7]).</p>
+<h4>Keterkaitan</h4><p>Po-216 meluruh menuju Pb-212, yang menjadi titik awal Subbab C. Urutan alfa di sini juga memberi tiga emisi alfa tambahan setelah emisi alfa awal Th-232; penghitungan seluruh enam emisi alfa memerlukan penambahan cabang akhir Bi-212 sebagaimana dibahas pada Subbab D. Perbandingan waktu paruh antaranggota menjadi contoh konkret bagi kesetimbangan cepat yang dibahas pada Subbab E.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan Rn-220 dengan Rn-222 hanya karena keduanya isotop radon. Jangan menganggap waktu paruh 55,6 detik sebagai waktu pasti setiap inti Rn-220; waktu paruh adalah parameter statistik populasi. Jangan menyebut Po-216 sebagai produk stabil, sebab ia masih meluruh. Jangan pula mencampur aturan peluruhan alfa (A turun empat, Z turun dua) dengan aturan beta-minus (A tetap, Z naik satu).</p>
+</details>
+<details>
+<summary><h3>C. Tahap akhir Pb-212 → Bi-212 dan percabangan ke Po-212 serta Tl-208</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan peluruhan beta-minus Pb-212 dan dua lintasan berbeda dari Bi-212 menuju Pb-208.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggambarkan struktur bercabang di bagian akhir deret thorium, membedakan cabang beta-minus dari cabang alfa, dan menelusuri produk antara Po-212 dan Tl-208. Pembaca diharapkan dapat menggunakan fraksi cabang untuk menafsirkan laju produksi produk, tanpa mengira bahwa setiap inti Bi-212 mengikuti kedua jalur sekaligus.</p>
+<h4>Poin bahasan</h4><p>Po-216 meluruh alfa menjadi Pb-212. Pb-212 kemudian meluruh beta-minus menjadi Bi-212, dengan waktu paruh sekitar 10,64 jam; waktu paruh Bi-212 sekitar 60,55 menit. Bi-212 mempunyai dua cabang utama: sekitar 64,1% meluruh beta-minus menjadi Po-212, sedangkan sekitar 35,9% meluruh alfa menjadi Tl-208. Angka fraksi cabang tersebut merupakan nilai pembulatan dan jumlahnya mendekati satu. Po-212 meluruh alfa dengan waktu paruh sekitar 0,299 mikrodetik menjadi Pb-208. Tl-208 meluruh beta-minus dengan waktu paruh sekitar 3,053 menit menjadi Pb-208. Dengan demikian, kedua cabang Bi-212 akhirnya berkonvergensi pada nuklida stabil yang sama, walaupun urutan emisi partikelnya berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Fraksi cabang b adalah bagian peluruhan suatu nuklida yang mengikuti kanal tertentu; untuk kanal utama yang lengkap, jumlah fraksi cabang sama dengan satu. Jika λ<sub>Bi</sub> adalah konstanta peluruhan total Bi-212, laju kanal beta-minus dan alfa masing-masing adalah b<sub>β</sub>λ<sub>Bi</sub>N<sub>Bi</sub> dan b<sub>α</sub>λ<sub>Bi</sub>N<sub>Bi</sub>. Po-212 dan Tl-208 adalah produk langsung dari dua kanal berbeda Bi-212. Simbol β<sup>−</sup> dalam persamaan lengkap disertai antineutrino elektron; simbol α menyatakan inti helium-4.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rantai sebelum percabangan dapat ditulis <sup>216</sup>Po → <sup>212</sup>Pb + α dan <sup>212</sup>Pb → <sup>212</sup>Bi + β<sup>−</sup> + ν̄<sub>e</sub>. Selanjutnya, kanal pertama ialah <sup>212</sup>Bi → <sup>212</sup>Po + β<sup>−</sup> + ν̄<sub>e</sub>, diikuti <sup>212</sup>Po → <sup>208</sup>Pb + α; kanal kedua ialah <sup>212</sup>Bi → <sup>208</sup>Tl + α, diikuti <sup>208</sup>Tl → <sup>208</sup>Pb + β<sup>−</sup> + ν̄<sub>e</sub>. Dalam persamaan laju, suku produksi Po-212 ialah b<sub>β</sub>λ<sub>Bi</sub>N<sub>Bi</sub>, sementara suku produksi Tl-208 ialah b<sub>α</sub>λ<sub>Bi</sub>N<sub>Bi</sub>. Jangan memasukkan fraksi cabang dua kali: laju peluruhan total Bi-212 sudah ditentukan oleh λ<sub>Bi</sub>; fraksi hanya membagi laju itu ke kanal produk.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika terjadi 1.000 peluruhan Bi-212 dan fraksi cabang dianggap 0,641 serta 0,359, taksiran jumlah peluruhan melalui cabang Po-212 ialah 641 dan melalui cabang Tl-208 ialah 359. Ini adalah nilai harapan statistik, bukan jaminan bahwa sampel kecil menghasilkan bilangan bulat tersebut. Latihan: gambarkan kedua lintasan dengan panah berlabel α atau β<sup>−</sup>, lalu hitung perubahan A dan Z pada setiap panah. Pastikan pada kedua lintasan produk akhir memiliki A = 208 dan Z = 82. Terangkan mengapa menghitung kedua cabang sebagai satu rangkaian berurutan akan menggandakan peluruhan yang tidak pernah dialami satu inti.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menekankan kanal utama yang diminta untuk pemahaman struktur deret dan menggunakan fraksi cabang pembulatan. Rincian tingkat energi inti, radiasi gamma yang dapat menyertai transisi, serta kanal yang sangat kecil tidak dikembangkan. Pembahasan berhenti pada pembentukan Pb-208; kestabilannya dirangkum pada Subbab D. (rujukan: [S-3], [S-7]).</p>
+<h4>Keterkaitan</h4><p>Cabang Bi-212 merupakan penentu penting bagi penghitungan kumulatif emisi alfa dan beta-minus. Walaupun cabang Po-212 dan cabang Tl-208 berbeda urutannya, masing-masing menyumbang jumlah emisi keseluruhan yang sama sepanjang jalur sampai Pb-208. Sifat percabangan juga menunjukkan mengapa persamaan Bateman untuk rantai bercabang memerlukan faktor fraksi cabang pada suku produksi [S-1, S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyatakan Bi-212 meluruh menjadi Po-212 dan Tl-208 secara berurutan; kedua produk itu berasal dari cabang alternatif. Jangan menafsirkan fraksi 64,1% sebagai probabilitas Po-212 meluruh, karena fraksi itu menyatakan kanal peluruhan Bi-212. Jangan lupa bahwa Po-212 mencapai Pb-208 melalui alfa, sedangkan Tl-208 mencapai Pb-208 melalui beta-minus. Jangan menganggap pembulatan fraksi menghasilkan jumlah tepat untuk setiap sampel berhingga.</p>
+</details>
+<details>
+<summary><h3>D. Berakhir pada Pb-208 stabil: 6 emisi alfa dan 4 beta-minus kumulatif</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membuktikan kekekalan nomor massa dan nomor atom serta menghitung emisi kumulatif untuk setiap lintasan utama dari Th-232 ke Pb-208.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan bahwa kedua cabang akhir deret thorium menghasilkan Pb-208 stabil dengan jumlah emisi alfa dan beta-minus yang konsisten. Pembaca diharapkan dapat memperoleh hitungan tersebut melalui perubahan A dan Z, bukan hanya menghafal daftar nuklida.</p>
+<h4>Poin bahasan</h4><p>Perubahan nomor massa dari Th-232 ke Pb-208 adalah 232 − 208 = 24. Setiap emisi alfa mengurangi A sebesar empat, sementara emisi beta-minus tidak mengubah A; oleh karena itu diperlukan 24/4 = 6 emisi alfa. Th-232 berawal pada Z = 90 dan Pb-208 berakhir pada Z = 82. Enam emisi alfa menurunkan Z sebesar 12, sehingga sebelum pengaruh beta-minus nilai Z menjadi 78. Untuk mencapai Z = 82 diperlukan empat kenaikan satu unit dari peluruhan beta-minus. Hitungan ini berlaku pada kedua lintasan utama karena cabang Bi-212 mengubah urutan alfa dan beta, tetapi tidak jumlah akhirnya. Produk Pb-208 stabil, sehingga rantai utama berakhir di sana.</p>
+<h4>Definisi &amp; notasi</h4><p>Hitungan kumulatif menyatakan jumlah transformasi yang telah terjadi sepanjang satu lintasan inti sampai produk akhir, bukan jumlah peluruhan serentak dalam sampel. Untuk n<sub>α</sub> emisi alfa dan n<sub>β</sub> peluruhan beta-minus, perubahan nomor massa adalah ΔA = −4n<sub>α</sub>, sedangkan perubahan nomor atom adalah ΔZ = −2n<sub>α</sub> + n<sub>β</sub>. Persamaan ini mengabaikan jenis peluruhan lain karena lintasan utama yang dibahas hanya memakai alfa dan beta-minus. Stabil berarti nuklida tidak menjalani peluruhan radioaktif spontan yang relevan dalam deret ini; istilah tersebut bukan pernyataan bahwa semua inti di sekitarnya juga stabil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan ΔA = 208 − 232 = −24 = −4n<sub>α</sub>, sehingga n<sub>α</sub> = 6. Kemudian gunakan ΔZ = 82 − 90 = −8 = −2(6) + n<sub>β</sub>, sehingga n<sub>β</sub> = 4. Verifikasi dengan penjumlahan muatan: enam inti alfa membawa total Z = 12, sedangkan empat peluruhan beta-minus menaikkan Z inti anak sebesar empat; Z akhir = 90 − 12 + 4 = 82. Untuk cabang melalui Po-212, hitung tiga alfa sebelum Bi-212, satu beta pada Pb-212, satu beta pada Bi-212, lalu satu alfa pada Po-212, selain emisi alfa awal Th-232; hasil totalnya enam alfa dan empat beta-minus. Untuk cabang melalui Tl-208, Bi-212 sendiri menyumbang satu alfa dan Tl-208 satu beta-minus, sehingga hasil kumulatif tetap sama. Persamaan kekekalan ini merupakan pemeriksaan independen atas diagram deret [S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pemeriksaan cabang Tl-208: dari Bi-212, peluruhan alfa menghasilkan Tl-208; peluruhan beta-minus Tl-208 menghasilkan Pb-208. Dibandingkan cabang Po-212, cabang ini memiliki satu alfa pada Bi-212 menggantikan beta-minus pada Bi-212 dan alfa pada Po-212; tetapi jumlah emisi keseluruhan pada lintasan penuh tetap enam alfa dan empat beta-minus karena posisi perubahan tersebut harus dihitung bersama semua tahap sebelumnya. Latihan: susun tabel berisi setiap transformasi dari Th-232 sampai Pb-208 untuk masing-masing cabang, lalu jumlahkan jenis emisi. Periksa jawaban dengan dua persamaan ΔA dan ΔZ. Jika hasil hitungan tidak cocok, telusuri apakah peluruhan Pb-212 atau peluruhan Tl-208 terlewat.</p>
+<h4>Batas Cakupan</h4><p>Hitungan ini berlaku untuk lintasan utama menuju Pb-208 dan tidak memasukkan peluruhan langka di luar skema yang disajikan. “Enam alfa dan empat beta-minus” adalah jumlah kumulatif untuk satu inti yang mencapai Pb-208, bukan pernyataan bahwa semua inti dalam sampel telah menyelesaikan rantai atau bahwa aktivitas semua anggota sama pada setiap saat. Stabilitas Pb-208 disampaikan dalam konteks deret alami, tanpa memperluas ke pembahasan nuklida stabil lainnya.</p>
+<h4>Keterkaitan</h4><p>Subbab A sampai C menyediakan urutan nuklida yang diperlukan untuk pemeriksaan kumulatif ini. Hasil penghitungan menjadi alat validasi diagram rantai dan juga menjelaskan struktur keluarga 4n: enam emisi alfa mengubah A sebesar 24, sedangkan empat beta-minus hanya mengatur perubahan Z. Perbandingan waktu yang diperlukan untuk mendekati produk akhir dibahas melalui dinamika populasi pada Subbab E.</p>
+<h4>Kesalahan umum</h4><p>Jangan menghitung peluruhan alfa dari nomor massa saja tanpa memeriksa Z. Jangan menghitung cabang alternatif Bi-212 seolah-olah satu inti menempuh kedua cabang. Jangan menyimpulkan bahwa empat peluruhan beta-minus semuanya terjadi sesudah enam alfa; urutan aktual tersisip di sepanjang deret dan berbeda menurut cabang akhir. Jangan pula menyamakan “produk akhir stabil” dengan “kesetimbangan sekuler”; kestabilan produk akhir dan hubungan aktivitas anggota rantai adalah konsep berbeda.</p>
+</details>
+<details>
+<summary><h3>E. Perbandingan dinamika kesetimbangan cepat seri Th-232 terhadap seri U-238</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan kesetimbangan sekuler dan transien pada dua deret alamiah dengan menekankan syarat model dan skala waktu, bukan sekadar kesamaan aktivitas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa anggota anak berumur lebih pendek dapat mencapai hubungan aktivitas yang mendekati induknya dalam sistem tertutup, serta membandingkan pola seri Th-232 dengan seri U-238. Pembaca diharapkan dapat membedakan kesetimbangan sekuler dari kesetimbangan transien dan mengenali kondisi ketika pendekatan tersebut gagal.</p>
+<h4>Poin bahasan</h4><p>Dalam pendekatan satu induk dan satu anak, induk yang waktu paruhnya jauh lebih panjang daripada anak dapat berubah sangat sedikit selama beberapa waktu paruh anak. Setelah transien berlalu, laju produksi anak dari induk mendekati laju peluruhan anak; akibatnya aktivitas anak dapat mendekati aktivitas induk. Ini disebut kesetimbangan sekuler dan tidak berarti jumlah atom kedua nuklida sama. Jika waktu paruh induk masih lebih panjang tetapi tidak amat berbeda dari waktu paruh anak, hubungan yang diperoleh dapat berupa kesetimbangan transien, dengan aktivitas anak dan induk berubah bersama menurut skala waktu induk. Seri Th-232 memiliki induk dengan T<sub>1/2</sub> sekitar 1,405 × 10<sup>10</sup> tahun; dalam seri U-238, induknya memiliki T<sub>1/2</sub> sekitar 4,468 × 10<sup>9</sup> tahun. Keduanya jauh lebih panjang daripada banyak anggota anak, tetapi nilai waktu paruh induk saja tidak membuktikan bahwa setiap pasangan atau setiap sampel berada dalam kesetimbangan.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesetimbangan sekuler adalah pendekatan dinamis saat aktivitas anak mendekati aktivitas induk yang praktis konstan, biasanya karena T<sub>1/2,induk</sub> jauh lebih panjang daripada T<sub>1/2,anak</sub> dan sistem tidak kehilangan atau memperoleh nuklida. Kesetimbangan transien merujuk pada keadaan saat induk masih meluruh lebih lambat daripada anak, tetapi tidak dengan pemisahan skala yang cukup besar untuk menganggap aktivitas induk konstan selama seluruh evolusi. Aktivitas adalah λN, sehingga aktivitas yang setara tidak mengharuskan jumlah inti sama. Istilah “kesetimbangan cepat” dalam konteks bab ini berarti penyesuaian populasi anak berlangsung cepat relatif terhadap perubahan induk, bukan bahwa seluruh deret mencapai keadaan tetap sesaat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pasangan induk-p anak, persamaan dasar ialah dN<sub>p</sub>/dt = −λ<sub>p</sub>N<sub>p</sub> dan dN<sub>d</sub>/dt = λ<sub>p</sub>N<sub>p</sub> − λ<sub>d</sub>N<sub>d</sub>, jika hasil induk masuk seluruhnya ke anak dan tidak ada kanal lain. Ketika λ<sub>d</sub> ≫ λ<sub>p</sub> dan transien telah meluruh, pendekatan dN<sub>d</sub>/dt ≈ 0 memberi λ<sub>d</sub>N<sub>d</sub> ≈ λ<sub>p</sub>N<sub>p</sub>, yakni A<sub>d</sub> ≈ A<sub>p</sub>. Untuk penilaian kualitatif, bandingkan waktu paruh, atau secara ekuivalen konstanta peluruhan: konstanta anak perlu jauh lebih besar daripada konstanta induk untuk pendekatan sekuler. Pada rantai banyak anggota, gunakan persamaan Bateman dengan kondisi awal yang jelas; cabang memerlukan faktor fraksi cabang dan kehilangan nuklida harus dimodelkan sebagai suku tambahan [S-1, S-3, S-8]. Jangan menerapkan hubungan aktivitas sama secara otomatis pada semua anggota deret.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh kualitatif: Ra-228 mempunyai waktu paruh sekitar 5,75 tahun, sedangkan Th-232 mempunyai waktu paruh sekitar 1,405 × 10<sup>10</sup> tahun. Pada sampel tertutup yang telah berkembang cukup lama dan mula-mula tidak mengandung Ra-228, peluruhan Th-232 dapat memasok Ra-228 selama banyak waktu paruh Ra-228 sementara jumlah Th-232 berubah sangat kecil; hubungan aktivitas mendekati sekuler dapat terbentuk. Namun, pemisahan kimia yang mengeluarkan Ra-228 atau perubahan kondisi sistem dapat merusak hubungan itu. Latihan: jelaskan secara simbolik mengapa A<sub>d</sub> ≈ A<sub>p</sub> tidak berarti N<sub>d</sub> ≈ N<sub>p</sub>, menggunakan A = λN. Bandingkan waktu paruh Th-232 dan U-238, lalu sebutkan informasi tambahan yang dibutuhkan sebelum menyatakan bahwa suatu sampel alam berada dalam kesetimbangan.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan ini bersifat konseptual dan tidak memberikan umur sampel, komposisi mineral, atau hasil pengukuran aktivitas tertentu. Deret alam dapat mengalami fraksinasi, kehilangan produk gas, pelarutan, pengendapan, dan pemisahan unsur; keadaan tersebut menuntut model geokimia atau pengukuran yang sesuai. Ketidakseimbangan seri U-Th dikenal penting dalam geokimia dan kajian bahan alam [S-4, S-5, S-7], tetapi rinciannya tidak dihitung di sini. Nilai waktu paruh U-238 dan Th-232 dipakai untuk membandingkan skala waktu, bukan untuk menyimpulkan bahwa kesetimbangan pasti tercapai.</p>
+<h4>Keterkaitan</h4><p>Subbab A memperkenalkan perbedaan besar waktu paruh antara induk dan anak, sedangkan Subbab B menunjukkan bahwa tahap-tahap setelah Th-228 berlangsung pada skala waktu yang jauh lebih singkat. Subbab C memperlihatkan bahwa percabangan mengubah laju produksi masing-masing produk, sehingga model kesetimbangan harus mempertimbangkan fraksi cabang. Pendekatan persamaan Bateman menghubungkan seluruh dinamika ini dengan sistem persamaan diferensial rantai [S-1, S-8]; pembahasan kesetimbangan sekuler dan transien juga mengikuti kerangka fisika nuklir pengantar [S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebut kesetimbangan sebagai kesamaan jumlah inti; yang mendekati sama dalam kesetimbangan sekuler adalah aktivitas. Jangan mengabaikan kondisi awal: anak yang mula-mula ada dalam jumlah besar dapat menunjukkan transien berbeda dari anak yang mula-mula tidak ada. Jangan menganggap sistem tertutup jika ada kehilangan atau masukan nuklida. Jangan menganggap semua pasangan dalam deret mencapai kesetimbangan pada saat yang sama, terlebih bila terdapat cabang atau perubahan kimia. Terakhir, jangan menafsirkan istilah “cepat” sebagai proses tanpa waktu; waktu penyesuaian tetap ditentukan oleh konstanta peluruhan anggota rantai.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 5: Deret Peluruhan Aktinium / Uranium-235 (Seri 4n+3)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menelusuri deret radioaktif alami yang berawal dari U-235 dan berakhir pada Pb-207 stabil, dengan perhatian pada percabangan yang mengubah lintasan antara inti-inti perantara. Pembahasan mencakup hitungan emisi bersih, model aktivitas, dan perbandingan aktivitas induk U-235 terhadap U-238 dalam bijih uranium; rincian keselamatan radiasi tidak dibahas.</p>
+<details>
+<summary><h3>A. Tahap awal U-235 (T1/2 7,037x10^8 th) → Th-231 → Pa-231 → Ac-227</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan urutan peluruhan awal seri 4n+3 dan menunjukkan bagaimana nomor massa serta nomor atom berubah pada setiap tahap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan peluruhan U-235 dan dua tahap berikutnya hingga terbentuk Ac-227, serta menggunakan aturan perubahan nomor massa A dan nomor atom Z untuk memeriksa konsistensi reaksi nuklir. Pembaca diharapkan dapat membedakan peluruhan alfa dari beta minus tanpa menganggap bahwa perubahan massa inti sama dengan perubahan nomor massa.</p>
+<h4>Poin bahasan</h4><p>U-235 memiliki waktu paruh sekitar 7,037 × 10<sup>8</sup> tahun dan meluruh terutama melalui emisi alfa menjadi Th-231. Th-231 kemudian meluruh melalui beta minus menjadi Pa-231; Pa-231 meluruh melalui alfa menjadi Ac-227. Urutannya dapat ditulis sebagai <sup>235</sup>U → <sup>231</sup>Th → <sup>231</sup>Pa → <sup>227</sup>Ac, dengan jenis peluruhan berturut-turut α, β<sup>−</sup>, dan α. Penulisan ini merangkum anggota utama rantai, bukan menyatakan bahwa seluruh inti anak langsung terbentuk dalam keadaan dasar atau tanpa kemungkinan transisi gamma.</p>
+<h4>Definisi &amp; notasi</h4><p>Simbol <sup>A</sup>X menyatakan nuklida unsur X dengan nomor massa A. Nomor massa adalah jumlah proton dan neutron; nomor atom Z adalah jumlah proton. Pada peluruhan alfa, A berkurang 4 dan Z berkurang 2. Pada peluruhan beta minus, sebuah neutron berubah menjadi proton, sehingga A tetap dan Z bertambah 1. Waktu paruh T<sub>1/2</sub> adalah waktu yang diperlukan agar jumlah inti induk yang belum meluruh menjadi setengah dari nilai awalnya, jika laju peluruhan konstan. Konstanta peluruhan λ berhubungan dengan waktu paruh melalui λ = ln 2/T<sub>1/2</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Reaksi tahap awal dituliskan dengan memperlihatkan partikel yang dipancarkan: <sup>235</sup><sub>92</sub>U → <sup>231</sup><sub>90</sub>Th + <sup>4</sup><sub>2</sub>He; <sup>231</sup><sub>90</sub>Th → <sup>231</sup><sub>91</sub>Pa + e<sup>−</sup> + anti-ν<sub>e</sub>; dan <sup>231</sup><sub>91</sub>Pa → <sup>227</sup><sub>89</sub>Ac + <sup>4</sup><sub>2</sub>He. Dalam beta minus, anti-neutrino elektron turut membawa energi dan momentum; ia tidak mengubah A maupun Z. Untuk satu populasi U-235 yang terisolasi dari penambahan atau kehilangan materi, N(t) = N<sub>0</sub>e<sup>−λt</sup> dan aktivitas induk A<sub>aktivitas</sub>(t) = λN(t). Pada rantai, laju perubahan tiap anggota juga bergantung pada pembentukan dari pendahulunya, sehingga persamaan induk tunggal tidak cukup untuk menghitung seluruh populasi anak. Kerangka persamaan diferensial berantai dan solusi Bateman menjadi landasan untuk kasus tersebut [S-1, S-2, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Periksa tahap U-235 → Th-231 dengan menjumlahkan nomor massa pada kedua sisi: 235 = 231 + 4; periksa pula nomor atom: 92 = 90 + 2. Untuk Th-231 → Pa-231, A tetap 231 dan Z berubah dari 90 menjadi 91, sesuai beta minus. Latihan: tuliskan perubahan A dan Z pada peluruhan Pa-231 menjadi Ac-227, lalu jelaskan mengapa dua emisi alfa pada tiga tahap ini mengurangi A total sebesar 8, sementara satu emisi beta minus tidak mengubah A.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada urutan U-235–Th-231–Pa-231–Ac-227 dan hukum peluruhan dasar. Energi spektrum beta, tingkat energi rinci, hasil fisi, serta penetapan umur geokronologis tidak dihitung di sini. Nilai waktu paruh yang dicantumkan merupakan nilai acuan; ketelitian pengukuran dan evaluasi data nuklir dapat berubah mengikuti evaluasi yang digunakan [S-6].</p>
+<h4>Keterkaitan</h4><p>Ac-227 menjadi titik masuk bagi percabangan yang dibahas pada Subbab B. Aturan A dan Z yang diperkenalkan di sini juga dipakai untuk memeriksa setiap lintasan hingga Pb-207 pada Subbab D. Untuk sistem yang belum mencapai kesetimbangan, perbandingan jumlah inti dan aktivitas anak memerlukan persamaan rantai, bukan sekadar penyetaraan reaksi [S-1, S-3, S-5].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyebut beta minus sebagai perubahan nomor massa, menuliskan anti-neutrino sebagai partikel yang mengubah Z, atau menganggap waktu paruh induk sama dengan waktu paruh semua anaknya. Persamaan jumlah massa dan muatan harus diperiksa terpisah. Selain itu, urutan nuklida saja tidak menyatakan bahwa semua anggota rantai memiliki aktivitas sama pada setiap waktu.</p>
+</details>
+<details>
+<summary><h3>B. Percabangan Ac-227 menjadi Th-227 (98,6%) dan Fr-223 (1,4%) menuju Ra-223</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan dua kanal peluruhan Ac-227 dan menerangkan bagaimana keduanya bergabung kembali pada Ra-223.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi kanal utama dan kanal minor Ac-227, menafsirkan persentase percabangan sebagai peluang relatif peluruhan, serta mengikuti kedua lintasan sampai nuklida yang sama, Ra-223. Fokusnya adalah struktur jaringan peluruhan, bukan menganggap seri sebagai satu urutan lurus tanpa cabang.</p>
+<h4>Poin bahasan</h4><p>Ac-227 meluruh terutama melalui beta minus menjadi Th-227, dengan fraksi percabangan sekitar 98,6%. Kanal minor, sekitar 1,4%, adalah peluruhan alfa menjadi Fr-223. Th-227 meluruh melalui alfa menjadi Ra-223; Fr-223 mencapai Ra-223 terutama melalui beta minus. Dengan demikian, kedua cabang bertemu kembali pada Ra-223, walaupun jumlah dan jenis peluruhan pada masing-masing ruas berbeda. Nilai fraksi merupakan pendekatan pembulatan untuk menggambarkan cabang utama dan minor, bukan ukuran populasi sesaat tanpa memperhitungkan laju peluruhan dan waktu pengamatan.</p>
+<h4>Definisi &amp; notasi</h4><p>Fraksi percabangan b<sub>i</sub> adalah bagian peluruhan suatu nuklida induk yang mengikuti kanal i. Untuk kanal-kanal yang mencakup seluruh kemungkinan, jumlah fraksinya sama dengan satu atau 100%, dalam batas pembulatan dan kelengkapan data. Pada percabangan Ac-227 yang dibahas di sini, b<sub>β</sub> ≈ 0,986 dan b<sub>α</sub> ≈ 0,014. Aktivitas suatu kanal dapat dinyatakan sebagai b<sub>i</sub>A, dengan A aktivitas total induk, selama fraksi percabangan dan kondisi pengamatan diperlakukan konstan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kanal utama dapat ditulis <sup>227</sup><sub>89</sub>Ac → <sup>227</sup><sub>90</sub>Th + e<sup>−</sup> + anti-ν<sub>e</sub>, kemudian <sup>227</sup><sub>90</sub>Th → <sup>223</sup><sub>88</sub>Ra + α. Kanal minor ialah <sup>227</sup><sub>89</sub>Ac → <sup>223</sup><sub>87</sub>Fr + α, dilanjutkan terutama oleh <sup>223</sup><sub>87</sub>Fr → <sup>223</sup><sub>88</sub>Ra + e<sup>−</sup> + anti-ν<sub>e</sub>. Untuk menghitung laju pembentukan tiap anak, kalikan aktivitas Ac-227 dengan fraksi cabang yang bersangkutan, kemudian masukkan kontribusi anak-anak yang meluruh ke nuklida tujuan. Dalam bentuk persamaan, laju pembentukan Th-227 dari Ac-227 adalah b<sub>β</sub>λ<sub>Ac</sub>N<sub>Ac</sub>, sedangkan laju pembentukan Fr-223 adalah b<sub>α</sub>λ<sub>Ac</sub>N<sub>Ac</sub>. Persamaan penuh bagi jumlah nuklida juga memuat suku kehilangan melalui peluruhan masing-masing anak, sesuai formulasi rantai Bateman [S-1, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika 10.000 peluruhan Ac-227 diamati dan fraksi yang digunakan adalah 98,6% serta 1,4%, perkiraan jumlah kejadian pada kanal Th-227 adalah 9.860 dan pada kanal Fr-223 adalah 140. Ini adalah hitungan kanal peluruhan, bukan jaminan bahwa pada saat yang sama terdapat jumlah inti anak yang sama dalam sampel. Latihan: tuliskan perubahan A dan Z untuk masing-masing peluruhan pertama pada kedua kanal, lalu tunjukkan bagaimana kedua lintasan akhirnya menghasilkan Ra-223.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan seluruh cabang lemah atau tingkat eksitasi setiap nuklida. Persentase yang ditampilkan dipakai untuk menggambarkan percabangan utama Ac-227 sebagaimana dinyatakan dalam brief; untuk perhitungan presisi eksperimen, gunakan data evaluasi nuklir yang sesuai dan nyatakan ketidakpastiannya. Rincian waktu paruh Fr-223 dan skema peluruhan rinci tidak menjadi fokus. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Ra-223 adalah titik temu yang mengawali rantai pendek menuju Rn-219 pada Subbab C. Percabangan di sini juga memperlihatkan mengapa solusi rantai perlu menyertakan peluang kanal: penggabungan dua lintasan tidak dapat direpresentasikan secara tepat oleh satu deret tunggal tanpa informasi percabangan [S-1, S-3].</p>
+<h4>Kesalahan umum</h4><p>Jangan menafsirkan 98,6% dan 1,4% sebagai persentase kelimpahan Th-227 dan Fr-223 pada setiap saat. Angka tersebut adalah fraksi peluruhan Ac-227 melalui kanal tertentu. Jangan pula menyamakan perubahan unsur pada beta minus dengan perubahan A: Ac-227 menjadi Th-227 mempertahankan A, sedangkan kanal alfa menghasilkan Fr-223 dengan A berkurang empat.</p>
+</details>
+<details>
+<summary><h3>C. Rantai emanasi pendek Ra-223 → Rn-219 (aktinon) → Po-215 → Pb-211</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menelusuri ruas singkat yang menghasilkan gas mulia Rn-219 dan dua peluruhan alfa berikutnya hingga Pb-211.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan urutan Ra-223, Rn-219, Po-215, dan Pb-211 serta menghubungkan perubahan nomor massa dengan peluruhan alfa. Pembaca juga diharapkan memahami bahwa sebutan emanasi mengacu pada radon sebagai anggota gas mulia dalam seri, bukan pada perubahan jenis peluruhan.</p>
+<h4>Poin bahasan</h4><p>Ra-223 meluruh melalui alfa menjadi Rn-219, yang dikenal sebagai aktinon dan merupakan isotop radon dalam seri aktinium. Rn-219 selanjutnya meluruh melalui alfa menjadi Po-215, kemudian Po-215 meluruh melalui alfa menjadi Pb-211. Tiga tahap berurutan ini masing-masing menurunkan A sebesar empat dan Z sebesar dua. Penyebutan “rantai emanasi pendek” menunjuk pada ruas yang melibatkan radon dan anak-anak dekatnya; istilah itu tidak menyatakan bahwa seluruh seri U-235 hanya terdiri atas tahap-tahap ini.</p>
+<h4>Definisi &amp; notasi</h4><p>Radon adalah unsur dengan Z = 86; Rn-219 memiliki A = 219. Nama aktinon digunakan untuk Rn-219 guna membedakannya dalam konteks deret radioaktif alami. Po-215 adalah polonium-215 dan Pb-211 adalah timbal-211. Lambang α menyatakan inti helium-4, <sup>4</sup><sub>2</sub>He. Karena setiap tahap yang tercantum adalah alfa, penurunan A dan Z dapat diperiksa langsung dari notasi nuklida.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rangkaian reaksinya ialah <sup>223</sup><sub>88</sub>Ra → <sup>219</sup><sub>86</sub>Rn + α; <sup>219</sup><sub>86</sub>Rn → <sup>215</sup><sub>84</sub>Po + α; dan <sup>215</sup><sub>84</sub>Po → <sup>211</sup><sub>82</sub>Pb + α. Pemeriksaan per tahap memberi 223 = 219 + 4 dan 88 = 86 + 2; 219 = 215 + 4 dan 86 = 84 + 2; serta 215 = 211 + 4 dan 84 = 82 + 2. Untuk memodelkan jumlah inti, persamaan anak memuat produksi dari induk dan kehilangan melalui peluruhannya sendiri. Jika waktu paruh induk jauh lebih panjang daripada waktu paruh anak dan sistem telah cukup lama tertutup, aktivitas anak dapat mendekati aktivitas induknya; keadaan ini merupakan bentuk kesetimbangan sekuler, bukan identitas umum untuk semua sistem [S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Mulai dari Ra-223 dan terapkan tiga kali perubahan (A,Z) → (A−4,Z−2). Hasilnya berturut-turut (219,86), (215,84), dan (211,82), sehingga unsur akhir pada ruas ini adalah Pb-211. Latihan: buktikan bahwa tiga emisi alfa menurunkan nomor massa total sebesar 12 dan nomor atom sebesar 6; kemudian jelaskan mengapa hasil ini belum merupakan Pb-207 stabil.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya membahas ruas Ra-223 sampai Pb-211. Waktu paruh rinci, energi alfa, emisi gamma, dan cabang minor tidak dirinci. Kesetimbangan sekuler disebut sebagai konsep kualitatif; penilaian kuantitatif memerlukan waktu paruh setiap anggota, kondisi sistem, dan solusi persamaan rantai yang sesuai [S-1, S-3].</p>
+<h4>Keterkaitan</h4><p>Pb-211 yang terbentuk di akhir ruas ini meluruh menjadi Bi-211, awal tahap akhir yang dibahas pada Subbab D. Perubahan tiga kali alfa dalam subbab ini turut menyumbang hitungan total tujuh alfa dari U-235 ke Pb-207 stabil.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan Rn-219 dengan Rn-222; keduanya isotop berbeda dan termasuk konteks deret yang berbeda. Istilah aktinon merujuk pada Rn-219, bukan pada unsur aktinium. Selain itu, berhentinya ruas pada Pb-211 tidak berarti rantai sudah mencapai kestabilan; Pb-211 masih radioaktif dan harus ditelusuri lebih lanjut.</p>
+</details>
+<details>
+<summary><h3>D. Tahap akhir Bi-211 → Tl-207 / Po-211 → Pb-207 stabil (7 alfa, 4 beta minus)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan percabangan Bi-211, penggabungan kembali lintasan pada Pb-207, dan pemeriksaan neraca emisi bersih seluruh deret.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bagaimana Pb-211 berkembang melalui Bi-211 menuju Pb-207 stabil, baik melalui lintasan yang melibatkan Tl-207 maupun Po-211. Tujuan tambahannya adalah memeriksa hasil bersih tujuh peluruhan alfa dan empat beta minus dari U-235 sampai Pb-207 menggunakan neraca A dan Z.</p>
+<h4>Poin bahasan</h4><p>Pb-211 meluruh melalui beta minus menjadi Bi-211. Bi-211 memiliki kanal alfa yang menghasilkan Tl-207 dan kanal beta minus yang menghasilkan Po-211. Tl-207 meluruh melalui beta minus menjadi Pb-207, sedangkan Po-211 meluruh melalui alfa menjadi Pb-207. Dengan demikian, cabang-cabang utama berakhir pada isotop stabil yang sama. Persentase cabang Bi-211 tidak dibutuhkan untuk menghitung perubahan bersih A dan Z pada tiap lintasan, tetapi harus digunakan bila yang dicari adalah proporsi populasi yang mengikuti cabang tertentu.</p>
+<h4>Definisi &amp; notasi</h4><p>Pb-207 adalah nuklida stabil pada ujung seri 4n+3. Istilah “7 alfa, 4 beta minus” menyatakan jumlah bersih emisi partikel alfa dan beta minus pada lintasan dari satu inti U-235 hingga satu inti Pb-207, bukan jumlah foton gamma atau neutrino. Kedua jalur utama di bagian akhir tetap konsisten dengan hitungan bersih tersebut, walaupun urutan kanal lokalnya berbeda. Pada percabangan, hitungan jalur ditentukan dengan mengikuti satu lintasan lengkap dari induk ke produk akhir.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tahap awal bagian ini ialah <sup>211</sup><sub>82</sub>Pb → <sup>211</sup><sub>83</sub>Bi + e<sup>−</sup> + anti-ν<sub>e</sub>. Cabang alfa Bi-211 adalah <sup>211</sup><sub>83</sub>Bi → <sup>207</sup><sub>81</sub>Tl + α, kemudian <sup>207</sup><sub>81</sub>Tl → <sup>207</sup><sub>82</sub>Pb + e<sup>−</sup> + anti-ν<sub>e</sub>. Cabang beta Bi-211 ialah <sup>211</sup><sub>83</sub>Bi → <sup>211</sup><sub>84</sub>Po + e<sup>−</sup> + anti-ν<sub>e</sub>, lalu <sup>211</sup><sub>84</sub>Po → <sup>207</sup><sub>82</sub>Pb + α. Untuk neraca seluruh seri, tujuh alfa menurunkan A dari 235 menjadi 207 dan Z dari 92 menjadi 78. Empat beta minus mempertahankan A dan menaikkan Z dari 78 menjadi 82. Karena 82 adalah nomor atom Pb, hasil akhirnya konsisten. Neraca ini juga merupakan pemeriksaan independen atas hitungan emisi [S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Ikuti lintasan Bi-211 → Tl-207 → Pb-207: satu alfa menurunkan A sebesar empat dan Z sebesar dua, lalu satu beta minus menaikkan Z satu tanpa mengubah A. Ikuti pula lintasan Bi-211 → Po-211 → Pb-207: satu beta minus menaikkan Z satu, lalu satu alfa menurunkan A empat dan Z dua. Latihan: untuk masing-masing lintasan dari Bi-211, hitung perubahan bersih A dan Z dan buktikan bahwa keduanya menghasilkan Pb-207; kemudian gunakan perubahan total U-235 ke Pb-207 untuk memperoleh jumlah beta minus setelah tujuh alfa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada lintasan utama yang diperlukan untuk mencapai Pb-207 dan pada neraca jumlah emisi. Tingkat eksitasi, energi transisi, serta fraksi cabang numerik Bi-211 tidak dibahas. Pernyataan stabil merujuk pada Pb-207 sebagai hasil akhir stabil dalam skema deret yang dibahas; pembahasan tidak mencakup proses nuklir eksternal yang dapat mengubah komposisi materi.</p>
+<h4>Keterkaitan</h4><p>Pb-211 yang mengawali subbab ini berasal dari ruas Ra-223–Rn-219–Po-215 pada Subbab C. Hitungan tujuh alfa dan empat beta minus merangkum keseluruhan seri, termasuk tahap U-235 hingga Ac-227 serta dua percabangan yang berakhir kembali pada jalur menuju Pb-207.</p>
+<h4>Kesalahan umum</h4><p>Jangan menghitung hanya perubahan Z tanpa memperhitungkan alfa, yang menurunkan Z dua satuan sekaligus. Jangan menganggap percabangan Bi-211 menghasilkan produk akhir yang berbeda: dua jalur utama yang dibahas sama-sama berujung pada Pb-207. Kesalahan lain adalah menyebut jumlah beta minus dari perubahan A; beta minus justru ditentukan dari neraca Z setelah jumlah alfa diketahui.</p>
+</details>
+<details>
+<summary><h3>E. Rasio kelimpahan dan aktivitas alamiah U-235 terhadap U-238 pada bijih uranium</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan rasio jumlah atom dari rasio aktivitas, lalu menerangkan mengapa aktivitas total bijih tidak selalu mengikuti rasio isotop induk saja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung secara pendekatan perbandingan kelimpahan atom dan aktivitas U-235 terhadap U-238 pada uranium alam, serta menafsirkan dampak waktu paruh yang berbeda. Pembahasan juga membedakan aktivitas isotop induk dari aktivitas total yang terukur pada bahan bijih yang mengandung anak-anak peluruhan.</p>
+<h4>Poin bahasan</h4><p>Dalam uranium alam, U-235 merupakan sekitar 0,72% dari jumlah atom uranium, sedangkan U-238 sekitar 99,27%; nilai yang dibulatkan ini menyatakan komposisi isotop alamiah, bukan komposisi semua sampel bijih tanpa variasi. Rasio jumlah atom U-235/U-238 sekitar 0,00725, atau kira-kira 1 terhadap 138. Karena U-235 mempunyai waktu paruh jauh lebih pendek daripada U-238, aktivitas per atomnya lebih besar. Dengan waktu paruh 7,037 × 10<sup>8</sup> tahun untuk U-235 dan 4,468 × 10<sup>9</sup> tahun untuk U-238, rasio aktivitas induk U-235/U-238 dalam uranium alam mendekati 0,046, atau sekitar 4,6%. Data waktu paruh isotop uranium menjadi dasar perhitungan ini [S-6].</p>
+<h4>Definisi &amp; notasi</h4><p>Kelimpahan atom x adalah fraksi jumlah atom suatu isotop terhadap jumlah atom semua isotop uranium yang diperhitungkan. Aktivitas A adalah jumlah peluruhan per satuan waktu, dengan A = λN. Untuk rasio aktivitas dua isotop, A<sub>235</sub>/A<sub>238</sub> = (N<sub>235</sub>/N<sub>238</sub>)(λ<sub>235</sub>/λ<sub>238</sub>) = (N<sub>235</sub>/N<sub>238</sub>)(T<sub>1/2,238</sub>/T<sub>1/2,235</sub>). Rasio kelimpahan massa tidak identik dengan rasio kelimpahan atom, walaupun untuk dua isotop uranium nilainya berdekatan karena nomor massanya hanya berbeda sedikit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan kelimpahan atom pendekatan 0,00725 dan rasio waktu paruh 4,468 × 10<sup>9</sup>/7,037 × 10<sup>8</sup> ≈ 6,35. Maka A<sub>235</sub>/A<sub>238</sub> ≈ 0,00725 × 6,35 ≈ 0,0460. Jadi, meskipun jumlah atom U-235 hanya sekitar 0,725% dari jumlah atom U-238, aktivitas induknya sekitar 4,6% aktivitas U-238 dalam sampel uranium dengan komposisi alamiah tersebut. Angka ini adalah rasio aktivitas kedua isotop induk, bukan rasio aktivitas total seluruh radionuklida pada bijih. Dalam bahan geologis, pelindian, pengendapan, dan proses lain dapat memisahkan induk dari anak sehingga seri tidak selalu berada dalam kesetimbangan; aktivitas anggota rantai dapat berbeda dari aktivitas induknya [S-4, S-5].</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil sampel hipotetis yang mengandung jumlah atom U-238 sebanyak 1.000.000. Jika rasio atom U-235/U-238 adalah 0,00725, jumlah atom U-235 kira-kira 7.250. Dengan rasio konstanta peluruhan sekitar 6,35, rasio aktivitasnya menjadi 7.250 × 6,35 dibagi 1.000.000, yaitu sekitar 0,0460. Latihan: jelaskan mengapa jawaban 0,725% untuk rasio aktivitas keliru, lalu hitung rasio aktivitas jika rasio jumlah atom berubah sementara waktu paruh tetap. Nyatakan bahwa hasilnya berubah sebanding dengan rasio jumlah atom.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan ini mengasumsikan komposisi uranium alam yang mendekati kelimpahan isotop acuan dan membandingkan aktivitas induk U-235 dengan induk U-238 saja. Ia tidak menetapkan aktivitas total suatu bijih tertentu, yang bergantung pada kandungan uranium, mineralogi, umur, pertukaran unsur dengan lingkungan, serta kesetimbangan atau ketidakseimbangan rantai. Berbagai bahan NORM, termasuk bijih dan residu pengolahan, dapat memiliki komposisi radionuklida yang berbeda; laporan aktivitas harus menyatakan sampel dan radionuklida yang dihitung [S-4, S-7].</p>
+<h4>Keterkaitan</h4><p>Rasio aktivitas bergantung langsung pada hukum peluruhan dan hubungan waktu paruh dengan konstanta peluruhan yang digunakan pada Subbab A. Perbedaan aktivitas induk dan aktivitas anak menghubungkan pembahasan ini dengan model rantai Bateman serta konsep kesetimbangan sekuler [S-1, S-3, S-8]. Dalam geokimia seri uranium, ketidakseimbangan aktivitas dapat memberi informasi tentang proses yang memisahkan radionuklida, tetapi penafsirannya memerlukan konteks geologis dan pengukuran yang relevan [S-5].</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan persentase jumlah atom dengan persentase aktivitas: aktivitas juga bergantung pada konstanta peluruhan. Jangan menyatakan bahwa U-235 memiliki aktivitas 4,6% dari seluruh aktivitas bijih; angka itu hanya membandingkan aktivitas U-235 dan U-238 induk dengan asumsi komposisi yang dinyatakan. Terakhir, kesetimbangan dalam satu seri tidak boleh diasumsikan hanya karena sampel berasal dari bijih uranium; proses geologis dapat menghasilkan ketidakseimbangan radionuklida [S-4, S-5].</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 6: Deret Neptunium-237 (Seri 4n+1) dan Ketiadaannya di Alam</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas mengapa Np-237 primordial praktis tidak bertahan sejak pembentukan Bumi, lalu menelusuri jalur peluruhan dan cabang-cabang utama seri 4n+1 sampai nuklida yang sangat berumur panjang. Pembahasan mencakup persamaan peluruhan, perkiraan kuantitatif, dan pembentukan renik melalui proses penangkapan neutron; bukan uraian teknis reaktor atau proteksi radiasi.</p>
+<details>
+<summary><h3>A. Ketiadaan Np-237 primordial akibat T<sub>1/2</sub> 2,144×10<sup>6</sup> tahun dibanding usia Bumi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menguji secara kuantitatif apakah Np-237 yang terbentuk bersama Bumi masih mungkin tersisa sebagai nuklida primordial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan arti “tidak ada secara primordial” dengan membandingkan waktu paruh Np-237 terhadap usia Bumi, sekitar 4,54×10<sup>9</sup> tahun. Mahasiswa dapat menghitung fraksi yang bertahan tanpa menyamakan ketiadaan praktis dengan peluruhan matematis yang mencapai nol.</p>
+<h4>Poin bahasan</h4><p>Peluruhan eksponensial berlaku pada populasi inti; waktu paruh Np-237 adalah 2,144×10<sup>6</sup> tahun; usia Bumi setara sekitar 2,118×10<sup>3</sup> waktu paruh Np-237; fraksi primordial yang tersisa amat kecil sehingga Np-237 alamiah saat ini perlu dijelaskan melalui pembentukan baru atau proses nuklir lain.</p>
+<h4>Definisi &amp; notasi</h4><p>N(t) ialah jumlah inti pada waktu t; N<sub>0</sub> jumlah awal; T<sub>1/2</sub> waktu paruh dalam tahun; λ konstanta peluruhan dalam tahun<sup>−1</sup> atau s<sup>−1</sup>. “Primordial” berarti hadir sejak pembentukan Bumi dan bertahan hingga kini, bukan sekadar ditemukan di alam pada masa kini.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hukum peluruhan: N(t)=N<sub>0</sub>e<sup>−λt</sup>=N<sub>0</sub>2<sup>−t/T<sub>1/2</sub></sup>, dengan λ=ln2/T<sub>1/2</sub>. Ambil t=4,54×10<sup>9</sup> tahun dan T<sub>1/2</sub>=2,144×10<sup>6</sup> tahun; hitung n=t/T<sub>1/2</sub>, lalu f=N/N<sub>0</sub>=2<sup>−n</sup>. Untuk aktivitas, gunakan A=λN; nilai A juga turun sebanding dengan N bila tidak ada produksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: n=(4,54×10<sup>9</sup>)/(2,144×10<sup>6</sup>)≈2117,9. Maka log<sub>10</sub>f=−n log<sub>10</sub>2≈−637,7, sehingga f≈2×10<sup>−638</sup>. Bahkan jika mula-mula terdapat 1 mol Np-237, nilai harapan jumlah inti tersisa jauh di bawah satu inti; karena itu Np-237 primordial tidak realistis untuk dideteksi. Latihan: berapa fraksi tersisa setelah 10 juta tahun? Tulis hasil sebagai pangkat dua dan sebagai angka desimal pendek.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan ini mengasumsikan sistem tertutup tanpa produksi atau pemasukan nuklida, dan tidak memodelkan geologi Bumi. Tidak dibahas proteksi radiasi maupun prosedur penanganan bahan radioaktif. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum peluruhan eksponensial Rutherford–Soddy; hasil ini menjadi dasar untuk memahami bahwa Np-237 masa kini dapat berasal dari pembentukan sekunder, lalu mengikuti rantai peluruhan pada subbab B–E.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyimpulkan bahwa setelah beberapa waktu paruh jumlah inti persis nol; koreksi: model eksponensial memberi nilai kontinu yang makin kecil, sedangkan “tidak tersisa” dalam konteks primordial berarti jumlah harapan dan fraksi terlalu kecil untuk dianggap ada secara fisik pada skala sampel.</p>
+</details>
+<details>
+<summary><h3>B. Alur transmutasi Np-237 → Pa-233 → U-233 → Th-229 → Ra-225 → Ac-225</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah mengenali perubahan nomor massa dan nomor atom pada rangkaian awal seri 4n+1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi mode peluruhan yang menghubungkan Np-237 dengan Ac-225 serta memeriksa kekekalan nomor massa dan muatan pada setiap langkah. Rantai tersebut memperlihatkan kombinasi peluruhan alfa dan beta-minus.</p>
+<h4>Poin bahasan</h4><p>Peluruhan alfa mengurangi A sebanyak 4 dan Z sebanyak 2; beta-minus mempertahankan A dan menaikkan Z satu; Np-237 meluruh alfa menjadi Pa-233; Pa-233 meluruh beta-minus menjadi U-233, lalu alfa berulang mengarah ke Ra-225 dan Ac-225.</p>
+<h4>Definisi &amp; notasi</h4><p>Inti ditulis <sup>A</sup><sub>Z</sub>X, dengan A nomor massa dan Z nomor atom. Partikel alfa ialah <sup>4</sup><sub>2</sub>He; beta-minus ialah elektron e<sup>−</sup> disertai antineutrino elektron ν̅<sub>e</sub>. Dalam persamaan inti, jumlah A dan Z harus seimbang di kedua sisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aturan alfa: <sup>A</sup><sub>Z</sub>X→<sup>A−4</sup><sub>Z−2</sub>Y+<sup>4</sup><sub>2</sub>He. Aturan beta-minus: <sup>A</sup><sub>Z</sub>X→<sup>A</sup><sub>Z+1</sub>Y+e<sup>−</sup>+ν̅<sub>e</sub>. Terapkan berurutan: <sup>237</sup><sub>93</sub>Np→<sup>233</sup><sub>91</sub>Pa→<sup>233</sup><sub>92</sub>U→<sup>229</sup><sub>90</sub>Th→<sup>225</sup><sub>88</sub>Ra→<sup>225</sup><sub>89</sub>Ac. Jenis langkahnya berturut-turut α, β<sup>−</sup>, α, α, β<sup>−</sup>.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh pemeriksaan: pada Np-237→Pa-233+α, A: 237=233+4 dan Z: 93=91+2; pada Pa-233→U-233+e<sup>−</sup>+ν̅<sub>e</sub>, A tetap 233 dan Z: 91=92−1 bila muatan elektron dipindahkan ke sisi kiri, atau 91=92+(−1) pada sisi kanan. Latihan: tentukan mode peluruhan dan anak inti dari U-233, dengan memakai perubahan A dan Z tanpa menghafal tabel.</p>
+<h4>Batas Cakupan</h4><p>Rangkaian ditampilkan sebagai jalur peluruhan utama, bukan inventaris seluruh keadaan tereksitasi, energi transisi, atau probabilitas cabang. Tidak dibahas proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Gunakan hukum perubahan radioaktif dan aturan konservasi A serta Z; setelah Ac-225, subbab C melanjutkan rangkaian menuju Bi-209 beserta cabang yang bertemu kembali pada Pb-209.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menganggap beta-minus mengubah nomor massa; koreksi: beta-minus mengubah neutron menjadi proton sehingga A tetap, sementara Z bertambah satu.</p>
+</details>
+<details>
+<summary><h3>C. Anak akhir Fr-221 → At-217 → Bi-213 → Po-213 / Tl-209 → Pb-209 → Bi-209</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membaca cabang peluruhan dekat ujung seri dan mengenali titik pertemuan dua jalur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan bagaimana Ac-225 menghasilkan Fr-221, lalu At-217 dan Bi-213, sebelum dua cabang utama menuju Pb-209. Mahasiswa dapat membedakan cabang berdasarkan perubahan A dan Z serta menjelaskan mengapa anak akhir yang ditulis Bi-209 bukan berarti rantai benar-benar berhenti.</p>
+<h4>Poin bahasan</h4><p>Ac-225 meluruh alfa menjadi Fr-221; Fr-221 dan At-217 meluruh alfa berurutan; Bi-213 memiliki cabang beta-minus menuju Po-213 dan cabang alfa menuju Tl-209; Po-213 maupun Tl-209 berujung pada Pb-209, yang meluruh beta-minus menjadi Bi-209.</p>
+<h4>Definisi &amp; notasi</h4><p>Cabang berarti lebih dari satu kemungkinan kanal peluruhan dari nuklida yang sama; fraksi cabang adalah probabilitas relatif setiap kanal. Skema ringkas tidak menampilkan semua nuklida minor. Simbol α dan β<sup>−</sup> menyatakan partikel alfa dan peluruhan beta-minus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalur utama dapat ditulis Ac-225 —α→ Fr-221 —α→ At-217 —α→ Bi-213. Dari Bi-213: β<sup>−</sup>→ Po-213 —α→ Pb-209, atau α→ Tl-209 —β<sup>−</sup>→ Pb-209. Selanjutnya Pb-209 —β<sup>−</sup>→ Bi-209. Periksa jalur pertama: Bi-213 (Z=83) beta-minus menjadi Po-213 (Z=84), kemudian alfa menghasilkan Pb-209 (Z=82). Jalur kedua: alfa dari Bi-213 menghasilkan Tl-209 (Z=81), lalu beta-minus menghasilkan Pb-209. Nilai cabang Bi-213 bersifat tidak sama; angka sekitar 97,9% untuk kanal beta-minus dan sekitar 2,1% untuk kanal alfa merupakan nilai pendekatan yang lazim dipakai dalam skema rantai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dari 1000 peluruhan Bi-213, perkiraan jumlah pada cabang beta-minus ialah 1000×0,979≈979 dan pada cabang alfa 1000×0,021≈21; jumlahnya 1000 sesuai normalisasi cabang. Ini adalah nilai harapan, bukan jaminan hitungan tepat pada sampel kecil. Latihan: verifikasi dengan A dan Z bahwa Tl-209 beta-minus menjadi Pb-209, lalu Pb-209 beta-minus menjadi Bi-209.</p>
+<h4>Batas Cakupan</h4><p>Diagram hanya menampilkan jalur yang relevan untuk rangkaian utama serta cabang Bi-213; cabang minor, energi, dan waktu paruh setiap anak tidak dirinci. Tidak dibahas proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Subbab B memberi urutan sampai Ac-225; skema cabang ini mengantarkan pembahasan status Bi-209 pada subbab D dan dapat dianalisis secara umum dengan persamaan rantai Bateman.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menulis Bi-213 hanya meluruh melalui satu kanal; koreksi: Bi-213 mempunyai cabang alfa dan beta-minus yang berbeda, tetapi kedua jalur utama tersebut bertemu kembali pada Pb-209.</p>
+</details>
+<details>
+<summary><h3>D. Status Bi-209 sebagai nuklida kuasi-stabil (T<sub>1/2</sub> ~ 2×10<sup>19</sup> tahun)</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan kestabilan praktis Bi-209 dari kestabilan absolut dalam pengertian fisika inti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bahwa Bi-209 memiliki waktu paruh sangat panjang, tetapi bukan nuklida stabil mutlak karena mengalami peluruhan alfa. Mahasiswa dapat memperkirakan fraksi Bi-209 yang meluruh dalam interval waktu tertentu.</p>
+<h4>Poin bahasan</h4><p>Waktu paruh yang sering dibulatkan untuk Bi-209 sekitar 2×10<sup>19</sup> tahun; peluruhannya alfa menuju Tl-205; skala waktu tersebut jauh melampaui usia Bumi; karena itu Bi-209 dapat tampak stabil pada eksperimen atau pengamatan berjangka manusia, tetapi secara fisika tetap radioaktif.</p>
+<h4>Definisi &amp; notasi</h4><p>Nuklida kuasi-stabil adalah nuklida dengan laju peluruhan amat kecil pada skala waktu praktis, bukan kategori yang berarti peluruhan mustahil. λ=ln2/T<sub>1/2</sub> adalah konstanta peluruhan; A=λN ialah aktivitas dalam becquerel (Bq), yakni peluruhan per detik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk T<sub>1/2</sub>=2×10<sup>19</sup> tahun, λ≈3,47×10<sup>−20</sup> tahun<sup>−1</sup>. Fraksi yang meluruh selama interval Δt adalah 1−e<sup>−λΔt</sup>; untuk Δt≪T<sub>1/2</sub>, pendekatan 1−e<sup>−λΔt</sup>≈λΔt dapat digunakan. Ubah tahun ke detik dengan 1 tahun≈3,156×10<sup>7</sup> s bila menghitung aktivitas SI.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: selama 100 tahun, fraksi Bi-209 yang meluruh kira-kira λΔt=(ln2)(100)/(2×10<sup>19</sup>)≈3,47×10<sup>−18</sup>. Jadi dari 10<sup>18</sup> inti, nilai harapan peluruhan selama satu abad sekitar 3,5 inti, dengan asumsi waktu paruh pendekatan di atas dan tidak ada sumber atau kehilangan lain. Latihan: hitung fraksi yang meluruh selama satu juta tahun dan bandingkan dengan hasil satu abad.</p>
+<h4>Batas Cakupan</h4><p>Nilai T<sub>1/2</sub> di sini dibulatkan untuk estimasi, bukan nilai evaluasi presisi tinggi atau pembahasan ketidakpastian pengukuran. Tidak dibahas proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Subbab C menunjukkan Bi-209 sebagai anak akhir skema rantai; subbab ini melengkapi maknanya, sedangkan metode Bateman menjelaskan perubahan jumlah nuklida dalam rantai sepanjang waktu.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyebut Bi-209 benar-benar stabil karena hampir tidak meluruh pada skala geologi; koreksi: waktu paruhnya terbatas, sehingga istilah yang tepat ialah radioaktif berumur amat panjang atau kuasi-stabil.</p>
+</details>
+<details>
+<summary><h3>E. Produksi renik Np-237/U-233 dari penangkapan neutron dan peran historis seri 4n+1</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan nuklida primordial dari nuklida yang terbentuk sekunder dan menjelaskan kegunaan konseptual seri 4n+1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bahwa Np-237 dan U-233 dapat terbentuk melalui rangkaian penangkapan neutron diikuti peluruhan beta-minus, meskipun Np-237 primordial telah habis. Mahasiswa dapat membaca skema reaksi dan memahami mengapa klasifikasi berdasarkan A mod 4 berguna dalam sejarah kajian radioaktivitas.</p>
+<h4>Poin bahasan</h4><p>Penangkapan neutron menambah A satu tanpa mengubah Z; beta-minus berikutnya menaikkan Z satu tanpa mengubah A; jalur U-235(n,γ)U-236(n,γ)U-237(β<sup>−</sup>)Np-237 memperlihatkan produksi Np-237; jalur Th-232(n,γ)Th-233(β<sup>−</sup>)Pa-233(β<sup>−</sup>)U-233 menghubungkan penangkapan neutron dengan U-233; deret 4n+1 mengelompokkan nuklida menurut sisa pembagian A oleh 4.</p>
+<h4>Definisi &amp; notasi</h4><p>Notasi (n,γ) berarti inti menangkap neutron dan memancarkan foton gamma; β<sup>−</sup> menunjukkan peluruhan beta-minus. “Renik” merujuk pada jumlah yang kecil dan bergantung pada kondisi produksi, bukan suatu kadar universal. Untuk seri 4n+1, nomor massa setiap anggota idealnya memiliki bentuk A=4k+1, dengan k bilangan bulat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Skema produksi pertama: <sup>235</sup>U(n,γ)<sup>236</sup>U(n,γ)<sup>237</sup>U —β<sup>−</sup>→ <sup>237</sup>Np. Skema kedua: <sup>232</sup>Th(n,γ)<sup>233</sup>Th —β<sup>−</sup>→ <sup>233</sup>Pa —β<sup>−</sup>→ <sup>233</sup>U. Periksa A dan Z pada tiap reaksi; kemudian perhatikan bahwa alfa mengurangi A sebesar 4, sehingga kelas A mod 4 tetap. Untuk menilai jumlah yang terbentuk diperlukan fluks neutron, penampang lintang, waktu iradiasi, dan laju kehilangan; skema reaksi saja tidak menentukan konsentrasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh klasifikasi: 237=4×59+1, 233=4×58+1, dan 209=4×52+1, sehingga Np-237, U-233, dan Bi-209 termasuk kelas A mod 4 yang sama. Sebagai cek reaksi, U-237 memiliki Z=92 dan setelah β<sup>−</sup> menjadi Np-237 dengan Z=93, sementara A tetap 237. Latihan: tuliskan rantai Th-232 hingga U-233 dan verifikasi A serta Z pada setiap langkah.</p>
+<h4>Batas Cakupan</h4><p>Skema ini bersifat konseptual dan tidak memberi resep iradiasi, parameter fasilitas, hasil produksi, atau petunjuk pemisahan bahan. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Hukum peluruhan dan perubahan inti dari subbab A–D menjadi prasyarat; seri 4n+1 mengaitkan sejarah klasifikasi deret radioaktif dengan pembentukan sekunder dan peluruhan menuju nuklida berumur sangat panjang.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menganggap penangkapan neutron itu sendiri mengubah unsur; koreksi: penangkapan neutron menaikkan A saja, sedangkan perubahan unsur pada skema ini terjadi kemudian melalui peluruhan beta-minus yang menaikkan Z.</p>
+</details>
+<p><strong>Rujukan:</strong> Hukum peluruhan dan perubahan radioaktif mengikuti kerangka Rutherford–Soddy [S-2]; persamaan rantai, kesetimbangan, dan metode Bateman dirujuk pada [S-1], [S-3], dan [S-8]. Konteks seri U–Th dan ketakseimbangan radioaktif dibahas dalam [S-4], [S-5], dan [S-7]; tinjauan waktu paruh nuklida uranium dirujuk pada [S-6]. Daftar sumber yang diberikan terutama mendukung hukum umum dan konteks seri U–Th; angka serta jalur spesifik Np-237, cabang Bi-213, dan Bi-209 dalam bab ini disajikan sebagai nilai pendekatan, bukan klaim bahwa seluruh rincian tersebut dievaluasi oleh setiap rujukan.</p>
+</details>
+<details>
+<summary><h2>Bab 7: Percabangan Rantai (Branching) dan Konstanta Peluruhan Parsial</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana satu nuklida induk dapat meluruh melalui beberapa kanal, serta bagaimana probabilitas dan laju tiap kanal dihitung secara konsisten. Pembahasan dibatasi pada model peluruhan inti dan rantai U-Th; rincian struktur inti, data evaluasi lengkap, serta penerapan proteksi radiasi tidak dibahas.</p>
+<details>
+<summary><h3>A. Definisi rasio cabang (branching ratio) dan konstanta peluruhan parsial</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan cara menguraikan konstanta peluruhan total menjadi laju-laju kanal yang saling bersaing.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat membedakan konstanta peluruhan total dari konstanta parsial dan menghitung fraksi peluruhan menuju setiap kanal. Pembaca juga dapat menghubungkan fraksi tersebut dengan jumlah peluruhan yang diharapkan selama selang waktu tertentu.</p>
+<h4>Poin bahasan</h4><p>Peluruhan eksponensial dan laju total; kanal-kanal peluruhan yang bersaing; rasio cabang sebagai probabilitas bersyarat; perbedaan rasio cabang dengan fraksi nuklida pada suatu sampel.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk nuklida induk X dengan kanal i, λ_i adalah konstanta peluruhan parsial kanal i dan λ_total adalah konstanta total. Rasio cabang tak berdimensi didefinisikan b_i = λ_i/λ_total, dengan Σ_i b_i = 1 jika semua kanal yang mungkin telah dicakup. Konstanta λ bersatuan s⁻¹; waktu paruh total T₁/₂ = ln 2/λ_total.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaan induk ialah dN_X/dt = −λ_total N_X, dengan λ_total = Σ_i λ_i. Untuk tiap kanal, laju peluruhan R_i = λ_i N_X = b_i λ_total N_X. Prosedur hitung: tetapkan daftar kanal, jumlahkan konstanta parsial, lalu bagi setiap λ_i dengan λ_total; jika yang diketahui b_i dan λ_total, gunakan λ_i = b_iλ_total. Dalam interval singkat dengan N_X hampir konstan, peluang kanal i per inti kira-kira λ_iΔt; secara tepat peluang bahwa peluruhan terjadi melalui i dalam Δt adalah b_i(1 − e^(−λ_totalΔt)).</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan λ₁ = 0,70 s⁻¹ dan λ₂ = 0,30 s⁻¹. Maka λ_total = 1,00 s⁻¹, b₁ = 0,70 dan b₂ = 0,30; dari 1.000 peluruhan yang telah terjadi, nilai harapan melalui kanal 1 adalah 700. Latihan: jika λ₁ = 2,0 × 10⁻⁴ s⁻¹ dan λ₂ = 5,0 × 10⁻⁵ s⁻¹, hitung λ_total, b₁, dan T₁/₂.</p>
+<h4>Batas Cakupan</h4><p>Rumus menganggap konstanta peluruhan tidak berubah terhadap waktu dan kondisi lingkungan tidak mengubah probabilitas kanal inti. Efek korelasi, peluruhan terinduksi, serta perubahan komposisi sampel akibat proses selain peluruhan tidak dimodelkan. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Hukum peluruhan eksponensial menjadi prasyarat, sedangkan subbab B memakai λ_i dan b_i untuk mengembangkan persamaan populasi rantai bercabang (Rutherford &amp; Soddy, 1903; Krane, 1988 [S-2, S-3]).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan b_i sebagai konstanta bersatuan waktu adalah keliru; b_i tak berdimensi, sedangkan laju kanal diperoleh dari λ_i = b_iλ_total.</p>
+</details>
+<details>
+<summary><h3>B. Perluasan persamaan Bateman untuk rantai bercabang seperti Bi-214 dan Bi-212</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperluas neraca populasi Bateman ketika satu induk dapat menghasilkan lebih dari satu anak melalui kanal berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menuliskan persamaan laju untuk rantai bercabang dan memahami bagaimana suku sumber anak dibobot oleh rasio cabang. Contoh Bi-214 dan Bi-212 menunjukkan bahwa tidak semua peluruhan induk memasuki jalur yang sama.</p>
+<h4>Poin bahasan</h4><p>Sistem persamaan diferensial untuk induk dan anak; faktor b pada suku produksi anak; penjumlahan sumber jika anak yang sama dihasilkan dari beberapa prekursor; perlunya kondisi awal dan data peluruhan yang konsisten.</p>
+<h4>Definisi &amp; notasi</h4><p>N_j adalah jumlah inti nuklida j, λ_j konstanta peluruhan totalnya, dan b_{j→k} fraksi peluruhan j yang menghasilkan k. Untuk setiap induk j, Σ_k b_{j→k} = 1 bila semua kanal produk telah dimasukkan. A_j = λ_jN_j adalah aktivitas dalam Bq, dengan 1 Bq = 1 s⁻¹.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk skema X→Y→Z dengan cabang X→Y sebesar b, dN_X/dt = −λ_XN_X dan dN_Y/dt = bλ_XN_X − λ_YN_Y. Jika N_X(0)=N₀, N_Y(0)=0, dan λ_X ≠ λ_Y, maka N_Y(t)=bλ_XN₀[e^(−λ_Xt)−e^(−λ_Yt)]/(λ_Y−λ_X). Pada jaringan umum, dN_k/dt = Σ_j b_{j→k}λ_jN_j − λ_kN_k. Langkah hitung: gambar semua kanal, tetapkan koefisien cabang, tulis satu neraca untuk setiap nuklida, lalu selesaikan sistem dengan kondisi awal; bentuk matriks atau solusi numerik digunakan bila jaringan rumit.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk skema contoh X→Y→Z, ambil λ_X=0,10 s⁻¹, λ_Y=0,20 s⁻¹, b=0,60, N₀=100, dan t=10 s. Maka N_Y=0,60×0,10×100×(e⁻¹−e⁻²)/0,10 ≈ 13,96 inti. Nilai ini adalah populasi Y pada saat t, bukan jumlah kumulatif peluruhan melalui jalur Y. Latihan: gunakan rumus yang sama untuk b=0,25 dan hitung N_Y(10 s) dengan parameter lainnya tetap.</p>
+<h4>Batas Cakupan</h4><p>Contoh numerik adalah ilustrasi matematis, bukan data peluruhan Bi-214 atau Bi-212. Untuk nuklida nyata, cabang, anak, waktu paruh, dan kondisi awal harus diambil dari data evaluasi yang sesuai; pengaruh transport geokimia tidak termasuk. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Rasio cabang pada subbab A menjadi koefisien sumber, sedangkan subbab C memeriksa bahwa seluruh jalur dalam persamaan tetap memenuhi konservasi probabilitas (Bateman, 1910; Krane, 1988; MIT OCW, 2012 [S-1, S-3, S-8]).</p>
+<h4>Kesalahan umum</h4><p>Mengalikan seluruh λ_XN_X dengan satu untuk setiap anak akan menggandakan produksi; setiap suku produksi harus dikalikan b_{X→anak}, dan jumlah fraksi cabang dari X tidak boleh melebihi satu.</p>
+</details>
+<details>
+<summary><h3>C. Konservasi probabilitas dan penjumlahan jalur paralel ke produk akhir yang sama</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa percabangan membagi peluang peluruhan, tetapi tidak menciptakan probabilitas tambahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menguji kelengkapan tabel cabang melalui normalisasi dan menghitung peluang produk akhir yang dicapai lewat jalur paralel yang saling eksklusif. Pembaca juga dapat membedakan penjumlahan probabilitas jalur dengan penjumlahan aktivitas pada suatu saat.</p>
+<h4>Poin bahasan</h4><p>Normalisasi cabang pada tiap nuklida; probabilitas suatu lintasan sebagai hasil kali cabang bersyarat; penjumlahan lintasan eksklusif menuju produk yang sama; ketergantungan aktivitas pada waktu dan jumlah inti.</p>
+<h4>Definisi &amp; notasi</h4><p>Suatu lintasan P adalah urutan kanal dari induk sampai produk akhir. Jika peluang tiap langkah bersyarat adalah b₁, b₂, …, b_n, peluang lintasan tersebut adalah P(P)=∏_r b_r. Peluang produk akhir F adalah jumlah peluang lintasan-lintasan yang saling eksklusif dan berakhir di F. Istilah “eksklusif” berarti satu peristiwa peluruhan mengikuti satu jalur tertentu, bukan dua jalur sekaligus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada setiap nuklida, pastikan Σ_i b_i=1. Untuk dua jalur paralel eksklusif yang menghasilkan F, P(F)=P(P₁)+P(P₂); jika masing-masing jalur mempunyai beberapa langkah, hitung hasil kali b pada tiap jalur terlebih dahulu. Contoh skema: A→B→F dengan b_{A→B}=0,8 dan b_{B→F}=0,5, serta A→C→F dengan b_{A→C}=0,2 dan b_{C→F}=1. Maka P(F)=0,8×0,5+0,2×1=0,60. Sisa 0,40 menuju produk lain. Untuk laju produksi F pada waktu t, jumlahkan laju sumber yang relevan, misalnya R_F(t)=Σ_j b_{j→F}λ_jN_j(t), bukan sekadar menjumlahkan peluang tanpa memperhitungkan populasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan skema di atas, peluang mencapai F adalah 0,60 atau 60%, sedangkan peluang melalui jalur A→B→F sendiri adalah 0,40 atau 40%. Latihan: ubah b_{B→F} menjadi 0,75, pertahankan cabang lain, lalu hitung peluang total menuju F dan peluang menuju produk selain F.</p>
+<h4>Batas Cakupan</h4><p>Penjumlahan tersebut berlaku bagi peluang lintasan eksklusif dalam model tanpa umpan balik. Dalam rantai dengan banyak generasi, penghitungan harus mengikuti semua jalur hingga produk yang didefinisikan dan tidak boleh menghitung lintasan yang sama dua kali. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Persamaan bercabang pada subbab B menyediakan jaringan jalur, sedangkan pemeriksaan normalisasi di sini menjadi dasar untuk menilai kanal minor pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menjumlahkan cabang pada seluruh nuklida sekaligus lalu menuntut jumlahnya satu adalah keliru; normalisasi dilakukan terpisah untuk setiap induk, sementara peluang produk akhir dihitung dari lintasan-lintasan yang mengarah kepadanya.</p>
+</details>
+<details>
+<summary><h3>D. Cabang minor peluruhan beta versus alfa pada Pa-234m/Pa-234 dan Bi-214 → Tl-210</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memakai contoh peluruhan minor untuk menegaskan pentingnya membedakan mode peluruhan dan keadaan nuklir yang berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menerjemahkan skema peluruhan menjadi rasio cabang dan menafsirkan kanal kecil tanpa mengabaikannya dalam neraca. Perhatian khusus diberikan pada status isomer Pa-234m, Pa-234 keadaan dasar, dan kanal alfa Bi-214 menuju Tl-210.</p>
+<h4>Poin bahasan</h4><p>Pa-234m dan Pa-234 adalah keadaan nuklir yang berbeda; Pa-234m memiliki peluruhan beta-minus dominan dan kanal transisi isomerik yang lebih kecil; kanal alfa Bi-214 menghasilkan Tl-210; nilai cabang harus dikutip beserta identitas keadaan dan sumber datanya.</p>
+<h4>Definisi &amp; notasi</h4><p>β⁻ menyatakan peluruhan beta-minus, α peluruhan alfa, dan IT transisi isomerik. Simbol m menandai keadaan metastabil. Notasi b_α(Bi-214) berarti fraksi peluruhan Bi-214 melalui kanal alfa; nilai numeriknya bergantung pada evaluasi data yang dipakai dan tidak boleh disamakan dengan b_β.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk Bi-214, jika kanal yang dicatat ialah β⁻ menuju Po-214 dan α menuju Tl-210, maka λ_total=λ_β+λ_α, b_α=λ_α/λ_total, dan b_β=1−b_α. Laju pembentukan Tl-210 adalah R_Tl=λ_αN_Bi=b_αλ_totalN_Bi. Pada Pa-234m, buat entri terpisah bagi β⁻ dan IT menuju keadaan dasar Pa-234; jangan menyebut IT sebagai alfa. Pa-234 keadaan dasar juga harus ditulis sebagai nuklida tersendiri dengan cabang dan waktu paruhnya sendiri. Untuk angka aktual, cocokkan data terverifikasi dan pembulatan; bila hanya fraksi b yang tersedia, λ_i=b_i ln 2/T₁/₂,total.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebagai ilustrasi aritmetika, andaikan b_α(Bi-214)=2,0×10⁻⁴ dan λ_total=1,0×10⁻² s⁻¹. Maka λ_α=2,0×10⁻⁶ s⁻¹; pada N_Bi=5,0×10⁶ inti, laju pembentukan Tl-210 adalah 10 s⁻¹. Angka cabang contoh ini hanya ilustratif, bukan penetapan nilai evaluasi Bi-214. Latihan: dengan b_α tetap dan λ_total sama, hitung R_Tl untuk N_Bi=2,0×10⁷ inti.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan nilai numerik evaluasi untuk cabang Pa-234m, Pa-234, atau Bi-214 karena ringkasan sumber yang disediakan tidak mencantumkan angka cabang spesifik. Fokusnya adalah definisi kanal, arah produk, dan cara menghitung; data nuklida aktual wajib diperiksa pada evaluasi peluruhan yang dapat ditelusuri. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Konservasi probabilitas pada subbab C memastikan kanal minor tidak hilang dari normalisasi; contoh ini juga mempersiapkan pembahasan kanal ultra-langka U-238 pada subbab E (Krane, 1988; IAEA, 2003; Bourdon dkk., 2003 [S-3, S-4, S-5]).</p>
+<h4>Kesalahan umum</h4><p>Menganggap Pa-234m dan Pa-234 sebagai satu keadaan atau menyebut cabang IT Pa-234m sebagai peluruhan alfa adalah keliru; pisahkan keadaan isomerik, keadaan dasar, serta mode dan produk masing-masing.</p>
+</details>
+<details>
+<summary><h3>E. Fisi spontan U-238 sebagai kanal cabang ultra-langka</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengkuantifikasi skala kanal fisi spontan U-238 dibandingkan kanal peluruhan dominan, tanpa menganggap kanal tersebut tidak ada.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat mengubah waktu paruh fisi spontan menjadi konstanta parsial dan memperkirakan rasio cabangnya terhadap peluruhan total. Perhitungan ini memperlihatkan bahwa kanal sangat langka tetap dapat dimasukkan secara konsisten dalam model.</p>
+<h4>Poin bahasan</h4><p>Waktu paruh fisi spontan U-238 sebesar 8,09×10¹⁵ tahun; konversi tahun ke sekon; perbandingan konstanta parsial dengan konstanta total; makna peluang per peluruhan dan skala jumlah kejadian.</p>
+<h4>Definisi &amp; notasi</h4><p>T₁/₂,SF adalah waktu paruh kanal fisi spontan, λ_SF konstanta peluruhan parsial fisi spontan, dan λ_total jumlah seluruh kanal U-238. Nilai yang digunakan ialah T₁/₂,SF=8,09×10¹⁵ tahun [S-6]. Untuk perbandingan numerik, digunakan T₁/₂,total U-238 ≈4,468×10⁹ tahun sebagai nilai representatif kanal dominan alfa; nilai persisnya bergantung pada evaluasi data.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversi satuan: 1 tahun = 3,15576×10⁷ s. Maka λ_SF=ln 2/T₁/₂,SF=0,693/(8,09×10¹⁵ tahun)=8,57×10⁻¹⁷ tahun⁻¹ ≈2,72×10⁻²⁴ s⁻¹. Dengan λ_total≈ln 2/(4,468×10⁹ tahun)=1,55×10⁻¹⁰ tahun⁻¹, diperoleh b_SF≈λ_SF/λ_total≈5,52×10⁻⁷. Prosedur: samakan satuan waktu, hitung kedua konstanta dari waktu paruh, lalu bagi konstanta parsial dengan total. Nilai ini menunjukkan sekitar 5,5×10⁻⁷ dari peluruhan U-238 melalui SF dalam model tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 10⁶ peluruhan U-238, nilai harapan kejadian fisi spontan adalah 10⁶×5,52×10⁻⁷≈0,552 kejadian; ini nilai rata-rata, bukan jaminan muncul tepat satu kejadian. Latihan: hitung nilai harapan kejadian SF dalam 10⁸ peluruhan dengan rasio cabang yang sama, lalu nyatakan mengapa hasilnya bukan bilangan kejadian yang pasti.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan menggunakan waktu paruh yang diberikan dan nilai representatif U-238 untuk kanal total; karena kanal lain turut berkontribusi, hasil rasio merupakan pendekatan pada skala yang ditunjukkan. Produk fisi, distribusi massa, dan spektrum partikel tidak dibahas, demikian pula proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Definisi rasio cabang pada subbab A dan normalisasi pada subbab C memungkinkan kanal SF dimasukkan sebagai salah satu suku kecil dalam jaringan peluruhan U-238 (IAEA/INIS; IAEA, 2008 [S-6, S-8]).</p>
+<h4>Kesalahan umum</h4><p>Membagi waktu paruh SF dengan waktu paruh total untuk memperoleh rasio cabang adalah keliru; rasio yang benar ialah λ_SF/λ_total, sehingga untuk waktu paruh kanal yang jauh lebih panjang rasionya sangat kecil.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 8: Kesetimbangan Sekuler (Secular Equilibrium)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pendekatan kesetimbangan pada rantai peluruhan ketika induk meluruh jauh lebih lambat daripada anaknya. Pembahasan mengasumsikan sistem tertutup, jumlah atom dapat diperlakukan secara kontinu, dan tidak ada pemisahan kimia atau masukan nuklida dari luar kecuali dinyatakan lain.</p>
+<details>
+<summary><h3>A. Syarat asimtotik λ₁ ≪ λ₂ dan penaksiran faktor (1 − e<sup>−λ₂t</sup>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah asal-usul pendekatan bahwa aktivitas anak mendekati aktivitas induk secara eksponensial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan pendekatan kesetimbangan sekuler dari persamaan peluruhan induk–anak dan menetapkan kapan faktor 1 − e<sup>−λ₂t</sup> layak digunakan. Pembaca membedakan pendekatan ini dari solusi eksak Bateman.</p>
+<h4>Poin bahasan</h4><p>Persamaan laju untuk pasangan induk–anak; peran syarat λ₁ ≪ λ₂; pengaruh jumlah anak awal; makna galat pendekatan dan waktu karakteristik.</p>
+<h4>Definisi &amp; notasi</h4><p>N₁ dan N₂ ialah jumlah atom induk dan anak; λ₁ dan λ₂ ialah konstanta peluruhan dalam s⁻¹; Aᵢ = λᵢNᵢ ialah aktivitas dalam Bq. Waktu paruh T₁/₂ = ln 2/λ. Diasumsikan tiap peluruhan induk menghasilkan satu anak yang ditinjau, tanpa cabang atau kehilangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk N₂(0)=0, N₁(t)=N₁(0)e<sup>−λ₁t</sup> dan dN₂/dt=λ₁N₁−λ₂N₂. Solusi eksak memberi A₂/A₁ = [λ₂/(λ₂−λ₁)]{1−e<sup>−(λ₂−λ₁)t</sup>}. Jika λ₁/λ₂ ≪ 1 dan λ₁t ≪ 1 selama pembentukan, maka A₂/A₁ ≈ 1−e<sup>−λ₂t</sup>. Faktor pendekatan itu menyatakan bagian menuju nilai asimtotik yang telah tercapai; untuk memperkirakan sisa selisih gunakan e<sup>−λ₂t</sup>. Jika N₂(0) ≠ 0, solusi harus menyertakan peluruhan anak awal, yakni suku A₂(0)e<sup>−λ₂t</sup> dalam aktivitas.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil anak dengan T₁/₂=10 hari dan induk yang meluruh sangat lambat dibandingkan anak. Setelah 30 hari, t=3T₁/₂ sehingga A₂/A₁≈1−2⁻³=0,875: sekitar 87,5% nilai kesetimbangan. Latihan: hitung fraksi pendekatan setelah 5T₁/₂ anak, lalu nyatakan sisa selisih dalam persen.</p>
+<h4>Batas Cakupan</h4><p>Model ini mengabaikan cabang peluruhan, umpan balik, perubahan kimia, dan perpindahan materi. Ia bukan model untuk menafsirkan laju dosis atau menetapkan langkah proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum peluruhan eksponensial; hasilnya menjadi dasar kesamaan aktivitas dan penghitungan waktu pada subbab B–C [S-1][S-2][S-3].</p>
+<h4>Kesalahan umum</h4><p>Menganggap faktor 1−e<sup>−λ₂t</sup> sebagai solusi eksak untuk semua λ₁; koreksinya adalah memakai eksponen λ₂−λ₁ serta faktor λ₂/(λ₂−λ₁) pada solusi eksak.</p>
+</details>
+<details>
+<summary><h3>B. Kesamaan aktivitas A₁ = A₂ = … = Aₙ dan hubungan massa–waktu paruh</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah arti kesamaan aktivitas dalam rantai dan cara menghubungkannya dengan jumlah atom serta massa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan kesamaan aktivitas sebagai kesamaan laju transformasi, bukan kesamaan jumlah atom atau massa. Pembaca menghitung rasio jumlah atom dan massa pada dua anggota rantai yang berada dalam kesetimbangan.</p>
+<h4>Poin bahasan</h4><p>Definisi aktivitas setiap anggota; kesetimbangan induk–anak dan rantai; rasio jumlah atom dari konstanta peluruhan; konversi jumlah atom menjadi massa.</p>
+<h4>Definisi &amp; notasi</h4><p>Aᵢ=λᵢNᵢ adalah laju peluruhan dalam Bq (s⁻¹); Nᵢ ialah jumlah atom; mᵢ ialah massa dalam kg; Mᵢ ialah massa molar dalam kg mol⁻¹; N<sub>A</sub> ialah konstanta Avogadro. Kesamaan aktivitas berlaku sebagai pendekatan untuk anggota rantai yang terhubung dan telah mencapai keadaan tunak relatif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk dua anggota yang aktivitasnya sama, A₁=A₂, sehingga N₁λ₁=N₂λ₂ dan N₂/N₁=λ₁/λ₂=T₁/₂,₂/T₁/₂,₁. Dengan mᵢ=NᵢMᵢ/N<sub>A</sub>, diperoleh m₂/m₁=(M₂/M₁)(λ₁/λ₂)=(M₂/M₁)(T₁/₂,₂/T₁/₂,₁). Dalam rantai ideal pada kesetimbangan sekuler, A₁≈A₂≈…≈Aₙ; tanda ≈ penting karena rasio eksak untuk pasangan sederhana dapat berbeda sedikit dari satu. Untuk menghitung massa, tentukan aktivitas bersama, hitung Nᵢ=A/λᵢ, lalu ubah Nᵢ ke massa dengan Mᵢ/N<sub>A</sub>.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika dua nuklida memiliki aktivitas sama, T₁/₂,₁=1000 tahun dan T₁/₂,₂=10 hari, maka N₂/N₁=10/(1000×365,25)=2,74×10⁻⁵. Karena massa molar keduanya berorde sama, rasio massanya juga berorde 10⁻⁵, bukan satu. Latihan: untuk aktivitas bersama 1,00 kBq dan T₁/₂=10 hari, hitung N anak menggunakan λ=ln2/T₁/₂ dalam sekon.</p>
+<h4>Batas Cakupan</h4><p>Kesamaan aktivitas tidak dapat diasumsikan bila rantai terputus, sistem terbuka, atau belum cukup waktu berlalu. Pembahasan hanya mencakup neraca nuklida, bukan penilaian paparan atau proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Gunakan pendekatan waktu pada subbab A sebelum menerapkan rasio Aᵢ dan Nᵢ ini pada rantai alam di subbab D–E [S-1][S-3].</p>
+<h4>Kesalahan umum</h4><p>Menyamakan aktivitas dengan massa; koreksinya adalah memakai A=λN dan memperhitungkan waktu paruh serta massa molar tiap nuklida.</p>
+</details>
+<details>
+<summary><h3>C. Waktu pencapaian 90%, 99%, dan 99,9% kesetimbangan sekuler</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menentukan waktu pendekatan berdasarkan waktu paruh anak, dengan menyatakan asumsi yang diperlukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah persentase pencapaian menjadi kelipatan waktu paruh anak menggunakan solusi pendekatan. Pembaca juga mengenali bahwa persentase tersebut bukan waktu universal bagi setiap pasangan radionuklida.</p>
+<h4>Poin bahasan</h4><p>Definisi fraksi pencapaian; penyelesaian persamaan eksponensial; nilai untuk 90%, 99% dan 99,9%; syarat penggunaan dalam rantai nyata.</p>
+<h4>Definisi &amp; notasi</h4><p>f ialah fraksi aktivitas anak relatif terhadap nilai kesetimbangan pendekatan, dengan 0≤f&lt;1; t ialah waktu dalam satuan waktu yang sama dengan T₁/₂,₂. Berlaku N₂(0)=0 dan λ₁≪λ₂, serta aktivitas induk hampir konstan selama pembentukan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dari f≈1−e<sup>−λ₂t</sup>, diperoleh t=−ln(1−f)/λ₂ dan t/T₁/₂,₂=−log₂(1−f). Untuk 90%, t=3,322T₁/₂,₂; untuk 99%, t=6,644T₁/₂,₂; untuk 99,9%, t=9,966T₁/₂,₂. Langkah hitung: pilih f, evaluasi −log₂(1−f), lalu kalikan dengan waktu paruh anak. Pada solusi eksak pasangan sederhana, gunakan λ₂−λ₁ sebagai konstanta eksponen; perubahan aktivitas induk dan faktor pengali eksak juga harus diperhitungkan jika ketelitian tinggi diperlukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk anak dengan T₁/₂=5,75 tahun, waktu pendekatan 99% ialah 6,644×5,75=38,2 tahun. Nilai ini adalah waktu menuju 99% pada model induk konstan, bukan jaminan bahwa seluruh rantai alam mencapai kesetimbangan dalam waktu tersebut. Latihan: hitung waktu 90% dan 99,9% untuk anak dengan T₁/₂=2,00 hari.</p>
+<h4>Batas Cakupan</h4><p>Kelipatan di atas tidak mencakup waktu penyiapan sampel, gangguan kimia, atau ketidakseimbangan awal. Ia bukan panduan keselamatan maupun waktu tunggu untuk menangani bahan radioaktif.</p>
+<h4>Keterkaitan</h4><p>Persamaan pada subbab A menyediakan modelnya, sedangkan subbab D menilai apakah skala waktu radionuklida alam sesuai dengan pendekatan ini [S-1][S-3].</p>
+<h4>Kesalahan umum</h4><p>Menggunakan 3,322 waktu paruh induk untuk 90%; koreksinya ialah memakai waktu paruh anak karena λ₂ mengendalikan laju pendekatan.</p>
+</details>
+<details>
+<summary><h3>D. Aplikasi pada sistem U-238/Th-234, U-238/Ra-226, dan Th-232/Ra-228</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menguji syarat kesetimbangan pada contoh rantai alam, bukan menyatakan bahwa setiap sampel alam selalu setimbang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan rasio waktu paruh dengan pendekatan kesetimbangan pada tiga pasangan nuklida. Pembaca membedakan pasangan berurutan dari pasangan yang dipisahkan oleh banyak tahap peluruhan.</p>
+<h4>Poin bahasan</h4><p>U-238 menuju Th-234; posisi Ra-226 di dalam seri U-238; Th-232 menuju Ra-228; pengaruh sistem tertutup dan ketidakseimbangan geokimia.</p>
+<h4>Definisi &amp; notasi</h4><p>U-238, Th-234, Ra-226, Th-232, dan Ra-228 menyatakan nuklida dengan nomor massa sesuai notasinya; T₁/₂ menyatakan waktu paruh. Nilai acuan yang relevan berorde T₁/₂(U-238)=4,47×10⁹ tahun, T₁/₂(Th-234)=24,1 hari, T₁/₂(Ra-226)=1,60×10³ tahun, T₁/₂(Th-232)=1,40×10¹⁰ tahun, dan T₁/₂(Ra-228)=5,75 tahun [S-3][S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pasangan berurutan yang induknya sangat panjang umur, uji rasio λ₁/λ₂=T₁/₂,₂/T₁/₂,₁ dan gunakan waktu pembentukan dari subbab C. U-238→Th-234 memenuhi syarat tersebut dengan sangat baik; jika Th-234 mula-mula tidak ada, model memberi sekitar 6,64×24,1=160 hari untuk pendekatan 99%, dengan asumsi U-238 hampir konstan. Th-232→Ra-228 juga merupakan pasangan berurutan dengan kontras waktu paruh besar; pendekatan 99% memerlukan sekitar 6,64×5,75=38,2 tahun pada model yang sama. Ra-226 bukan anak langsung U-238: ia dicapai melalui beberapa anggota antara, termasuk Rn-222. Karena itu kesetimbangan U-238/Ra-226 tidak boleh dihitung memakai satu konstanta λ anak seolah-olah pasangan langsung; distribusi waktunya mengikuti persamaan rantai Bateman dan riwayat sistem. Pelarutan, pengendapan, emanasi radon, atau pemisahan unsur dapat mengubah rasio aktivitas alami [S-1][S-5][S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sampel tertutup yang baru dipisahkan secara kimia dari Ra-228, dengan Th-232 tetap ada, memerlukan kira-kira 38 tahun untuk mencapai 99% aktivitas Ra-228 menurut pendekatan induk konstan. Perhitungan tidak menyatakan bahwa aktivitas semua anggota seri Th-232 juga telah mencapai keadaan tunak. Latihan: jelaskan mengapa rumus pasangan langsung tidak cukup untuk menentukan waktu pemulihan aktivitas Ra-226 setelah pemisahan kimia.</p>
+<h4>Batas Cakupan</h4><p>Nilai waktu paruh adalah nilai acuan dan waktu pemulihan aktual bergantung pada kondisi awal, cabang, serta perpindahan unsur. Contoh ini tidak menilai bahaya, dosis, atau proteksi radiasi [S-4][S-7].</p>
+<h4>Keterkaitan</h4><p>Gunakan hubungan waktu paruh dan aktivitas dari subbab B–C bersama solusi rantai Bateman untuk menafsirkan data seri U–Th [S-1][S-5][S-8].</p>
+<h4>Kesalahan umum</h4><p>Menganggap U-238 dan Ra-226 pasangan induk–anak langsung; koreksinya adalah memasukkan seluruh nuklida antara dan memperhitungkan kemungkinan disekuilibrium.</p>
+</details>
+<details>
+<summary><h3>E. Implikasi penghitungan aktivitas total seri 14 nuklida U-238 dan 10 nuklida Th-232</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan jumlah aktivitas seluruh anggota seri dari aktivitas satu radionuklida induk, dengan memperjelas asumsi penghitungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung aktivitas total secara konsisten saat setiap anggota rantai menyumbang peluruhan. Pembaca memahami kapan pendekatan 14A atau 10A sah digunakan dan mengapa aktivitas total dapat jauh berbeda dari aktivitas induk.</p>
+<h4>Poin bahasan</h4><p>Penjumlahan aktivitas anggota; pendekatan aktivitas bersama; arti hitungan 14 dan 10 nuklida radioaktif; cabang, anggota stabil, dan penyimpangan dari kesetimbangan.</p>
+<h4>Definisi &amp; notasi</h4><p>A<sub>tot</sub> ialah jumlah aktivitas seluruh nuklida radioaktif yang dimasukkan, dalam Bq; A ialah aktivitas acuan induk atau aktivitas bersama pendekatan. Dalam konvensi bab ini, “14 nuklida seri U-238” dan “10 nuklida seri Th-232” berarti anggota radioaktif yang dihitung, bukan nuklida stabil akhir Pb-206 dan Pb-208.</p>
+<h4>Rumus &amp; prosedur</h4><p>Secara umum A<sub>tot</sub>=ΣᵢAᵢ=ΣᵢλᵢNᵢ, dengan penjumlahan hanya atas nuklida radioaktif yang ditetapkan dalam batas hitung. Jika terdapat n anggota radioaktif dan semuanya memiliki aktivitas kira-kira A, maka A<sub>tot</sub>≈nA: pendekatan seri U-238 memberi sekitar 14A, sedangkan seri Th-232 memberi sekitar 10A. Nilai tersebut adalah penjumlahan aktivitas, bukan aktivitas satu peluruhan induk dan bukan energi yang dilepas. Untuk kondisi nyata, susun daftar anggota serta cabangnya, tentukan Aᵢ dari data atau model Bateman, lalu jumlahkan; hindari menghitung anggota stabil dan hindari menghitung ulang nuklida cabang yang sama. Penyimpangan akibat pemisahan geokimia membuat Aᵢ tidak sama, sehingga faktor n tidak boleh diterapkan tanpa verifikasi [S-1][S-4][S-5][S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika untuk estimasi ideal seri U-238 aktivitas acuan A=100 Bq dan 14 anggota radioaktif masing-masing dianggap beraktivitas 100 Bq, maka A<sub>tot</sub>≈14×100=1,40×10³ Bq. Jika satu anggota ternyata hanya 20 Bq sementara 13 lainnya masing-masing 100 Bq, jumlahnya menjadi 1.320 Bq, bukan 1.400 Bq. Latihan: dengan asumsi semua anggota radioaktif seri Th-232 beraktivitas 25 Bq, hitung perkiraan aktivitas total dan sebutkan dua kondisi yang dapat menggugurkan pendekatan tersebut.</p>
+<h4>Batas Cakupan</h4><p>Jumlah 14 dan 10 merupakan konvensi cakupan yang dinyatakan di sini; tabel nuklida atau tujuan pengukuran yang berbeda dapat memakai batas hitung berbeda. A<sub>tot</sub> tidak langsung menyatakan besar dosis maupun risiko, dan bab ini tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Penjumlahan memerlukan hubungan A=λN dari subbab B serta pemeriksaan kesetimbangan rantai dan disekuilibrium geokimia dari subbab D [S-3][S-4][S-5].</p>
+<h4>Kesalahan umum</h4><p>Menyebut A<sub>tot</sub>≈14A sebagai nilai universal untuk setiap bijih uranium; koreksinya adalah menjumlahkan aktivitas anggota yang benar-benar ada dan memeriksa kesetimbangannya.</p>
+</details>
+<details>
+<summary><h3>F. Uji sensitivitas waktu pencapaian kesetimbangan sekuler pada seri U-238</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengkuantifikasi seberapa cepat masing-masing nuklida anak mencapai 90%, 99%, dan 99,9% aktivitas induk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan durasi penutupan minimum suatu sampel geologi atau bijih agar asumsi kesetimbangan sekuler sah secara kuantitatif [S-3], [S-8].</p>
+<h4>Poin bahasan</h4><p>Ambang k = t / T1/2,anak = -ln(1 - f)/ln(2); perbandingan Th-234 (24,1 hari), Rn-222 (3,82 hari), Ra-226 (1.600 tahun), dan U-234 (2,454x10^5 tahun); implikasi bagi penyiapan sampel tertutup [S-3], [S-6], [S-8].</p>
+<h4>Definisi &amp; notasi</h4><p>f = A_anak / A_induk fraksi kesetimbangan (0 &lt; f &lt; 1); t_eq waktu pencapaian fraksi f; T1/2,anak waktu paruh anak terlama pada sub-rantai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dari f = 1 - exp(-lambda_2 * t_eq) diperoleh t_eq = -T1/2,anak * ln(1 - f) / ln(2). Untuk f = 0,90 diperlukan 3,32*T1/2; f = 0,99 memerlukan 6,64*T1/2; f = 0,999 memerlukan 9,97*T1/2 [S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk pasangan Ra-226/Rn-222 (T1/2 Rn-222 = 3,8235 hari), pencapaian 99% kesetimbangan memerlukan 6,644 * 3,8235 = 25,4 hari, sedangkan 95% memerlukan 4,322 * 3,8235 = 16,5 hari. Latihan: hitung t_eq (f=0,99) bagi pasangan U-238/Th-234 (T1/2 = 24,1 hari) dan Th-230/U-234 (T1/2 Th-230 = 7,54x10^4 tahun).</p>
+<h4>Batas Cakupan</h4><p>Asumsi sistem tertutup penuh tanpa kebocoran gas atau pelindian kimia; tidak membahas aspek desain ruang penyimpanan limbah radiologis.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 8 subbab A–E dan menjadi dasar protokol penyegelan sampel spektrometri gamma di Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan aturan praktis 5 waktu paruh (f = 96,9%) untuk klaim ketelitian 1%, padahal diperlukan minimal 6,64 waktu paruh.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 9: Kesetimbangan Transien dan Rezim Tanpa Kesetimbangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan aktivitas induk–anak dalam rantai peluruhan ketika laju peluruhan keduanya berbeda, dengan perhatian pada syarat, skala waktu, dan batas pendekatan kesetimbangan. Pembahasan dibatasi pada model peluruhan berurutan dua nuklida dan penerapannya secara konseptual pada rantai panjang; percabangan hanya disebut sebagai batas model, bukan dianalisis rinci.</p>
+<details>
+<summary><h3>A. Syarat kesetimbangan transien dan rasio aktivitas</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah memperoleh rasio aktivitas induk–anak pada kesetimbangan transien dan membedakannya dari kesetimbangan sekuler.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan syarat kesetimbangan transien dari persamaan Bateman untuk rantai dua anggota, P → D. Menghitung rasio aktivitas akhir dan mengenali bahwa rasio itu tidak harus tepat satu.</p>
+<h4>Poin bahasan</h4><p>Peluruhan induk berorde pertama; produksi anak oleh peluruhan induk dan peluruhan anak sendiri; syarat λ<sub>1</sub> &lt; λ<sub>2</sub>; rasio aktivitas transien lebih besar daripada satu untuk produksi berurutan tanpa cabang.</p>
+<h4>Definisi &amp; notasi</h4><p>Indeks 1 menyatakan induk P dan indeks 2 menyatakan anak D. λ<sub>i</sub> adalah konstanta peluruhan dalam s<sup>−1</sup>, T<sub>1/2,i</sub> adalah waktu paruh dalam s, N<sub>i</sub> jumlah inti, dan A<sub>i</sub>=λ<sub>i</sub>N<sub>i</sub> aktivitas dalam Bq. Hubungan λ=ln2/T<sub>1/2</sub> berlaku untuk peluruhan eksponensial.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk cabang tunggal dengan induk awal N<sub>10</sub> dan anak awal nol, N<sub>1</sub>=N<sub>10</sub>e<sup>−λ₁t</sup> dan N<sub>2</sub>=λ<sub>1</sub>N<sub>10</sub>(e<sup>−λ₁t</sup>−e<sup>−λ₂t</sup>)/(λ<sub>2</sub>−λ<sub>1</sub>). Maka A<sub>2</sub>/A<sub>1</sub>=[λ<sub>2</sub>/(λ<sub>2</sub>−λ<sub>1</sub>)][1−e<sup>−(λ₂−λ₁)t</sup>]. Bila λ<sub>1</sub>&lt;λ<sub>2</sub> dan komponen transien telah meluruh, A<sub>2</sub>/A<sub>1</sub>→λ<sub>2</sub>/(λ<sub>2</sub>−λ<sub>1</sub>). Hitung λ dari waktu paruh dalam satuan seragam, lalu evaluasi rasio; jangan menyamakan aktivitas dengan jumlah inti.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil T<sub>1/2,1</sub>=10 hari dan T<sub>1/2,2</sub>=2 hari. Rasio akhir =1/[1−(T<sub>2</sub>/T<sub>1</sub>)]=1/(1−0,2)=1,25. Pada t=10 hari, faktor transien e<sup>−(λ₂−λ₁)t</sup>=0,0625, sehingga A<sub>2</sub>/A<sub>1</sub>=1,25×0,9375=1,172 (pembulatan). Latihan: untuk T<sub>1/2,1</sub>=8 hari dan T<sub>1/2,2</sub>=4 hari, hitung rasio aktivitas akhir dan jelaskan apakah pendekatan sekuler cukup dekat.</p>
+<h4>Batas Cakupan</h4><p>Hasil di atas mengandaikan peluruhan berurutan, laju konstan, dan anak awal nol; anak yang sudah ada menambahkan suku solusi yang bergantung pada kondisi awal. Tidak dibahas koreksi percabangan, perubahan kimia, atau proteksi radiasi. (rujukan: [S-1], [S-3]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum peluruhan eksponensial dan persamaan Bateman; subbab B menerapkan hasil pada pasangan nuklida nyata dan membandingkan koreksi terhadap limit sekuler.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menetapkan A<sub>2</sub>=A<sub>1</sub> untuk setiap keadaan setimbang. Koreksi: pada kesetimbangan transien rasio umumnya λ<sub>2</sub>/(λ<sub>2</sub>−λ<sub>1</sub>), sedangkan nilai satu hanya limit pendekatan sekuler ketika λ<sub>1</sub>/λ<sub>2</sub> sangat kecil.</p>
+</details>
+<details>
+<summary><h3>B. Ra-228/Ac-228 dan Pb-212/Bi-212 dibandingkan dengan rezim sekuler</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menafsirkan dua pasangan dalam seri torium sebagai contoh koreksi transien yang dapat kecil tetapi terukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan waktu paruh pasangan Ra-228/Ac-228 dan Pb-212/Bi-212 untuk memperkirakan rasio aktivitas ideal. Menjelaskan mengapa penyebutan “kesetimbangan” pada pasangan dengan anak jauh lebih cepat sering merupakan pendekatan sekuler.</p>
+<h4>Poin bahasan</h4><p>Ra-228 memiliki waktu paruh sekitar 5,75 tahun dan Ac-228 sekitar 6,15 jam; Pb-212 sekitar 10,64 jam dan Bi-212 sekitar 60,6 menit; kedua pasangan memenuhi λ<sub>induk</sub>&lt;λ<sub>anak</sub>; rasio transien mendekati satu tetapi berbeda secara terbatas.</p>
+<h4>Definisi &amp; notasi</h4><p>Dipakai T<sub>1/2,1</sub> untuk waktu paruh induk dan T<sub>1/2,2</sub> untuk anak, serta r=T<sub>1/2,2</sub>/T<sub>1/2,1</sub>. Dalam model dua anggota, rasio aktivitas transien akhir adalah 1/(1−r), dengan asumsi cabang tunggal dan kondisi awal yang sesuai. Angka waktu paruh dibulatkan untuk tujuan estimasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah semua waktu paruh ke satuan sama, hitung r, lalu gunakan A<sub>2</sub>/A<sub>1</sub>=1/(1−r). Untuk Ra-228/Ac-228, T<sub>1/2,1</sub>≈5,75×365,25×24=50.406 jam; r≈6,15/50.406=1,22×10<sup>−4</sup>, sehingga rasionya ≈1,00012. Untuk Pb-212/Bi-212, r≈1,01/10,64=0,0949, sehingga rasionya ≈1,105. Nilai satu merupakan limit sekuler, bukan hasil eksak untuk r yang tidak nol.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan angka di atas, jika aktivitas Ra-228 adalah 1,00 kBq setelah keadaan transien mereda, model ideal memberi A(Ac-228)≈1,00012 kBq, praktis sama pada ketelitian tiga angka penting. Jika aktivitas Pb-212 adalah 1,00 kBq, model memberi A(Bi-212)≈1,105 kBq, yaitu sekitar 10,5% lebih tinggi. Latihan: hitung perubahan persen dari satu untuk kedua pasangan dan tentukan pasangan yang lebih layak disebut sekuler.</p>
+<h4>Batas Cakupan</h4><p>Estimasi menganggap pasangan dua anggota terisolasi secara kinetik; rantai sebenarnya memiliki anggota lain dan Bi-212 memiliki kanal peluruhan bercabang. Karena itu angka rasio adalah ilustrasi model, bukan pengganti evaluasi lengkap rantai atau pengukuran. (rujukan: [S-1], [S-3]).</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan rumus dan subbab ini menunjukkan besar koreksi nyata; subbab C membalik urutan konstanta peluruhan untuk menjelaskan keadaan ketika anak lebih lambat daripada induk.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyatakan kedua pasangan memiliki rasio tepat satu karena anaknya lebih cepat meluruh. Koreksi: rasio tepat satu hanya limit r→0; Pb-212/Bi-212, misalnya, memiliki koreksi ideal sekitar 10,5%.</p>
+</details>
+<details>
+<summary><h3>C. Rezim tanpa kesetimbangan: induk meluruh lebih cepat</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah kasus λ<sub>1</sub>&gt;λ<sub>2</sub>, ketika anak yang lebih lambat dapat mendominasi aktivitas setelah induk berkurang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan rezim ini dari kesetimbangan transien dan sekuler. Menafsirkan evolusi rasio aktivitas tanpa menganggap adanya rasio tetap yang dicapai setelah transien.</p>
+<h4>Poin bahasan</h4><p>Induk memiliki waktu paruh lebih pendek daripada anak; produksi anak dapat berlanjut hanya selama induk masih ada; anak yang terbentuk kemudian meluruh lebih lambat; rasio aktivitas dapat meningkat tanpa batas dalam model matematis karena penyebutnya menuju nol lebih cepat.</p>
+<h4>Definisi &amp; notasi</h4><p>λ<sub>1</sub>&gt;λ<sub>2</sub> ekuivalen dengan T<sub>1/2,1</sub>&lt;T<sub>1/2,2</sub>. “Anak dominan” di sini berarti aktivitas anak melebihi aktivitas induk pada waktu pengamatan tertentu, bukan bahwa jumlah anak selalu lebih besar atau bahwa anak terus diproduksi. Aktivitas tetap dinyatakan dalam Bq.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk N<sub>2</sub>(0)=0, persamaan Bateman tetap memberi A<sub>2</sub>/A<sub>1</sub>=[λ<sub>2</sub>/(λ<sub>2</sub>−λ<sub>1</sub>)][1−e<sup>−(λ₂−λ₁)t</sup>]. Karena λ<sub>2</sub>−λ<sub>1</sub>&lt;0, bentuk yang setara dan lebih mudah ditafsirkan ialah [λ<sub>2</sub>/(λ<sub>1</sub>−λ<sub>2</sub>)][e<sup>(λ₁−λ₂)t</sup>−1]. Tentukan waktu saat A<sub>2</sub>=A<sub>1</sub> dengan menyelesaikan rasio sama dengan satu; sebelum waktu itu induk dapat dominan, sesudahnya anak dominan. Tidak ada nilai asimtotik tetap untuk rasio tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan T<sub>1/2,1</sub>=2 hari dan T<sub>1/2,2</sub>=10 hari. Maka λ<sub>1</sub>=0,3466 hari<sup>−1</sup> dan λ<sub>2</sub>=0,06931 hari<sup>−1</sup>. Pada t=2 hari, rasio aktivitas =0,06931/0,2773×(e<sup>0,5545</sup>−1)≈0,25×0,741=0,185; induk masih dominan. Pada t=6 hari, rasio ≈0,25×(e<sup>1,664</sup>−1)≈1,07; anak telah sedikit dominan. Latihan: gunakan persamaan rasio untuk memperkirakan waktu saat aktivitas anak menyamai aktivitas induk pada pasangan ini.</p>
+<h4>Batas Cakupan</h4><p>Model mengabaikan pasokan dari anggota sebelumnya, percabangan, dan anak awal yang tidak nol. Rasio yang membesar tidak berarti aktivitas anak tak terbatas: aktivitas absolut kedua anggota akhirnya turun menuju nol; proteksi radiasi tidak dibahas. (rujukan: [S-1], [S-3]).</p>
+<h4>Keterkaitan</h4><p>Subbab A memberi solusi umum dua anggota; subbab ini menjadi dasar untuk memahami rantai panjang yang dapat memuat sekaligus anggota cepat dan anggota lambat pada skala waktu berbeda.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menerapkan rasio transien λ<sub>2</sub>/(λ<sub>2</sub>−λ<sub>1</sub>) seolah-olah merupakan keadaan akhir ketika λ<sub>1</sub>&gt;λ<sub>2</sub>. Koreksi: bentuk itu bukan rasio positif asimtotik; gunakan solusi bergantung waktu dan sadari bahwa tidak ada kesetimbangan transien stabil dalam kasus ini.</p>
+</details>
+<details>
+<summary><h3>D. Pencampuran rezim dalam rantai panjang: bottleneck multi-skala waktu</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menjelaskan mengapa satu rantai panjang dapat memperlihatkan rezim berbeda pada pasangan yang berlainan dan mengapa perubahan komposisi sering dikendalikan tahap lambat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca rantai sebagai rangkaian skala waktu, bukan sebagai satu kesetimbangan global. Mengidentifikasi bottleneck kinetik dan memperkirakan waktu tunggu untuk mencapai keadaan kuasi-setimbang lokal.</p>
+<h4>Poin bahasan</h4><p>Setiap pasangan berurutan memiliki rasio λ tersendiri; tahap dengan waktu paruh panjang dapat membatasi laju pasokan ke anggota berikut; anak yang cepat dapat mendekati kuasi-kesetimbangan lokal sementara anggota lain masih berubah; perpindahan, kehilangan kimia, atau percabangan dapat memutus hubungan aktivitas.</p>
+<h4>Definisi &amp; notasi</h4><p>Rantai n anggota ditulis 1→2→…→n dengan konstanta λ<sub>i</sub>. Untuk tahap i, skala peluruhan intrinsik adalah τ<sub>i</sub>=1/λ<sub>i</sub>; “bottleneck” adalah tahap yang pasokan atau waktu relaksasinya paling membatasi evolusi bagian hilir. Kesetimbangan lokal merujuk pada subset yang telah mengikuti perubahan induk setempat, bukan kesetimbangan seluruh rantai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Persamaan rantai ideal adalah dN<sub>1</sub>/dt=−λ<sub>1</sub>N<sub>1</sub> dan dN<sub>i</sub>/dt=λ<sub>i−1</sub>N<sub>i−1</sub>−λ<sub>i</sub>N<sub>i</sub> untuk i≥2 pada cabang tunggal. Untuk setiap pasangan, bandingkan r<sub>i</sub>=T<sub>1/2,i</sub>/T<sub>1/2,i−1</sub>: r<sub>i</sub>≪1 mendukung pendekatan sekuler lokal, 0&lt;r<sub>i</sub>&lt;1 memberi koreksi transien, dan r<sub>i</sub>&gt;1 menandai induk yang lebih cepat. Susun τ<sub>i</sub>, identifikasi tahap lambat, lalu evaluasi apakah waktu pengamatan cukup panjang dibanding waktu relaksasi tahap yang diamati.</p>
+<h4>Contoh &amp; latihan</h4><p>Pertimbangkan rantai ilustratif dengan T<sub>1/2</sub> berturut-turut 100 hari, 1 hari, 20 hari, dan 0,1 hari. Pasangan pertama→kedua memiliki r=0,01 dan rasio transien ideal ≈1,010, mendekati sekuler; pasangan kedua→ketiga memiliki r=20 sehingga induk lebih cepat dan tidak ada rasio transien tetap; pasangan ketiga→keempat memiliki r=0,005 dan rasio ideal ≈1,005. Jadi, satu rantai mencampur rezim, sementara tahap 20 hari dapat menjadi kendala pasokan menuju anggota berikutnya. Latihan: tentukan pasangan mana yang dapat diperlakukan sekuler dengan toleransi koreksi 2% dan sebutkan asumsi yang diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini bersifat ilustratif dan tidak mewakili nilai waktu paruh rantai nuklida tertentu. Persamaan mengasumsikan sistem tertutup dan cabang tunggal; model lingkungan, mobilitas unsur, serta proteksi radiasi tidak termasuk. (rujukan: [S-1], [S-3]).</p>
+<h4>Keterkaitan</h4><p>Subbab C menjelaskan satu pasangan tanpa kesetimbangan; subbab ini memperluasnya ke rantai, sedangkan subbab E merangkum diagnosis rezim melalui rasio waktu paruh.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyimpulkan bahwa seluruh rantai berada dalam kesetimbangan sekuler karena satu pasangan berdekatan mempunyai rasio waktu paruh kecil. Koreksi: uji setiap tahap dan kondisi sistem; kesetimbangan pada satu pasangan tidak otomatis merambat ke seluruh rantai.</p>
+</details>
+<details>
+<summary><h3>E. Uji diagnostik batas sekuler, transien, dan disekuilibrium</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah memakai rasio waktu paruh sebagai penyaring awal, lalu memeriksa apakah asumsi kinetik dan riwayat sampel mendukung klasifikasi tersebut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengklasifikasikan pasangan induk–anak secara kuantitatif dengan r=T<sub>1/2,anak</sub>/T<sub>1/2,induk</sub>. Membedakan label pendekatan sekuler, transien, dan disekuilibrium tanpa memperlakukan ambang praktis sebagai hukum universal.</p>
+<h4>Poin bahasan</h4><p>r≪1 berarti anak jauh lebih cepat dan koreksi transien kecil; 0&lt;r&lt;1 memberi kesetimbangan transien dengan rasio akhir di atas satu; r&gt;1 menandai induk lebih cepat dan tidak ada rasio transien konstan; gangguan awal, kehilangan, dan waktu pengamatan menentukan apakah kesetimbangan telah tercapai.</p>
+<h4>Definisi &amp; notasi</h4><p>r adalah bilangan tanpa dimensi. Pada model ideal dengan λ<sub>induk</sub>&lt;λ<sub>anak</sub>, rasio aktivitas akhir R=1/(1−r), sehingga deviasi relatif dari satu adalah R−1=r/(1−r). Untuk klasifikasi praktis, istilah “sekuler” dapat dipakai jika deviasi berada di bawah toleransi yang dinyatakan; “transien” jika koreksi bermakna tetapi r&lt;1; dan “disekuilibrium” jika r≥1 atau asumsi kesetimbangan terganggu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah uji: (1) hitung r dari waktu paruh dalam satuan yang sama; (2) bila r&lt;1, hitung deviasi ideal δ=r/(1−r); (3) bandingkan δ dengan toleransi tujuan, misalnya 1% atau 5%; (4) periksa apakah waktu setelah pembentukan atau pemisahan cukup untuk meredakan komponen transien, yang berskala 1/(λ<sub>anak</sub>−λ<sub>induk</sub>); (5) periksa asumsi sistem tertutup dan cabang. Contohnya, batas δ&lt;1% memerlukan r&lt;0,00990, sedangkan δ&lt;5% memerlukan r&lt;0,0476. Ambang tersebut adalah pilihan ketelitian, bukan batas fisika universal.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Ra-228/Ac-228, r≈1,22×10<sup>−4</sup>, sehingga δ≈0,0122%: pendekatan sekuler memadai pada toleransi 1%. Untuk Pb-212/Bi-212, r≈0,0949 dan δ≈10,5%: koreksi transien tidak dapat diabaikan pada toleransi 5%. Jika r=1,2, anak berwaktu paruh lebih panjang daripada induk dan klasifikasi yang sesuai adalah rezim tanpa kesetimbangan, bukan transien. Latihan: klasifikasikan r=0,03 pada toleransi 1% dan 5%, serta jelaskan bagaimana pemisahan kimia baru-baru ini dapat mengubah kesimpulan pengukuran.</p>
+<h4>Batas Cakupan</h4><p>Rasio waktu paruh hanya diagnosis awal; ia tidak membuktikan bahwa aktivitas sudah mencapai nilai kuasi-stasioner atau bahwa sampel tertutup. Klasifikasi ini bukan penilaian bahaya maupun panduan proteksi radiasi. (rujukan: [S-1], [S-3]).</p>
+<h4>Keterkaitan</h4><p>Seluruh subbab sebelumnya menyediakan dasar persamaan, contoh pasangan, dan perilaku rantai; kerangka ini dapat dipakai sebagai pemeriksaan awal sebelum analisis Bateman lengkap pada seri U–Th.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: memakai r kecil sebagai bukti otomatis kesetimbangan terukur. Koreksi: r hanya mengukur kedekatan rasio ideal terhadap satu; waktu sejak gangguan, kondisi awal, kehilangan anggota, dan ketidakpastian pengukuran tetap harus diperiksa.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 10: Pertumbuhan Anak (Ingrowth) dan Waktu Aktivitas Maksimum</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pertumbuhan aktivitas anak dalam rantai peluruhan, dengan penekanan pada asumsi induk murni setelah pemisahan kimia. Model utama berlaku bagi sistem tertutup, laju peluruhan konstan, dan pengamatan yang tidak mengubah jumlah nuklida; proses pemisahan dan koreksi alat hanya dibahas sebagai sumber bias konseptual.</p>
+<details>
+<summary><h3>A. Fungsi pertumbuhan aktivitas setelah pemisahan kimia murni induk N<sub>2</sub>(0)=0</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah solusi eksak pertumbuhan nuklida anak setelah anak dipisahkan sempurna pada t=0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan aktivitas anak dari persamaan laju dua nuklida dan membedakan pertumbuhan jumlah atom dari pertumbuhan aktivitas. Pembaca dapat memakai solusi Bateman untuk menghitung aktivitas anak pada waktu tertentu tanpa menganggap aktivitas anak langsung setimbang dengan induknya.</p>
+<h4>Poin bahasan</h4><p>Persamaan laju induk dan anak; syarat awal N<sub>2</sub>(0)=0; bentuk eksak aktivitas untuk λ<sub>1</sub>≠λ<sub>2</sub>; pendekatan induk berumur jauh lebih panjang daripada anak.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>i</sub> adalah jumlah atom nuklida i (atom), λ<sub>i</sub> konstanta peluruhan (s<sup>−1</sup>), dan A<sub>i</sub>=λ<sub>i</sub>N<sub>i</sub> aktivitas (Bq). Indeks 1 menyatakan induk dan 2 anak; b ialah fraksi peluruhan induk yang menghasilkan anak tersebut, dengan b=1 untuk satu cabang 100%.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk dN<sub>1</sub>/dt=−λ<sub>1</sub>N<sub>1</sub> dan dN<sub>2</sub>/dt=bλ<sub>1</sub>N<sub>1</sub>−λ<sub>2</sub>N<sub>2</sub>, dengan N<sub>1</sub>(0)=N<sub>10</sub> serta N<sub>2</sub>(0)=0, diperoleh N<sub>1</sub>=N<sub>10</sub>e<sup>−λ₁t</sup> dan N<sub>2</sub>=bλ<sub>1</sub>N<sub>10</sub>(e<sup>−λ₁t</sup>−e<sup>−λ₂t</sup>)/(λ<sub>2</sub>−λ<sub>1</sub>). Karena A<sub>10</sub>=λ<sub>1</sub>N<sub>10</sub>, A<sub>2</sub>(t)=bA<sub>10</sub>λ<sub>2</sub>(e<sup>−λ₁t</sup>−e<sup>−λ₂t</sup>)/(λ<sub>2</sub>−λ<sub>1</sub>). Jika λ<sub>1</sub>=λ<sub>2</sub>=λ, limitnya N<sub>2</sub>=bλN<sub>10</sub>te<sup>−λt</sup>. Untuk menghitung, samakan satuan waktu dengan λ, lalu evaluasi eksponensial; aktivitas anak tidak sama dengan jumlah atom anak.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil b=1, λ<sub>1</sub>=0,010 d<sup>−1</sup>, λ<sub>2</sub>=0,200 d<sup>−1</sup>, dan A<sub>10</sub>=100 Bq. Pada t=5 d, A<sub>2</sub>=100(0,200/0,190)(e<sup>−0,05</sup>−e<sup>−1</sup>)=61,0 Bq (pembulatan); sedangkan A<sub>1</sub>=95,1 Bq. Latihan: hitung A<sub>2</sub> pada t=10 d untuk data yang sama, lalu bandingkan dengan A<sub>1</sub>.</p>
+<h4>Batas Cakupan</h4><p>Model menganggap hanya satu anak langsung, tanpa cabang, kehilangan materi, atau nuklida anak awal. Rantai dengan lebih dari dua anggota memerlukan persamaan Bateman bertingkat; bab ini tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya adalah hukum peluruhan eksponensial Rutherford–Soddy, sedangkan kelanjutannya ialah penentuan puncak dan penerapan pada rantai nyata [S-1][S-2][S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai λ<sub>1</sub> sebagai faktor konversi N<sub>2</sub> menjadi aktivitas anak; koreksinya adalah A<sub>2</sub>=λ<sub>2</sub>N<sub>2</sub>.</p>
+</details>
+<details>
+<summary><h3>B. Penurunan waktu puncak aktivitas anak t<sub>m</sub>=ln(λ<sub>2</sub>/λ<sub>1</sub>)/(λ<sub>2</sub>−λ<sub>1</sub>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah kondisi diferensial yang menentukan waktu aktivitas anak maksimum pada rantai dua anggota dengan anak awal nol.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan waktu puncak dari fungsi aktivitas, bukan menghafalkan rumus tanpa syarat berlakunya. Pembaca juga dapat memeriksa apakah puncak yang dihitung konsisten dengan skala waktu peluruhan kedua nuklida.</p>
+<h4>Poin bahasan</h4><p>Turunan aktivitas anak; syarat A<sub>1</sub>=A<sub>2</sub> di puncak; bentuk waktu puncak; limit λ<sub>1</sub>→λ<sub>2</sub> dan pemeriksaan dimensi.</p>
+<h4>Definisi &amp; notasi</h4><p>t<sub>m</sub> adalah waktu sejak pemisahan pada saat A<sub>2</sub> maksimum, dinyatakan dalam satuan waktu yang sama dengan 1/λ. Asumsi rumus: λ<sub>1</sub>, λ<sub>2</sub>&gt;0, λ<sub>1</sub>≠λ<sub>2</sub>, b konstan, dan N<sub>2</sub>(0)=0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dari bentuk A<sub>2</sub>(t) pada subbab A, turunan terhadap waktu sebanding dengan −λ<sub>1</sub>e<sup>−λ₁t</sup>+λ<sub>2</sub>e<sup>−λ₂t</sup>. Menetapkan turunan sama dengan nol memberi λ<sub>2</sub>e<sup>−λ₂tₘ</sup>=λ<sub>1</sub>e<sup>−λ₁tₘ</sup>, sehingga t<sub>m</sub>=ln(λ<sub>2</sub>/λ<sub>1</sub>)/(λ<sub>2</sub>−λ<sub>1</sub>). Hasilnya berdimensi waktu karena logaritma tak berdimensi dan penyebut berdimensi waktu<sup>−1</sup>. Untuk λ<sub>1</sub>=λ<sub>2</sub>=λ, limit t<sub>m</sub>=1/λ. Verifikasi bahwa turunan berubah dari positif menjadi negatif di sekitar titik tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan λ<sub>1</sub>=0,010 d<sup>−1</sup> dan λ<sub>2</sub>=0,200 d<sup>−1</sup>, t<sub>m</sub>=ln(20)/0,190=15,77 d. Bila kedua konstanta sama-sama 0,100 d<sup>−1</sup>, limitnya t<sub>m</sub>=10,0 d. Latihan: hitung t<sub>m</sub> untuk λ<sub>1</sub>=0,030 d<sup>−1</sup> dan λ<sub>2</sub>=0,120 d<sup>−1</sup>.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini bukan waktu puncak umum untuk setiap anggota dalam rantai panjang atau untuk anak yang sudah ada pada t=0. Pengaruh cabang, latar, dan ketidakpastian parameter perlu ditangani terpisah; tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Gunakan solusi dua anggota pada A sebagai prasyarat; hasilnya menjadi dasar pemeriksaan titik potong kurva dan contoh Rn-222 pada D [S-1][S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah memasukkan waktu paruh langsung sebagai λ; koreksinya adalah mengubah dahulu dengan λ=ln2/T<sub>1/2</sub> dalam satuan waktu yang konsisten.</p>
+</details>
+<details>
+<summary><h3>C. Titik potong kurva aktivitas induk dan anak pada kesetimbangan ideal (A<sub>1</sub>=A<sub>2</sub>)</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah makna kesamaan aktivitas pada satu waktu tertentu dan hubungannya dengan puncak aktivitas anak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bahwa pada model dua anggota dengan anak awal nol, kurva aktivitas anak memotong kurva induk tepat di waktu puncak anak. Pembaca dapat membedakan kesamaan sesaat tersebut dari kesetimbangan sekuler yang berlangsung sebagai rasio aktivitas yang hampir konstan.</p>
+<h4>Poin bahasan</h4><p>Rasio aktivitas anak terhadap induk; kondisi kesamaan; titik potong dan maksimum; syarat pendekatan kesetimbangan ideal.</p>
+<h4>Definisi &amp; notasi</h4><p>A<sub>1</sub>(t) dan A<sub>2</sub>(t) masing-masing ialah aktivitas induk dan anak dalam Bq. Untuk b=1 dan N<sub>2</sub>(0)=0, rasio R=A<sub>2</sub>/A<sub>1</sub> tidak bergantung pada N<sub>10</sub>, melainkan pada konstanta peluruhan dan waktu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dengan membagi fungsi aktivitas pada A, R(t)=λ<sub>2</sub>[1−e<sup>−(λ₂−λ₁)t</sup>]/(λ<sub>2</sub>−λ<sub>1</sub>). Tetapkan R=1; diperoleh e<sup>−(λ₂−λ₁)t</sup>=λ<sub>1</sub>/λ<sub>2</sub> dan karenanya t=t<sub>m</sub> pada B. Jadi A<sub>1</sub>=A<sub>2</sub> berlaku di puncak anak untuk model ini. Untuk λ<sub>2</sub>&gt;λ<sub>1</sub> dan t besar, R mendekati λ<sub>2</sub>/(λ<sub>2</sub>−λ<sub>1</sub>), bukan tepat satu; bila λ<sub>2</sub>≫λ<sub>1</sub>, rasio itu mendekati satu, yaitu kesetimbangan sekuler ideal secara pendekatan [S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk λ<sub>1</sub>=0,010 d<sup>−1</sup> dan λ<sub>2</sub>=0,200 d<sup>−1</sup>, pada t=15,77 d diperoleh A<sub>1</sub>=100e<sup>−0,1577</sup>=85,4 Bq. Karena t=t<sub>m</sub>, A<sub>2</sub>=85,4 Bq juga (selisih kecil dapat muncul karena pembulatan). Latihan: hitung rasio aktivitas jangka panjang untuk λ<sub>1</sub>=0,001 d<sup>−1</sup> dan λ<sub>2</sub>=0,100 d<sup>−1</sup>, lalu jelaskan apakah rasio itu tepat satu.</p>
+<h4>Batas Cakupan</h4><p>Kesamaan aktivitas sesaat tidak berarti jumlah atom induk dan anak sama, dan tidak otomatis membuktikan kesetimbangan dalam sampel alam. Disekuilibrium akibat pemisahan atau proses geokimia berada di luar model ideal ini; tanpa pembahasan proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai hasil A dan B, lalu menyediakan kriteria untuk membaca profil ingrowth radon dan rantai Pb-210 pada D [S-3][S-5].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut setiap titik A<sub>1</sub>=A<sub>2</sub> sebagai kesetimbangan sekuler; koreksinya adalah membedakan satu titik potong transien dari rasio yang bertahan pada skala waktu panjang.</p>
+</details>
+<details>
+<summary><h3>D. Profil ingrowth Rn-222 dari Ra-226 dan Bi-210/Po-210 dari Pb-210</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah memperlihatkan bagaimana perbedaan skala waktu menghasilkan profil pertumbuhan yang berbeda pada dua contoh rantai alam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung pendekatan ingrowth Rn-222 dari Ra-226 dan mengenali bahwa Bi-210 serta Po-210 terbentuk berurutan melalui rantai, bukan sebagai anak langsung Pb-210. Pembaca dapat memilih model dua anggota atau model Bateman berantai sesuai pertanyaan dan rentang waktu.</p>
+<h4>Poin bahasan</h4><p>Ra-226→Rn-222 dengan induk hampir konstan; skala waktu paruh Rn-222 sekitar 3,82 hari; Pb-210→Bi-210→Po-210 dengan waktu paruh berbeda; batas model anak langsung dan pentingnya kesetimbangan bertingkat.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam contoh numerik, waktu paruh Rn-222 diambil 3,82 d, Bi-210 sekitar 5,01 d, Po-210 sekitar 138 d, dan Pb-210 sekitar 22,3 y; nilai dibulatkan untuk ilustrasi. λ=ln2/T<sub>1/2</sub>. Aktivitas “fraksi kesetimbangan” berarti A<sub>anak</sub>/A<sub>induk</sub> relatif terhadap keadaan ketika laju produksi dan peluruhan anak seimbang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk Ra-226→Rn-222, waktu paruh Ra-226 jauh lebih panjang daripada Rn-222, sehingga selama beberapa hari A<sub>Ra</sub> nyaris konstan. Pendekatan A<sub>Rn</sub>/A<sub>Ra</sub>≈1−e<sup>−λRn t</sup> даёт 50% pada satu waktu paruh Rn dan 75% pada dua waktu paruh. Secara eksak, gunakan rumus A dengan λ<sub>1</sub>=λ<sub>Ra</sub>, λ<sub>2</sub>=λ<sub>Rn</sub>. Untuk Pb-210→Bi-210→Po-210, hitung berurutan: pertama N<sub>Bi</sub> dari produksi Pb-210 dan peluruhan Bi-210; lalu N<sub>Po</sub> dari produksi Bi-210 dan peluruhan Po-210. Bentuk umum rantai mengikuti persamaan Bateman, dan Po tidak boleh dihitung seolah-olah diproduksi langsung oleh Pb [S-1][S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika A<sub>Ra</sub> dianggap tetap selama 7,64 d (dua waktu paruh Rn-222), pendekatan memberi A<sub>Rn</sub>/A<sub>Ra</sub>≈1−e<sup>−(ln2/3,82)(7,64)</sup>=0,750. Jadi, untuk A<sub>Ra</sub>=100 Bq, aktivitas Rn yang terbentuk kira-kira 75,0 Bq. Angka ini mengabaikan perubahan kecil A<sub>Ra</sub> dalam beberapa hari. Latihan: gunakan pendekatan induk tetap untuk menghitung fraksi Rn setelah 11,46 d. Untuk Pb-210, jelaskan mengapa Po-210 tidak langsung mencapai rasio setimbang pada saat Bi-210 mulai terbentuk.</p>
+<h4>Batas Cakupan</h4><p>Contoh Rn mengabaikan emanasi, kebocoran gas, dan perubahan Ra selama interval singkat; contoh Pb tidak menyajikan simulasi numerik lengkap tiga anggota. Sistem alam dapat mengalami disekuilibrium dan pemisahan kimia, sehingga profil terukur tidak selalu mengikuti rantai tertutup ideal [S-4][S-5][S-7]. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah solusi dua anggota dan konsep waktu paruh pada A–C; kelanjutannya adalah evaluasi penyimpangan eksperimen dari syarat awal ideal pada E.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan Po-210 dengan anak langsung Pb-210; koreksinya adalah memasukkan Bi-210 sebagai perantara dan menghitung tiap tahap dengan konstanta peluruhannya sendiri.</p>
+</details>
+<details>
+<summary><h3>E. Analisis kesalahan sistematis jika asumsi N<sub>2</sub>(0)=0 dilanggar dalam eksperimen</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah arah dan sumber bias ketika anak tersisa atau terbentuk sebelum pencatatan ingrowth dimulai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan bagaimana jumlah anak awal yang tidak nol mengubah kurva aktivitas, waktu maksimum, dan titik potong. Pembaca dapat mengidentifikasi perlunya pengukuran awal atau model koreksi, alih-alih memaksakan kurva dengan kondisi awal nol.</p>
+<h4>Poin bahasan</h4><p>Suku homogen akibat anak awal; bias pada aktivitas dan waktu puncak; residu setelah pemisahan tak sempurna; pemisahan parameter eksperimen dari penyimpangan model.</p>
+<h4>Definisi &amp; notasi</h4><p>N<sub>20</sub>=N<sub>2</sub>(0) ialah jumlah anak yang tersisa saat jam eksperimen dimulai, dan A<sub>20</sub>=λ<sub>2</sub>N<sub>20</sub>. “Bias sistematis” ialah penyimpangan terarah akibat model atau prosedur, bukan fluktuasi acak hitungan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk N<sub>20</sub>≠0, solusi anak menjadi N<sub>2</sub>(t)=N<sub>20</sub>e<sup>−λ₂t</sup>+bλ<sub>1</sub>N<sub>10</sub>(e<sup>−λ₁t</sup>−e<sup>−λ₂t</sup>)/(λ<sub>2</sub>−λ<sub>1</sub>), sehingga A<sub>2</sub> memperoleh suku tambahan A<sub>20</sub>e<sup>−λ₂t</sup>. Suku itu menaikkan aktivitas awal, tetapi kemudian meluruh; karena itu kurva dapat tampak berkurang lebih lambat atau mencapai puncak lebih awal, bahkan puncaknya dapat berbeda dari t<sub>m</sub> ideal. Prosedur koreksi: ukur A<sub>2</sub>(0) atau estimasikan N<sub>20</sub>; masukkan suku awal dalam pemodelan; sesuaikan λ dan amplitudo dengan satuan konsisten; periksa residu dan ketidakpastian. Bila b≠1, gunakan hasil dan neraca cabang yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil λ<sub>1</sub>=0,010 d<sup>−1</sup>, λ<sub>2</sub>=0,200 d<sup>−1</sup>, A<sub>10</sub>=100 Bq, b=1, dan A<sub>20</sub>=10 Bq. Pada t=0, model ideal memprediksi A<sub>2</sub>=0, tetapi sampel nyata memiliki 10 Bq; setelah 5 d, sisa kontribusi awal ialah 10e<sup>−1</sup>=3,68 Bq. Jika diabaikan, nilai anak pada hari kelima akan diremehkan sebesar 3,68 Bq, sementara pemaksaan kecocokan kurva dapat menggeser parameter terestimasi. Latihan: hitung kontribusi awal tersisa setelah 10 d dan tentukan persentasenya terhadap A<sub>20</sub>.</p>
+<h4>Batas Cakupan</h4><p>Uraian ini menganggap λ diketahui dan sistem tertutup; bias detektor, geometri, kalibrasi, kontaminasi silang, serta koreksi latar memerlukan analisis eksperimen tersendiri. Tidak diberikan prosedur pemisahan kimia atau panduan proteksi radiasi. (rujukan: [S-1], [S-3]).</p>
+<h4>Keterkaitan</h4><p>Gunakan solusi Bateman dari A dan profil rantai pada D sebagai model pembanding; kelanjutan analisis dapat membahas propagasi ketidakpastian dan pencocokan data eksperimen.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap setiap aktivitas awal sebagai latar konstan; koreksinya adalah mengenali bahwa anak awal meluruh sebagai A<sub>20</sub>e<sup>−λ₂t</sup>, sehingga kontribusinya berubah terhadap waktu.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 11: Metode Matriks Eksponensial dan Komputasi Numerik Rantai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemodelan dan penyelesaian numerik rantai peluruhan linear, dengan fokus pada bentuk matriks, skala waktu, dan kestabilan komputasi. Cakupan dibatasi pada sistem tertutup dengan laju peluruhan konstan; reaksi nuklir akibat penyinaran, umpan balik kimia, dan proteksi radiasi tidak dibahas.</p>
+<details>
+<summary><h3>A. Representasi sistem ODE Bateman dalam bentuk matriks tridiagonal dN/dt = M*N</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merumuskan perubahan jumlah nuklida dalam rantai linear sebagai sistem persamaan diferensial biasa berkoefisien konstan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu menyusun matriks laju untuk rantai induk–anak dan menafsirkan setiap unsur matriks secara fisik. Mahasiswa juga mampu membedakan rantai linear satu-anak dari jaringan peluruhan bercabang.</p>
+<h4>Poin bahasan</h4><p>Hukum peluruhan eksponensial; produksi anak dan kehilangan induk; struktur matriks pita untuk rantai; perluasan koefisien cabang pada jaringan.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk rantai X₁→X₂→…→Xₙ, Nᵢ(t) adalah jumlah atom nuklida i, dalam atom, dan λᵢ=ln2/T₁/₂, dalam s⁻¹. Dengan vektor kolom N=(N₁,…,Nₙ)ᵀ, sistemnya dN/dt=MN. Untuk peluruhan berurutan satu-anak, Mᵢᵢ=−λᵢ, Mᵢ,ᵢ₋₁=λᵢ₋₁, dan unsur lainnya nol; akibatnya M berbentuk bidiagonal, suatu kasus khusus matriks tridiagonal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Komponen persamaan ialah dN₁/dt=−λ₁N₁ dan dNᵢ/dt=λᵢ₋₁Nᵢ₋₁−λᵢNᵢ untuk i&gt;1. Jika induk meluruh ke beberapa anak dengan fraksi cabang bᵢⱼ, unsur produksi menjadi Mᵢⱼ=bᵢⱼλⱼ; setiap kolom harus merepresentasikan laju keluarnya nuklida induk secara konsisten. Susun urutan nuklida, tetapkan λ, lalu isi diagonal kehilangan dan unsur produksi sebelum menghitung evolusi waktu. Hukum peluruhan dan formulasi rantai ini berakar pada Rutherford–Soddy dan Bateman [S-1][S-2].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk X₁→X₂→X₃ dengan λ₁=0,10 s⁻¹ dan λ₂=0,20 s⁻¹, M=[[-0,10,0,0],[0,10,−0,20,0],[0,0,20,0]] s⁻¹. Jika N(0)=(100,0,0)ᵀ atom, maka pada t=1 s laju awal perubahan N ialah (−10,10,0) atom s⁻¹. Latihan: tulis M untuk rantai empat nuklida dengan λ=(0,05; 0,08; 0,12; 0,20) s⁻¹ dan hitung dN/dt saat N=(40,10,5,0)ᵀ atom.</p>
+<h4>Batas Cakupan</h4><p>Rumus matriks tidak menetapkan nilai laju atau cabang peluruhan; nilainya harus berasal dari data nuklir yang sesuai. Pembahasan ini tidak mencakup proses yang mengubah nuklida melalui tumbukan atau reaksi eksternal.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum peluruhan eksponensial dan notasi ODE; hasil perumusan menjadi masukan bagi solusi eksponensial pada Subbab B [S-2][S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menaruh λᵢ pada unsur produksi dari nuklida sebelumnya; koreksinya, produksi Xᵢ berasal dari peluruhan Xᵢ₋₁ sehingga koefisiennya λᵢ₋₁, dikalikan fraksi cabang bila relevan.</p>
+</details>
+<details>
+<summary><h3>B. Solusi eksponensial matriks N(t) = exp(M*t)*N(0) dan sifat nilai eigen negatif</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan sistem ODE berkoefisien konstan dengan eksponensial matriks dan menjelaskan peluruhan mode waktunya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu memakai solusi formal N(t)=exp(Mt)N(0) dan memahami arti nilai eigen untuk rantai peluruhan. Mahasiswa dapat memeriksa apakah hasil numerik bertentangan dengan sifat fisis dasar sistem.</p>
+<h4>Poin bahasan</h4><p>Definisi eksponensial matriks; penguraian modal; nilai eigen negatif pada rantai berhingga; kasus nilai eigen berulang dan keterbatasan diagonalisisasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Eksponensial matriks didefinisikan oleh exp(Mt)=I+Mt+(Mt)²/2!+…; I adalah matriks identitas, t dalam sekon, dan Mt tak berdimensi. Untuk rantai satu-arah dengan λᵢ&gt;0, M segitiga, sehingga nilai eigennya adalah unsur diagonal, yaitu −λᵢ, semuanya negatif. Mode solusi karena itu tidak tumbuh eksponensial tanpa batas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Solusi awal-nilai yang eksak ialah N(t)=exp(Mt)N(0), sesuai formulasi sistem rantai Bateman [S-1][S-8]. Jika M dapat didiagonalkan, M=VΛV⁻¹ dan exp(Mt)=V diag(e^{μₖt})V⁻¹, dengan μₖ nilai eigen. Bila nilai eigen berulang atau M hampir tidak dapat didiagonalkan, bentuk modal tersebut dapat menjadi tidak stabil secara numerik; definisi fungsi matriks tetap berlaku dan perhitungan sebaiknya memakai algoritme eksponensial matriks yang stabil. Untuk sistem tertutup, jumlah atom total dalam satuan atom dapat berkurang karena peluruhan keluar dari rantai yang dimodelkan; jangan menafsirkan jumlah pada komponen yang tercakup sebagai besaran kekal.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk induk tunggal dengan λ=0,10 s⁻¹, N(0)=100 atom, matriksnya M=[−0,10] dan N(5)=e⁻⁰·⁵×100=60,65 atom (pembulatan dua desimal); nilai eigen −0,10 s⁻¹. Latihan: untuk λ₁=0,10 s⁻¹ dan λ₂=0,20 s⁻¹, tentukan nilai eigen M pada Subbab A dan jelaskan tanda masing-masing.</p>
+<h4>Batas Cakupan</h4><p>Nilai eigen negatif adalah kesimpulan langsung untuk rantai peluruhan berhingga dengan kehilangan positif pada diagonal, bukan aturan umum bagi semua model nuklir. Persamaan ini tidak menggantikan kebutuhan akan data T₁/₂ dan fraksi cabang yang benar.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah penyusunan M pada Subbab A; solusi formal ini menjadi dasar untuk membahas kesulitan numerik pada rentang waktu yang sangat lebar di Subbab C [S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menyimpulkan bahwa seluruh unsur M harus negatif karena nilai eigennya negatif; koreksinya, unsur di luar diagonal yang mewakili produksi anak justru nonnegatif, sementara nilai eigen sistem rantai ini berasal dari diagonal kehilangan.</p>
+</details>
+<details>
+<summary><h3>C. Masalah kekakuan numerik (stiffness) akibat rentang T1/2 dari 10^-7 s hingga 10^10 th</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan mengapa integrasi waktu langsung menjadi mahal ketika satu rantai mencakup nuklida yang sangat cepat dan sangat lambat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu memperkirakan rentang skala waktu dari data waktu paruh dan mengaitkannya dengan kestabilan metode langkah-waktu. Mahasiswa dapat memilih pendekatan numerik yang sesuai tanpa menganggap semua nuklida harus dihitung dengan langkah sekecil skala tercepat.</p>
+<h4>Poin bahasan</h4><p>Definisi kekakuan; hubungan T₁/₂ dan λ; batas kestabilan metode eksplisit; pemilihan penyelesai implisit atau eksponensial.</p>
+<h4>Definisi &amp; notasi</h4><p>Sistem disebut kaku secara numerik bila skala waktu dinamiknya sangat berbeda, sehingga metode eksplisit dibatasi kestabilan oleh mode tercepat meskipun besaran yang dicari berubah pada skala lambat. λ=ln2/T₁/₂; waktu paruh ditulis dalam satuan waktu yang konsisten dan λ dalam kebalikannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika rentang waktu paruh mencakup 10⁻⁷ s sampai 10¹⁰ tahun, dengan 1 tahun≈3,156×10⁷ s, rasio waktu paruhnya sekitar 3,16×10²⁴. Rentang laju λ berbanding terbalik, sehingga juga berbeda sekitar 3,16×10²⁴. Untuk mode y′=−λy, Euler eksplisit stabil hanya jika 0&lt;hλ&lt;2; maka langkah h harus lebih kecil dari sekitar 2/λ tercepat, dan sering kali lebih kecil lagi demi ketelitian. Pada simulasi evolusi panjang, pilihan yang lazim ialah metode implisit untuk ODE kaku atau evaluasi eksponensial matriks pada interval waktu yang sesuai; periksa galat, kestabilan, dan ketelitian hasil terhadap variasi langkah.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk T₁/₂=10⁻⁷ s, λ=ln2×10⁷=6,93×10⁶ s⁻¹. Batas Euler eksplisit ialah h&lt;2/λ≈2,89×10⁻⁷ s. Dengan batas itu saja, menjangkau 1 s memerlukan lebih dari 3,46 juta langkah. Latihan: hitung λ untuk T₁/₂=10¹⁰ tahun dalam s⁻¹ dan bandingkan dengan λ contoh ini.</p>
+<h4>Batas Cakupan</h4><p>Rentang tersebut menggambarkan tantangan komputasi lintas nuklida, bukan pernyataan bahwa semua nuklida pada rantai U-238 memiliki waktu paruh tepat pada kedua ekstrem. Data waktu paruh U-238 dan nuklida alam lain harus dirujuk ke evaluasi data yang relevan [S-6][S-8].</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hubungan λ dan T₁/₂ serta solusi ODE; isu kekakuan ini memotivasi strategi numerik stabil pada Subbab D dan pendekatan skala waktu terpisah pada Subbab E [S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah memperbesar langkah Euler eksplisit hanya karena nuklida lambat menjadi fokus; koreksinya, mode cepat tetap dapat membuat langkah tidak stabil, sehingga gunakan metode yang sesuai untuk sistem kaku atau pisahkan skala waktu dengan pendekatan yang teruji.</p>
+</details>
+<details>
+<summary><h3>D. Strategi kestabilan komputasi: pembatalan bencana (catastrophic cancellation) pada rumus Bateman</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan hilangnya ketelitian ketika suku-suku besar pada bentuk analitik Bateman dikurangkan untuk menghasilkan nilai yang kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu mengenali pembatalan numerik pada evaluasi rumus Bateman dan memilih pemeriksaan atau metode alternatif yang lebih andal. Mahasiswa dapat membedakan kesalahan numerik dari perubahan fisik yang sebenarnya.</p>
+<h4>Poin bahasan</h4><p>Jumlah eksponensial pada solusi analitik; pengurangan dua bilangan hampir sama; kedekatan konstanta peluruhan; perbandingan dengan evaluasi eksponensial matriks dan penyelesai ODE stabil.</p>
+<h4>Definisi &amp; notasi</h4><p>Pembatalan bencana terjadi ketika pengurangan bilangan hampir sama menghilangkan banyak digit signifikan. Dalam bentuk Bateman untuk rantai berurutan, jumlah atom anak dapat ditulis sebagai kombinasi beberapa suku eksponensial dengan koefisien yang melibatkan selisih λ; pembilang atau suku gabungannya dapat menjadi sangat kecil meskipun tiap suku besarnya sebanding.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk induk 1 yang menghasilkan anak 2, dengan N₂(0)=0 dan λ₁≠λ₂, N₂(t)=N₁(0)λ₁[exp(−λ₁t)−exp(−λ₂t)]/(λ₂−λ₁). Jika λ₁≈λ₂, pembilang dan penyebut sama-sama kecil; evaluasi langsung dapat kehilangan ketelitian. Gunakan fungsi numerik expm1(x)=eˣ−1 untuk menghitung selisih eksponensial dekat, atau bentuk limit saat laju sama, N₂(t)=N₁(0)λt e⁻λᵗ untuk λ₁=λ₂=λ. Untuk rantai lebih besar, bandingkan evaluasi Bateman dengan exp(Mt)N(0) atau penyelesai ODE yang stabil, gunakan aritmetika presisi memadai, dan uji batas t→0 serta kasus λ yang berdekatan. Rumus rantai dan solusi analitik berlandaskan karya Bateman [S-1]; bentuk praktisnya juga dibahas dalam pengantar seri peluruhan [S-3][S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil λ₁=0,100 s⁻¹, λ₂=0,101 s⁻¹, t=1 s, dan N₁(0)=100 atom. Rumus memberi N₂=100×0,100×(e⁻⁰·¹⁰⁰−e⁻⁰·¹⁰¹)/0,001≈9,044 atom. Selisih eksponensial hanya sekitar 0,000905, sehingga pengurangan hasil kali yang hampir sama dapat mengurangi digit akurat. Latihan: turunkan limit λ₂→λ₁=λ dari rumus tersebut menggunakan turunan eksponensial.</p>
+<h4>Batas Cakupan</h4><p>Contoh ini menunjukkan risiko aritmetika hingga; ia tidak menilai ketidakpastian eksperimen pada λ atau N(0). Keputusan presisi dan toleransi tetap harus disesuaikan dengan besaran yang hendak dihitung.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah solusi Bateman dan eksponensial matriks pada Subbab B; gagasan menghindari perhitungan mode cepat yang tidak diperlukan berlanjut pada pemotongan kuasi-tunak di Subbab E [S-1][S-8].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menganggap digit keluaran komputer yang banyak menjamin ketelitian rumus Bateman; koreksinya, uji pembatalan dengan kasus laju berdekatan dan bandingkan hasil terhadap limit analitik atau metode independen.</p>
+</details>
+<details>
+<summary><h3>E. Penggunaan pemotongan kuasi-tunak (quasi-steady-state) untuk nuklida ultra-pendek seperti Po-214</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menggunakan pemisahan skala waktu untuk mengganti integrasi eksplisit nuklida yang meluruh sangat cepat dengan pendekatan kuasi-tunak yang bersyarat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu menurunkan pendekatan kuasi-tunak bagi nuklida perantara berumur sangat pendek dan menilai kapan pendekatan tersebut layak. Mahasiswa juga mampu mengenali lapisan awal ketika asumsi kuasi-tunak belum berlaku.</p>
+<h4>Poin bahasan</h4><p>Keseimbangan produksi dan kehilangan; waktu relaksasi nuklida cepat; penerapan pada Po-214; syarat pemisahan skala dan keterbatasan kondisi awal.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk nuklida cepat F yang dihasilkan oleh P dan meluruh menjadi D, dN_F/dt=bλ_PN_P−λ_FN_F, dengan b fraksi cabang tanpa satuan. Kuasi-tunak berarti laju perubahan F kecil dibandingkan dua laju pada ruas kanan setelah transien awal, sehingga dN_F/dt≈0 dan produksi hampir menyeimbangkan kehilangan. Skala relaksasinya τ_F=1/λ_F.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dengan asumsi N_P berubah lambat pada skala τ_F, pendekatan orde utama ialah N_F≈bλ_PN_P/λ_F; laju produksi D melalui F kemudian ≈λ_FN_F≈bλ_PN_P. Syarat praktisnya ialah λ_F jauh lebih besar daripada laju variasi relatif sumber bλ_PN_P, dan waktu yang diamati berada sesudah beberapa τ_F. Po-214 memiliki T₁/₂ sekitar 164 μs, sehingga λ_F=ln2/(164×10⁻⁶ s)≈4,23×10³ s⁻¹ dan τ_F≈2,37×10⁻⁴ s. Dalam seri U-238, Po-214 merupakan perantara berumur sangat pendek menuju Pb-210; data seri dan konteks rantai dirujuk pada [S-3][S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan sumber Po-214 konstan 1,00×10⁵ atom s⁻¹ dan N_F(0)=0. Setelah beberapa waktu relaksasi, pendekatan memberi N_F≈(1,00×10⁵ s⁻¹)/(4,23×10³ s⁻¹)=23,6 atom; laju peluruhan Po-214 menjadi anaknya ≈1,00×10⁵ atom s⁻¹. Latihan: hitung τ_F dan perkirakan waktu 5τ_F untuk Po-214; jelaskan mengapa pendekatan kuasi-tunak kurang tepat sebelum waktu itu bila kondisi awalnya nol.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan ini tidak menggantikan persamaan penuh ketika sumber berubah cepat, kondisi awal penting, atau keluaran yang dicari bergantung pada transien mikrodetik. Nilai waktu paruh dan susunan rantai harus diverifikasi pada sumber data yang sesuai [S-3][S-8].</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah persamaan laju pada Subbab A dan konsep kekakuan pada Subbab C; pemotongan ini merupakan reduksi model, bukan perubahan hukum peluruhan Bateman [S-1][S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menetapkan dN_F/dt=0 sejak t=0 untuk semua kondisi awal; koreksinya, gunakan pendekatan hanya sesudah transien cepat mereda dan verifikasi terhadap integrasi sistem penuh bila transien berpengaruh.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 12: Aktivitas Spesifik dan Konversi Massa-Becquerel dalam Bijih</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan massa isotop uranium dan torium dengan aktivitasnya, lalu menerapkan konversi tersebut pada kadar bahan geologi. Perhitungan aktivitas seri penuh mengandaikan kesetimbangan sekuler; bijih nyata dapat menyimpang akibat pelindian, emanasi radon, atau pengolahan.</p>
+<details>
+<summary><h3>A. Definisi aktivitas spesifik dan konversi curie</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan hubungan kuantitatif antara jumlah atom, laju peluruhan, dan aktivitas per satuan massa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan aktivitas spesifik isotop dari hukum peluruhan dan membedakan aktivitas isotop induk dari jumlah aktivitas seluruh rantai. Mengonversi satuan Bq dan Ci secara konsisten.</p>
+<h4>Poin bahasan</h4><p>Aktivitas adalah laju peluruhan; aktivitas spesifik menyatakan aktivitas per massa isotop; hubungan antara konstanta peluruhan dan waktu paruh; curie sebagai satuan aktivitas non-SI.</p>
+<h4>Definisi &amp; notasi</h4><p>Aktivitas A = −dN/dt = λN, dengan satuan becquerel (Bq), yaitu satu peluruhan per sekon. Untuk isotop murni bermassa m dalam gram, aktivitas spesifik a = A/m dalam Bq/g; λ bersatuan s⁻¹, N adalah jumlah atom, N<sub>A</sub> = 6,02214076 × 10²³ mol⁻¹, dan M adalah massa molar dalam g/mol.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dengan N = (m/M)N<sub>A</sub> dan λ = ln 2/T<sub>1/2</sub>, diperoleh a = λN<sub>A</sub>/M = (ln 2)N<sub>A</sub>/(T<sub>1/2</sub>M). Waktu paruh harus dinyatakan dalam sekon untuk memperoleh Bq/g. Konversi satuan: 1 Ci = 3,7 × 10¹⁰ Bq; maka A(Ci) = A(Bq)/(3,7 × 10¹⁰), dan 1 Bq = 2,7027 × 10⁻¹¹ Ci [S-2, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 1,00 g U-238 dengan a = 12.445 Bq/g, A = 12.445 Bq = 3,36 × 10⁻⁷ Ci = 0,336 µCi. Latihan: ubah 2,00 × 10⁶ Bq menjadi Ci dan mCi.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini menghitung aktivitas dari isotop yang massanya diketahui, bukan dosis atau risiko paparan. Kontribusi anak rantai dihitung terpisah dan bergantung pada keadaan kesetimbangan.</p>
+<h4>Keterkaitan</h4><p>Konsep N, λ, dan waktu paruh dari hukum peluruhan [S-2] menjadi dasar nilai isotop pada subbab B dan neraca rantai pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan waktu paruh dalam tahun langsung ke rumus SI; koreksinya ialah mengonversi tahun ke sekon sebelum menghitung λ.</p>
+</details>
+<details>
+<summary><h3>B. Nilai aktivitas spesifik isotop utama</h3></summary>
+<p><strong>Catatan:</strong> Nilai berikut adalah aktivitas per gram isotop murni, bukan per gram bijih yang mengandung isotop tersebut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan aktivitas spesifik U-238, U-235, dan Th-232 serta menjelaskan sebab perbedaan besar nilainya. Menggunakan nilai tersebut sebagai faktor konversi massa menjadi aktivitas induk.</p>
+<h4>Poin bahasan</h4><p>Nilai U-238 sekitar 12.445 Bq/g; U-235 sekitar 80.000 Bq/g; Th-232 sekitar 4.060 Bq/g; waktu paruh dan massa molar menentukan aktivitas spesifik.</p>
+<h4>Definisi &amp; notasi</h4><p>a<sub>i</sub> berarti aktivitas spesifik isotop i dalam Bq/g. Nilai pendekatan yang digunakan: a<sub>238</sub> ≈ 1,2445 × 10⁴ Bq/g, a<sub>235</sub> ≈ 8,0 × 10⁴ Bq/g, dan a<sub>232Th</sub> ≈ 4,06 × 10³ Bq/g [S-3, S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk massa isotop m<sub>i</sub> dalam gram, aktivitas induk A<sub>i</sub> = a<sub>i</sub>m<sub>i</sub>. Bila kadar diberikan sebagai massa unsur per massa sampel, kalikan kadar massa dengan massa sampel untuk memperoleh m<sub>i</sub>, lalu gunakan nilai a yang sesuai. U-235 lebih aktif per gram daripada U-238 karena waktu paruhnya jauh lebih pendek; Th-232 memiliki waktu paruh sangat panjang sehingga a-nya lebih rendah [S-6].</p>
+<h4>Contoh &amp; latihan</h4><p>Sebanyak 0,100 g U-235 murni memiliki A ≈ (8,0 × 10⁴)(0,100) = 8,0 × 10³ Bq. Latihan: hitung aktivitas 2,00 g Th-232 murni memakai nilai pendekatan di atas.</p>
+<h4>Batas Cakupan</h4><p>Nilai tersebut tidak mencakup anak-anak peluruhan yang mungkin ada dalam sampel. Pembulatan angka mencerminkan penggunaan nilai acuan pendekatan dan bukan ketidakpastian pengukuran sampel.</p>
+<h4>Keterkaitan</h4><p>Nilai a<sub>238</sub> dan a<sub>235</sub> digunakan untuk mengubah ppm uranium menjadi aktivitas pada subbab C dan D.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan Bq/g isotop dengan massa total bijih; koreksinya ialah terlebih dahulu menentukan massa isotop dalam bijih.</p>
+</details>
+<details>
+<summary><h3>C. Kadar bijih, aktivitas induk, dan aktivitas total seri</h3></summary>
+<p><strong>Catatan:</strong> Kadar bijih menentukan aktivitas induk secara langsung, sedangkan aktivitas seluruh seri hanya dapat ditaksir setelah asumsi kesetimbangan dinyatakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi kadar ppm U atau persen U<sub>3</sub>O<sub>8</sub> menjadi aktivitas U-238 dan U-235 per kilogram bijih. Membedakan hasil aktivitas induk dari taksiran jumlah aktivitas anak-anak seri.</p>
+<h4>Poin bahasan</h4><p>ppm massa setara mg/kg; uranium alam mengandung beberapa isotop; fraksi massa U dalam U<sub>3</sub>O<sub>8</sub> sekitar 0,848; jumlah aktivitas seri memerlukan kesetimbangan sekuler.</p>
+<h4>Definisi &amp; notasi</h4><p>C<sub>U</sub> adalah kadar uranium sebagai fraksi massa, ppm, atau persen; A<sub>induk</sub> adalah aktivitas isotop induk; A<sub>seri</sub> adalah jumlah aktivitas radionuklida dalam rantai. U<sub>3</sub>O<sub>8</sub> mengandung tiga atom U per satu satuan rumus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kadar C ppm U dalam 1 kg sampel, massa uranium = C mg = C × 10⁻³ g. Untuk pendekatan uranium alam, ambil fraksi massa f<sub>238</sub> ≈ 0,9927 dan f<sub>235</sub> ≈ 0,0072; maka A<sub>induk</sub> ≈ C × 10⁻³ [f<sub>238</sub>a<sub>238</sub> + f<sub>235</sub>a<sub>235</sub>] Bq/kg. Jika kadar w% U<sub>3</sub>O<sub>8</sub>, kadar U ≈ 0,848w% = 8.480w ppm. Dalam kesetimbangan sekuler ideal, A setiap anak dalam satu rantai sama dengan A induk; jumlah aktivitas rantai U-238 kira-kira 14A<sub>238</sub>, dan rantai U-235 kira-kira 11A<sub>235</sub>, dengan hitungan mencakup radionuklida rantai dan mengecualikan nuklida stabil [S-1, S-3, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Bijih berkadar 100 ppm U berisi 0,100 g U per kg. Aktivitas induk U alam ≈ (0,100)(0,9927 × 12.445 + 0,0072 × 80.000) = 1,29 × 10³ Bq/kg. Jika seluruh seri berada dalam kesetimbangan ideal, jumlah aktivitas kedua rantai ≈ 14A<sub>238</sub> + 11A<sub>235</sub> ≈ 1,81 × 10⁴ Bq/kg; ini bukan aktivitas induk saja. Latihan: hitung aktivitas induk untuk bijih 0,050% U<sub>3</sub>O<sub>8</sub>.</p>
+<h4>Batas Cakupan</h4><p>Faktor jumlah anggota seri adalah pendekatan untuk rantai lengkap yang berada dalam kesetimbangan, bukan aturan universal bagi sampel terproses. Penghilangan radon atau pemisahan kimia dapat mengubah aktivitas anak relatif terhadap induk [S-4, S-5]. (rujukan: [S-4], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Subbab A–B menyediakan faktor konversi; subbab D memperinci komposisi isotop uranium alam yang dipakai dalam perhitungan.</p>
+<h4>Kesalahan umum</h4><p>Menganggap persen U<sub>3</sub>O<sub>8</sub> sama dengan persen U; koreksinya ialah mengalikan kadar oksida dengan fraksi massa U, sekitar 0,848.</p>
+</details>
+<details>
+<summary><h3>D. Rasio aktivitas U-234/U-238 dan U-235/U-238</h3></summary>
+<p><strong>Catatan:</strong> Rasio massa isotop dan rasio aktivitas isotop berbeda karena waktu paruhnya berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung rasio aktivitas isotop uranium alam dari kelimpahan massa dan aktivitas spesifik. Menjelaskan mengapa U-234 dapat memiliki aktivitas sebanding dengan U-238 meskipun massanya jauh lebih kecil.</p>
+<h4>Poin bahasan</h4><p>Aktivitas berbanding lurus dengan jumlah atom dan λ; uranium alam mengandung sekitar 0,72% U-235 berdasarkan massa; U-234 berada pada tingkat jejak massa; rasio U-234/U-238 mendekati satu dalam kesetimbangan seri.</p>
+<h4>Definisi &amp; notasi</h4><p>R<sub>i/238</sub> = A<sub>i</sub>/A<sub>238</sub> adalah rasio aktivitas tanpa satuan. x<sub>i</sub> menyatakan fraksi massa isotop i dalam sampel uranium; a<sub>234</sub> ≈ 2,3 × 10⁸ Bq/g sebagai nilai pendekatan dari waktu paruh U-234 [S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk massa isotop m<sub>i</sub>, R<sub>i/238</sub> = (m<sub>i</sub>a<sub>i</sub>)/(m<sub>238</sub>a<sub>238</sub>) = (x<sub>i</sub>/x<sub>238</sub>)(a<sub>i</sub>/a<sub>238</sub>). Dengan x<sub>235</sub> ≈ 0,0072 dan x<sub>238</sub> ≈ 0,9927, R<sub>235/238</sub> ≈ (0,0072/0,9927)(80.000/12.445) ≈ 0,0466. Untuk R<sub>234/238</sub>, uranium alam dalam kesetimbangan dengan seri U-238 umumnya memiliki rasio aktivitas mendekati 1; nilainya dapat menyimpang jika sistem mengalami fraksinasi atau disekuilibrium [S-5, S-6].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 1,00 g uranium alam, massa U-235 kira-kira 7,2 mg dan U-238 kira-kira 0,9927 g. Aktivitasnya masing-masing sekitar 576 Bq dan 12.354 Bq, sehingga rasionya 0,0466. Latihan: bila aktivitas U-238 terukur 5,0 kBq dan R<sub>234/238</sub> = 0,90, tentukan aktivitas U-234.</p>
+<h4>Batas Cakupan</h4><p>Rasio U-234/U-238 mendekati satu merupakan gambaran uranium dengan riwayat geokimia yang mendukung kesetimbangan, bukan jaminan untuk setiap contoh. Aktivitas terukur dapat berubah akibat proses geologi atau pemisahan isotop/kimia [S-5].</p>
+<h4>Keterkaitan</h4><p>Rasio ini memperbaiki pembagian aktivitas induk dalam subbab C dan menjadi konteks untuk menilai perbedaan antara komposisi isotop dengan aktivitas rantai.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan rasio massa U-235/U-238 sekitar 0,0073 dengan rasio aktivitasnya; koreksinya ialah mengalikan rasio massa dengan rasio aktivitas spesifik.</p>
+</details>
+<details>
+<summary><h3>E. Contoh kadar batu bara, abu layang, dan pasir mineral</h3></summary>
+<p><strong>Catatan:</strong> Contoh ini menunjukkan cara membaca kadar U sebagai aktivitas induk; nilai konsentrasi pada bahan nyata bervariasi menurut asal dan prosesnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan konversi kadar U ke aktivitas dalam matriks yang relevan bagi NORM. Membandingkan batu bara, abu layang, dan pasir mineral tanpa menyamakan kadar sampel yang berbeda.</p>
+<h4>Poin bahasan</h4><p>IAEA TRS 419 membahas NORM dalam bahan dan industri; pembakaran dapat memekatkan unsur nonvolatil dalam abu; pasir mineral dapat mengandung mineral pembawa U/Th; aktivitas seri memerlukan data kesetimbangan, bukan kadar U saja [S-4].</p>
+<h4>Definisi &amp; notasi</h4><p>ppm U berarti mg U per kg bahan. Untuk estimasi cepat uranium alam, aktivitas induk ≈ 12,9 × C Bq/kg, dengan C dalam ppm U; faktor ini menjumlahkan kontribusi U-238 dan U-235 dengan kelimpahan alamiah pendekatan. Angka berikut adalah contoh hitung representatif, bukan nilai universal atau kutipan kadar untuk seluruh bahan dalam TRS 419.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan A<sub>induk</sub>(Bq/kg) ≈ 12,9C. Sebagai ilustrasi penerapan: batu bara 2 ppm U memberi sekitar 26 Bq/kg; abu layang 10 ppm U memberi sekitar 129 Bq/kg; pasir mineral 50 ppm U memberi sekitar 645 Bq/kg. Nilai tersebut hanya aktivitas induk uranium alam. Untuk membandingkan sampel asli dan abu, ukur atau gunakan faktor massa abu serta kadar masing-masing; pengayaan relatif tidak dapat ditetapkan hanya dari dua angka kadar tanpa kondisi pembakaran dan neraca massa. TRS 419 menempatkan bahan-bahan ini dalam konteks variasi NORM, bukan sebagai satu kadar baku untuk semua lokasi [S-4, S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk abu layang 10 ppm U dalam 1,00 kg sampel, massa U = 0,010 g dan A<sub>induk</sub> ≈ 0,010 × [0,9927(12.445) + 0,0072(80.000)] = 129 Bq/kg. Latihan: batu bara 3 ppm U menghasilkan abu sebesar 10% massa awal; jika seluruh U tertahan dalam abu, taksir kadar U abu dalam ppm dan aktivitas induknya per kg abu.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menghitung Th-232, K-40, radionuklida anak, atau perpindahan unsur selama proses; semua itu memerlukan data tersendiri. Tidak ada penilaian dosis atau proteksi radiasi dalam bab ini.</p>
+<h4>Keterkaitan</h4><p>Metode ppm-ke-aktivitas dari subbab C dipakai pada contoh bahan NORM, sedangkan kesetimbangan dan rasio isotop dari subbab D diperlukan untuk menaksir aktivitas seri secara terpisah.</p>
+<h4>Kesalahan umum</h4><p>Menganggap aktivitas induk hasil kadar U sama dengan aktivitas total seri; koreksinya ialah menyatakan apakah anak-anak dihitung dan apakah kesetimbangan sekuler dapat diasumsikan.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Disekuilibrium Radioaktif dalam Bijih Uranium dan Mineral</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana proses geokimia memisahkan anggota seri U-238 sehingga aktivitasnya tidak selalu berada dalam kesetimbangan. Pembahasan berfokus pada rasio aktivitas dan implikasinya bagi interpretasi bijih serta estimasi uranium ekuivalen dari gamma, bukan pada proteksi radiasi.</p>
+<details>
+<summary><h3>A. Mekanisme fraksionasi geokimia antara U (larut heksavalen U<sup>6+</sup>), Th (tak larut), dan Ra</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah perbedaan perilaku kimia U, Th, dan Ra yang dapat memisahkan induk dan anak dalam seri peluruhan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa oksidasi, pelarutan, sorpsi, dan pengendapan dapat mengubah komposisi radionuklida suatu mineral. Menghubungkan perubahan kimia tersebut dengan kemungkinan penyimpangan aktivitas dari kesetimbangan sekuler [S-3][S-5].</p>
+<h4>Poin bahasan</h4><p>Dalam kondisi oksidatif, U(IV) dapat berubah menjadi U(VI), terutama sebagai spesies uranil yang lebih mudah larut; Th(IV) umumnya sangat sukar larut dan cenderung tertahan atau tersorpsi pada padatan; Ra(II) dapat bergerak sebagai kation terlarut, tetapi sorpsi dan pengendapannya bergantung pada mineral serta kimia air; pemisahan U dari Th atau Ra mengubah rasio aktivitas meskipun hukum peluruhan inti tetap berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>U(VI) dan Th(IV) menyatakan bilangan oksidasi; Ra(II) menyatakan keadaan kation umum. Aktivitas A = λN, dengan A dalam Bq, λ dalam s<sup>−1</sup>, dan N jumlah atom. Fraksionasi geokimia berarti pemisahan relatif unsur atau isotop melalui proses kimia/fisika lingkungan, bukan perubahan laju peluruhan [S-2][S-5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap nuklida, A = λN dan λ = ln 2/T<sub>1/2</sub>. Jika suatu proses memindahkan fraksi f dari inventori awal N<sub>0</sub>, maka N<sub>akhir</sub> = fN<sub>0</sub> dan, untuk isotop yang sama, A<sub>akhir</sub> = fA<sub>0</sub>. Hitung λ dari waktu paruh, tentukan inventori atau aktivitas sebelum dan sesudah perpindahan, lalu bandingkan rasio anak/induk; jangan menyamakan koefisien mobilitas kimia dengan konstanta peluruhan [S-1][S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan satu liter air menerima 20 Bq U-238 dan 30 Bq U-234 dari pelindian, sedangkan Th-230 yang terbawa hanya 2 Bq. Rasio A(230Th)/A(234U) = 2/30 = 0,067, jauh di bawah satu; hasil ini menunjukkan ketidaksetaraan aktivitas saat sampel terbentuk, tetapi sendiri tidak menentukan proses penyebabnya. Latihan: jika 40% Ra awal tertahan pada padatan dan aktivitas awalnya 50 Bq, hitung aktivitas Ra yang tertahan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membahas kecenderungan umum, bukan diagram spesiasi atau koefisien distribusi untuk kondisi air tertentu. Tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah definisi aktivitas dan hukum peluruhan; subbab B menerapkan fraksionasi itu pada rekoil alfa dan U-234.</p>
+<h4>Kesalahan umum</h4><p>Menganggap Th selalu tidak dapat berpindah; koreksinya, Th umumnya kurang larut daripada U(VI), tetapi dapat ikut terbawa partikel koloid atau material tersuspensi.</p>
+</details>
+<details>
+<summary><h3>B. Efek rekoil alfa (alpha-recoil) sebagai pemicu pengkayaan U-234 terhadap U-238 di air tanah</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah bagaimana peluruhan alfa dan kerusakan kisi mineral dapat membuat U-234 lebih mudah masuk ke air daripada U-238.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan rantai sebab-akibat dari rekoil inti anak sampai perubahan rasio aktivitas U-234/U-238 dalam air. Membedakan pengayaan relatif di air dari pembentukan U-234 baru di luar mekanisme peluruhan [S-5][S-8].</p>
+<h4>Poin bahasan</h4><p>Peluruhan alfa U-238 menghasilkan Th-234 yang menerima energi rekoil dan dapat berpindah dari posisi kisi asal; lintasan rekoil menimbulkan cacat atau paparan permukaan yang meningkatkan peluang pelindian nuklida terkait; U-234 terbentuk melalui peluruhan Th-234 dan Pa-234 dalam rantai, lalu dapat lebih mudah dilepaskan dari situs mineral yang terganggu; air dapat memiliki rasio aktivitas U-234/U-238 di atas satu karena pelepasan relatif selektif, bukan karena U-234 memiliki laju peluruhan yang berubah.</p>
+<h4>Definisi &amp; notasi</h4><p>Rekoil alfa ialah momentum berlawanan yang diterima inti anak saat inti induk memancarkan partikel alfa. R<sub>234/238</sub> = A(234U)/A(238U), tak berdimensi; R = 1 menyatakan kesamaan aktivitas, bukan kesamaan jumlah atom. Waktu paruh U-238 sekitar 4,47 × 10<sup>9</sup> tahun dan U-234 sekitar 2,45 × 10<sup>5</sup> tahun [S-3][S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan A = λN dengan λ = ln 2/T<sub>1/2</sub>. Dalam sampel air, R<sub>234/238</sub> = A<sub>234</sub>/A<sub>238</sub>; jika tersedia konsentrasi massa C<sub>i</sub>, konversikan dahulu melalui A<sub>i</sub> = λ<sub>i</sub>N<sub>A</sub>C<sub>i</sub>/M<sub>i</sub> untuk C dalam g, dengan N<sub>A</sub> bilangan Avogadro dan M massa molar. Bandingkan rasio hasil dengan nilai satu, sambil mempertimbangkan pencampuran air dan sejarah sumber.</p>
+<h4>Contoh &amp; latihan</h4><p>Air mengandung A(234U) = 0,30 Bq/L dan A(238U) = 0,20 Bq/L. Maka R<sub>234/238</sub> = 0,30/0,20 = 1,50: aktivitas U-234 50% lebih tinggi daripada U-238 pada sampel itu. Ini konsisten dengan pengayaan relatif, tetapi tidak membuktikan rekoil sebagai satu-satunya sebab. Latihan: hitung rasio aktivitas jika A(234U) = 0,18 Bq/L dan A(238U) = 0,24 Bq/L, lalu nyatakan apakah nilainya di atas atau di bawah satu.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan rasio tidak memodelkan geometri butir, laju pelindian, maupun pencampuran hidrologi. Tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah perbedaan mobilitas kimia pada subbab A; subbab C membahas pencucian selektif dan migrasi pada bijih teroksidasi.</p>
+<h4>Kesalahan umum</h4><p>Menyatakan bahwa rekoil alfa langsung mengubah U-238 menjadi U-234; koreksinya, U-238 terlebih dahulu meluruh menjadi Th-234, kemudian melalui Pa-234 menjadi U-234.</p>
+</details>
+<details>
+<summary><h3>C. Pencucian selektif dan migrasi radionuklida pada endapan bijih uranium yang teroksidasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah redistribusi anggota seri U-238 ketika air oksidatif melindi bijih dan mengangkut sebagian radionuklida.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana zona pelindian dan pengendapan sekunder dapat memiliki komposisi radionuklida berbeda dari batuan asal. Menggunakan neraca fraksi sederhana untuk mengenali dampak pencucian pada aktivitas lokal [S-4][S-5].</p>
+<h4>Poin bahasan</h4><p>Oksidasi dapat meningkatkan kelarutan uranium sebagai U(VI), sehingga U bermigrasi dari zona pelindian; Th yang kurang larut dapat tertinggal relatif terhadap U, sedangkan Ra dapat ikut bergerak atau tertahan bergantung pada kondisi kimia; radionuklida terlarut dapat tertransport dan terakumulasi di lokasi lain, sehingga sampel tidak mewakili seluruh sistem; peluruhan selama transport menambah perubahan inventori, tetapi tidak boleh dicampuradukkan dengan pemisahan kimia.</p>
+<h4>Definisi &amp; notasi</h4><p>Fraksi tersisa f adalah bagian inventori yang tetap berada pada kompartemen asal, dengan 0 ≤ f ≤ 1. Aktivitas spesifik adalah aktivitas per massa, misalnya Bq/kg. Kompartemen berarti bagian sistem yang ditetapkan, seperti bijih, air pori, atau endapan sekunder; neraca massa harus menyebut batas kompartemen dan interval waktu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu isotop tanpa produksi atau peluruhan yang berarti selama pemindahan, A<sub>res</sub> = fA<sub>0</sub> dan A<sub>pindah</sub> = (1 − f)A<sub>0</sub>. Jika peluruhan selama waktu t penting, jumlah atom tersisa pada kompartemen yang tidak mengalami perpindahan lanjutan mengikuti N(t) = N<sub>0</sub>e<sup>−λt</sup>, sesuai hukum peluruhan; untuk rantai, gunakan persamaan Bateman [S-1][S-2]. Langkah kerja: tetapkan kompartemen, ukur aktivitas awal dan akhir, hitung fraksi, lalu evaluasi apakah perubahan dapat dijelaskan oleh transport, peluruhan, atau keduanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Bijih awal memiliki aktivitas U 100 Bq/kg; pencucian mengeluarkan 70% U dari kompartemen padat. Aktivitas U yang tertinggal ialah (1 − 0,70) × 100 = 30 Bq/kg, sedangkan 70 Bq/kg berpindah ke kompartemen lain jika neraca tertutup dan tidak ada kehilangan tambahan. Latihan: bila 25% dari aktivitas Ra awal 80 Bq/kg berpindah, hitung aktivitas Ra yang tersisa dan yang berpindah.</p>
+<h4>Batas Cakupan</h4><p>Model fraksi mengabaikan heterogenitas mineral, kompleksasi larutan, dan pengendapan ulang yang berlangsung bersamaan. Tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah mobilitas unsur pada subbab A dan pengayaan U-234 pada subbab B; subbab D memakai rasio aktivitas untuk menilai keterbukaan sistem.</p>
+<h4>Kesalahan umum</h4><p>Menganggap radionuklida yang hilang dari bijih telah musnah; koreksinya, ia dapat berpindah ke air, sedimen, atau endapan sekunder dan tetap masuk neraca sistem.</p>
+</details>
+<details>
+<summary><h3>D. Rasio aktivitas (234U/238U), (230Th/234U), dan (226Ra/230Th) sebagai penanda sistem terbuka</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah membaca rasio aktivitas sebagai rekaman gabungan peluruhan dan perpindahan material.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung tiga rasio utama dan menjelaskan apa yang dapat serta tidak dapat disimpulkan darinya. Menautkan kesetimbangan sekuler pada seri U-238 dengan perubahan akibat sistem terbuka [S-3][S-5][S-8].</p>
+<h4>Poin bahasan</h4><p>Rasio aktivitas bernilai satu pada kesetimbangan untuk pasangan yang berada dalam sistem tertutup cukup lama dibanding waktu penyesuaian rantainya; R(234U/238U) peka terhadap pelindian relatif dan proses rekoil; R(230Th/234U) dapat berubah akibat pemisahan Th dari U serta ingrowth Th-230; R(226Ra/230Th) dapat merekam kehilangan atau penambahan Ra, tetapi satu rasio saja tidak menetapkan umur maupun mekanisme secara unik.</p>
+<h4>Definisi &amp; notasi</h4><p>R<sub>234/238</sub> = A(234U)/A(238U), R<sub>230/234</sub> = A(230Th)/A(234U), dan R<sub>226/230</sub> = A(226Ra)/A(230Th). Ketiganya tak berdimensi. Kesetimbangan sekuler berarti aktivitas anggota berurutan mendekati sama ketika induk berumur jauh lebih panjang daripada anak dan sistem cukup tertutup; rasio aktivitas, bukan rasio atom, yang mendekati satu [S-3].</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung tiap rasio dari aktivitas pada sampel yang sama dan dengan satuan konsisten. Untuk model ideal tertutup yang mula-mula tidak mengandung Th-230, dengan U-234 sebagai induk, R<sub>230/234</sub>(t) = [λ<sub>230</sub>/(λ<sub>230</sub> − λ<sub>234</sub>)] [1 − e<sup>−(λ230−λ234)t</sup>]; λ dalam satuan waktu<sup>−1</sup> dan t dalam satuan waktu yang sama. Model ini mengasumsikan kondisi awal tersebut serta tidak ada perpindahan; nilai lapangan harus ditafsirkan bersama rasio lain dan riwayat sampel [S-1][S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika aktivitas pada satu sampel ialah A(234U) = 12 Bq/kg, A(238U) = 10 Bq/kg, A(230Th) = 6 Bq/kg, dan A(226Ra) = 9 Bq/kg, diperoleh R<sub>234/238</sub> = 1,20, R<sub>230/234</sub> = 0,50, dan R<sub>226/230</sub> = 1,50. Ketiganya menyimpang dari satu dan mendukung adanya ketidaksetimbangan, tetapi tidak sendirian membedakan pencucian dari penambahan ulang. Latihan: hitung ketiga rasio untuk aktivitas 8, 8, 4, dan 2 Bq/kg berturut-turut bagi U-234, U-238, Th-230, dan Ra-226.</p>
+<h4>Batas Cakupan</h4><p>Rasio tidak menjadi kronometer tanpa kondisi awal, model, dan asumsi sistem yang dinyatakan. Tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah mekanisme dan migrasi pada subbab A–C; subbab E menerapkan konsekuensi ketidaksetimbangan pada estimasi gamma eU.</p>
+<h4>Kesalahan umum</h4><p>Menganggap semua rasio selain satu pasti menandakan pelindian; koreksinya, penambahan, pencampuran, kondisi awal, dan umur juga dapat menghasilkan penyimpangan.</p>
+</details>
+<details>
+<summary><h3>E. Konsekuensi disekuilibrium terhadap estimasi kadar uranium melalui pengukuran gamma eU</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah batas validitas uranium ekuivalen (eU) yang ditaksir dari gamma radionuklida anak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bahwa pengukuran gamma sering menaksir U melalui emisi anak dalam rantai, bukan mengukur seluruh isotop U secara langsung. Menunjukkan secara kuantitatif bagaimana disekuilibrium dapat membuat eU berbeda dari kadar U sebenarnya [S-4][S-7].</p>
+<h4>Poin bahasan</h4><p>Dalam kesetimbangan, aktivitas anak tertentu dapat digunakan sebagai proksi aktivitas induk U-238; eU adalah kadar uranium ekuivalen menurut asumsi kalibrasi dan kesetimbangan metode, bukan hasil analisis kimia langsung; kehilangan atau penambahan Ra dan anak-anaknya mengubah sinyal gamma relatif terhadap U; geometri sampel, kalibrasi, dan pemilihan garis gamma turut memengaruhi hasil, sehingga eU perlu dibandingkan dengan pengukuran kimia atau isotopik bila ketidaksetimbangan dicurigai.</p>
+<h4>Definisi &amp; notasi</h4><p>eU menyatakan uranium ekuivalen, lazimnya dilaporkan sebagai kadar massa atau ppm U berdasarkan aktivitas gamma yang dipilih dan asumsi kesetimbangan. A<sub>g</sub> adalah aktivitas anak pemancar gamma yang terukur dan A<sub>U</sub> aktivitas U-238 induk. Dalam asumsi kesetimbangan, A<sub>g</sub> ≈ A<sub>U</sub>; jika tidak, rasio q = A<sub>g</sub>/A<sub>U</sub> mengukur penyimpangan sinyal proksi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kalibrasi linear yang mengasumsikan kesetimbangan, eU<sub>ukur</sub> = K A<sub>g</sub>, sedangkan kadar ekuivalen ideal yang sebanding dengan U adalah eU<sub>ideal</sub> = K A<sub>U</sub>. Maka eU<sub>ukur</sub>/eU<sub>ideal</sub> = q. Prosedur: identifikasi garis gamma dan anak yang digunakan, hitung aktivitas dengan kalibrasi yang sesuai, nyatakan asumsi kesetimbangan, lalu bandingkan dengan penentuan U independen; tanpa koreksi geometri dan kalibrasi, q tidak cukup untuk memperoleh kadar absolut [S-4][S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika kalibrasi menghasilkan eU = 100 ppm ketika aktivitas anak sama dengan aktivitas U, tetapi pelindian Ra membuat A<sub>g</sub>/A<sub>U</sub> = 0,80, maka eU yang ditaksir menjadi 0,80 × 100 = 80 ppm pada asumsi kalibrasi sama. Biasnya −20 ppm atau −20% terhadap nilai ideal 100 ppm. Latihan: untuk q = 1,25 dan eU ideal 60 ppm, hitung eU terukur serta bias persentasenya.</p>
+<h4>Batas Cakupan</h4><p>Contoh menggunakan respons linear ideal dan tidak menggantikan prosedur kalibrasi instrumen atau analisis laboratorium. Tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah rasio aktivitas pada subbab D; kelanjutannya adalah menguji eU terhadap data kimia dan model geokimia sampel.</p>
+<h4>Kesalahan umum</h4><p>Menyebut eU sebagai kadar uranium kimia yang pasti; koreksinya, eU adalah taksiran berbasis gamma yang dapat bias bila rantai tidak setimbang.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 14: Emanasi Radon (Rn-222), Thoron (Rn-220), dan Aktinon (Rn-219)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pembentukan, pelepasan, dan perpindahan tiga isotop radon dalam konteks seri peluruhan alam, dengan penekanan pada pembatas waktu paruh dan ketidaksetimbangan aktivitas. Pembahasan berfokus pada fisika rantai dan matriks mineral, bukan pada evaluasi paparan atau proteksi radiasi.</p>
+<details>
+<summary><h3>A. Sifat gas mulia tiga isotop radon dalam seri 4n+2, 4n, dan 4n+3</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah identifikasi isotop radon berdasarkan nomor massa, seri induk, dan laju peluruhannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menghubungkan Rn-222, Rn-220, dan Rn-219 dengan seri peluruhan masing-masing serta menghitung konstanta peluruhan dari waktu paruh. Mahasiswa juga dapat membedakan waktu paruh isotop dari waktu tinggal atau jarak migrasi di batuan.</p>
+<h4>Poin bahasan</h4><p>Rn-222 termasuk seri 4n+2 yang berawal dari U-238; Rn-220 atau thoron termasuk seri 4n yang berawal dari Th-232; Rn-219 atau aktinon termasuk seri 4n+3 yang berawal dari U-235; ketiganya gas mulia, tetapi sifat kimia yang serupa tidak menghapus perbedaan kinetika nuklir.</p>
+<h4>Definisi &amp; notasi</h4><p>Nomor massa A adalah jumlah proton dan neutron; seri 4n+q ditentukan oleh sisa pembagian A dengan 4. T<sub>1/2</sub> ialah waktu paruh (s), λ konstanta peluruhan (s<sup>−1</sup>), dan N jumlah inti. Nilai pendekatan yang digunakan: Rn-222 3,82 hari, Rn-220 55,6 s, dan Rn-219 3,96 s [S-3][S-4][S-5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Hukum peluruhan: N(t)=N<sub>0</sub>e<sup>−λt</sup>, dengan λ=ln2/T<sub>1/2</sub>; aktivitas A=λN. Ubah semua waktu ke satuan yang sama sebelum menghitung. Dengan T<sub>1/2</sub> dalam sekon, pendekatan λ masing-masing ialah 2,10×10<sup>−6</sup> s<sup>−1</sup> (Rn-222), 1,25×10<sup>−2</sup> s<sup>−1</sup> (Rn-220), dan 0,175 s<sup>−1</sup> (Rn-219). Penomoran seri mengikuti massa inti anggota yang dibahas, bukan keadaan kimia atomnya [S-2][S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Rn-220, fraksi yang tersisa setelah 55,6 s ialah e<sup>−λt</sup>=e<sup>−ln2</sup>=0,500; jadi tepat satu waktu paruh menyisakan 50% inti, terlepas dari jumlah awal. Latihan: hitung fraksi Rn-219 yang tersisa setelah 7,92 s dan nyatakan hasilnya sebagai persen.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini hanya mencakup identitas seri dan hukum peluruhan eksponensial. Tidak dibahas toksikologi, batas paparan, atau proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah notasi inti dan hukum peluruhan; hasilnya menjadi dasar untuk memahami emanasi dan migrasi pada subbab B–E [S-2][S-3].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap kesamaan sifat kimia gas mulia berarti ketiga isotop memiliki waktu hidup serupa; koreksinya, waktu paruh ditentukan oleh peluang peluruhan inti dan berbeda hingga banyak orde besaran.</p>
+</details>
+<details>
+<summary><h3>B. Koefisien emanasi (emanation power) dan peran rekoil alfa dalam matriks butiran mineral</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah fraksi atom radon hasil peluruhan yang berhasil keluar dari butir mineral menuju ruang pori.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat mendefinisikan koefisien emanasi sebagai fraksi, membedakannya dari laju produksi radon, dan menjelaskan pengaruh rekoil alfa terhadap pelepasan atom. Mahasiswa mampu menghitung jumlah atom yang masuk ke pori dari jumlah kejadian peluruhan tertentu.</p>
+<h4>Poin bahasan</h4><p>Peluruhan alfa memberi inti anak momentum rekoil berlawanan arah dengan partikel alfa; inti radon yang terbentuk dekat permukaan dapat menyeberang ke pori; inti yang berhenti di dalam butir atau tertanam pada butir lain tidak langsung menjadi radon pori; ukuran butir, retakan, mineralogi, dan keadaan pori memengaruhi fraksi pelepasan.</p>
+<h4>Definisi &amp; notasi</h4><p>Koefisien emanasi ε adalah rasio atom radon yang mencapai ruang pori terhadap atom radon yang terbentuk, sehingga 0≤ε≤1 dan tidak bersatuan. Jika laju pembentukan radon dalam volume sampel ialah P (atom s<sup>−1</sup>), laju emanasi idealnya εP (atom s<sup>−1</sup>). Nilai ε adalah sifat sistem mineral–pori dan kondisi sampel, bukan konstanta universal isotop [S-4][S-5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk N<sub>form</sub> inti radon terbentuk dalam selang pengamatan, N<sub>eman</sub>=εN<sub>form</sub>. Pada keadaan tunak sederhana dalam pori tanpa aliran keluar, neraca N<sub>pore</sub> memenuhi dN<sub>pore</sub>/dt=εP−λN<sub>pore</sub>, sehingga N<sub>pore,ss</sub>=εP/λ dan aktivitas pori A<sub>pore,ss</sub>=λN<sub>pore,ss</sub>=εP. Langkah hitung: tentukan P atau N<sub>form</sub>, ukur/tetapkan ε untuk kondisi yang dimaksud, lalu kalikan; jangan menyamakan atom yang terbentuk dengan atom yang teremanasikan.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika 1,00×10<sup>6</sup> atom radon terbentuk dan ε=0,25, maka N<sub>eman</sub>=0,25×1,00×10<sup>6</sup>=2,50×10<sup>5</sup> atom, sedangkan 7,50×10<sup>5</sup> tidak masuk ruang pori pada definisi pengukuran tersebut. Latihan: untuk P=4,0×10<sup>3</sup> atom s<sup>−1</sup> dan ε=0,10, hitung laju emanasi serta aktivitas pori pada keadaan tunak tanpa kehilangan lain.</p>
+<h4>Batas Cakupan</h4><p>Model neraca mengabaikan heterogenitas ukuran butir, perubahan kadar air, dan pertukaran antarpori; nilai ε harus diperlakukan sebagai besaran terukur pada sampel tertentu. Tidak dibahas prosedur proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Konsep rekoil dan ε menerangkan sumber radon dalam pori, yang kemudian dibatasi oleh difusi dan peluruhan sebagaimana dibahas pada subbab C [S-4][S-5].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menafsirkan ε sebagai persentase inti radon yang terbentuk di seluruh batuan; koreksinya, ε hanya menyatakan fraksi yang berhasil masuk ke ruang pori menurut batas sistem dan metode pengukuran yang dipakai.</p>
+</details>
+<details>
+<summary><h3>C. Difusi radon dalam pori batuan serta waktu paruh sebagai pembatas jarak migrasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah skala panjang karakteristik yang muncul dari kompetisi antara perpindahan difusif dan peluruhan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menggunakan koefisien difusi efektif untuk memperkirakan jarak migrasi karakteristik radon dalam medium berpori. Mahasiswa juga dapat menjelaskan mengapa jarak tersebut bukan batas tajam dan mengapa hasil bergantung pada definisi panjang yang digunakan.</p>
+<h4>Poin bahasan</h4><p>Gerak termal menghasilkan perpindahan acak; tortuositas dan konektivitas pori menurunkan difusi efektif terhadap gas bebas; peluruhan mengurangi jumlah inti yang dapat melanjutkan migrasi; aliran advektif dapat menambahkan perpindahan terarah dan tidak tercakup oleh model difusi murni.</p>
+<h4>Definisi &amp; notasi</h4><p>D (m<sup>2</sup> s<sup>−1</sup>) ialah koefisien difusi efektif; λ (s<sup>−1</sup>) ialah konstanta peluruhan. Untuk difusi tiga dimensi, perpindahan kuadrat rata-rata tanpa peluruhan memenuhi ⟨r²⟩=6Dt. Sebagai skala karakteristik konvensional digunakan L=√(D/λ); faktor numerik berubah jika yang dimaksud ialah RMS tiga dimensi atau geometri tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan λ=ln2/T<sub>1/2</sub>, lalu hitung L=√(D/λ)=√(DT<sub>1/2</sub>/ln2). Jika memakai RMS difusif selama satu umur rata-rata τ=1/λ, maka r<sub>RMS</sub>=√(6D/λ)=√6 L. Keduanya adalah skala, bukan jarak maksimum. Tentukan dahulu apakah D yang diberikan merupakan difusi gas bebas atau difusi efektif dalam batuan; hanya nilai efektif mewakili hambatan pori dalam model homogen.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk ilustrasi, ambil D=1,0×10<sup>−6</sup> m² s<sup>−1</sup> dalam medium hipotetis. Bagi Rn-222, λ≈2,10×10<sup>−6</sup> s<sup>−1</sup>, sehingga L≈√(0,476 m²)=0,69 m; skala RMS tiga dimensi ialah √6L≈1,69 m. Latihan: dengan D yang sama, hitung L Rn-220 memakai λ=1,25×10<sup>−2</sup> s<sup>−1</sup> dan bandingkan dengan hasil Rn-222.</p>
+<h4>Batas Cakupan</h4><p>Contoh D di atas bersifat ilustratif, bukan nilai universal batuan. Model tidak mencakup adveksi, adsorpsi, reaksi kimia, maupun geometri retakan secara eksplisit; tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memakai waktu paruh dan emanasi dari A–B, lalu menyediakan dasar kuantitatif bagi perbandingan transpor ketiga isotop pada E [S-3][S-5].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut √(D/λ) sebagai jarak maksimum pasti; koreksinya, nilai itu hanya panjang karakteristik model, sedangkan distribusi difusi memiliki sebaran dan peluang mencapai jarak lebih jauh maupun lebih dekat.</p>
+</details>
+<details>
+<summary><h3>D. Kehilangan Rn-222 dan dampaknya terhadap kesetimbangan Pb-214, Bi-214, dan Pb-210 dalam bijih</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah bagaimana keluarnya Rn-222 dari matriks mengubah hubungan aktivitas antara induk dan keturunan dalam seri U-238.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menjelaskan mengapa kehilangan radon memutus kesetimbangan lokal dengan anggota keturunannya dan memprediksi arah perubahan aktivitas Pb-214, Bi-214, serta Pb-210. Mahasiswa dapat membedakan kesetimbangan dalam sistem tertutup dari kondisi bijih terbuka yang mengalami emanasi.</p>
+<h4>Poin bahasan</h4><p>Rn-222 terbentuk dari Ra-226 dalam seri U-238 dan meluruh melalui Po-218 menuju Pb-214; Pb-214 dan Bi-214 berumur pendek relatif terhadap Rn-222; Pb-210 berumur jauh lebih panjang, sekitar 22,3 tahun; keluarnya radon mengurangi pasokan lokal keturunan, tetapi pengukuran aktual juga bergantung pada waktu sejak kehilangan dan retensi keturunan di padatan [S-3][S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>Kesetimbangan sekuler ideal berlaku pada rantai tertutup dengan induk berumur jauh lebih panjang daripada keturunan dan setelah waktu cukup; aktivitas keturunan mendekati aktivitas induk. A<sub>i</sub>=λ<sub>i</sub>N<sub>i</sub>. Untuk radon yang lolos, fraksi emanasi ε menurunkan sumber lokal Rn-222 dari P menjadi (1−ε)P jika batas sistemnya adalah butir/bijih dan seluruh bagian yang teremanasikan benar-benar meninggalkan batas tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam rantai tertutup, hitung N<sub>i</sub>(t) dengan persamaan Bateman dan peroleh A<sub>i</sub>=λ<sub>i</sub>N<sub>i</sub>; jangan menyimpulkan kesetimbangan hanya dari keberadaan induk. Sebagai pendekatan tunak dengan kehilangan radon, laju sumber lokal turun menjadi P<sub>Rn,ret</sub>=(1−ε)P<sub>Rn</sub>; setelah transien anggota berumur pendek mereda, aktivitas Pb-214 dan Bi-214 lokal cenderung turun sebanding dengan pasokan radon yang tertahan. Pb-210 merespons lebih lambat karena waktu paruhnya panjang; perhitungan transien tepat memerlukan kondisi awal dan solusi rantai Bateman [S-1][S-3][S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan aktivitas produksi Rn-222 yang terkait dengan Ra-226 dalam batas bijih ialah 100 Bq dan ε=0,30, dengan asumsi tunak sederhana serta retensi sempurna untuk fraksi sisanya. Sumber lokal radon tertahan menjadi (1−0,30)×100=70 Bq; setelah keturunan berumur pendek menyesuaikan, aktivitas Pb-214 dan Bi-214 lokal dapat mendekati 70 Bq, bukan 100 Bq. Ini bukan prediksi Pb-210 seketika. Latihan: untuk ε=0,15 dan produksi 240 Bq, hitung sumber radon tertahan dan jelaskan mengapa Pb-210 belum tentu langsung bernilai sama.</p>
+<h4>Batas Cakupan</h4><p>Pendekatan ini mengabaikan transport keturunan, retensi permukaan, dan variasi spasial bijih; kesetimbangan hanya diasumsikan jika kondisi batas dan waktu yang relevan mendukungnya. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan emanasi B dan dinamika rantai dari A untuk menerangkan disekuilibrium seri U, lalu mengantar pada perbedaan transpor isotop di E [S-1][S-5][S-8].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyatakan aktivitas Pb-214, Bi-214, dan Pb-210 pasti sama dengan Ra-226 setelah radon lolos; koreksinya, kesetimbangan sekuler mensyaratkan sistem efektif tertutup dan waktu yang cukup, sedangkan Pb-210 memiliki respons transien lebih lambat.</p>
+</details>
+<details>
+<summary><h3>E. Perbandingan jangkauan transpor Rn-222 (3,82 hari) versus Rn-220 (55,6 s) dan Rn-219 (3,96 s)</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah perbandingan kuantitatif kemampuan tiga isotop untuk bertahan selama transpor, bukan penetapan satu jarak universal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat mengkuantifikasi fraksi inti yang bertahan setelah waktu tempuh tertentu serta membandingkan skala difusi antarisotop. Mahasiswa dapat membedakan perbandingan pada D yang sama dari keadaan nyata, ketika kondisi pori atau mekanisme aliran dapat berbeda.</p>
+<h4>Poin bahasan</h4><p>Peluang bertahan selama t adalah e<sup>−λt</sup>; dalam difusi murni, panjang karakteristik berubah sebagai 1/√λ; Rn-222 berumur jauh lebih panjang daripada thoron dan aktinon sehingga lebih mungkin menempuh jarak jauh; transpor advektif tetap dibatasi oleh waktu paruh melalui peluang hidup selama waktu tempuh.</p>
+<h4>Definisi &amp; notasi</h4><p>Fraksi bertahan f(t)=N(t)/N<sub>0</sub>; λ=ln2/T<sub>1/2</sub>. Untuk difusi dengan D identik, L=√(D/λ); rasio panjang terhadap Rn-222 ialah L<sub>i</sub>/L<sub>222</sub>=√(T<sub>i</sub>/T<sub>222</sub>). Rasio ini berlaku hanya pada model yang mempertahankan D sama dan tidak memasukkan aliran terarah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversi 3,82 hari menjadi 3,82×86400=330 048 s. Maka rasio waktu paruh Rn-220 terhadap Rn-222 ialah 55,6/330 048≈1,68×10<sup>−4</sup>, dan rasio panjang difusi ialah √(1,68×10<sup>−4</sup>)≈0,0130. Untuk Rn-219, 3,96/330 048≈1,20×10<sup>−5</sup>, sehingga rasio panjang ≈0,00346. Jadi, pada D sama, skala panjang Rn-222 kira-kira 77 kali skala Rn-220 dan 289 kali skala Rn-219 [S-3][S-5].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika waktu tempuh suatu jalur pori 100 s, fraksi Rn-220 yang bertahan ialah exp[−(ln2/55,6)×100]≈0,287 atau 28,7%. Untuk Rn-222, f≈exp[−(ln2/330 048)×100]≈0,99979 atau 99,979%. Latihan: hitung fraksi Rn-219 yang bertahan selama 10 s; kemudian jelaskan mengapa nilai itu tidak dengan sendirinya menentukan jarak tempuh tanpa informasi kecepatan atau D.</p>
+<h4>Batas Cakupan</h4><p>Rasio panjang adalah hasil model difusi homogen pada koefisien difusi sama; batuan nyata dapat memiliki porositas, tortuositas, dan aliran berbeda. Tidak dibahas implikasi paparan atau proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Perbandingan ini merangkum waktu paruh dari A, fraksi pelepasan dari B, dan panjang karakteristik dari C, dengan konsekuensi ketidaksetimbangan bijih pada D [S-3][S-4][S-5].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan bahwa rasio waktu paruh langsung sama dengan rasio jarak difusi; koreksinya, untuk D sama jarak karakteristik berbanding dengan akar kuadrat waktu paruh, sedangkan model adveksi memerlukan kecepatan dan peluang bertahan selama waktu tempuh.</p>
+</details>
+<details>
+<summary><h3>F. Koreksi kebocoran dan laju pertumbuhan radon dalam wadah tertutup</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menurunkan koreksi laju akumulasi Rn-222 di dalam ruang sampel tertutup yang memiliki kebocoran lambat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memodelkan konstanta peluruhan efektif lambda_eff = lambda_Rn + lambda_L dan mengoreksi estimasi koefisien emanasi bijih [S-4], [S-5].</p>
+<h4>Poin bahasan</h4><p>Model kompartemen tunggal dengan laju sumber S konstan dan laju kebocoran lambda_L; perbandingan aktivitas asimtotik terhadap nilai ideal; uji kerapatan wadah berbasis kurva akumulasi [S-4], [S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>lambda_Rn = ln(2)/(3,8235 hari) = 0,1813 hari^-1; lambda_L laju kebocoran (hari^-1); lambda_eff = lambda_Rn + lambda_L; A_max aktivitas jenuh terukur (Bq).</p>
+<h4>Rumus &amp; prosedur</h4><p>dA/dt = lambda_Rn*S - (lambda_Rn + lambda_L)*A memberikan A(t) = [lambda_Rn*S/lambda_eff] * (1 - exp(-lambda_eff*t)). Jika lambda_L diketahui, koreksi koefisien emanasi dilakukan dengan faktor lambda_eff / lambda_Rn [S-4].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sebuah wadah sampel bijih memiliki lambda_L = 0,020 hari^-1, sehingga lambda_eff = 0,2013 hari^-1. Aktivitas jenuh terukur turun menjadi 0,1813 / 0,2013 = 90,1% dari nilai tertutup ideal. Latihan: tentukan batas maksimum lambda_L agar penurunan aktivitas jenuh tidak melebihi 2%.</p>
+<h4>Batas Cakupan</h4><p>Model hanya berlaku untuk kebocoran difusif/konvektif linier pada suhu konstan; tidak membahas standar batas radon ruangan hunian maupun proteksi radiasi pekerja.</p>
+<h4>Keterkaitan</h4><p>Menyempurnakan analisis emanasi Bab 14 subbab B–D dan mendukung validasi wadah tertutup pada Bab 16 subbab D.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan laju kebocoran wadah sehingga koefisien emanasi bijih selalu tertaksir lebih rendah secara sistematis.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 15: Produksi Panas Radiogenik dan Neraca Energi Rantai Peluruhan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas energi yang menjadi panas dalam bahan, bukan seluruh energi yang dilepas dalam peluruhan. Nilai numerik merupakan pendekatan; hasil nyata bergantung pada komposisi isotop, kesetimbangan rantai, serta apakah radiasi gamma dan partikel tertahan atau lolos dari sampel.</p>
+<details>
+<summary><h3>A. Energi peluruhan total per rantai vs energi yang lolos bersama antineutrino beta</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membedakan energi yang dilepas inti dari energi yang benar-benar terserap sebagai panas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menafsirkan nilai-Q rantai dengan memisahkan energi kinetik partikel bermuatan, energi foton, dan energi antineutrino. Pembaca dapat menjelaskan mengapa nilai-Q tidak sama dengan panas radiogenik.</p>
+<h4>Poin bahasan</h4><p>Nilai-Q adalah selisih energi massa antara keadaan awal dan akhir; pada peluruhan beta, energi dibagi secara kontinu antara elektron atau positron dan antineutrino; peluruhan alfa memberi energi kinetik yang relatif terlokalisasi, sedangkan gamma dapat lolos dari sampel; energi antineutrino praktis tidak terserap dalam batuan biasa.</p>
+<h4>Definisi &amp; notasi</h4><p>Q: energi total yang tersedia per peluruhan, dalam MeV; Eν: energi yang dibawa neutrino atau antineutrino; Edep: energi terserap lokal; ε̄dep: energi terserap rata-rata per peluruhan rantai, dalam MeV/rantai. Gunakan 1 MeV = 1,60218×10⁻¹³ J.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu peluruhan, Q = Ekin + Eγ + Eν, dengan suku yang relevan mengikuti moda peluruhan. Untuk rantai lengkap, Qrantai = Σi Qi; panas yang dihasilkan dalam medium besar adalah ε̄dep ≈ Qrantai − Σ⟨Eν⟩ − Eγ,lepas − Epartikel,lepas. Jumlahkan energi rata-rata menurut percabangan dan spektrum beta; jangan mengurangkan seluruh energi foton jika foton itu diserap di dalam bijih.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika sebuah rantai melepaskan Qrantai = 51,7 MeV dan neutrino membawa rata-rata 4,0 MeV, sementara seluruh foton dan partikel tertahan, maka ε̄dep = 47,7 MeV = 7,64×10⁻¹² J per rantai. Latihan: hitung panas per peluruhan bila 0,8 MeV foton juga lolos dari sampel; nyatakan asumsi tentang energi partikel lain.</p>
+<h4>Batas Cakupan</h4><p>Estimasi ini tidak menghitung transport foton secara rinci atau geometri sampel. Pembahasan terbatas pada neraca energi; tidak mencakup proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah nilai-Q dan moda peluruhan; hasilnya dipakai untuk menghitung daya pada subbab B dan E (Krane, 1988 [S-3]).</p>
+<h4>Kesalahan umum</h4><p>Menyamakan Q dengan panas; koreksinya ialah mengeluarkan energi neutrino dan energi yang benar-benar lolos, tetapi mempertahankan energi foton yang terserap.</p>
+</details>
+<details>
+<summary><h3>B. Laju panas radiogenik per gram U-238, Th-232, U-235, dan K-40 di kerak Bumi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membandingkan daya spesifik isotop murni dengan daya batuan kerak yang mengandung isotop tersebut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung daya panas dari aktivitas dan energi terserap per peluruhan. Pembaca membedakan nilai per gram isotop dari nilai per gram batuan.</p>
+<h4>Poin bahasan</h4><p>Aktivitas spesifik ditentukan oleh jumlah inti dan konstanta peluruhan; U-238, Th-232, serta U-235 menghasilkan rantai anak yang menambah energi; K-40 memiliki cabang beta dan tangkapan elektron; kerak mengandung konsentrasi unsur yang jauh lebih kecil daripada isotop murni.</p>
+<h4>Definisi &amp; notasi</h4><p>λ = ln2/T₁/₂, dalam s⁻¹; NA = 6,02214×10²³ mol⁻¹; M = massa molar, g/mol; a = λNA/M, Bq/g; h = a ε̄dep, W/g. Untuk K-40, nilai per gram isotop K-40 tidak sama dengan nilai per gram kalium alam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan h = (ln2/T₁/₂)(NA/M)(ε̄dep×1,60218×10⁻¹³). Dengan asumsi rantai U/Th tertahan dan setimbang, perkiraan panas per gram isotop murni masing-masing adalah U-238 ≈ 9,5×10⁻⁵ W/g, Th-232 ≈ 4,1×10⁻⁵ W/g, U-235 ≈ 5,8×10⁻⁴ W/g, dan K-40 ≈ 2,5×10⁻⁸ W/g. Angka K-40 menggunakan energi terserap rata-rata sekitar 0,6 MeV per peluruhan; nilai U/Th mengandaikan energi anak-anak tertahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: satu gram U-238 murni dengan rantai setimbang memberi kira-kira 9,5×10⁻⁵ W; 1 kg bahan dengan 2 ppm U-238 memberi h ≈ 9,5×10⁻⁵×0,002 = 1,9×10⁻⁷ W/kg. Latihan: hitung daya dari 3 ppm Th-232, memakai nilai di atas, dan bandingkan dengan 2 ppm U-238.</p>
+<h4>Batas Cakupan</h4><p>Angka isotop murni bukan nilai baku semua batuan kerak; konsentrasi, umur, kehilangan gas mulia, dan disekuilibrium mengubah hasil. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Perhitungan memakai neraca energi subbab A dan menjadi masukan bagi komposisi bijih pada subbab C; data aktivitas dan radionuklida alam dirujuk pada [S-4], [S-6], dan [S-7].</p>
+<h4>Kesalahan umum</h4><p>Menggunakan daya per gram isotop sebagai daya per gram batuan; kalikan dahulu dengan fraksi massa isotop di dalam batuan.</p>
+</details>
+<details>
+<summary><h3>C. Kontribusi relatif isotop induk dan anak-anak berumur pendek terhadap daya panas bijih</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menentukan apakah panas bijih berasal terutama dari induk berumur panjang atau dari akumulasi anak-anak dalam rantai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan pengaruh kesetimbangan sekuler dan transien terhadap aktivitas serta panas bijih. Pembaca dapat mengenali keadaan ketika perkalian sederhana aktivitas induk dengan energi seluruh rantai tidak sah.</p>
+<h4>Poin bahasan</h4><p>Dalam kesetimbangan sekuler, aktivitas anak berumur pendek mendekati aktivitas induk; energi emisi anak-anak dapat mendominasi panas total per peluruhan induk; pemisahan kimia U, Ra, Rn, atau Pb mengubah inventaris anak; peluruhan ulang menuju kesetimbangan mengikuti persamaan Bateman (Bateman, 1910 [S-1]; Krane, 1988 [S-3]).</p>
+<h4>Definisi &amp; notasi</h4><p>Ai = λiNi adalah aktivitas nuklida i; Bi adalah fraksi cabang; εi adalah energi terserap rata-rata per peluruhan i. Daya spesifik campuran ialah P/m = Σi (Ai/m)Biεi, dengan satuan W/kg; kesetimbangan sekuler berarti λinduk jauh lebih kecil daripada λanak dan rantai telah berlangsung cukup lama tanpa pemisahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk rantai sederhana induk 1 → anak 2, tanpa anak mula-mula, N2(t) = λ1N1(0)[e⁻λ1t − e⁻λ2t]/(λ2 − λ1), sehingga A2/A1 = λ2[e⁻λ1t − e⁻λ2t]/[(λ2 − λ1)e⁻λ1t]. Hitung Ai tiap anggota, lalu jumlahkan Aiεi; untuk rantai bercabang, kalikan setiap jalur dengan hasil kali fraksi cabangnya. Jangan menganggap semua anak setimbang hanya karena bijih mengandung U.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika aktivitas induk 1,00 kBq/kg, anak berumur pendek setimbang, dan anak tersebut memberi 1,00 MeV per peluruhan, dayanya ialah 10³×1,60218×10⁻¹³ = 1,60×10⁻¹⁰ W/kg. Jika induk juga memberi 4,00 MeV tiap peluruhan, total kedua kontribusi menjadi 8,01×10⁻¹⁰ W/kg. Latihan: tentukan daya total jika aktivitas anak hanya 0,40 kali aktivitas induk.</p>
+<h4>Batas Cakupan</h4><p>Model mengabaikan migasi nuklida, emanasi radon dari butir, dan variasi mikroskopik komposisi. Disekuilibrium seri U-Th merupakan kasus penting pada batuan dan bijih nyata ([S-5]); proteksi radiasi tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menerapkan persamaan Bateman dan perhitungan aktivitas untuk menjelaskan perbedaan antara bijih setimbang dan bijih yang mengalami pemisahan geokimia.</p>
+<h4>Kesalahan umum</h4><p>Menganggap aktivitas semua anak selalu sama dengan aktivitas induk; kesetaraan itu hanya pendekatan setelah cukup waktu dalam kondisi tertutup dan tanpa kehilangan anak.</p>
+</details>
+<details>
+<summary><h3>D. Evolusi historis panas radiogenik mantel Bumi akibat peluruhan eksponensial selama 4,5 Ga</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah perubahan komponen panas tiap isotop terhadap waktu, bukan rekonstruksi lengkap evolusi termal mantel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan hukum peluruhan eksponensial dengan rasio daya masa lalu terhadap daya kini. Pembaca memahami bahwa rasio tersebut belum menentukan daya absolut tanpa mengetahui inventaris isotop dan sejarah mantel.</p>
+<h4>Poin bahasan</h4><p>Jumlah inti mengikuti N(t) = N0e⁻λt; daya isotop pada komposisi awal tetap sebanding dengan N; isotop berumur pendek berkontribusi lebih kuat pada masa awal; konveksi, diferensiasi, dan penambahan atau penghilangan unsur mengubah riwayat inventaris mantel (Rutherford &amp; Soddy, 1903 [S-2]).</p>
+<h4>Definisi &amp; notasi</h4><p>t = waktu sebelum kini, dalam Ga; T₁/₂ = waktu paruh, dalam Ga; P(t) = daya komponen isotop pada waktu t. Untuk isotop yang tidak ditambah atau hilang, P(t)/P(0) = eλt = 2ᵗ/ᵀ¹/².</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil t = 4,5 Ga dan gunakan waktu paruh kira-kira U-238 4,47 Ga, Th-232 14,0 Ga, U-235 0,704 Ga, dan K-40 1,25 Ga ([S-6], [S-7]). Rasio daya masa lalu terhadap kini masing-masing sekitar 2,01; 1,25; 84,8; dan 12,1. Secara ekuivalen, fraksi inti yang tersisa dari inventaris awal ialah 0,498; 0,802; 0,0118; dan 0,082. Rasio U-235 yang besar tidak berarti ia selalu sumber terbesar: jumlah awal dan kelimpahan alamnya juga menentukan daya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika komponen U-238 mantel kini menghasilkan 8 TW dan inventarisnya tertutup, model eksponensial memberi sekitar 8×2,01 = 16,1 TW pada 4,5 Ga lalu. Latihan: dengan daya kini K-40 sebesar 2 TW, hitung nilai model pada 4,5 Ga dan sebutkan satu alasan nilai geologis sebenarnya dapat berbeda.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan ini mengekstrapolasi satu inventaris tertutup dan tidak memodelkan pencampuran, pelelehan, daur ulang kerak, atau variasi komposisi mantel. Karena itu, angka merupakan skala ilustratif, bukan kurva suhu atau daya total Bumi yang terukur.</p>
+<h4>Keterkaitan</h4><p>Hasil subbab B menyediakan daya kini, sedangkan subbab ini menerapkan hukum peluruhan untuk menaksir perubahan komponen sepanjang waktu geologis.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan daya kini dengan fraksi inti yang tersisa untuk memperoleh daya masa lalu; untuk mundur ke masa lalu, daya kini justru dikalikan eλt.</p>
+</details>
+<details>
+<summary><h3>E. Neraca energi dan verifikasi satuan MeV/peluruhan ke W/kg batuan</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah merangkai konsentrasi, aktivitas, energi terserap, dan satuan menjadi daya spesifik batuan yang dapat diperiksa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengubah MeV per peluruhan menjadi W/kg tanpa kehilangan faktor konversi. Pembaca dapat menyusun neraca untuk batuan dengan beberapa isotop dan memeriksa konsistensi dimensi.</p>
+<h4>Poin bahasan</h4><p>Daya merupakan laju jumlah peluruhan dikalikan energi terserap; konsentrasi unsur harus dikonversi menjadi massa isotop; energi antineutrino dan energi yang lolos dikeluarkan dari panas; jumlah kontribusi tiap nuklida menghasilkan total daya batuan.</p>
+<h4>Definisi &amp; notasi</h4><p>c = konsentrasi isotop dalam kg isotop/kg batuan; a = aktivitas spesifik isotop dalam Bq/kg isotop; εdep = energi terserap dalam MeV/peluruhan; Pm = daya per massa batuan dalam W/kg. 1 Bq = 1 s⁻¹ dan 1 W = 1 J/s.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan Pm = Σi ci ai εdep,i (1,60218×10⁻¹³ J/MeV). Pemeriksaan satuan: (kg isotop/kg batuan)(peluruhan/s/kg isotop)(J/peluruhan) = J/s/kg batuan = W/kg. Untuk rantai setimbang, ai dapat dijumlahkan per anggota dengan energi anggota masing-masing, atau gunakan aktivitas induk dikalikan energi terserap total per satu peluruhan induk; jangan menghitung kedua cara sekaligus.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: batuan mengandung 2 ppm U-238, yaitu c = 2×10⁻⁶ kg/kg. Dengan daya rantai setimbang 9,5×10⁻² W/kg isotop, Pm = 2×10⁻⁶×9,5×10⁻² = 1,9×10⁻⁷ W/kg batuan. Verifikasi alternatif: 1 kg batuan mengandung 0,002 g U-238, sehingga dayanya 0,002×9,5×10⁻⁵ = 1,9×10⁻⁷ W. Latihan: hitung kontribusi U-235 untuk 0,1 ppm isotop dengan daya spesifik 5,8×10⁻¹ W/kg isotop, dan tuliskan satuannya pada setiap langkah.</p>
+<h4>Batas Cakupan</h4><p>Contoh menganggap seluruh rantai setimbang dan energi produk tertahan, sehingga cocok sebagai estimasi neraca, bukan prediksi untuk setiap sampel. Tidak dibahas proteksi radiasi atau simulasi perpindahan panas.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menyatukan energi subbab A, daya spesifik subbab B, serta koreksi kesetimbangan subbab C; metode rantai dan aktivitas konsisten dengan [S-1], [S-3], dan [S-8].</p>
+<h4>Kesalahan umum</h4><p>Mengubah ppm menjadi 2×10⁻³ kg/kg; 2 ppm adalah 2×10⁻⁶ kg/kg, atau 2 mg/kg, sehingga kesalahan itu memperbesar daya seribu kali.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 16: Spektrometri Gamma untuk Diagnostik Rantai dan Kesetimbangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan garis gamma dan penafsiran cacah untuk menilai radionuklida serta kesetimbangan dalam seri U-238 dan Th-232. Pembahasan dibatasi pada prinsip pengukuran dan koreksi sampel; penetapan hasil resmi tetap memerlukan data kalibrasi, pustaka emisi gamma tervalidasi, dan prosedur laboratorium yang sesuai [S-3, S-4, S-7].</p>
+<details>
+<summary><h3>A. Garis gamma diagnostik utama seri U-238: Th-234 (63 keV), Ra-226 (186 keV), Pb-214, Bi-214</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan garis gamma terpilih dalam seri U-238 dengan diagnostik aktivitas dan kemungkinan ketidaksetimbangan antarnuklida.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi garis gamma yang dapat dipakai untuk menilai komponen seri U-238 dan memahami batas penafsiran tiap garis. Pembaca membedakan pengukuran langsung suatu nuklida dari inferensi aktivitas induknya melalui anak luruh.</p>
+<h4>Poin bahasan</h4><p>Th-234 memiliki garis diagnostik sekitar 63 keV dan dapat digunakan sebagai indikator U-238 hanya bila hubungan aktivitasnya dibenarkan oleh keadaan sampel; Ra-226 mempunyai garis sekitar 186 keV, tetapi garis ini berimpit dekat dengan emisi U-235; Pb-214 dan Bi-214 merupakan anak Rn-222 yang garis-garisnya kerap dipakai untuk memperkirakan aktivitas Rn-222/Ra-226 setelah ingrowth; pemisahan rantai dari satu puncak saja tidak membuktikan kesetimbangan seluruh seri [S-3, S-4, S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>Energi foton gamma dinyatakan sebagai Eγ dalam keV; luas puncak bersih sebagai N dalam cacah; waktu pencacahan sebagai t dalam s; efisiensi puncak energi penuh sebagai ε(Eγ); dan probabilitas emisi foton per peluruhan sebagai Iγ. Aktivitas A dinyatakan dalam Bq, dengan 1 Bq = 1 s⁻¹. Untuk garis i, laju cacah bersih ideal memenuhi rᵢ = A Iγ,ᵢ εᵢ, sebelum koreksi atenuasi dan geometri.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung N dengan mengurangi kontribusi latar dari luas puncak bruto, lalu tentukan A = N/[t Iγ ε C], dengan C faktor koreksi gabungan yang mencakup atenuasi mandiri dan faktor lain yang telah divalidasi. Gunakan Th-234 sekitar 63 keV dengan perhatian khusus pada penyerapan foton energi rendah; gunakan Pb-214 dan Bi-214 sebagai indikator anak Rn-222 setelah wadah disegel dan ingrowth cukup. Bandingkan aktivitas hasil garis berbeda setelah koreksi, dan nyatakan asumsi kesetimbangan secara eksplisit. Hubungan induk-anak mengikuti persamaan peluruhan berantai Bateman, bukan kesamaan otomatis untuk sampel yang mengalami kehilangan gas, pelindian, atau pemisahan kimia [S-1, S-3, S-5, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: puncak Pb-214 memberi N = 12.000 cacah selama t = 3.600 s; untuk contoh ilustratif, ambil Iγ = 0,36, ε = 0,010, dan C = 0,80. Maka A = 12.000/(3.600 × 0,36 × 0,010 × 0,80) = 1.157 Bq, atau sekitar 1,16 kBq. Angka Iγ dan ε di sini adalah masukan contoh, bukan nilai rujukan untuk kalibrasi. Latihan: ulangi perhitungan jika N = 9.000 cacah dan C = 0,75, dengan Iγ serta ε sama.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menyediakan pustaka lengkap energi maupun probabilitas emisi setiap garis; nilai tersebut harus diambil dari evaluasi nuklir yang sesuai dengan instrumen dan protokol laboratorium. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>[Rujukan: [S-3], [S-4]] Prasyaratnya ialah konsep aktivitas, puncak energi penuh, dan rantai peluruhan; kelanjutannya adalah pemisahan kontribusi Ra-226 dan U-235 serta evaluasi kesetimbangan [S-1, S-3].</p>
+<h4>Kesalahan umum</h4><p>Menyamakan aktivitas Pb-214 dengan U-238 tanpa menguji kesetimbangan; koreksinya adalah menyebut radionuklida yang benar-benar terukur dan memeriksa riwayat sampel serta hubungan rantainya.</p>
+</details>
+<details>
+<summary><h3>B. Interferensi energi 186 keV antara Ra-226 (186,2 keV) dan U-235 (185,7 keV)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa pemisahan dua kontribusi yang sangat berdekatan memerlukan informasi tambahan, bukan sekadar pembacaan satu puncak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa puncak sekitar 186 keV pada spektrum bijih uranium dapat memuat kontribusi Ra-226 sekaligus U-235. Pembaca menyusun persamaan koreksi dengan rasio emisi yang diketahui dari data nuklir tervalidasi, tanpa menganggap luas puncak sebagai aktivitas Ra-226 secara langsung.</p>
+<h4>Poin bahasan</h4><p>Selisih energi garis yang disebutkan hanya 0,5 keV; kemampuan memisahkan puncak bergantung pada resolusi detektor dan statistik cacah; luas puncak gabungan adalah jumlah kontribusi Ra-226 dan U-235 setelah koreksi respons; penentuan komponen memerlukan garis pembanding atau kendala independen, misalnya estimasi U-235 dari garis lain yang terukur dan rasio emisi yang telah divalidasi.</p>
+<h4>Definisi &amp; notasi</h4><p>N₁₈₆ adalah luas bersih puncak gabungan dalam cacah; Nᵣ dan Nᵤ berturut-turut kontribusi Ra-226 dan U-235 dalam cacah; Aᵣ dan Aᵤ adalah aktivitas dalam Bq. Pᵣ = Iγ,ᵣ εᵣ dan Pᵤ = Iγ,ᵤ εᵤ menyatakan hasil cacah per peluruhan pada geometri pengukuran, sebelum faktor koreksi lain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Model dua kontribusi ialah N₁₈₆ = t(AᵣPᵣ + AᵤPᵤ). Jika Aᵤ diketahui secara independen, maka Aᵣ = [N₁₈₆/t − AᵤPᵤ]/Pᵣ. Secara operasional, kalibrasikan energi dan efisiensi, integrasikan puncak gabungan dengan latar yang sesuai, estimasikan U-235 dari pengukuran pembanding yang tervalidasi, lalu propagasikan ketidakpastian setiap suku. Bila instrumen benar-benar meresolusi dua garis, pemodelan dua puncak tetap perlu diuji terhadap lebar puncak dan statistik; bila tidak, laporkan hasil dekonvolusi beserta asumsi dan ketidakpastiannya. Persamaan ini adalah penerapan hubungan cacah-aktivitas dan tidak mengandaikan bahwa kontribusi U-235 dapat diabaikan [S-3, S-6].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh ilustratif: laju gabungan terukur 500 cacah/s, kontribusi U-235 yang diperkirakan 180 cacah/s, dan respons Ra-226 Pᵣ = 0,020 cacah per peluruhan. Maka Aᵣ = (500 − 180)/0,020 = 16.000 Bq. Nilai respons tersebut hanya angka latihan; analisis nyata memerlukan efisiensi dan probabilitas emisi yang tervalidasi. Latihan: hitung Aᵣ bila laju gabungan 420 cacah/s dan komponen U-235 150 cacah/s, dengan Pᵣ sama.</p>
+<h4>Batas Cakupan</h4><p>Rasio emisi numerik dan prosedur khusus dekonvolusi tidak ditetapkan di sini karena tidak disediakan sebagai data dalam sumber yang dibatasi. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>[Rujukan: [S-3], [S-4]] Prasyaratnya ialah kalibrasi energi, efisiensi, dan pemahaman aktivitas; kelanjutannya adalah pemilihan garis pembanding pada seri Th-232 dan pengujian hasil terhadap rantai peluruhan [S-3, S-6].</p>
+<h4>Kesalahan umum</h4><p>Menganggap seluruh luas puncak 186 keV berasal dari Ra-226; koreksinya adalah mengestimasi dan mengurangkan kontribusi U-235 atau menyatakan bahwa hasil belum dapat dipisahkan.</p>
+</details>
+<details>
+<summary><h3>C. Garis gamma diagnostik seri Th-232: Ac-228 (911 keV), Pb-212 (239 keV), Tl-208 (2614 keV)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memakai tiga wilayah energi yang berbeda untuk menilai seri Th-232, sambil menekankan bahwa tiap garis menelusuri bagian rantai yang berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih garis Ac-228, Pb-212, dan Tl-208 sebagai petunjuk diagnostik pada pengukuran seri Th-232. Pembaca memahami bahwa perbandingan hasil lintas garis dapat mengungkap ketidaksetimbangan atau bias pengukuran, tetapi tidak dengan sendirinya menentukan penyebabnya.</p>
+<h4>Poin bahasan</h4><p>Garis Ac-228 sekitar 911 keV menelusuri bagian awal rantai setelah Th-232; garis Pb-212 sekitar 239 keV memberi informasi dari bagian rantai yang lebih lanjut; garis Tl-208 sekitar 2614 keV merupakan foton berenergi tinggi yang dapat diukur dengan karakteristik respons detektor berbeda; kesesuaian aktivitas hasil ketiga indikator mendukung, tetapi tidak membuktikan sendiri, asumsi kesetimbangan [S-3, S-4, S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Aᵢ ialah aktivitas radionuklida indikator i dalam Bq; Nᵢ luas puncak bersih dalam cacah; Iγ,ᵢ probabilitas emisi foton per peluruhan; εᵢ efisiensi puncak energi penuh; dan Cᵢ faktor koreksi. Sebutan “garis diagnostik” berarti garis yang dipilih untuk mengukur indikator, bukan jaminan bahwa indikator selalu berada dalam kesetimbangan dengan Th-232.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap garis hitung Aᵢ = Nᵢ/(t Iγ,ᵢ εᵢ Cᵢ), dengan efisiensi pada energi garis yang bersangkutan. Periksa penetapan energi, latar, statistik, serta kecocokan geometri dan matriks. Bandingkan hasil yang telah dinormalisasi terhadap asumsi rantai: perbedaan yang melebihi ketidakpastian gabungan adalah tanda untuk menyelidiki retensi radon, perubahan kimia, atau koreksi spektral; bukan dasar untuk merata-ratakan hasil secara otomatis. Pendekatan ini konsisten dengan formulasi aktivitas dan peluruhan berantai [S-1, S-3, S-4].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh ilustratif pada Ac-228: N = 20.000 cacah, t = 4.000 s, Iγ = 0,25, ε = 0,015, dan C = 0,90 menghasilkan A = 20.000/(4.000 × 0,25 × 0,015 × 0,90) = 1.481 Bq, sekitar 1,48 kBq. Nilai Iγ dan ε hanya masukan contoh. Latihan: untuk garis Pb-212 dengan N = 8.000 cacah, t = 2.000 s, Iγ = 0,40, ε = 0,020, dan C = 0,80, hitung aktivitas.</p>
+<h4>Batas Cakupan</h4><p>Nilai probabilitas emisi dan respons detektor harus ditentukan dari data tervalidasi; energi yang dicantumkan merupakan energi diagnostik yang diminta, bukan daftar lengkap garis spektrum. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>[Rujukan: [S-3], [S-4]] Prasyaratnya adalah persamaan aktivitas dari cacah bersih dan konsep rantai peluruhan; kelanjutannya ialah penilaian kondisi penyimpanan dan koreksi atenuasi matriks [S-1, S-3, S-7].</p>
+<h4>Kesalahan umum</h4><p>Menggunakan satu efisiensi untuk 239, 911, dan 2614 keV; koreksinya adalah memakai kurva efisiensi energi yang sesuai untuk geometri serta matriks sampel.</p>
+</details>
+<details>
+<summary><h3>D. Syarat penyegelan wadah sampel (ingrowth Rn-222 ~21-30 hari) sebelum pengukuran kesetimbangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan alasan sampel perlu disegel dan dibiarkan cukup lama agar Rn-222 serta anak luruhnya tumbuh kembali sebelum digunakan untuk menguji kesetimbangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan dasar kuantitatif waktu tunggu sekitar 21–30 hari untuk pengukuran indikator Pb-214 dan Bi-214 sebagai anak Rn-222. Pembaca membedakan fraksi ingrowth teoretis dari jaminan bahwa seluruh rantai dalam sampel telah mencapai kesetimbangan.</p>
+<h4>Poin bahasan</h4><p>Radon-222 yang lolos dari sampel mengurangi hubungan antara Ra-226 dan anak-anaknya; wadah harus tertutup rapat untuk mempertahankan radon selama masa tunggu dan pengukuran; paruh Rn-222 sekitar 3,82 hari memberi skala waktu ingrowth; komposisi awal, kebocoran, anak luruh, dan waktu pencacahan tetap memengaruhi penafsiran [S-3, S-4, S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>T₁/₂ adalah waktu paruh dalam hari; λ = ln 2/T₁/₂ adalah konstanta peluruhan dalam hari⁻¹; f(t) adalah fraksi pertumbuhan menuju aktivitas akhir dalam model sederhana. Untuk Rn-222, gunakan T₁/₂ ≈ 3,82 hari sebagai nilai pendekatan. Model sederhana menganggap pembentukan radon konstan dari Ra-226 dan radon awal diabaikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam model tersebut, f(t) = 1 − e^(−λt) = 1 − 2^(−t/T₁/₂). Setelah homogenisasi dan penutupan wadah yang kedap, catat waktu tutup, pertahankan wadah tertutup sampai pengukuran, dan catat waktu pencacahan. Untuk t = 21 hari, f = 1 − 2^(−21/3,82) ≈ 0,978, yakni sekitar 97,8%; untuk t = 30 hari, f ≈ 0,996, yakni sekitar 99,6%. Nilai ini adalah pendekatan ingrowth Rn-222 saja. Kesetimbangan aktivitas anak Pb-214 dan Bi-214 juga bergantung pada peluruhan anak-anaknya dan kondisi awal, sehingga persamaan rantai Bateman lebih tepat untuk model rinci [S-1, S-3, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika aktivitas akhir Rn-222 yang diharapkan dari Ra-226 adalah 1.000 Bq dan kondisi mengikuti model sederhana, setelah 21 hari perkiraannya 1.000 × 0,978 = 978 Bq. Ini bukan koreksi universal untuk sampel bocor atau untuk seluruh anak luruh. Latihan: hitung fraksi ingrowth setelah 14 hari memakai T₁/₂ = 3,82 hari, lalu nyatakan asumsi model yang digunakan.</p>
+<h4>Batas Cakupan</h4><p>Waktu 21–30 hari adalah pedoman ingrowth praktis, bukan bukti tunggal bahwa sampel kedap, homogen, atau setimbang secara kimia dan radiometrik. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>[Rujukan: [S-3], [S-4]] Prasyaratnya ialah konsep waktu paruh dan solusi peluruhan induk-anak; kelanjutannya adalah mengukur Pb-214/Bi-214 dengan geometri serta koreksi atenuasi yang terkendali [S-1, S-3, S-5].</p>
+<h4>Kesalahan umum</h4><p>Menganggap 21 hari menjamin kesetimbangan sempurna semua anggota seri; koreksinya adalah menyebut bahwa angka tersebut mengaproksimasi ingrowth Rn-222 dan menguji syarat sampel serta anak luruh secara terpisah.</p>
+</details>
+<details>
+<summary><h3>E. Metode koreksi atenuasi mandiri (self-attenuation) pada sampel bijih padat dan berkadar tinggi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memperkenalkan koreksi atenuasi foton di dalam sampel serta perlunya mencocokkan matriks, geometri, dan energi garis gamma.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan cara memperkirakan penurunan cacah akibat foton terserap di dalam sampel padat sebelum mencapai detektor. Pembaca menggunakan model slab homogen sebagai pendekatan awal dan mengenali kapan model tersebut tidak memadai.</p>
+<h4>Poin bahasan</h4><p>Atenuasi bergantung pada energi gamma, komposisi unsur, densitas, dan panjang lintasan dalam bahan; foton 63 keV umumnya lebih peka terhadap penyerapan matriks daripada foton berenergi lebih tinggi; sampel bijih berkadar tinggi dapat berbeda secara material dari standar kalibrasi; koreksi eksperimen berbasis pembanding matriks lebih andal ketika bentuk, distribusi aktivitas, atau komposisi sampel menyimpang dari asumsi model [S-4, S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>μ adalah koefisien atenuasi linear dalam m⁻¹; ρ adalah densitas dalam kg m⁻³; μₘ = μ/ρ adalah koefisien atenuasi massa dalam m² kg⁻¹; x adalah ketebalan lintasan dalam m. Faktor T adalah fraksi transmisi; faktor koreksi mandiri Cₛₐ = 1/T untuk model yang dinyatakan. Nilai μₘ bergantung pada energi foton dan komposisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk lintasan tetap, hukum Beer–Lambert memberi T = e^(−μx) dan Cₛₐ = e^(μx). Untuk sumber seragam dalam slab datar yang diamati sepanjang ketebalan d dengan arah lintasan tegak lurus, pendekatan transmisi rata-rata adalah T̄ = [1 − e^(−μd)]/(μd), sehingga Cₛₐ = μd/[1 − e^(−μd)]. Gunakan ρ dan komposisi untuk memperoleh μ = ρμₘ, lalu evaluasi pada setiap energi garis. Langkah praktis: tentukan komposisi dan densitas; ukur ketebalan serta geometri; hitung faktor model; terapkan koreksi pada cacah bersih; uji hasil memakai standar atau metode transmisi bermatriks serupa. Model slab tidak otomatis mewakili sampel silindris, distribusi aktivitas tak seragam, atau geometri deteksi yang mencakup banyak arah. Koreksi yang berlebihan juga dapat memperbesar ketidakpastian [S-4, S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh slab: bila μd = 0,40, maka T̄ = (1 − e^(−0,40))/0,40 = 0,8242/0,40 = 0,823; faktor koreksi Cₛₐ = 1/0,823 ≈ 1,215. Luas puncak terkoreksi 8.230 cacah menjadi sekitar 10.000 cacah. Hasil ini hanya berlaku bagi asumsi slab seragam yang dinyatakan. Latihan: hitung T̄ dan Cₛₐ untuk μd = 0,20; jelaskan mengapa koreksi energi 63 keV tidak boleh otomatis diterapkan pada 2614 keV.</p>
+<h4>Batas Cakupan</h4><p>Rumus analitik di sini merupakan model pendekatan, bukan pengganti kalibrasi matriks atau pemodelan geometri rumit; parameter atenuasi mesti sesuai komposisi dan energi. Tidak dibahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>[Rujukan: [S-3], [S-4]] Prasyaratnya ialah hukum atenuasi eksponensial, densitas, dan faktor efisiensi; kelanjutannya adalah menggabungkan koreksi matriks dengan penentuan aktivitas tiap garis dan uji kesetimbangan [S-3, S-4, S-7].</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan atenuasi mandiri pada bijih padat atau memakai satu faktor untuk semua energi; koreksinya adalah menghitung atau mengukur faktor spesifik energi, komposisi, ketebalan, dan geometri.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 17: Pemisahan Kimiawi, Residu Pengolahan, dan Fraksionasi NORM</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana pelindian, pemisahan fase, dan pengolahan mineral mengubah distribusi radionuklida alam (NORM) di antara produk dan residu. Angka contoh merupakan ilustrasi neraca aktivitas, bukan data operasi fasilitas tertentu atau ketentuan keselamatan.</p>
+<details>
+<summary><h3>A. Pemisahan U-238/U-234 dari Ra-226 dan Th-230 dalam proses ekstraksi pelindian asam bijih</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah fraksionasi kimia antara uranium terlarut dan radionuklida anak yang distribusinya dapat berbeda selama pelindian serta pemisahan padat-cair.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa U-238 dan U-234 yang berada dalam larutan proses tidak harus tetap setimbang dengan Th-230 dan Ra-226 pada residu. Pembaca berlatih menghitung aktivitas tiap unsur setelah pemisahan menggunakan fraksi perolehan yang dinyatakan eksplisit.</p>
+<h4>Poin bahasan</h4><p>Pelindian memindahkan sebagian unsur ke larutan, sedangkan mineralogi dan kondisi kimia menentukan fraksi yang tertinggal; ekstraksi uranium tidak otomatis mengekstrak Ra dan Th dalam proporsi sama; pemisahan kimia dapat memutus kesetimbangan seri U-238–Th-230–Ra-226; aktivitas produk dan residu harus dijumlahkan kembali untuk memeriksa neraca massa aktivitas.</p>
+<h4>Definisi &amp; notasi</h4><p>Aktivitas A diukur dalam becquerel (Bq), yakni peluruhan per detik; fraksi perolehan f_i adalah bagian aktivitas nuklida i yang masuk produk, tanpa dimensi; λ_i = ln 2/T₁/₂,i dalam s⁻¹. Waktu paruh U-238 ≈ 4,47×10⁹ tahun, U-234 ≈ 2,46×10⁵ tahun, Th-230 ≈ 7,54×10⁴ tahun, dan Ra-226 ≈ 1,60×10³ tahun [S-3, S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk proses yang singkat dibanding waktu paruh, A_i,produk = f_i A_i,umpan dan A_i,residu = (1−f_i)A_i,umpan; sehingga A_i,produk + A_i,residu = A_i,umpan. Tetapkan aktivitas umpan terukur untuk setiap nuklida, pilih f_i dari data pemisahan yang relevan, lalu hitung kedua aliran secara terpisah. Jangan menganggap kesetimbangan radioaktif bertahan setelah pemisahan kimia [S-2, S-3, S-5].</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan umpan memiliki A(U-238)=100 kBq, A(U-234)=100 kBq, A(Th-230)=20 kBq, dan A(Ra-226)=20 kBq. Jika fraksi ke produk uranium berturut-turut 0,90; 0,90; 0,05; dan 0,02, aktivitas produk ialah 90, 90, 1, dan 0,4 kBq; aktivitas total produk = 181,4 kBq. Residu memuat 10 + 10 + 19 + 19,6 = 58,6 kBq; jumlahnya 240 kBq, sama dengan umpan. Latihan: hitung aktivitas residu jika f_Ra berubah menjadi 0,10.</p>
+<h4>Batas Cakupan</h4><p>Contoh fraksi pemisahan adalah nilai asumsi untuk mengajarkan neraca, bukan rekomendasi kondisi pelindian atau parameter desain pabrik. Pembahasan tidak mencakup pemilihan reagen, prosedur operasi, maupun proteksi radiasi. (rujukan: [S-4], [S-7]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah aktivitas, waktu paruh, dan neraca sederhana; subbab B menerapkan gagasan fraksionasi ini pada tailing dan yellowcake.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: mengalikan seluruh aktivitas umpan dengan satu fraksi uranium; koreksi: gunakan fraksi spesifik tiap unsur karena perilaku kimia dan mineraloginya berbeda.</p>
+</details>
+<details>
+<summary><h3>B. Akumulasi Ra-226 pada tailing uranium dan pemisahan kembali U murni sebagai yellowcake (U3O8)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan retensi radionuklida dalam tailing dengan pemisahan uranium sebagai produk, serta menegaskan bahwa kadar U produk tidak mewakili seluruh seri peluruhannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan secara kuantitatif bagaimana tailing dapat menahan Ra-226 ketika uranium dipindahkan ke aliran produk. Membedakan aktivitas uranium dalam yellowcake dari aktivitas residu yang mengandung anggota seri lain.</p>
+<h4>Poin bahasan</h4><p>Pengolahan dapat mengurangi uranium dalam padatan tetapi meninggalkan Th dan Ra; distribusi aktual dipengaruhi mineralogi serta kimia proses; U3O8 adalah bentuk produk uranium, bukan representasi komposisi isotop seri setimbang; pengukuran residu perlu mencakup nuklida yang relevan dan bukan hanya U total [S-4, S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>Yellowcake ialah konsentrat uranium yang lazim dinyatakan sebagai U3O8; tailing ialah residu padat pengolahan. A_Ra dalam Bq menyatakan aktivitas Ra-226 pada aliran tertentu. Untuk konversi massa ke aktivitas diperlukan aktivitas spesifik dan komposisi isotop, bukan sekadar massa total oksida [S-3, S-4].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk aktivitas Ra umpan A₀ dan fraksi retensi r dalam residu, A_Ra,tailing = rA₀; sisanya (1−r)A₀ berada pada aliran lain, dengan asumsi tidak ada kehilangan tak tercatat. Hitung neraca setiap nuklida secara mandiri. Jika residu dibiarkan, perubahan aktivitas anak berikutnya dihitung dengan persamaan Bateman, bukan dengan menyamakan aktivitas semua anggota secara langsung [S-1, S-3].</p>
+<h4>Contoh &amp; latihan</h4><p>Umpan membawa 50 kBq Ra-226 dan proses memindahkan 5% ke aliran selain tailing. Maka A_Ra,tailing = 0,95×50 = 47,5 kBq, sedangkan 2,5 kBq berada di aliran lain; jumlahnya 50 kBq. Secara terpisah, bila 100 kg U3O8 diproduksi, angka itu sendiri tidak menentukan aktivitas Ra pada tailing tanpa data kandungan nuklida dan fraksi pemisahan. Latihan: hitung aktivitas tailing untuk A₀=80 kBq dan r=0,82.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak mengasumsikan kadar atau kinerja proses industri tertentu dan tidak memberikan prosedur produksi yellowcake. Pembahasan terbatas pada neraca aktivitas, tanpa proteksi radiasi. (rujukan: [S-4], [S-7]).</p>
+<h4>Keterkaitan</h4><p>Subbab A memberi dasar fraksi pemisahan; subbab E mengembangkan perhitungan residu dengan pertumbuhan kembali anak radioaktif.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menganggap Ra-226 hilang karena U telah dipisahkan; koreksi: ikuti neraca Ra tersendiri, sebab pemisahan uranium tidak menghapus Ra yang tertahan di tailing.</p>
+</details>
+<details>
+<summary><h3>C. Distribusi seri U/Th pada industri fosfat dan fosfogipsum (ambang data IAEA TRS 419)</h3></summary>
+<p><strong>Catatan:</strong> Fokusnya ialah pembagian radionuklida seri uranium dan torium antara bahan fosfat, produk, serta fosfogipsum, dengan angka acuan diperlakukan sebagai data penyaringan, bukan hukum universal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan mengapa pengolahan fosfat menghasilkan aliran dengan aktivitas dan rasio nuklida yang berlainan. Pembaca dapat menggunakan ambang konsentrasi aktivitas yang dirujuk dalam IAEA TRS 419 secara benar dan menghitung neraca sederhana.</p>
+<h4>Poin bahasan</h4><p>Batuan fosfat dapat mengandung U-238 dan anggota seri U/Th; pengolahan mengubah distribusi U, Ra, dan nuklida lain antarproduk serta residu; fosfogipsum merupakan residu proses yang dapat membawa Ra-226; TRS 419 menghimpun data NORM industri, tetapi kisaran dan nilai penyaringan bukan satu angka tetap untuk semua bahan [S-4, S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>Konsentrasi aktivitas C_i = A_i/m, dalam Bq kg⁻¹; 1 Bq g⁻¹ = 1000 Bq kg⁻¹. Untuk penyaringan awal NORM, nilai sekitar 1 Bq g⁻¹ bagi nuklida seri U/Th sering digunakan sebagai tingkat acuan yang perlu dibandingkan dengan konteks bahan dan panduan yang berlaku; ia bukan otomatis ambang hukum universal atau batas bahaya [S-4].</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung A_i=C_i m untuk setiap aliran, lalu jumlahkan produk dan residu. Bandingkan C_i dengan acuan dalam satuan yang sama; jangan membandingkan Bq kg⁻¹ langsung dengan Bq g⁻¹. Laporkan nuklida dan basis sampel, serta nyatakan apakah hasil berupa aktivitas total atau konsentrasi aktivitas. Ketidaksetimbangan seri menuntut pengukuran atau perhitungan nuklida spesifik [S-4, S-5].</p>
+<h4>Contoh &amp; latihan</h4><p>Sampel fosfogipsum 2,0 kg memiliki konsentrasi Ra-226 sebesar 0,80 Bq g⁻¹. Aktivitas sampel = 0,80×2000 = 1600 Bq. Nilainya berada di bawah acuan penyaringan 1 Bq g⁻¹ untuk perbandingan awal, tetapi hal itu tidak dengan sendirinya menyatakan kepatuhan terhadap semua aturan atau bahwa seluruh seri setimbang. Latihan: hitung aktivitas sampel 750 g pada 1,2 Bq g⁻¹ dan nyatakan perbandingannya dengan acuan tersebut.</p>
+<h4>Batas Cakupan</h4><p>Nilai sekitar 1 Bq g⁻¹ disajikan sebagai acuan penyaringan NORM, bukan sebagai ambang regulasi universal untuk fosfat atau fosfogipsum. Bab ini tidak menetapkan status hukum suatu fasilitas dan tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Konsep neraca aktivitas dari subbab A–B diterapkan pada industri fosfat; subbab D membandingkannya dengan fraksionasi mineral berat.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menafsirkan nilai acuan TRS 419 sebagai batas universal yang berlaku tanpa konteks; koreksi: nyatakan fungsi penyaringan, satuan, radionuklida, dan cakupan aturan yang sedang digunakan.</p>
+</details>
+<details>
+<summary><h3>D. Pengayaan Th-232 dan U-238 pada pasir mineral (zirkon, monasit) dan terak peleburan timah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pengayaan relatif radionuklida alam pada mineral berat dan residu peleburan sebagai akibat pemisahan mineralogi, bukan pembentukan radionuklida baru.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan makna pengayaan aktivitas dalam zirkon, monasit, dan terak timah melalui konsentrasi massa serta neraca aliran. Pembaca dapat membedakan konsentrasi yang meningkat karena pemusatan bahan dari peningkatan aktivitas total.</p>
+<h4>Poin bahasan</h4><p>Mineral berat tertentu dapat membawa U-238, Th-232, dan anggota seri masing-masing; pemisahan fisik-mineralogi dapat memusatkan unsur pembawa NORM dalam fraksi kecil; terak peleburan dapat mempertahankan sebagian radionuklida bahan umpan; komposisi tiap mineral dan kesetimbangan seri tidak boleh diasumsikan sama [S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>Faktor pengayaan konsentrasi E=C_produk/C_umpan tanpa dimensi; perolehan aktivitas R=A_produk/A_umpan. Karena A=Cm, fraksi massa produk memengaruhi hubungan keduanya. Th-232 dan U-238 memiliki waktu paruh sangat panjang, masing-masing sekitar 1,4×10¹⁰ dan 4,47×10⁹ tahun [S-3, S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk umpan bermassa m₀ dan produk bermassa m_p, A_p=C_p m_p. Dengan konsentrasi umpan C₀, R=C_p m_p/(C₀m₀)=E(m_p/m₀). Hitung aktivitas produk dan residu secara terpisah; pengayaan konsentrasi dapat terjadi walau sebagian besar aktivitas total tetap berada di residu. Gunakan data analisis aktual untuk setiap radionuklida [S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Umpan 1000 kg memiliki C(U-238)=200 Bq kg⁻¹, jadi A₀=200.000 Bq. Fraksi mineral berat 100 kg memiliki C=1200 Bq kg⁻¹: aktivitasnya 120.000 Bq, E=6, tetapi R=0,60. Artinya konsentrasi naik enam kali, sementara 60% aktivitas umpan masuk fraksi itu; 80.000 Bq tersisa di aliran lain jika neraca lengkap. Latihan: hitung E dan R bila 50 kg produk berkadar 1600 Bq kg⁻¹ dihasilkan dari umpan 500 kg pada 300 Bq kg⁻¹.</p>
+<h4>Batas Cakupan</h4><p>Contoh bersifat hipotetis dan tidak menyatakan kadar tipikal zirkon, monasit, atau terak tertentu. Bab ini tidak memberikan prosedur pemisahan mineral atau peleburan, dan tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Subbab C memberi contoh NORM industri fosfat; subbab ini memakai prinsip neraca yang sama pada pasir mineral dan residu peleburan.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyebut kenaikan Bq kg⁻¹ sebagai kenaikan aktivitas total; koreksi: kalikan konsentrasi dengan massa dan hitung perolehan R.</p>
+</details>
+<details>
+<summary><h3>E. Evolusi aktivitas residu NORM pascapemisahan sebagai fungsi waktu (pertumbuhan kembali anak)</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah perubahan aktivitas anak setelah pemisahan kimia membuat seri peluruhan tidak setimbang, khususnya pertumbuhan Ra-226 dari Th-230 yang tertahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung aktivitas anak sebagai fungsi waktu menggunakan persamaan Bateman dan membedakan pertumbuhan kembali dari aktivitas yang langsung tersisa setelah proses. Contoh dibatasi pada pasangan Th-230 dan Ra-226 dalam sistem tertutup.</p>
+<h4>Poin bahasan</h4><p>Pemisahan dapat mengurangi anak tetapi menyisakan induk; anak kemudian tumbuh melalui peluruhan induk dan meluruh dengan konstanta sendiri; kesetimbangan tidak segera pulih jika waktu paruh induk jauh lebih panjang; perpindahan materi atau kehilangan anak memerlukan model tambahan [S-1, S-3, S-8].</p>
+<h4>Definisi &amp; notasi</h4><p>λ_P dan λ_D adalah konstanta peluruhan induk dan anak dalam tahun⁻¹ bila waktu dinyatakan dalam tahun; A_P,0 dan A_D,0 ialah aktivitas awal dalam Bq. Untuk Th-230, T₁/₂≈7,54×10⁴ tahun; untuk Ra-226, T₁/₂≈1600 tahun [S-3, S-6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu induk P dan satu anak D tanpa anak awal tambahan dari sumber lain, A_D(t)=A_D,0e^(−λ_Dt)+A_P,0[λ_D/(λ_D−λ_P)](e^(−λ_Pt)−e^(−λ_Dt)), dengan λ=ln2/T₁/₂. Tetapkan aktivitas sesudah pemisahan, hitung kedua λ dalam satuan waktu yang sama, lalu evaluasi t. Rumus ini merupakan bentuk dua anggota solusi Bateman; rantai yang lebih panjang memerlukan suku-suku Bateman tambahan [S-1, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil A_Th,0=100 Bq dan A_Ra,0=0. Untuk 100 tahun, λ_Th=9,19×10⁻⁶ tahun⁻¹ dan λ_Ra=4,33×10⁻⁴ tahun⁻¹. Maka A_Ra(100)≈100×[0,000433/(0,000433−0,00000919)]×(e^(−0,000919)−e^(−0,0433))≈4,23 Bq. Latihan: hitung A_Ra setelah 500 tahun untuk nilai awal yang sama, dengan persamaan tersebut.</p>
+<h4>Batas Cakupan</h4><p>Model mengasumsikan sistem tertutup, aktivitas awal diketahui, dan hanya satu pasangan induk-anak yang dihitung; ia tidak mencakup rantai lengkap atau perpindahan geokimia. Tidak ada pembahasan proteksi radiasi. (rujukan: [S-4], [S-7]).</p>
+<h4>Keterkaitan</h4><p>Subbab A–D menetapkan distribusi awal akibat pemisahan; persamaan Bateman di sini meneruskan analisis itu ke evolusi waktu [S-1, S-8].</p>
+<h4>Kesalahan umum</h4><p>Kesalahan: menyatakan aktivitas Ra langsung sama dengan Th sesaat setelah pemisahan; koreksi: gunakan kondisi awal hasil pengukuran dan hitung pertumbuhan serta peluruhan secara bersamaan.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 18: Analisis Ketidakpastian dan Perambatan Galat pada Rantai Peluruhan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kuantifikasi ketidakpastian pengukuran dan perambatannya dalam besaran yang terkait dengan rantai peluruhan radioaktif. Pembahasan dibatasi pada model pengukuran, statistik, dan parameter peluruhan; hasil analisis tidak menggantikan validasi eksperimen atau evaluasi kondisi sampel.</p>
+<details>
+<summary><h3>A. Sumber ketidakpastian: konstanta peluruhan, rasio cabang, efisiensi detektor, dan statistik cacah</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengidentifikasi sumber ketidakpastian yang menentukan ketelitian aktivitas dan besaran turunannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat membedakan ketidakpastian parameter nuklir dari ketidakpastian pengukuran cacah. Mahasiswa dapat menghitung kontribusi relatif masing-masing sumber pada estimasi aktivitas sederhana.</p>
+<h4>Poin bahasan</h4><p>Konstanta peluruhan terkait waktu paruh melalui λ = ln 2/T<sub>1/2</sub>; peluang emisi atau rasio cabang b memengaruhi jumlah foton atau partikel yang teramati; efisiensi detektor ε membawa ketidakpastian kalibrasi dan geometri; cacah radioaktif mengikuti statistik Poisson dalam kondisi pencacahan yang sesuai [S-2, S-3, S-6].</p>
+<h4>Definisi &amp; notasi</h4><p>λ adalah konstanta peluruhan (s<sup>−1</sup>), T<sub>1/2</sub> waktu paruh (s), b rasio cabang tanpa satuan, ε efisiensi deteksi tanpa satuan, N jumlah cacah, t waktu pencacahan (s), dan A aktivitas (Bq = s<sup>−1</sup>). Untuk cacah Poisson dengan latar terabaikan, simpangan baku cacah ialah u(N) = √N.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aktivitas yang disimpulkan dari garis emisi dapat ditulis A = N/(εbt). Untuk parameter bebas, ketidakpastian relatif kuadratnya ialah [u(A)/A]<sup>2</sup> = 1/N + [u(ε)/ε]<sup>2</sup> + [u(b)/b]<sup>2</sup> + [u(t)/t]<sup>2</sup>. Dari λ = ln 2/T<sub>1/2</sub>, diperoleh u(λ)/λ = u(T<sub>1/2</sub>)/T<sub>1/2</sub>. Jika latar signifikan, ketidakpastian cacah bersih harus dihitung dari cacah sampel dan latar, dengan memperhitungkan waktu pencacahan keduanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika N = 10 000 cacah selama t = 900 s, ε = 0,25 dan b = 1, maka A = 10 000/(0,25 × 900) = 44,44 Bq. Ketidakpastian relatif statistik saja ialah 1/√10 000 = 1,00%, sehingga u(A) = 0,44 Bq. Latihan: hitung ketidakpastian relatif gabungan jika u(ε)/ε = 2,0% dan u(b)/b = 1,5%, dengan menganggap ketiganya bebas.</p>
+<h4>Batas Cakupan</h4><p>Contoh mengabaikan latar, waktu mati, tumpang tindih puncak, dan koreksi penyerapan diri; pada eksperimen nyata faktor itu perlu dimodelkan bila relevan. Subbab ini tidak membahas proteksi radiasi. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Konsep sumber galat ini menjadi masukan bagi perambatan ketidakpastian rasio pada subbab B dan matriks kovarians pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan ketidakpastian relatif cacah dengan 1/N; untuk statistik Poisson simpangan baku relatifnya 1/√N.</p>
+</details>
+<details>
+<summary><h3>B. Perambatan galat linier pada rasio aktivitas (A2/A1) dan estimasi kadar eU</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan propagasi linier untuk rasio aktivitas dan kadar uranium ekuivalen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menghitung ketidakpastian rasio dua aktivitas, termasuk pengaruh korelasi. Mahasiswa dapat mengubah aktivitas uranium menjadi kadar eU dengan menyatakan asumsi kesetimbangan dan ketidakpastiannya.</p>
+<h4>Poin bahasan</h4><p>Rasio aktivitas tidak berdimensi bila pembilang dan penyebut menggunakan satuan sama; ketidakpastian rasio dipengaruhi kovarians kedua aktivitas; eU adalah kadar uranium ekuivalen yang ditaksir dari aktivitas dengan asumsi komposisi atau kesetimbangan yang dinyatakan; aktivitas spesifik U-238 memungkinkan konversi aktivitas massa menjadi kadar massa [S-4, S-5, S-6].</p>
+<h4>Definisi &amp; notasi</h4><p>R = A<sub>2</sub>/A<sub>1</sub> adalah rasio aktivitas, A<sub>i</sub> aktivitas (Bq), u(A<sub>i</sub>) ketidakpastian baku, dan ρ koefisien korelasi. eU menyatakan uranium ekuivalen, bukan hasil penetapan kimia langsung. Untuk ilustrasi digunakan aktivitas spesifik U-238 S<sub>238</sub> ≈ 12,45 kBq g<sup>−1</sup>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Propagasi orde pertama memberi [u(R)/R]<sup>2</sup> = [u(A<sub>2</sub>)/A<sub>2</sub>]<sup>2</sup> + [u(A<sub>1</sub>)/A<sub>1</sub>]<sup>2</sup> − 2ρ[u(A<sub>2</sub>)/A<sub>2</sub>][u(A<sub>1</sub>)/A<sub>1</sub>]. Untuk eU berbasis aktivitas U-238, C<sub>eU</sub> = A<sub>238</sub>/S<sub>238</sub>; jika S<sub>238</sub> dianggap eksak, u(C<sub>eU</sub>)/C<sub>eU</sub> = u(A<sub>238</sub>)/A<sub>238</sub>. Jika aktivitas spesifik juga tak pasti, masukkan suku relatif S dan kovariansnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan A<sub>2</sub> = 80 ± 4 Bq dan A<sub>1</sub> = 100 ± 5 Bq, dengan ρ = 0. R = 0,800 dan u(R)/R = √(0,05<sup>2</sup> + 0,05<sup>2</sup>) = 0,0707, sehingga R = 0,800 ± 0,057 (ketidakpastian baku). Jika A<sub>238</sub> = 100 Bq kg<sup>−1</sup>, maka C<sub>eU</sub> = 100/12 450 = 0,00803 g kg<sup>−1</sup> = 8,03 mg kg<sup>−1</sup>. Latihan: hitung u(C<sub>eU</sub>) jika ketidakpastian relatif aktivitasnya 4% dan S<sub>238</sub> dianggap eksak.</p>
+<h4>Batas Cakupan</h4><p>Konversi eU hanya bermakna sesuai asumsi hubungan aktivitas–kadar yang digunakan; disekuilibrium seri, kehilangan radon, atau mobilitas unsur dapat membuat eU berbeda dari kadar kimia uranium [S-4, S-5]. Subbab ini tidak membahas proteksi radiasi. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Propagasi rasio menjadi kasus khusus metode Jacobian dan kovarians yang dibahas pada subbab C.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menjumlahkan ketidakpastian relatif rasio secara langsung; untuk masukan bebas yang kecil, jumlahkan kuadratnya lalu ambil akar kuadrat.</p>
+</details>
+<details>
+<summary><h3>C. Ketidakpastian terkopel antara parameter dalam solusi Bateman multi-tahap</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa parameter satu rantai peluruhan dapat saling mengait melalui solusi Bateman dan kovariansnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menerapkan propagasi kovarians pada besaran yang dihitung dari beberapa konstanta peluruhan. Mahasiswa dapat mengenali bahwa korelasi parameter dapat mengubah ketidakpastian hasil dibandingkan asumsi parameter bebas.</p>
+<h4>Poin bahasan</h4><p>Solusi Bateman menghubungkan populasi nuklida dengan konstanta peluruhan, waktu, dan kondisi awal [S-1, S-3, S-8]; ketidakpastian hasil bergantung pada turunan parsial terhadap seluruh masukan; kovarians diperlukan ketika parameter diperoleh dari kalibrasi atau pencocokan data yang sama; bentuk analitik dapat menjadi sensitif ketika konstanta peluruhan berdekatan.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk rantai induk 1 menuju anak 2 tanpa anak awal, N<sub>1</sub>(0) = N<sub>10</sub>, bentuk dua tahapnya ialah N<sub>2</sub>(t) = N<sub>10</sub>λ<sub>1</sub>[e<sup>−λ<sub>1</sub>t</sup> − e<sup>−λ<sub>2</sub>t</sup>]/(λ<sub>2</sub> − λ<sub>1</sub>). x adalah vektor masukan, Σ kovarians x, f(x) hasil hitung, dan J<sub>i</sub> = ∂f/∂x<sub>i</sub> Jacobian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk ketidakpastian kecil, u<sup>2</sup>(f) ≈ JΣJ<sup>T</sup> = ∑<sub>i</sub>∑<sub>j</sub>(∂f/∂x<sub>i</sub>)(∂f/∂x<sub>j</sub>)Cov(x<sub>i</sub>,x<sub>j</sub>). Prosedurnya: tetapkan vektor masukan (misalnya N<sub>10</sub>, λ<sub>1</sub>, λ<sub>2</sub>, t); bentuk matriks kovarians dari pengukuran atau evaluasi data; hitung turunan atau Jacobian numerik; evaluasi JΣJ<sup>T</sup>. Untuk rantai lebih panjang, gunakan solusi Bateman multi-tahap dan turunan terhadap seluruh parameternya [S-1, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk f = x + y dengan u(x) = u(y) = 1 dan ρ = 0,5, u<sup>2</sup>(f) = 1 + 1 + 2(0,5)(1)(1) = 3, sehingga u(f) = 1,732. Mengabaikan kovarians akan menghasilkan 1,414 dan meremehkan ketidakpastian. Latihan: hitung u(x − y) untuk ketidakpastian dan korelasi yang sama.</p>
+<h4>Batas Cakupan</h4><p>Propagasi linier layak bila fungsi cukup mulus pada rentang ketidakpastian dan distribusi masukan tidak terlalu jauh dari pendekatan lokal. Jika distribusi sangat asimetris atau parameter berdekatan menyebabkan sensitivitas kuat, gunakan simulasi Monte Carlo atau evaluasi numerik, bukan menganggap hasil linier selalu memadai. Subbab ini tidak membahas proteksi radiasi. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Solusi Bateman dari subbab ini mendasari pembahasan sensitivitas waktu kesetimbangan terhadap waktu paruh pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghilangkan suku kovarians hanya demi penyederhanaan; korelasi positif dapat memperbesar ketidakpastian jumlah, sedangkan korelasi negatif dapat memperkecilnya.</p>
+</details>
+<details>
+<summary><h3>D. Sensitivitas waktu kesetimbangan terhadap fluktuasi waktu paruh terukur</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengukur bagaimana ketidakpastian waktu paruh anak memengaruhi perkiraan waktu mendekati kesetimbangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menghubungkan ambang kesetimbangan operasional dengan waktu paruh nuklida anak. Mahasiswa dapat menghitung ketidakpastian waktu yang diperlukan untuk mencapai ambang tersebut.</p>
+<h4>Poin bahasan</h4><p>Kesetimbangan sekuler atau transien bergantung pada perbandingan waktu paruh anggota rantai [S-3]; waktu “mencapai kesetimbangan” perlu didefinisikan dengan ambang numerik; estimasi waktu ambang berubah jika waktu paruh terukur berubah; fluktuasi hasil ukur dapat dipropagasikan dengan turunan fungsi waktu terhadap waktu paruh.</p>
+<h4>Definisi &amp; notasi</h4><p>T<sub>1/2</sub> ialah waktu paruh anak, λ = ln 2/T<sub>1/2</sub>, r ialah fraksi selisih aktivitas terhadap nilai asimtotik, dan t<sub>eq</sub> ialah waktu untuk mencapai ambang yang ditentukan. Model ilustratif menganggap aktivitas induk konstan dan anak terbentuk dari peluruhan induk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam model itu, pendekatan aktivitas anak terhadap asimtotnya mengikuti 1 − e<sup>−λt</sup>. Untuk mencapai fraksi 1 − r, t<sub>eq</sub> = −ln(r)/λ = [−ln(r)/ln 2]T<sub>1/2</sub>. Karena ketergantungan linier terhadap T<sub>1/2</sub>, u(t<sub>eq</sub>)/t<sub>eq</sub> = u(T<sub>1/2</sub>)/T<sub>1/2</sub>. Hubungan ini merupakan ilustrasi ambang, bukan hukum universal untuk seluruh rantai; solusi lengkap memakai Bateman jika induk tidak konstan atau terdapat beberapa tahap.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk ambang 99%, r = 0,01 dan t<sub>eq</sub> = 6,644 T<sub>1/2</sub>. Jika T<sub>1/2</sub> = 30,0 ± 1,0 hari, maka t<sub>eq</sub> = 199,3 hari dan u(t<sub>eq</sub>) = 6,644 hari; hasilnya 199 ± 7 hari setelah pembulatan ketidakpastian baku. Latihan: hitung waktu ambang 95% beserta ketidakpastiannya untuk waktu paruh 12,0 ± 0,3 hari.</p>
+<h4>Batas Cakupan</h4><p>Model mengasumsikan laju suplai induk konstan, tidak ada kehilangan atau masukan eksternal, dan satu tahap anak dominan. Untuk rantai U-238 nyata, kesetimbangan antaranggota dapat dipengaruhi disekuilibrium geokimia sehingga ambang harus ditafsirkan sesuai sistem [S-5, S-8]. Subbab ini tidak membahas proteksi radiasi.</p>
+<h4>Keterkaitan</h4><p>Ketidakpastian waktu paruh dari subbab ini dilaporkan bersama ketidakpastian parameter dan hasil ukur menurut kaidah pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut waktu kesetimbangan tanpa menyatakan toleransi; sebutkan ambang, misalnya 95% atau 99%, sebab waktu yang dihitung bergantung langsung pada pilihan itu.</p>
+</details>
+<details>
+<summary><h3>E. Pelaporan ketidakpastian gabungan sesuai kaidah fisika nuklir eksperimental</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum cara melaporkan hasil, ketidakpastian, dan asumsi agar hasil dapat ditafsirkan serta dibandingkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa dapat menyusun laporan hasil kuantitatif dengan ketidakpastian baku gabungan, faktor cakupan, satuan, dan keterangan metode. Mahasiswa dapat membedakan ketidakpastian baku dari ketidakpastian diperluas.</p>
+<h4>Poin bahasan</h4><p>Gabungkan komponen baku dengan hukum propagasi dan kovarians bila relevan; nyatakan faktor cakupan k dan maknanya tanpa menganggapnya selalu sebagai interval probabilitas tertentu; bulatkan hasil dan ketidakpastian secara konsisten; laporkan kondisi pencacahan, koreksi, model, dan asumsi kesetimbangan agar hasil dapat ditelusuri [S-3, S-4, S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>u<sub>c</sub> adalah ketidakpastian baku gabungan, u<sub>i</sub> komponen ketidakpastian baku, U ketidakpastian diperluas, dan k faktor cakupan. Untuk komponen bebas, u<sub>c</sub> = √(∑u<sub>i</sub><sup>2</sup>); dengan korelasi, tambahkan suku kovarians. Hasil ditulis sebagai y ± U dengan satuan dan k dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun model pengukuran y = f(x); identifikasi komponen statistik dan sistematik; ubah setiap komponen menjadi ketidakpastian baku pada skala yang sama; gabungkan menggunakan Jacobian dan kovarians; tentukan U = ku<sub>c</sub>; lalu bulatkan U ke satu atau dua angka penting dan bulatkan y pada tempat desimal yang sama. Nyatakan apakah ketidakpastian relatif, baku, atau diperluas, serta nilai k yang dipakai.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk ketidakpastian relatif bebas 2,0% dari cacah, 3,0% dari kalibrasi, dan 1,0% dari rasio cabang, u<sub>c</sub>/y = √(2,0<sup>2</sup> + 3,0<sup>2</sup> + 1,0<sup>2</sup>)% = 3,74%. Dengan k = 2, U/y = 7,48%, sehingga bila y = 100 Bq, laporan ringkasnya 100 ± 7 Bq (U, k = 2), dengan nilai sebelum pembulatan U = 7,48 Bq. Latihan: buat format pelaporan untuk y = 25,0 Bq dengan u<sub>c</sub> = 1,2 Bq dan k = 2.</p>
+<h4>Batas Cakupan</h4><p>Nilai k = 2 tidak dengan sendirinya menjamin cakupan tepat 95%; cakupan bergantung pada distribusi, derajat kebebasan, dan model. Laporan ini tidak menetapkan prosedur laboratorium atau membahas proteksi radiasi. (rujukan: [S-1], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan hasil A–D menjadi pelaporan terukur untuk aktivitas, rasio, kadar eU, atau parameter waktu dalam rantai peluruhan.</p>
+<h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis “±” tanpa menyebut jenis ketidakpastian atau faktor cakupan; cantumkan apakah angka itu u<sub>c</sub> atau U, nilai k, satuan, dan asumsi penting.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 19: Studi Kasus Terpadu: Bijih Uranium Kadar Tinggi dan Endapan Monasit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggunakan model peluruhan dan data waktu paruh untuk menafsirkan kesetimbangan serta disekuilibrium seri U–Th pada mineral alami [S-1]–[S-8]. Contoh hitung bersifat ideal, bukan pengganti analisis sampel, koreksi geokimia, atau penilaian keselamatan radiasi.</p>
+<details>
+<summary><h3>A. Pemodelan kesetimbangan lengkap 14 nuklida pada sampel bijih pitchblende tua tertutup</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memodelkan rantai U-238 sampai Pb-206 stabil sebagai sistem tertutup yang telah cukup lama mencapai kesetimbangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun neraca jumlah atom dan aktivitas bagi 14 anggota radioaktif seri U-238, lalu menetapkan syarat ketika aktivitas anak mendekati aktivitas induk. Rantai yang dipakai ialah U-238 → Th-234 → Pa-234m → U-234 → Th-230 → Ra-226 → Rn-222 → Po-218 → Pb-214 → Bi-214 → Po-214 → Pb-210 → Bi-210 → Po-210 → Pb-206.</p>
+<h4>Poin bahasan</h4><p>14 anggota radioaktif dan satu produk stabil; persamaan Bateman sebagai sistem linear; kesetimbangan sekuler pada induk berumur jauh lebih panjang; pengaruh percabangan dan waktu pengamatan.</p>
+<h4>Definisi &amp; notasi</h4><p>Nᵢ ialah jumlah atom nuklida ke-i; λᵢ = ln 2/T₁/₂ᵢ dalam s⁻¹; Aᵢ = λᵢNᵢ dalam Bq; bᵢ ialah fraksi percabangan menuju anak yang dimodelkan. “Tertutup” berarti tidak ada masukan atau kehilangan nuklida, termasuk Rn-222. Untuk Pa-234m, gunakan skema cabang yang konsisten dengan data nuklir yang dipilih.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk rantai linear, dN₁/dt = −λ₁N₁ dan dNᵢ/dt = bᵢ₋₁λᵢ₋₁Nᵢ₋₁ − λᵢNᵢ. Solusi eksak bagi induk tunggal mula-mula, N₁(0)=N₀ dan Nᵢ(0)=0, ialah Nᵢ(t)=N₀(∏ⱼ₌₁ⁱ⁻¹ bⱼλⱼ) Σₖ₌₁ⁱ [e^(−λₖt)/∏ₘ₌₁,ₘ≠ₖⁱ(λₘ−λₖ)], dengan indeks produk pada penyebut m=1…i. Untuk banyak kondisi awal, jumlahkan solusi tiap induk awal atau hitung vektor N(t)=e^(Mt)N(0), dengan M berisi laju masuk dan keluar. Setelah beberapa waktu paruh anak terpanjang yang relevan, kesetimbangan sekuler memberi Aᵢ≈A₁ jika λ₁≪λᵢ dan sistem tertutup; hitung waktu paruh dan cabang sebelum menyamakan aktivitas [S-1, S-3, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 1,00 g U-238 murni, T₁/₂=4,468×10⁹ tahun memberi A₁=(ln2/T₁/₂)N_A/238=1,24×10⁴ Bq. Jika seluruh 14 anggota radioaktif telah mencapai kesetimbangan sekuler dan masing-masing dihitung sekali, jumlah aktivitas teoritisnya sekitar 14A₁=1,74×10⁵ Bq; ini bukan aktivitas satu radionuklida atau laju cacah detektor. Latihan: hitung aktivitas U-238 dalam 2,50 g U-238, lalu nyatakan asumsi yang diperlukan untuk memperkirakan aktivitas seluruh seri.</p>
+<h4>Batas Cakupan</h4><p>Model mengabaikan koreksi matriks, ketidakpastian data nuklir, dan cabang minor kecuali dinyatakan. Tidak membahas proteksi radiasi ataupun desain pengukuran. (rujukan: [S-4], [S-5]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum peluruhan eksponensial; hasil model menjadi acuan untuk menguji gangguan geokimia pada subbab B.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan kesetimbangan jumlah atom dengan kesetimbangan aktivitas; pada kesetimbangan, λᵢNᵢ hampir sama, sehingga Nᵢ tidak harus sama.</p>
+</details>
+<details>
+<summary><h3>B. Analisis disekuilibrium akibat pelindian air tanah dan kehilangan gas Rn-222 di lapangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menafsirkan penyimpangan aktivitas dari kesetimbangan sebagai akibat perpindahan unsur dan gas, bukan semata-mata perubahan umur sampel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan pelindian U, Th, atau Ra oleh air tanah dengan perubahan rasio aktivitas anak/induk. Mengkuantifikasi respons Rn-222 setelah pelepasan gas dan menjelaskan mengapa hasil lapangan dapat bergantung pada waktu pengambilan sampel.</p>
+<h4>Poin bahasan</h4><p>Mobilitas unsur tidak seragam; pengangkutan memutus kesetimbangan lokal; Rn-222 volatil dan berumur pendek; waktu antara pengambilan dan pencacahan memengaruhi aktivitas anak.</p>
+<h4>Definisi &amp; notasi</h4><p>Rₓ/ᵧ=Aₓ/Aᵧ ialah rasio aktivitas tanpa satuan; t ialah waktu dalam s atau hari, asalkan λ memakai satuan kebalikan yang sesuai. Rn-222 memiliki T₁/₂≈3,8235 hari; “fraksi retensi” f adalah bagian Rn yang tetap berada dalam sampel setelah pertukaran gas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu anak yang terbentuk dari induk tetap, dN_d/dt=bλ_pN_p−λ_dN_d. Jika induk praktis konstan, A_d(t)=bA_p+[A_d(0)−bA_p]e^(−λ_dt). Sesudah kehilangan Rn, A_Rn(0)=fA_Rn,eq; bila Ra-226 konstan dan b≈1, A_Rn(t)/A_Ra=1−(1−f)e^(−λ_Rn t). Hitung rasio teramati, tentukan apakah unsur induk atau anak yang mungkin berpindah, lalu bandingkan waktu pengambilan dan pencacahan. Pelindian U dapat mengubah U-234/U-238; kehilangan Rn terutama menurunkan Rn dan anak-anaknya, sementara Ra tidak serta-merta ikut berubah [S-3, S-5].</p>
+<h4>Contoh &amp; latihan</h4><p>Jika Rn hilang seluruhnya (f=0), setelah 7,647 hari atau dua waktu paruh, A_Rn/A_Ra=1−2⁻²=0,75. Artinya, dalam model ideal, aktivitas Rn pulih menjadi 75% nilai kesetimbangan; angka ini tidak menyatakan bahwa seluruh anak Rn langsung pulih pada saat yang sama. Latihan: hitung rasio setelah 3,8235 hari jika f=0,20, dengan Ra tetap dan tanpa kebocoran lanjutan.</p>
+<h4>Batas Cakupan</h4><p>Model mengabaikan difusi spasial, aliran air, penjerapan mineral, dan perubahan komposisi selama pencuplikan. Tidak membahas proteksi radiasi ataupun prosedur lapangan operasional. (rujukan: [S-4], [S-5]).</p>
+<h4>Keterkaitan</h4><p>Kesetimbangan ideal pada subbab A menjadi pembanding; rasio hasilnya digunakan kembali dalam rekonstruksi pada subbab D.</p>
+<h4>Kesalahan umum</h4><p>Menganggap aktivitas Rn rendah sebagai bukti langsung bahwa Ra rendah; kehilangan gas dapat menurunkan Rn tanpa mengubah inventori Ra secara sebanding.</p>
+</details>
+<details>
+<summary><h3>C. Perbandingan aktivitas total seri Th-232 pada pasir monasit terhadap bijih uranium sejenis</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan harus menyebutkan apakah “total” berarti aktivitas induk, jumlah aktivitas anggota seri, atau aktivitas yang terlihat pada kanal ukur tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan besaran aktivitas induk Th-232 dan U-238 secara kuantitatif serta menunjukkan mengapa aktivitas total seri tidak dapat diperkirakan hanya dari kadar mineral. Monasit dapat mengandung Th dan U dalam proporsi yang berubah-ubah, sehingga hasil perlu dinormalisasi terhadap massa unsur atau sampel.</p>
+<h4>Poin bahasan</h4><p>Aktivitas jenis ditentukan waktu paruh dan massa molar; kesetimbangan memberi aktivitas anak yang mendekati induk; cabang Th-232 menghasilkan beberapa jalur; kadar sampel dan geometri mengubah aktivitas terukur [S-4, S-7].</p>
+<h4>Definisi &amp; notasi</h4><p>aₘ ialah aktivitas jenis dalam Bq g⁻¹ unsur; w ialah fraksi massa unsur dalam sampel; Aₚ=mₛw aₘ ialah aktivitas induk pada massa sampel mₛ. “Aktivitas seri” di sini berarti jumlah aktivitas semua nuklida radioaktif yang didefinisikan dalam skema, bukan aktivitas total yang otomatis tercatat oleh spektrometer.</p>
+<h4>Rumus &amp; prosedur</h4><p>aₘ=(ln2/T₁/₂)(N_A/M), dengan M dalam g mol⁻¹ dan T₁/₂ dalam s. Untuk membandingkan sampel, hitung Aₚ dari kadar masing-masing unsur; hanya setelah memeriksa kesetimbangan, cabang peluruhan, dan daftar nuklida, jumlahkan Aᵢ. Pada seri bercabang Th-232, jangan mengalikan aktivitas induk dengan satu angka universal: tetapkan anggota radioaktif dan cabang yang dihitung. Perbandingan detektor juga memerlukan efisiensi, intensitas garis gamma, geometri, dan atenuasi [S-3, S-4, S-7].</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan T₁/₂(Th-232)=1,405×10¹⁰ tahun dan M≈232 g mol⁻¹, aₘ≈4,06×10³ Bq g⁻¹ Th. Sampel monasit 1,00 kg dengan 5,0% massa Th mengandung 50,0 g Th, sehingga aktivitas induk Th-232≈2,03×10⁵ Bq. Sebagai pembanding, 1,00 kg bijih hipotetis dengan 1,0% massa U-238 mengandung 10,0 g U-238; pada 1,24×10⁴ Bq g⁻¹, aktivitas induknya≈1,24×10⁵ Bq. Ini hanya perbandingan induk; aktivitas seluruh seri bergantung pada kesetimbangan dan definisi jumlah anggota. Latihan: hitung aktivitas induk Th-232 pada sampel monasit 250 g yang mengandung 3,0% massa Th.</p>
+<h4>Batas Cakupan</h4><p>Komposisi contoh bersifat hipotetis dan tidak mewakili semua monasit atau bijih uranium. Tidak membahas proteksi radiasi ataupun penilaian paparan. (rujukan: [S-4], [S-5]).</p>
+<h4>Keterkaitan</h4><p>Rumus aktivitas jenis mengembangkan neraca subbab A; pemilihan nuklida yang terukur mengantar ke verifikasi spektrometri pada subbab E.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan kadar Th dengan jumlah anak tanpa memeriksa kesetimbangan dan definisi seri; koreksinya ialah menghitung aktivitas tiap anggota dari inventori atau model Bateman.</p>
+</details>
+<details>
+<summary><h3>D. Rekonstruksi sejarah pembukaan sistem menggunakan triplet (234U/238U)-(230Th/234U)-(226Ra/230Th)</h3></summary>
+<p><strong>Catatan:</strong> Triplet rasio dipakai sebagai kendala bersama untuk mengenali perubahan sistem, bukan sebagai jam tunggal yang selalu memberikan umur unik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara rasio aktivitas ²³⁴U/²³⁸U, ²³⁰Th/²³⁴U, dan ²²⁶Ra/²³⁰Th merekam fraksionasi serta pemulihan menuju kesetimbangan. Rekonstruksi memerlukan model kondisi awal, waktu pembukaan atau penutupan, dan asumsi tentang unsur yang berpindah.</p>
+<h4>Poin bahasan</h4><p>Pelindian dapat mengubah rasio isotop U; Th umumnya berbeda mobilitasnya dari U; Ra dapat terpisah dari Th; tiga rasio membatasi, tetapi tidak selalu menentukan secara tunggal, sejarah sampel [S-5].</p>
+<h4>Definisi &amp; notasi</h4><p>Semua rasio di atas adalah rasio aktivitas tanpa satuan. Nilai kesetimbangan tertutup ideal mendekati satu setelah waktu yang cukup, tetapi rasio U-234/U-238 juga dipengaruhi fraksionasi isotop dan proses recoil. “Pembukaan sistem” berarti suatu unsur dapat masuk atau keluar; tanggalnya tidak otomatis sama dengan umur mineral.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih skenario kondisi awal dan parameter kehilangan atau penambahan U, Th, serta Ra. Jalankan persamaan Bateman dengan kondisi awal terfraksionasi, lalu hitung ketiga rasio pada waktu t; cocokkan secara serentak terhadap pengukuran dan ketidakpastiannya. Untuk pengujian sederhana, jika induk aktivitas A_p dianggap konstan, rasio anak/induk R(t)=R_eq+[R(0)−R_eq]e^(−λ_dt), dengan R_eq≈1 untuk cabang satu-ke-satu tertutup. Persamaan ini hanya pendekatan bagi tahap pemulihan; U-234/ U-238 memerlukan model rantai dan fraksionasi isotop yang sesuai. Tolak interpretasi satu umur bila satu skenario tidak dapat menjelaskan ketiga rasio sekaligus [S-1, S-5, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan setelah pemisahan, Ra-226/Th-230 awal = 0,20, Th-230 tetap hampir konstan, dan sistem tertutup kembali selama 2 waktu paruh Ra-226. Pendekatan pemulihan memberi R=1+(0,20−1)×2⁻²=0,80. Nilai ini hanya memperkirakan rasio Ra/Th dalam asumsi tersebut; ia tidak menentukan sejarah U tanpa dua rasio lainnya. Latihan: jika Th-230/ U-234 mula-mula 0,10 dan induk dianggap konstan selama satu waktu paruh Th-230, hitung rasionya menurut model sederhana dan sebutkan keterbatasannya.</p>
+<h4>Batas Cakupan</h4><p>Tanpa data sampel, model transport, serta ketidakpastian analitik, bab ini tidak menetapkan umur pembukaan tertentu. Tidak membahas proteksi radiasi ataupun teknik pengambilan sampel.</p>
+<h4>Keterkaitan</h4><p>Interpretasi disekuilibrium subbab B menyediakan skenario kondisi awal; hasil rekonstruksi harus diuji terhadap pengukuran subbab E.</p>
+<h4>Kesalahan umum</h4><p>Menganggap satu rasio yang berbeda dari satu sebagai umur langsung; rasio juga dapat berubah karena pelindian, recoil, atau kehilangan unsur.</p>
+</details>
+<details>
+<summary><h3>E. Sintesis verifikasi silang spektrometri gamma vs perhitungan teoritis Bateman</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan yang bermakna harus menyetarakan definisi aktivitas, waktu acuan, geometri, dan kondisi kesetimbangan antara pengukuran dan perhitungan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun alur pemeriksaan silang antara aktivitas yang diturunkan dari garis gamma dan aktivitas hasil perhitungan peluruhan. Tujuannya ialah menemukan ketidakselarasan yang dapat mengindikasikan disekuilibrium, koreksi pengukuran yang tidak memadai, atau asumsi model yang keliru.</p>
+<h4>Poin bahasan</h4><p>Aktivitas garis gamma diturunkan dari cacah bersih dan efisiensi; Bateman meramal inventori nuklida terhadap waktu; anak gamma dapat menjadi proksi hanya jika hubungan kesetimbangannya sah; ketidakpastian perlu dibandingkan secara kuantitatif [S-1, S-3, S-8].</p>
+<h4>Definisi &amp; notasi</h4><p>C ialah cacah bersih; t_live ialah waktu pencacahan dalam s; ε ialah efisiensi puncak energi yang digunakan; Iγ ialah probabilitas emisi foton per peluruhan; m ialah massa sampel dalam kg. Aktivitas spesifik adalah Bq kg⁻¹. Hasil gamma bersifat bergantung pada nuklida dan garis yang dianalisis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu garis terkoreksi, Aγ=C/(t_live ε Iγ), dengan koreksi tambahan untuk waktu mati, serapan diri, latar, dan geometri jika relevan; aktivitas spesifiknya Aγ/m. Secara terpisah, hitung N(t)=e^(Mt)N(0), lalu Aᵢ(t)=λᵢNᵢ(t). Bandingkan hanya aktivitas nuklida yang sama, atau gunakan anak sebagai proksi induk setelah memverifikasi kesetimbangan dan cabang. Evaluasi selisih Δ=Aγ−A_B serta ketidakpastian gabungan u_c=√(uγ²+u_B²); ketidakselarasan yang melampaui ketidakpastian perlu ditelusuri, bukan “dikoreksi” dengan menyamakan angka [S-1, S-3, S-8].</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan C=18.000 cacah, t_live=3.600 s, ε=0,020, dan Iγ=0,36. Maka Aγ=18.000/(3.600×0,020×0,36)=694 Bq. Jika perhitungan Bateman untuk nuklida dan waktu acuan yang sama memberi 720±30 Bq, selisih 26 Bq lebih kecil daripada ketidakpastian model 30 Bq saja; tanpa ketidakpastian ukur lengkap, belum layak menyimpulkan ada ketidakselarasan signifikan. Latihan: hitung aktivitas dari 9.000 cacah dalam 1.800 s dengan ε=0,015 dan Iγ=0,25, lalu tentukan data tambahan yang dibutuhkan untuk membandingkannya secara sah dengan model.</p>
+<h4>Batas Cakupan</h4><p>Contoh mengasumsikan faktor koreksi lain telah diterapkan atau dapat diabaikan; ketidakpastian efisiensi dan kalibrasi perlu dilaporkan dalam analisis nyata. Tidak membahas proteksi radiasi ataupun pengaturan instrumen. (rujukan: [S-4], [S-5]).</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan prediksi Bateman, sedangkan subbab B–D menjelaskan mengapa rasio terukur dapat menyimpang dari prediksi sistem tertutup.</p>
+<h4>Kesalahan umum</h4><p>Membandingkan aktivitas gamma anak dengan aktivitas induk tanpa membuktikan kesetimbangan; koreksinya ialah membandingkan nuklida yang sama atau menghitung hubungan anak–induk dengan model waktu yang sesuai.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 20: Sintesis Rantai Peluruhan, Batas Data Nuklir, dan Masalah Terbuka</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan klasifikasi empat deret, penggunaan data waktu paruh, dan pemodelan kuantitatif rantai peluruhan. Pembahasan menekankan batas ketelitian serta cara memeriksa asumsi dan hasil hitung; ia bukan pengganti evaluasi data nuklir atau penilaian keselamatan khusus.</p>
+<details>
+<summary><h3>A. Pemetaan ulang empat deret 4n, 4n+1, 4n+2, 4n+3 terhadap peta stabilitas nuklir modern</h3></summary>
+<p><strong>Catatan:</strong> Klasifikasi menurut nomor massa tetap berguna, tetapi perlu dibaca bersama peta nuklida dan status kestabilan isotop anak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan kelas nomor massa dengan deret peluruhan klasik dan nuklida ujungnya. Pembaca membedakan “ujung deret” dalam pendekatan praktis dari kestabilan mutlak yang ditetapkan oleh data modern.</p>
+<h4>Poin bahasan</h4><p>Peluruhan alfa mengurangi A sebesar 4, sedangkan beta tidak mengubah A; karena itu residu A modulo 4 terjaga dalam satu deret; deret 4n adalah deret torium yang berujung pada Pb-208 stabil; deret 4n+2 adalah deret uranium yang berujung pada Pb-206 stabil, sedangkan 4n+3 adalah deret aktinium yang berujung pada Pb-207 stabil; 4n+1, deret neptunium, berujung secara praktis pada Bi-209, yang kini diketahui meluruh sangat lambat sehingga bukan isotop stabil sejati.</p>
+<h4>Definisi &amp; notasi</h4><p>A ialah nomor massa (tanpa satuan), Z nomor atom, dan N=A−Z jumlah neutron. Penulisan 4n+r berarti A=4n+r, dengan n bilangan bulat dan r=0, 1, 2, atau 3; “lembah kestabilan” merujuk pada wilayah nuklida yang stabil atau berumur panjang pada peta nuklida.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk peluruhan alfa, (A,Z)→(A−4,Z−2); untuk beta-minus, (A,Z)→(A,Z+1); untuk beta-plus atau tangkapan elektron, (A,Z)→(A,Z−1). Maka A mod 4 tidak berubah. Untuk mengaudit deret, hitung residu A mod 4 setiap anggota, periksa perubahan Z sesuai kanal, lalu cocokkan nuklida akhir dan statusnya dengan data nuklir yang digunakan.</p>
+<h4>Contoh &amp; latihan</h4><p>U-238 memiliki A mod 4=2. Peluruhan alfa pertama menghasilkan Th-234 dengan A=234 dan 234 mod 4=2; sesudah peluruhan beta-minus menjadi Pa-234, A tetap 234. Jadi kedua langkah tetap dalam kelas 4n+2. Latihan: tentukan kelas A untuk U-235 dan Pb-207, lalu jelaskan mengapa peluruhan beta tidak mengubah kelas tersebut.</p>
+<h4>Batas Cakupan</h4><p>Klasifikasi ini tidak menyatakan bahwa semua isotop dalam satu kelas ikut dalam satu jalur tunggal; percabangan dan kanal langka harus diperiksa terpisah. Bagian ini tidak membahas prosedur proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah konservasi nomor massa dalam peluruhan alfa dan beta; pemetaan ini menyiapkan pemilihan rantai serta data waktu paruh untuk subbab berikutnya.</p>
+<h4>Kesalahan umum</h4><p>Menyebut Bi-209 sebagai stabil tanpa kualifikasi; koreksinya, bedakan ujung praktis deret 4n+1 dari kestabilan sejati berdasarkan data peluruhan modern.</p>
+</details>
+<details>
+<summary><h3>B. Tinjauan kritis presisi waktu paruh U-238, U-235, dan U-234 dari evaluasi data nuklir IAEA</h3></summary>
+<p><strong>Catatan:</strong> Angka waktu paruh adalah hasil evaluasi dan pemilihan data, bukan konstanta yang diketahui tanpa ketidakpastian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan nilai acuan U-238, U-235, dan U-234 secara konsisten serta menyatakan ketidakpastian dan satuan. Pembaca menilai dampak pembulatan sebelum memasukkan data ke model rantai atau perhitungan geokimia.</p>
+<h4>Poin bahasan</h4><p>Nilai evaluasi IAEA/INIS yang sering dirujuk sekitar 4,468×10⁹ tahun untuk U-238, 7,038×10⁸ tahun untuk U-235, dan 2,455×10⁵ tahun untuk U-234; digit dalam tanda kurung pada tabel evaluasi menyatakan ketidakpastian pada digit terakhir sesuai konvensi sumber; konversi tahun ke detik dan konsistensi angka penting penting saat menghitung konstanta peluruhan; nilai waktu paruh tidak boleh dicampur dari evaluasi berbeda tanpa mencatat sumber serta versi.</p>
+<h4>Definisi &amp; notasi</h4><p>T<sub>1/2</sub> ialah waktu paruh; λ ialah konstanta peluruhan dalam s<sup>−1</sup>; N jumlah inti; A aktivitas dalam Bq, dengan 1 Bq=1 s<sup>−1</sup>. Nilai acuan yang dipakai di contoh ialah T<sub>1/2</sub>(U-238)=4,468×10⁹ a; a berarti tahun, dan 1 a≈3,15576×10⁷ s.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hubungannya eksak untuk peluruhan eksponensial: λ=ln2/T<sub>1/2</sub>, N(t)=N<sub>0</sub>e<sup>−λt</sup>, dan A=λN. Langkah hitung: salin nilai dan ketidakpastian dari evaluasi yang dipilih, ubah T<sub>1/2</sub> ke satuan SI, hitung λ, lalu propagasikan ketidakpastian; untuk λ, ketidakpastian relatif sama besarnya dengan ketidakpastian relatif T<sub>1/2</sub> pada pendekatan orde pertama.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 1,000 g U-238 murni, massa molar 238,0508 g mol<sup>−1</sup>, N=(1/238,0508)N<sub>A</sub>≈2,53×10²¹ inti. T<sub>1/2</sub>=4,468×10⁹ a≈1,410×10¹⁷ s, sehingga λ≈4,92×10<sup>−18</sup> s<sup>−1</sup> dan A≈1,24×10⁴ Bq. Latihan: ulangi perhitungan untuk U-235 sebanyak 1,00 g dengan T<sub>1/2</sub>=7,038×10⁸ a; laporkan λ dan aktivitas dengan tiga angka penting.</p>
+<h4>Batas Cakupan</h4><p>Angka di atas merupakan nilai rujukan ringkas, bukan pengganti tabel evaluasi lengkap yang memuat ketidakpastian, metode, dan korelasi. Bagian ini tidak membahas proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah eksponensial peluruhan dan konversi satuan; nilai λ dari sini menjadi masukan persamaan rantai Bateman dan perhitungan waktu geologi.</p>
+<h4>Kesalahan umum</h4><p>Menganggap digit terakhir nilai waktu paruh pasti; koreksinya, cantumkan ketidakpastian evaluasi dan jangan melaporkan hasil turunan dengan presisi melebihi data masukan.</p>
+</details>
+<details>
+<summary><h3>C. Keterbatasan asumsi konstanta peluruhan tak bergantung lingkungan pada skala ultra-presisi</h3></summary>
+<p><strong>Catatan:</strong> Model dasar memakai λ konstan, tetapi jenis peluruhan dan keadaan atom menentukan seberapa jauh asumsi itu dapat diuji.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa hukum eksponensial merupakan pendekatan luar biasa baik bagi banyak aplikasi, namun tetap menyertakan asumsi fisik. Pembaca mengenali kondisi khusus yang menuntut pemeriksaan pengaruh keadaan elektronik atau definisi sistem.</p>
+<h4>Poin bahasan</h4><p>Hukum Rutherford–Soddy menggunakan laju peluruhan proporsional terhadap jumlah inti, dN/dt=−λN; peluruhan alfa dan beta-minus umumnya sangat sedikit dipengaruhi lingkungan kimia pada ketelitian eksperimen biasa; tangkapan elektron bergantung pada kerapatan elektron di sekitar inti, sehingga keadaan ionisasi atau kimia dapat memberi perubahan laju yang relevan pada kondisi tertentu; pada studi ultra-presisi, kestabilan alat, koreksi instrumen, komposisi isotop, dan definisi kanal peluruhan perlu dipisahkan dari perubahan fisik λ.</p>
+<h4>Definisi &amp; notasi</h4><p>λ(t) menandai laju sesaat jika keadaan atau kondisi berubah; N(t) ialah jumlah inti induk. “Konstanta” berarti laju probabilitas per inti tidak berubah dalam kondisi model yang ditetapkan, bukan klaim bahwa seluruh kondisi atomik mungkin tidak berpengaruh.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika λ konstan, N(t)=N<sub>0</sub>e<sup>−λt</sup>. Jika λ berubah terhadap waktu, solusi menjadi N(t)=N<sub>0</sub>exp[−∫<sub>0</sub><sup>t</sup>λ(t′)dt′]. Audit model dengan menetapkan kanal, keadaan ionisasi, lingkungan, rentang waktu, dan ketelitian target; kemudian bandingkan besar perubahan yang diprediksi terhadap ketidakpastian pengukuran.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika λ(t)=λ<sub>0</sub>[1+ε] selama durasi τ, dengan ε konstan kecil, maka N(τ)/N<sub>0</sub>=exp[−λ<sub>0</sub>(1+ε)τ]. Untuk λ<sub>0</sub>τ=1 dan ε=10<sup>−4</sup>, perubahan eksponen terhadap model konstan ialah 10<sup>−4</sup>; rasio penyintas berubah relatif sekitar −10<sup>−4</sup> pada orde pertama. Latihan: hitung perubahan itu untuk ε=−2×10<sup>−5</sup> dan λ<sub>0</sub>τ=3.</p>
+<h4>Batas Cakupan</h4><p>Contoh ε di atas ilustratif dan bukan ukuran universal pengaruh kimia atau ionisasi pada isotop tertentu. Bagian ini tidak menguraikan mekanisme mikroskopik maupun panduan proteksi radiasi. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum eksponensial; pembedaan antara asumsi model dan pengaruh terukur mendukung interpretasi data pada geokimia, penanggalan, dan pengendalian sumber.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan bahwa “λ konstan” berarti mustahil dipengaruhi keadaan elektron; koreksinya, nyatakan jenis peluruhan dan kondisi atomik sebelum menilai apakah efeknya terukur.</p>
+</details>
+<details>
+<summary><h3>D. Posisi fisika rantai peluruhan terhadap penanggalan geologi lanjut dan sistem proteksi radiasi</h3></summary>
+<p><strong>Catatan:</strong> Persamaan rantai memberi kerangka untuk menafsirkan perubahan isotop dan aktivitas, sementara penerapan geologi maupun proteksi memerlukan data serta model konteks yang memadai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bagaimana rantai U-Th mendukung penanggalan dan kajian disekuilibrium, serta bagaimana aktivitas radionuklida alam menjadi masukan bagi penilaian proteksi radiasi. Pembaca membedakan model nuklir dari asumsi tentang sampel, proses geologi, dan paparan.</p>
+<h4>Poin bahasan</h4><p>Penanggalan seri U-Th memanfaatkan perubahan rasio induk-anak dan dapat menguji proses serta skala waktu geologi; kesetimbangan sekuler hanya pendekatan saat waktu cukup panjang dibanding waktu paruh anak dan sistem tetap tertutup; pelindian, pengendapan ulang, atau difusi dapat mengubah rasio isotop tanpa mengikuti sistem tertutup sederhana; konsentrasi dan aktivitas radionuklida alam pada bijih, mineral, atau fosfogipsum relevan sebagai masukan inventaris untuk penilaian proteksi, tetapi dosis memerlukan jalur paparan dan parameter lingkungan tambahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio aktivitas anak terhadap induk ialah A<sub>d</sub>/A<sub>p</sub>; kesetimbangan sekuler merupakan keadaan ketika aktivitas anak dan induk mendekati sama setelah anak berumur jauh lebih singkat daripada induk, dengan syarat sistem tertutup. Aktivitas spesifik dinyatakan dalam Bq kg<sup>−1</sup>; dosis serap dalam Gy dan dosis ekuivalen atau efektif dalam Sv.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu induk P menjadi anak D yang meluruh lanjut, jika mula-mula D(0)=0 dan sistem tertutup, N<sub>D</sub>(t)=N<sub>P</sub>(0)λ<sub>P</sub>[e<sup>−λ<sub>P</sub>t</sup>−e<sup>−λ<sub>D</sub>t</sup>]/(λ<sub>D</sub>−λ<sub>P</sub>). Prosedur: tetapkan sistem dan waktu penutupan, pilih λ serta rasio yang diukur, hitung prediksi, lalu uji asumsi kehilangan atau penambahan nuklida. Untuk proteksi, aktivitas saja belum menentukan dosis: diperlukan skenario paparan, jalur masuk atau penyinaran, dan koefisien konversi yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil model ideal induk berumur panjang dan anak dengan λ<sub>D</sub>≫λ<sub>P</sub>. Setelah beberapa waktu paruh anak, aktivitas anak mendekati aktivitas induk: A<sub>D</sub>/A<sub>P</sub>≈1, bukan karena jumlah atomnya sama, melainkan karena λ<sub>D</sub>N<sub>D</sub>≈λ<sub>P</sub>N<sub>P</sub>. Latihan: sebutkan dua proses geologi yang dapat merusak asumsi sistem tertutup dan satu informasi tambahan yang dibutuhkan untuk mengubah aktivitas bahan menjadi estimasi dosis.</p>
+<h4>Batas Cakupan</h4><p>Model dua nuklida di atas tidak menggantikan model rantai bercabang, analisis isotop laboratorium, atau interpretasi stratigrafi. Uraian proteksi bersifat konseptual dan bukan instruksi operasional, batas regulasi, atau penilaian dosis untuk lokasi tertentu. (rujukan: [S-3], [S-6]).</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah persamaan Bateman, kesetimbangan, dan satuan aktivitas; penerapannya menghubungkan fisika inti dengan geokimia seri U-Th serta kajian NORM.</p>
+<h4>Kesalahan umum</h4><p>Menganggap aktivitas sama berarti jumlah atom sama; koreksinya, gunakan A=λN dan perhatikan bahwa λ anak yang lebih besar dapat menghasilkan aktivitas setara dengan jumlah atom jauh lebih kecil.</p>
+</details>
+<details>
+<summary><h3>E. Kerangka kerja mandiri pembaca untuk menurunkan dan mengaudit model rantai peluruhan baru</h3></summary>
+<p><strong>Catatan:</strong> Model rantai yang dapat dipercaya harus memiliki graf nuklida, data masukan terlacak, persamaan yang konsisten, dan uji numerik yang dapat diulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan prosedur mandiri untuk membangun model dari jalur peluruhan dan mengecek hasil terhadap batas fisis. Kerangka ini menekankan dokumentasi asumsi, percabangan, ketidakpastian, dan reproduktibilitas komputasi.</p>
+<h4>Poin bahasan</h4><p>Representasikan nuklida sebagai simpul dan kanal peluruhan sebagai sisi berlabel fraksi cabang; gunakan satuan waktu dan konvensi data yang seragam; bedakan jumlah inti dari aktivitas serta masukkan semua anak relevan; uji konservasi aliran, kasus batas, dan sensitivitas hasil terhadap ketidakpastian waktu paruh maupun fraksi cabang.</p>
+<h4>Definisi &amp; notasi</h4><p>Vektor N berisi jumlah inti tiap nuklida; matriks M memuat konstanta transisi dengan unsur diagonal negatif dan unsur luar diagonal positif. λ<sub>i</sub> adalah konstanta total peluruhan nuklida i, b<sub>i→j</sub> fraksi cabang tak berdimensi, dan λ<sub>i→j</sub>=b<sub>i→j</sub>λ<sub>i</sub> laju transisi dalam s<sup>−1</sup>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Model linear ditulis dN/dt=MN; untuk kondisi awal N(0), solusi eksak formalnya N(t)=e<sup>Mt</sup>N(0). Isi diagonal M<sub>ii</sub>=−λ<sub>i</sub>; untuk setiap transisi i→j, tambahkan M<sub>ji</sub>=b<sub>i→j</sub>λ<sub>i</sub>. Audit: (1) pastikan jumlah fraksi cabang tiap induk relevan sama dengan satu; (2) cek arah dan perubahan A,Z; (3) uji satu induk tanpa anak dan limit waktu pendek; (4) bandingkan rantai sederhana dengan solusi Bateman; (5) catat sumber data dan propagasikan ketidakpastian.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rantai P→D→S tanpa percabangan, ambil T<sub>1/2,P</sub>=10 s dan T<sub>1/2,D</sub>=20 s. Maka λ<sub>P</sub>=0,06931 s<sup>−1</sup> dan λ<sub>D</sub>=0,03466 s<sup>−1</sup>. Dengan satu inti P mula-mula dan D(0)=0, pada t=10 s, N<sub>P</sub>=e<sup>−0,6931</sup>=0,500; N<sub>D</sub>=λ<sub>P</sub>(e<sup>−λ<sub>P</sub>t</sup>−e<sup>−λ<sub>D</sub>t</sup>)/(λ<sub>D</sub>−λ<sub>P</sub>)≈0,414. Latihan: susun matriks M untuk P→D dengan fraksi cabang 0,8 menuju D dan 0,2 menuju anak lain; jelaskan unsur diagonal dan luar diagonal yang diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Kerangka ini mengasumsikan laju orde pertama dan tidak memodelkan perubahan kondisi, transportasi materi, atau interaksi kimia secara otomatis. Perhitungan untuk sistem nyata harus memakai evaluasi data dan validasi yang sesuai tujuan.</p>
+<h4>Keterkaitan</h4><p>Prasyaratnya ialah hukum peluruhan, aljabar matriks, dan data nuklida; prosedur ini merangkum konsep bab menjadi dasar bagi audit model rantai baru.</p>
+<h4>Kesalahan umum</h4><p>Mengisi diagonal matriks dengan tanda positif atau melupakan fraksi cabang; koreksinya, setiap induk kehilangan inti pada laju total λ, sedangkan tiap anak menerima hanya bagian bλ dari aliran tersebut.</p>
+</details>
+<p><strong>Rujukan terbatas:</strong> Notasi dan prinsip rantai mengikuti Rutherford dan Soddy [S-2], Bateman [S-1], Krane [S-3], serta MIT OCW [S-8]. Konteks NORM dan geokimia seri U-Th merujuk IAEA [S-4], [S-7] dan Bourdon dkk. [S-5]; waktu paruh dirujuk pada tinjauan kritis IAEA/INIS [S-6].</p>
+</details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+<ol>
+<li><strong>[S-1]</strong> Bateman, H. (1910). Solution of a system of differential equations occurring in the theory of radioactive transformations. <em>Proc. Cambridge Philos. Soc.</em>, 15, 423–427. <a href="https://pdfs.semanticscholar.org/9a5b/e57a2e36c25daa8c0473a17a616dbee886d1.pdf">PDF</a></li>
+<li><strong>[S-2]</strong> Rutherford, E., &amp; Soddy, F. (1903). Radioactive Change. <em>Philos. Mag.</em>, 5, 576–591. <a href="https://www.scirp.org/reference/referencespapers?referenceid=1569171">Tautan</a></li>
+<li><strong>[S-3]</strong> Krane, K. S. (1988). <em>Introductory Nuclear Physics</em>. John Wiley &amp; Sons. <a href="https://faculty.kfupm.edu.sa/PHYS/aanaqvi/Introductory-Nuclear-Physics-new-Krane.pdf">PDF</a></li>
+<li><strong>[S-4]</strong> IAEA (2003). <em>Extent of Environmental Contamination by Naturally Occurring Radioactive Material (NORM) and Technological Options for Mitigation</em>. TRS No. 419, STI/DOC/010/419, ISBN 92-0-112503-8. <a href="https://www.iaea.org/publications/6789/extent-of-environmental-contamination-by-naturally-occurring-radioactive-material-norm-and-technological-options-for-mitigation">IAEA</a></li>
+<li><strong>[S-5]</strong> Bourdon, B., Henderson, G. M., Lundstrom, C. C., &amp; Turner, S. P. (Eds.) (2003). <em>Uranium-Series Geochemistry</em>. <em>Rev. Mineral. Geochem.</em>, Vol. 52, MSA, ISBN 0-939950-64-2. <a href="https://pubs.geoscienceworld.org/rimg/issue/52/1">GeoScienceWorld</a></li>
+<li><strong>[S-6]</strong> IAEA/INIS. <em>Uranium half-lives: a critical review</em>. <a href="https://inis.iaea.org/records/k5g24-thw10">INIS-IAEA</a></li>
+<li><strong>[S-7]</strong> IAEA (2008). <em>Naturally Occurring Radioactive Material (NORM V)</em>. Proceedings Series, Pub1326. <a href="https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1326_web.pdf">PDF</a></li>
+<li><strong>[S-8]</strong> MIT OpenCourseWare (2012). <em>12.744 Marine Isotope Chemistry — Lecture 4: Radioactive Decay Series</em>. <a href="https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/c9d4092797c06068611c0cfb0903a7d9_MIT12_744F12_Lec4.pdf">PDF</a></li>
+</ol>
