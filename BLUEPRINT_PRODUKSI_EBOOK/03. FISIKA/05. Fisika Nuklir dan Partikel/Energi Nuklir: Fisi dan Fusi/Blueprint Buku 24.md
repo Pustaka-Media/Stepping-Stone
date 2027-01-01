@@ -2,7 +2,7 @@
 
 <p><strong>Bidang:</strong> 03. FISIKA | <strong>Cabang:</strong> Fisika Nuklir dan Partikel | <strong>Rumpun:</strong> Energi Nuklir: Fisi dan Fusi | <strong>Identitas:</strong> Buku 24 (ID #216)</p>
 <p><strong>Sasaran Pembaca:</strong> Mahasiswa fisika nuklir, fisika medis, teknik nuklir, serta praktisi fasilitas produksi radiofarmaka dan iradiasi gamma industri.</p>
-<p><strong>Konvensi Satuan:</strong> Seluruh besaran mengikuti Sistem Internasional (SI): aktivitas dalam becquerel (Bq), dosis serap dalam gray (Gy, kGy), dosis efektif dalam sievert (Sv, mSv), energi dalam keV/MeV, dan penampang lintan dalam barn (b). Satuan historis (Ci, rad, rem) hanya dicantumkan sebagai referensi konversi klinis.</p>
+<p><strong>Konvensi Satuan:</strong> Seluruh besaran mengikuti Sistem Internasional (SI): aktivitas dalam becquerel (Bq), dosis serap dalam gray (Gy, kGy), dosis efektif dalam sievert (Sv, mSv), energi dalam keV/MeV, dan penampang lintang dalam barn (b). Satuan historis (Ci, rad, rem) hanya dicantumkan sebagai referensi konversi klinis.</p>
 <p><strong>Batas Cakupan:</strong> Produksi <sup>99</sup>Mo (fisi dan jalur non-fisi); generator <sup>99</sup>Mo/<sup>99m</sup>Tc dan pencitraan SPECT; produksi serta terapi kanker tiroid menggunakan <sup>131</sup>I; radionuklida teranostik pendukung; sumber tertutup <sup>60</sup>Co; fisika sterilisasi alat medis dan iradiasi pangan; dosimetri proses; serta pengelolaan limbah dan regulasi. Buku ini <strong>TIDAK</strong> membahas desain neutronik maupun termohidrolik reaktor riset secara mendalam (kandidat buku baru terpisah) dan tidak mengulang pembahasan proteksi radiasi umum reaktor daya pada Buku 23.</p>
 <p><strong>Daftar Pustaka Utama:</strong></p>
 <ul>
@@ -49,7 +49,7 @@
   <p>Tentukan apakah <sup>60</sup>Co (M = 59.933817 u) meluruh ke <sup>60</sup>Ni (M = 59.930786 u) dan hitung Q (hasil: 2.82 MeV). Latihan: bandingkan Q<sub>&beta;</sub> untuk <sup>131</sup>I dan <sup>99</sup>Mo.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Hanya memetakan kestabilan nuklir dasar; skema tingkat energi rinci di bahas di Bab 5 dan 7.</p>
+  <p>Hanya memetakan kestabilan nuklir dasar; skema tingkat energi rinci dibahas di Bab 5 dan 7.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: fisika modern pengantar. Mengantar ke Subbab 1.B.</p>
@@ -88,7 +88,7 @@
   <p>Tidak membahas pengenceran kimia oleh isotop stabil dalam kolom farmasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menlanjutkan Subbab 1.A; dipakai di perhitungan rendemen Bab 2–4.</p>
+  <p>Melanjutkan Subbab 1.A; dipakai di perhitungan rendemen Bab 2–4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan sampel medis selalu memiliki SA teoritis padahal sering mengandung carrier stabil.</p>
@@ -210,7 +210,7 @@
 <p><strong>Catatan:</strong> Membahas fisika reaksi penangkapan neutron, fisi terinduksi, fotonuklir, serta persamaan aktivasi dan efek self-shielding pada target padat.</p>
 
   <details>
-  <summary><h3>A. Penangkapan Neutron Termal dan Penampang Lintan Resonansi</h3></summary>
+  <summary><h3>A. Penangkapan Neutron Termal dan Penampang Lintang Resonansi</h3></summary>
 
   <p><strong>Catatan:</strong> Menjelaskan ketergantungan &sigma;(E) pada daerah termal 1/v dan puncak resonansi epitermal.</p>
 
@@ -233,7 +233,7 @@
   <p>Hitung laju reaksi makroskopik R = &Sigma;&phi;V dengan &Sigma; = (&rho;N<sub>A</sub>/M)&sigma;. Sumber: Krane (1988, Introductory Nuclear Physics, Bab 11–12, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan &sigma; = 37 b untuk <sup>59</sup>Co dan fluks 10<sup>14</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup>, hitung laju pembentukan awal per gram Co. Latihan: bedakan aktivasi <sup>98</sup>Mo(&sigma;=0.13 b) dari <sup>59</sup>Co.</p>
+  <p>Dengan &sigma; = 37 b untuk <sup>59</sup>Co dan fluks 10<sup>14</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup>, hitung laju pembentukan awal per gram Co (hasil: N = 1.02&times;10<sup>22</sup> atom/g, R = N&sigma;&phi; &asymp; 3.78&times;10<sup>13</sup> atom/s, laju aktivitas awal &asymp; 1.58&times;10<sup>5</sup> Bq/(g&middot;s)). Latihan: bedakan aktivasi <sup>98</sup>Mo(&sigma;=0.13 b) dari <sup>59</sup>Co.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami desain neutronik teras reaktor riset (di luar batas cakupan buku).</p>
@@ -269,7 +269,7 @@
   <p>Laju produksi isotop fisi: R<sub>i</sub> = Y<sub>i</sub> &middot; N<sub>U235</sub> &sigma;<sub>f</sub> &phi;. Sumber: IAEA (1989, IAEA-TECDOC-515, ISSN 1011-4289).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Estimasikan aktivitas <sup>99</sup>Mo saat jenuh per gram <sup>235</sup>U pada fluks 10<sup>14</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup>. Latihan: bandingkan jumlah atom <sup>99</sup>Mo yang dihasilkan terhadap <sup>131</sup>I.</p>
+  <p>Estimasikan aktivitas <sup>99</sup>Mo saat jenuh per gram <sup>235</sup>U pada fluks 10<sup>14</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup> (hasil: N = 2.56&times;10<sup>21</sup> atom/g, A<sub>jenuh</sub> = 0.061&times;N&sigma;<sub>f</sub>&phi; &asymp; 9.15&times;10<sup>12</sup> Bq/g atau ~247 Ci/g). Latihan: bandingkan jumlah atom <sup>99</sup>Mo yang dihasilkan terhadap <sup>131</sup>I.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Geometri bahan bakar daya tidak dibahas; fokus hanya target produksi isotop.</p>
@@ -305,16 +305,16 @@
   <p>Integrasikan konvolusi fluks foton &Phi;(E<sub>&gamma;</sub>) dengan &sigma;<sub>&gamma;,n</sub>(E<sub>&gamma;</sub>) mulai E<sub>th</sub> hingga E<sub>0</sub>. Sumber: IAEA (2024, IAEA-TECDOC-2051, ISBN 978-92-0-116424-7).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan laju reaksi bila energi elektron dinaikkan dari 20 MeV ke 40 MeV (mengacu data GDR IAEA 2024). Latihan: sebutkan dua keuntungan lingkungan rute fotonuklir.</p>
+  <p>Hitung estimasi rasio laju produksi fotonuklir <sup>100</sup>Mo saat energi elektron naik dari 20 MeV ke 40 MeV (luas puncak GDR 14–16 MeV terintegrasi penuh, meningkat ~5–8 kali menurut IAEA-TECDOC-2051). Latihan: sebutkan dua keuntungan lingkungan rute fotonuklir.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Arsitektur detail rongga RF linac dibahas ringkas di Bab 4.</p>
+  <p>Hanya membahas fisika penampang lintang GDR dan ambang reaksi fotonuklir; rekayasa target konverter W/Ta, pendinginan berkas, dan perisai fotoneutron dikaji khusus di Bab 4.A.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alternatif strategis bebas uranium yang diperluas pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan penampang lintan fotonuklir setara besarnya dengan penampang neutron termal.</p>
+  <p>Mengasumsikan penampang lintang fotonuklir setara besarnya dengan penampang neutron termal.</p>
   </details>
 
   <details>
@@ -377,7 +377,7 @@
   <p>Gunakan pendekatan slab &phi;(x) &asymp; &phi;<sub>0</sub>e<sup>&minus;&Sigma;<sub>a</sub>x</sup> untuk mengestimasi ketebalan kritis &Sigma;<sub>a</sub>d di bawah 0.1. Sumber: IAEA (1989, IAEA-TECDOC-515, ISSN 1011-4289).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung fraksi fluks di kedalaman 1 mm target logam <sup>59</sup>Co (&Sigma;<sub>a</sub> &asymp; 3.38 cm<sup>&minus;1</sup>). Latihan: rancang ketebalan pelat target agar penurunan fluks di bawah 10%.</p>
+  <p>Hitung fraksi fluks di kedalaman 1 mm target logam <sup>59</sup>Co (&Sigma;<sub>a</sub> &asymp; 3.38 cm<sup>&minus;1</sup>; hasil: e<sup>&minus;0.338</sup> &asymp; 71.3%). Latihan: rancang ketebalan pelat target agar penurunan fluks di bawah 10%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup simulasi Monte Carlo MCNP penuh.</p>
@@ -456,7 +456,7 @@
   <p>Evaluasi gradien suhu konduksi 1-D: &Delta;T = q&prime;&prime;&prime;t<sup>2</sup>/(2k<sub>th</sub>). Sumber: IAEA (1989, IAEA-TECDOC-515, ISSN 1011-4289).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan jumlah <sup>235</sup>U per cm<sup>3</sup> antara HEU 93% (1.5 g U/cm<sup>3</sup>) dan LEU 19.75% (7.1 g U/cm<sup>3</sup>). Latihan: hitung q&Prime; bila daya fisi pelat 20 kW seluas 200 cm<sup>2</sup>.</p>
+  <p>Bandingkan jumlah <sup>235</sup>U per cm<sup>3</sup> antara HEU 93% (1.5 g U/cm<sup>3</sup> &rarr; 1.395 g <sup>235</sup>U/cm<sup>3</sup>) dan LEU 19.75% (7.1 g U/cm<sup>3</sup> &rarr; 1.402 g <sup>235</sup>U/cm<sup>3</sup>, selisih &lt;0.6%). Latihan: hitung q&Prime; bila daya fisi pelat 20 kW seluas 200 cm<sup>2</sup>.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami mekanisme kelelahan korosi bahan bakar daya jangka panjang.</p>
@@ -492,7 +492,7 @@
   <p>Audit neraca massa limbah per batch dengan rasio massa U<sub>LEU</sub>/U<sub>HEU</sub> = 0.93/0.1975 &asymp; 4.71. Sumber: IAEA (2024, IAEA-TECDOC-2051, ISBN 978-92-0-116424-7).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika fasilitas sebelumnya menghasilkan 200 L limbah cair per batch HEU, estimasikan implikasi kapasitas tangki untuk LEU. Latihan: rangkum tiga tantangan utama konversi target.</p>
+  <p>Jika fasilitas sebelumnya menghasilkan 200 L limbah cair per batch HEU, estimasikan kapasitas tangki untuk LEU (hasil: 200 L &times; 4.71 &asymp; 942 L limbah cair per batch). Latihan: rangkum tiga tantangan utama konversi target.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diplomasi perjanjian NPT secara hukum politik.</p>
@@ -787,7 +787,7 @@
   <p>Modelkan probabilitas gangguan serentak k dari n fasilitas independen: P = &Sigma; C(n,k)p<sup>k</sup>(1&minus;p)<sup>n&minus;k</sup>. Sumber: IAEA (2024, IAEA-TECDOC-2051, ISBN 978-92-0-116424-7).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan 4 pemasok independen masing-masing punya peluang gangguan 0.15, hitung peluang minimal 2 pemasok berhenti bersamaan. Latihan: rancang opsi mitigasi rumah sakit regional.</p>
+  <p>Dengan 4 pemasok independen masing-masing punya peluang gangguan 0.15, hitung peluang minimal 2 pemasok berhenti bersamaan (hasil: 1 &minus; [0.85<sup>4</sup> + 4&times;0.15&times;0.85<sup>3</sup>] &asymp; 10.95%). Latihan: rancang opsi mitigasi rumah sakit regional.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menganalisis dinamika nilai tukar mata uang antarnegara produsen.</p>
@@ -866,7 +866,7 @@
   <p>Terapkan persamaan kesetimbangan transien dengan kondisi awal sisa aktivitas Tc pasca-elusi A<sub>Tc</sub>(0) = (1&minus;&eta;<sub>el</sub>)A<sub>Tc,sebelum</sub>. Sumber: Cember &amp; Johnson (2008, Bab 4, ISBN 978-0-07-142308-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung aktivitas <sup>99m</sup>Tc 24 jam setelah elusi penuh dari generator beraktivitas <sup>99</sup>Mo 50 GBq (hasil: ~42.5 GBq). Latihan: tentukan waktu terbaik elusi kedua dalam satu hari kerja.</p>
+  <p>Hitung aktivitas <sup>99m</sup>Tc 24 jam setelah elusi penuh dari generator beraktivitas <sup>99</sup>Mo 50 GBq (hasil: ~34.4 GBq; karena A<sub>Mo</sub>(24 jam) = 38.85 GBq dan A<sub>Tc</sub>(24) = 0.875&times;[0.11533/(0.11533&minus;0.01051)]&times;50&times;(e<sup>&minus;0.252</sup>&minus;e<sup>&minus;2.768</sup>) &asymp; 34.4 GBq). Latihan: tentukan waktu terbaik elusi kedua dalam satu hari kerja.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Koreksi peluruhan jarum suntik per pasien dibahas di Bab 17.A.</p>
@@ -902,7 +902,7 @@
   <p>Hitung rasio atom <sup>99</sup>Tc/<sup>99m</sup>Tc berdasarkan akumulasi waktu sejak elusi terakhir. Sumber: Krane (1988, Introductory Nuclear Physics, Bab 10, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah jeda 72 jam tanpa elusi, fraksi atom <sup>99m</sup>Tc terhadap total Tc jauh menurun di bawah 15%. Latihan: jelaskan mengapa elusi 'pembilasan' diperlukan Senin pagi.</p>
+  <p>Setelah jeda 72 jam tanpa elusi pada f<sub>m</sub>=0.875, hitung rasio atom N<sub>99m</sub>/N<sub>99,total</sub> (karena T<sub>1/2,99m</sub>=6 jam sementara <sup>99</sup>Tc tak meluruh, fraksi <sup>99m</sup>Tc turun di bawah 12%). Latihan: jelaskan mengapa elusi 'pembilasan' diperlukan Senin pagi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami mekanisme kimia redoks SnCl<sub>2</sub> dalam kit organ.</p>
@@ -1053,7 +1053,7 @@
   <p>Gunakan R<sub>coll</sub> &asymp; d(l<sub>eff</sub> + z)/l<sub>eff</sub> dan penetrasi septum e<sup>&minus;&mu;<sub>Pb</sub>w</sup> di bawah 5%. Sumber: Cember &amp; Johnson (2008, Bab 9, ISBN 978-0-07-142308-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung kenaikan R<sub>coll</sub> saat jarak objek z naik dari 5 cm ke 20 cm untuk d=1.2 mm, l=24 mm. Latihan: pilih LEHR atau LEAP untuk studi perfusi cepat.</p>
+  <p>Hitung kenaikan R<sub>coll</sub> saat jarak objek z naik dari 5 cm ke 20 cm untuk d=1.2 mm, l=24 mm (hasil: dari 3.7 mm menjadi 11.2 mm). Latihan: pilih LEHR atau LEAP untuk studi perfusi cepat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kolimator lubang jarum (pinhole) tiroid hanya dibahas ringkas.</p>
@@ -1155,7 +1155,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasioserapan target-ke-latar (T/B), aktivitas injeksi standar [MBq].</p>
+  <p>Rasio serapan target-ke-latar (T/B), aktivitas injeksi standar [MBq].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi waktu tunda pemindaian optimal guna memaksimalkan T/B setelah klirens darah. Sumber: IAEA (2017, Research Reactors, ISBN 978-92-0-105117-2).</p>
@@ -1427,7 +1427,7 @@
   <p>Ukur uptake 24 jam menggunakan dosis pelacak kecil sebelum menentukan aktivitas terapi. Sumber: Cember &amp; Johnson (2008, Bab 10, ISBN 978-0-07-142308-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila fraksi serapan tiroid 30% dan T<sub>eff</sub> = 5.5 hari, hitung aktivitas kumulatif awal untuk 3.7 GBq. Latihan: sebutkan faktor obat yang dapat memblokir NIS.</p>
+  <p>Bila fraksi serapan tiroid 30% dan T<sub>eff</sub> = 5.5 hari, hitung aktivitas kumulatif awal untuk 3.7 GBq (hasil: &Atilde; = 1.443 &times; 3.7&times;10<sup>9</sup> &times; 0.30 &times; 5.5&times;86400 &asymp; 7.61&times;10<sup>14</sup> Bq&middot;s). Latihan: sebutkan faktor obat yang dapat memblokir NIS.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aspek onkologi klinis dan indikasi bedah berada di ranah kedokteran.</p>
@@ -1463,7 +1463,7 @@
   <p>Bandingkan estimasi jangkauan empiris CSDA pada energi 0.6 MeV di densitas 1 g/cm<sup>3</sup>. Sumber: Krane (1988, Bab 7, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Estimasikan fraksi energi yang terdeposit dalam bola tumor berdiameter 1 cm (hampir 100% beta tertahan). Latihan: bandingkan <sup>131</sup>I dengan pemancar alfa untuk mikrometastasis.</p>
+  <p>Bandingkan jangkauan beta rata-rata 0.4 mm terhadap jari-jari tumor 5 mm (rasio 0.08, sehingga &gt;98% energi beta <sup>131</sup>I terdeposit di dalam bola tumor). Latihan: bandingkan <sup>131</sup>I dengan pemancar alfa untuk mikrometastasis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami kurva kelangsungan hidup sel linier-kuadratik secara radiobiologis penuh.</p>
@@ -1499,7 +1499,7 @@
   <p>Hitung aktivitas kumulatif &Atilde; = 1.443 &middot; A<sub>0</sub> &middot; f<sub>u</sub> &middot; T<sub>eff</sub>. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk massa jaringan sisa 2 g yang menyerap 90% energi beta (&Delta;<sub>&beta;</sub> = 0.11 Gy&middot;g/(MBq&middot;jam)) dengan A<sub>0</sub>=100 MBq di tiroid dan T<sub>eff</sub>=100 jam, hitung D. Latihan: evaluasi kontribusi organ sumber tetangga.</p>
+  <p>Untuk massa jaringan sisa 2 g yang menyerap 90% energi beta (&Delta;<sub>&beta;</sub> = 0.11 Gy&middot;g/(MBq&middot;jam)) dengan A<sub>0</sub>=100 MBq di tiroid dan T<sub>eff</sub>=100 jam, hitung D (hasil: &Atilde; = 14.430 MBq&middot;jam; D = &Atilde;&times;&Delta;<sub>&beta;</sub>/m = 14.430&times;0.11/2 &asymp; 794 Gy, ~714 Gy bila fraksi serapan 90%). Latihan: evaluasi kontribusi organ sumber tetangga.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemodelan voxel Monte Carlo individual.</p>
@@ -1614,7 +1614,7 @@
   <p>Bandingkan potensi pengotor umur panjang <sup>177m</sup>Lu (160 hari) antara rute langsung vs tak langsung. Sumber: IAEA (2017, Research Reactors, ISBN 978-92-0-105117-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika rasio awal <sup>177m</sup>Lu/<sup>177</sup>Lu adalah 10<sup>&minus;4</sup>, jelaskan implikasi pengelolaan limbahnya. Latihan: sebutkan perbedaan jarak beta <sup>177</sup>Lu vs <sup>131</sup>I.</p>
+  <p>Jika rasio awal <sup>177m</sup>Lu/<sup>177</sup>Lu adalah 10<sup>&minus;4</sup> pada 7.4 GBq <sup>177</sup>Lu (740 kBq <sup>177m</sup>Lu), setelah 100 hari <sup>177</sup>Lu tersisa ~0.2 MBq sedangkan <sup>177m</sup>Lu masih ~480 kBq (perlu penanganan limbah umur panjang). Latihan: sebutkan perbedaan jarak beta <sup>177</sup>Lu vs <sup>131</sup>I.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami kimia sintesis ligan PSMA atau DOTATATE.</p>
@@ -1780,12 +1780,12 @@
   <details>
   <summary><h3>A. Aktivasi Neutron Target Logam Kobalt-59</h3></summary>
 
-  <p><strong>Catatan:</strong> Menganalisis keuntungan kelimpahan alami 100% <sup>59</sup>Co dan penampang lintan termal tinggi.</p>
+  <p><strong>Catatan:</strong> Menganalisis keuntungan kelimpahan alami 100% <sup>59</sup>Co dan penampang lintang termal tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menganalisis keuntungan kelimpahan alami 100% <sup>59</sup>Co dan penampang lintan termal tinggi.</p>
+  <p>Menganalisis keuntungan kelimpahan alami 100% <sup>59</sup>Co dan penampang lintang termal tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1801,7 +1801,7 @@
   <p>Gunakan persamaan aktivasi dengan koreksi faktor self-shielding G untuk pelet silinder padat. Sumber: Krane (1988, Introductory Nuclear Physics, Bab 12, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung aktivitas spesifik setelah 2 tahun iradiasi efektif pada fluks 10<sup>14</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup> (koreksi G=0.7). Latihan: sebutkan mengapa <sup>60</sup>Co dapat dibuat dari batang kendali/fluks reaktor CANDU.</p>
+  <p>Hitung aktivitas spesifik setelah 2 tahun iradiasi efektif pada fluks 10<sup>14</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup> (koreksi G=0.7; hasil: S = 1&minus;e<sup>&minus;0.263</sup> = 0.231, SA &asymp; 2.46&times;10<sup>12</sup> Bq/g atau ~66.5 Ci/g). Latihan: sebutkan mengapa <sup>60</sup>Co dapat dibuat dari batang kendali/fluks reaktor CANDU.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami operasi teras reaktor daya pembuat kobalt.</p>
@@ -1909,7 +1909,7 @@
   <p>Hitung aktivitas tambahan yang diperlukan agar kapasitas kembali ke A<sub>0</sub>: &Delta;A = A<sub>0</sub>(1 &minus; e<sup>&minus;&lambda;t</sup>). Sumber: IAEA (1990, IAEA-TECDOC-539, ISSN 1011-4289).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika fasilitas memiliki 1 MCi pada tahun ke-0, berapa MCi tersisa setelah 5.27 tahun dan berapa tambahan agar naik kembali ke 1 MCi? Latihan: jelaskan efek waktu tinggal konveyor.</p>
+  <p>Jika fasilitas memiliki 1 MCi pada tahun ke-0, berapa MCi tersisa setelah 5.27 tahun (hasil: 0.50 MCi) dan berapa tambahan agar naik kembali ke 1 MCi (hasil: +0.50 MCi)? Latihan: jelaskan efek waktu tinggal konveyor.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Skema keuangan pembelian sumber tidak dirinci di sini.</p>
@@ -2808,7 +2808,7 @@
   <p>Gunakan I = I<sub>0</sub>e<sup>&minus;(&mu;/&rho;)&rho;x</sup> untuk kalibrasi linier densitas bubur (slurry) pada pipa. Sumber: Cember &amp; Johnson (2008, Bab 6, ISBN 978-0-07-142308-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung perubahan rasio bacaan bila densitas bubur di pipa diameter 20 cm naik dari 1.1 ke 1.4 g/cm<sup>3</sup> (&mu;/&rho;=0.063). Latihan: rancang proteksi sederhana saat pekerja merawat bagian luar tangki.</p>
+  <p>Hitung perubahan rasio bacaan bila densitas bubur di pipa diameter 20 cm naik dari 1.1 ke 1.4 g/cm<sup>3</sup> (&mu;/&rho;=0.063; hasil: e<sup>&minus;0.063&times;0.3&times;20</sup> = e<sup>&minus;0.378</sup> &asymp; 0.685, turun ~31.5%). Latihan: rancang proteksi sederhana saat pekerja merawat bagian luar tangki.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kalibrasi elektronik loop arus 4–20 mA dibahas di bidang Kelistrikan.</p>
@@ -2959,7 +2959,7 @@
   <p>Susun kurva kalibrasi polinomial dari pembacaan spektrofotometer terhadap dosis standar referensi. Sumber: IAEA (1990, IAEA-TECDOC-539, ISSN 1011-4289).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ketebalan PMMA berbeda &plusmn;5% dari nominal, jelaskan mengapa bacaan absorbansi harus dibagi ketebalan aktual. Latihan: sebutkan dua faktor lingkungan yang menggeser respons film.</p>
+  <p>Jika absorbansi terukur &Delta;A = 0.420 pada tebal PMMA 3.15 mm (+5% dari nominal 3.00 mm), hitung absorbansi spesifik k = &Delta;A/t (hasil: 0.133 mm<sup>&minus;1</sup> vs 0.140 mm<sup>&minus;1</sup> tanpa koreksi, galat 5%). Latihan: sebutkan dua faktor lingkungan yang menggeser respons film.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fisika spektroskopi EPR alanina secara kuantum tidak diturunkan.</p>
@@ -3290,7 +3290,7 @@
   <p>Gunakan rumus Currie untuk menentukan MDA dari latar belakang B dan efisiensi detektor: MDA &asymp; (2.71 + 4.65&radic;B)/(&epsilon;&middot;t&middot;A<sub>luas</sub>). Sumber: IAEA (2014, GSR Part 3, ISBN 978-92-0-135310-8).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebutkan perbedaan utama hasil uji kontaminasi lepas vs kontaminasi tetap (fixed). Latihan: rancang zona pengukuran saat keluar dari ruang persiapan <sup>131</sup>I.</p>
+  <p>Contoh hitung MDA Currie: untuk latar B = 16 cpm, &epsilon; = 0.25, t = 1 menit, dan area usap A = 100 cm<sup>2</sup>, hitung MDA &asymp; (2.71 + 4.65&times;4)/(0.25&times;1&times;100) &asymp; 0.85 Bq/cm<sup>2</sup> (berlaku untuk uji usap kontaminasi lepas). Latihan: rancang zona pengukuran saat keluar dari ruang persiapan <sup>131</sup>I.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prosedur dekontaminasi detail dibahas di Buku 23.</p>
@@ -3441,7 +3441,7 @@
   <p>Audit kelayakan fisik kapsul (uji kebocoran) sebelum dimuat ke kontainer pengangkut darat/laut. Sumber: IAEA (2014, GSR Part 3, ISBN 978-92-0-135310-8).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan mengapa pensil <sup>60</sup>Co berumur 20 tahun masih dapat menghasilkan dosis fatal jika dipegang tanpa perisai. Latihan: sebutkan 3 dokumen wajib saat ekspor balik sumber bekas.</p>
+  <p>Hitung aktivitas sisa pensil <sup>60</sup>Co awal 370 TBq setelah 20 tahun (~3.8 T<sub>1/2</sub>): 370 &times; 0.5<sup>3.79</sup> &asymp; 26.7 TBq; pada jarak 10 cm (&Gamma;=0.31), laju dosis ~830 Sv/jam (fatal dalam hitungan detik). Latihan: sebutkan 3 dokumen wajib saat ekspor balik sumber bekas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konsep repositori geologis dalam untuk limbah daya di luar ruang lingkup.</p>
@@ -3628,7 +3628,7 @@
   <p>Gunakan evaluasi biaya terlevelisasi sederhana: LC = (Anuitas CAPEX + OPEX tahunan) / Volume produksi tahunan. Sumber: IAEA (2024, IAEA-TECDOC-2051, ISBN 978-92-0-116424-7).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika kapasitas olah tahunan iradiator turun 12% tanpa penambahan sumber, jelaskan dampaknya pada biaya tetap per kotak. Latihan: bandingkan struktur risiko finansial reaktor vs linac.</p>
+  <p>Jika biaya tetap tahunan Rp 4 miliar untuk 100.000 kotak (Rp 40.000/kotak), maka penurunan throughput 12% (88.000 kotak) menaikkan biaya tetap menjadi ~Rp 45.455/kotak (+13.6%). Latihan: bandingkan struktur risiko finansial reaktor vs linac.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model valuasi saham dan suku bunga perbankan di luar cakupan buku.</p>
