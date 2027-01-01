@@ -124,7 +124,7 @@
   <h4>Poin bahasan</h4><p>Tegangan saluran selalu sefasa (0°) atau berlawanan (180°) terhadap R1–R2 [S6]; pembacaan tiga tanda menentukan satu dari enam sektor 60° [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>sgn(V_ij) = +1 (0°/sefasa) atau -1 (180°/berlawanan).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketiga tegangan saluran dengan R1–R2 pada osiloskop dual-channel; cocokkan kombinasi tanda dengan tabel sektor 60°.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Di θ = 150°, V_S1-S3 positif (+0,5), V_S3-S2 negatif (-1,0), V_S2-S1 positif (+0,5); pada θ = 330° semua tanda berbalik. Latihan: Tentukan sektor sudut jika V_S1-S3 negatif, V_S3-S2 positif, V_S2-S1 negatif (antara 240°–300°).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di θ = 150°, V_S1-S3 positif (+0,5), V_S3-S2 negatif (-1,0), V_S2-S1 positif (+0,5); pada θ = 330° semua tanda berbalik. Latihan: Tentukan sektor sudut jika V_S1-S3 negatif, V_S3-S2 positif, V_S2-S1 negatif (antara 300°–360°).</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan pergeseran fasa intrinsik belitan (biasanya beberapa derajat).</p>
   <h4>Keterkaitan</h4><p>Penting bagi cara kerja demodulator sensitif fasa di Bab 9B.</p>
   <h4>Kesalahan umum</h4><p>Menentukan sudut poros hanya dari nilai RMS multimeter tanpa acuan fasa.</p>
@@ -181,7 +181,7 @@
   <h4>Poin bahasan</h4><p>CX sebagai referensi perintah [S2]; CT mendeteksi selisih posisi poros beban [S2]; demodulator mengubah sinyal AC galat menjadi DC bertanda untuk motor [S2].</p>
   <h4>Definisi &amp; notasi</h4><p>e(t) = θ_cmd - θ_act; V_drive = G_amp · G_v · e(t).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung gradien tegangan CT; kalikan penguatan penguat servo; pastikan tanda fasa menghasilkan umpan balik negatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Gradien 0,393 V/deg dikali gain penguat 40 V/V memberi 3,93 V kendali motor pada deviasi 0,25°. Latihan: Hitung torsi motor jika konstanta motor K_t = 0,8 N·m/V pada arus proporsional 3,93 V.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Gradien 0,393 V/deg dikali gain penguat 40 V/V memberi 3,93 V kendali motor pada deviasi 0,25°. Latihan: Hitung torsi motor jika konstanta motor K_t = 0,8 N·m/V pada tegangan kendali 3,93 V (hasil: 3,14 N·m).</p>
   <h4>Batas Cakupan</h4><p>Analisis statik dan gain proporsional dasar; kompensasi PID tidak diperluas di sini.</p>
   <h4>Keterkaitan</h4><p>Konsep pendeteksi nol dipakai ulang pada RDC tracking Tipe-II di Bab 9B.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan orientasi fasa amplifier sehingga terjadi umpan balik positif (poros lari kencang).</p>
@@ -277,7 +277,7 @@
   <h4>Poin bahasan</h4><p>Belitan CDX bersifat sangat induktif sehingga menarik arus reaktif tinggi [S6]; kapasitor paralel menurunkan arus total yang ditarik dari CX [S6].</p>
   <h4>Definisi &amp; notasi</h4><p>C_comp = L / (R^2 + (2πf·L)^2) (farad).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ukur R dan L per fasa pada frekuensi kerja f; hitung C_comp resonansi; pilih kapasitor film AC bertegangan rating aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk R = 18 Ω dan L = 120 mH pada 400 Hz (ωL = 301,6 Ω), nilai C_comp ≈ 1,29 µF menekan arus reaktif secara drastis. Latihan: Hitung impedansi ωL pada 60 Hz untuk L yang sama (hasil: 45,2 Ω).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk R = 18 Ω dan L = 120 mH pada 400 Hz (ωL = 301,6 Ω), nilai C_comp ≈ 1,315 µF menekan arus reaktif secara drastis. Latihan: Hitung impedansi ωL pada 60 Hz untuk L yang sama (hasil: 45,2 Ω).</p>
   <h4>Batas Cakupan</h4><p>Hanya tuning pada satu frekuensi fundamental tetap; bukan untuk frekuensi variabel.</p>
   <h4>Keterkaitan</h4><p>Meringankan batas arus pemancar CX pada Subbab 2D.</p>
   <h4>Kesalahan umum</h4><p>Memasang kapasitor elektrolit terpolarisasi pada rangkaian sinyal AC bolak-balik.</p>
@@ -581,7 +581,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca memahami fungsi ganda transolver sebagai konverter format dan penjumlah sudut.</p>
   <h4>Poin bahasan</h4><p>Berfungsi identik dengan differential resolver (CDS) [S6]; menjembatani sistem warisan synchro 3-kawat ke perangkat resolver 4-kawat secara langsung [S6].</p>
-  <h4>Definisi &amp; notasi</h4><plebih dari 3-wire (stator) ↔ 4-wire (rotor); θ_out = θ_in ± θ_shaft.</p>
+  <h4>Definisi &amp; notasi</h4><p>3-wire (stator) ↔ 4-wire (rotor); θ_out = θ_in ± θ_shaft.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sambungkan keluaran CX ke stator 3-fasa transolver dan baca tegangan sinus/cosinus di rotor; putar poros untuk menambahkan offset sudut mekanis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu unit transolver Size 15 menggantikan kombinasi trafo Scott-T plus mekanisme gear offset pada konsol navigasi analog. Latihan: Sebutkan 1 kelemahan transolver dibanding solid-state (batas frekuensi dan gesekan bantalan).</p>
   <h4>Batas Cakupan</h4><p>Umumnya beroperasi pada 60 Hz atau 400 Hz; tidak lazim untuk pembawa 10 kHz.</p>
@@ -638,7 +638,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca membedakan resolusi bit digital terhadap batas akurasi absolut komponen.</p>
   <h4>Poin bahasan</h4><p>Setiap penambahan 1 bit membagi ukuran langkah sudut menjadi setengahnya [S1]; nilai 1 LSB dalam menit busur diperoleh dari 21.600/2^N [S1].</p>
-  <h4>Definisi &amp; notasi</h4><plebih dari 1 LSB = 360° / 2^N = 21.600 / 2^N (arc min).</p>
+  <h4>Definisi &amp; notasi</h4><p>1 LSB = 360° / 2^N = 21.600 / 2^N (arc min).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan N = 10, 12, 14, atau 16 ke rumus untuk menentukan resolusi mekanis pada satu putaran penuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 10-bit 1 LSB = 21,09'; 12-bit = 5,27'; 14-bit = 1,32'; 16-bit = 0,33' (19,8 detik busur). Latihan: Berapa jumlah hitungan kode digital untuk rotasi tepat 90° pada mode 14-bit (hasil: 4.096 hitungan).</p>
   <h4>Batas Cakupan</h4><p>Hanya resolusi kuantisasi biner; belum termasuk toleransi non-linieritas ±2,5' sensor/IC.</p>
@@ -863,7 +863,7 @@
   <h4>Poin bahasan</h4><p>AD2S1210 mengeluarkan data kecepatan digital bertanda (signed) dari integrator internal [S1]; bebas dari lonjakan derau kuantisasi diferensiasi posisi manual [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>ω_internal = integrator_out (rps atau rpm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Baca register VELOCITY secara periodik pada siklus kontrol arus; bandingkan riak derau terhadap hasil Δθ/Δt.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Diferensiasi posisi 14-bit pada periode sampling 100 µs hanya memiliki resolusi kasar ~130 rpm per hitungan LSB, sedangkan register internal jauh lebih halus. Latihan: Hitung resolusi Δθ/Δt untuk 1 LSB 14-bit (0,022°) dibagi 0,0001 s (hasil: 220 deg/s ≈ 36,7 rpm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Diferensiasi posisi 14-bit pada periode sampling 100 µs hanya memiliki resolusi kasar 36,6 rpm per hitungan LSB, sedangkan register internal jauh lebih halus. Latihan: Hitung resolusi Δθ/Δt untuk 1 LSB 14-bit (0,022°) dibagi 0,0001 s (hasil: 219,7 deg/s ≈ 36,6 rpm).</p>
   <h4>Batas Cakupan</h4><p>Batas kecepatan maksimum register tetap mengikuti batas tracking rate IC.</p>
   <h4>Keterkaitan</h4><p>Dimanfaatkan pada kontrol kecepatan spindel CNC Bab 14B.</p>
   <h4>Kesalahan umum</h4><p>Menurunkan sinyal kecepatan secara kasar dari posisi beresolusi rendah pada laju sampling sangat cepat.</p>
@@ -1032,7 +1032,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca menyusun spesifikasi kabel standar bagi sinyal eksitasi, sinus, dan cosinus.</p>
   <h4>Poin bahasan</h4><p>Pasangan wajib dipilin terpisah: (EXC+, EXC-), (SIN+, SIN-), (COS+, COS-) [S5]; setiap pasangan dibungkus perisai foil/jalinan [S5].</p>
-  <h4>Definisi &amp; notasi</h4><plebih dari 3 × Twisted Shielded Pair (TSP) + overall braid.</p>
+  <h4>Definisi &amp; notasi</h4><p>3 × Twisted Shielded Pair (TSP) + overall braid.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa diagram kabel agar tidak ada kawat silang antar-pasangan; pertahankan jarak pisah dari kabel daya inverter.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengelompokan terpisah membatalkan medan induksi bersama 50/60 Hz dan PWM inverter yang mengimbaskan tegangan diferensial palsu. Latihan: Apa akibatnya bila kawat SIN+ dan COS+ terpilin bersama dalam satu pasangan.</p>
   <h4>Batas Cakupan</h4><p>Aturan umum kabel analog diferensial frekuensi menengah 400 Hz–20 kHz.</p>
@@ -1242,7 +1242,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih arsitektur optimal untuk proyek baru maupun retrofit sistem lama.</p>
   <h4>Poin bahasan</h4><p>Synchro (3-kawat stator) kuat di instalasi radar warisan [S2]; resolver (4-kawat) unggul untuk desain baru berkat IC RDC tunggal murah [S1]; multispeed mencapai akurasi detik busur [S6].</p>
-  <h4>Definisi &amp; notasi</h4><plebih dari 3-wire (synchro) vs 4-wire (resolver) vs dual-speed.</p>
+  <h4>Definisi &amp; notasi</h4><p>3-wire (synchro) vs 4-wire (resolver) vs dual-speed.</p>
   <h4>Rumus &amp; prosedur</h4><p>Nilai 4 kriteria utama: akurasi target, ketersediaan suku cadang, jumlah kabel, dan dukungan IC modern sebelum menetapkan pilihan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk perancangan meja putar CNC baru, resolver brushless + AD2S1210 jauh lebih ekonomis dan ringkas dibanding membangun sistem synchro plus Scott-T. Latihan: Sebutkan 1 situasi di mana synchro tetap dipilih dibanding resolver (penggantian langsung sistem radar kapal lama).</p>
   <h4>Batas Cakupan</h4><p>Perbandingan internal keluarga elektromagnetik; tidak membahas encoder optis.</p>
