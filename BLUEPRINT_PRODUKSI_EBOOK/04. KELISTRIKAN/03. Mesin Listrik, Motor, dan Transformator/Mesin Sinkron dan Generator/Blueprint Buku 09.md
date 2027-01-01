@@ -1691,7 +1691,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur verifikasi kurva pabrikan: (1) pastikan kurva sesuai dengan tegangan terminal dan suhu ambien lokasi proyek; (2) plot 3 skenario operasi ekstrem (beban puncak lagging, beban siang normal, beban malam leading); (3) pastikan ketiga titik berada aman di dalam selubung kurva.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada datasheet alternator $5\,\text{MVA}$ terdapat dua kurva: satu pada suhu ambien $40^\circ\text{C}$ dan satu pada $50^\circ\text{C}$ ($k_T \approx 0{,}92$). Untuk lokasi pabrik bersuhu $48^\circ\text{C}$, engineer wajib menggunakan kurva $50^\circ\text{C}$ agar titik beban puncak $4{,}2\,\text{MW}, 2{,}5\,\text{Mvar}$ tetap memiliki margin aman. Latihan pembaca: mengapa penting meninjau kurva beban malam hari di samping beban puncak siang hari?</p>
+<p>Pada datasheet alternator $5\,\text{MVA}$ terdapat dua kurva: satu pada suhu ambien $40^\circ\text{C}$ dan satu pada $50^\circ\text{C}$ ($k_T \approx 0{,}92$). Untuk lokasi pabrik bersuhu $48^\circ\text{C}$, engineer wajib menggunakan kurva $50^\circ\text{C}$ agar titik beban puncak $3{,}5\,\text{MW}, 2{,}0\,\text{Mvar}$ ($S = \sqrt{3{,}5^2 + 2{,}0^2} = 4{,}03\,\text{MVA} < 4{,}60\,\text{MVA}$, margin $12{,}4\%$) tetap memiliki margin aman. Latihan pembaca: mengapa penting meninjau kurva beban malam hari di samping beban puncak siang hari?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pembacaan kurva pabrikan. Detail sistem pendingin H2 dibahas di Buku 12.</p>
 <h4>Keterkaitan</h4>
