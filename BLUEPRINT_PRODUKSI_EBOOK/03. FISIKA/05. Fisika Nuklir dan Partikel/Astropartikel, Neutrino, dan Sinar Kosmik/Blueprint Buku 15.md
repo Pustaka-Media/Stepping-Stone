@@ -121,7 +121,7 @@
   <h4>Tujuan</h4>
   <p>Memetakan navigasi 18 bab dan 91 subbab buku Detektor Dark Matter.</p>
   <h4>Poin bahasan</h4>
-  <p>Blok I Fondasi &amp; Kinematika Scattering (Bab 1-5, 26 subbab); Blok II Liquid Xenon Dual-Phase TPC (Bab 6-9, 20 subbab); Blok III Background, Modulasi, &amp; Neutrino Fog (Bab 10-14, 25 subbab); Blok IV Analisis Statistik, Eksperimen Global, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
+  <p>Blok I Fondasi &amp; Kinematika Scattering (Bab 1-5, 26 subbab); Blok II Liquid Xenon Dual-Phase TPC (Bab 6-9, 20 subbab); Blok III Background, Modulasi, Neutrino Fog, &amp; Statistik (Bab 10-14, 25 subbab); Blok IV Eksperimen Global, Model Teori, G3, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>18 bab total, 91 subbab (Bab 1: A-F; Bab 2-18: A-E).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1291,11 +1291,11 @@
   <h4>Poin bahasan</h4>
   <p>Emulsi ultra-halus (NEWSdm); mineral paleo (eksposur ratusan juta tahun); kompromi massa vs waktu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Eksposur M * T: ~ 10 g * 10^8 tahun = 10^6 g-tahun = 1 ton-tahun.</p>
+  <p>Eksposur M * T: ~ 10 mg * 10^8 tahun = 10^6 g-tahun = 1 ton-tahun (atau 10 g * 10^8 tahun = 1.000 ton-tahun).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Pilih kristal mineral radio-murni yang merekam jejak kerusakan kisi permanen; (2) pindai dengan mikroskop resolusi tinggi; (3) pisahkan jejak WIMP dari background alfa/neutron geologis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sampel mineral murni seberat 100 gram yang berusia 500 juta tahun memiliki eksposur terintegrasi setara 50 ton-tahun (tanpa daya listrik!). Latihan: Apa tantangan terbesar paleodetektor? Jawaban: Membedakan jejak WIMP kuno dari background neutron/alfa radiogenik batuan sekitarnya.</p>
+  <p>Contoh: Sampel mineral murni seberat 100 mg (0,1 gram) yang berusia 500 juta tahun memiliki eksposur terintegrasi setara 50 ton-tahun (tanpa daya listrik!). Latihan: Apa tantangan terbesar paleodetektor? Jawaban: Membedakan jejak WIMP kuno dari background neutron/alfa radiogenik batuan sekitarnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Metode mikroskopi ion-beam dibahas pada bidang Material.</p>
   <h4>Keterkaitan</h4>
