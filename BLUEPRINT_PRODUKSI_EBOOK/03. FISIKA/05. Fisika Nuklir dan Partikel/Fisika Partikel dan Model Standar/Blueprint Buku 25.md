@@ -54,7 +54,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Penemuan Antiparticle, Neutrino, dan Meson Kosmik</h3></summary>
+  <summary><h3>B. Penemuan Antipartikel, Neutrino, dan Meson Kosmik</h3></summary>
 
   <p><strong>Catatan:</strong> Menguraikan lahirnya konsep antimateri, partikel hantu neutrino, serta meson dari sinar kosmik.</p>
 
@@ -77,7 +77,7 @@
   <p>Analisis spektrum energi kontinu elektron peluruhan beta dibanding prediksi dua benda. Sumber: Griffiths (2008, Bab 1, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung energi kinetik maksimum foton anihilasi pasangan e<sup>+</sup>e<sup>&minus;</sup> saat diam (hasil: dua foton masing-masing 511 keV). Latihan: jelaskan mengapa pion semula salah diidentifikasi sebagai muon.</p>
+  <p>Hitung energi masing-masing foton hasil anihilasi pasangan e<sup>+</sup>e<sup>&minus;</sup> saat diam (hasil: dua foton masing-masing 511 keV). Latihan: jelaskan mengapa pion semula salah diidentifikasi sebagai muon.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami penurunan kovaransi persamaan Dirac empat komponen.</p>
@@ -146,7 +146,7 @@
   <p>x Bjorken, Q<sup>2</sup> transfer momentum empat, fungsi struktur proton.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan penskalaan Bjorken F<sub>2</sub>(x, Q<sup>2</sup>) &rarr; F<sub>2</sub>(x) pada energi tinggi terhadap faktor bentuk elastik. Sumber: Navas et al., PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan penskalaan Bjorken F<sub>2</sub>(x, Q<sup>2</sup>) &rarr; F<sub>2</sub>(x) pada energi tinggi terhadap faktor bentuk elastik. Sumber: Navas et al., PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa rasio hamburan elektron-proton pada sudut besar jauh melampaui prediksi proton homogen. Latihan: sebutkan alasan penemuan J/&psi; meyakinkan komunitas tentang quark nyata.</p>
@@ -182,10 +182,10 @@
   <p>Grup simetri SU(3)<sub>C</sub> &times; SU(2)<sub>L</sub> &times; U(1)<sub>Y</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Klasifikasikan setiap partikel fundamental menurut spin, muatan listrik, warna, dan generasi. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Klasifikasikan setiap partikel fundamental menurut spin, muatan listrik, warna, dan generasi. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung total jenis medan fundamental Model Standar (tanpa menghitung antipartikel dan variasi warna secara terpisah). Latihan: sebutkan dua fenomena kosmologi yang belum dijelaskan Model Standar.</p>
+  <p>Hitung total jenis partikel/medan fundamental Model Standar (hasil: 17 jenis = 6 quark + 6 lepton + 4 jenis boson gauge [&gamma;, W, Z, g] + 1 boson Higgs). Latihan: sebutkan dua fenomena kosmologi yang belum dijelaskan Model Standar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perumusan Lagrangian QFT penuh (ranah Fisika Kuantum).</p>
@@ -297,7 +297,7 @@
   <p>&radic;s [GeV/TeV], energi ambang E<sub>th</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan &radic;s untuk proton 7 TeV pada target diam proton vs collider 7+7 TeV. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan &radic;s untuk proton 7 TeV pada target diam proton vs collider 7+7 TeV. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung E<sub>beam</sub> target diam yang dibutuhkan untuk menyamai collider LHC 13.6 TeV (hasil: ~9.8&times;10<sup>7</sup> GeV!). Latihan: sebutkan kerugian collider terkait luminositas.</p>
@@ -415,7 +415,7 @@
   <p>Bandingkan jumlah keadaan polarisasi: partikel bermassa spin-1 memiliki 3 keadaan; foton tak bermassa hanya 2. Sumber: Griffiths (2008, Bab 4, ISBN 978-3-527-40601-2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung besar vektor spin |S| dalam satuan &hbar; untuk elektron (s=1/2) dan boson W<sup>+</sup> (s=1). Latihan: mengapa foton kehilangan proyeksi m<sub>s</sub> = 0?</p>
+  <p>Hitung besar vektor spin |S| dalam satuan &hbar; untuk elektron (s=1/2, hasil: &radic;3/2 &asymp; 0.866&hbar;) dan boson W<sup>+</sup> (s=1, hasil: &radic;2 &asymp; 1.414&hbar;). Latihan: mengapa foton kehilangan proyeksi m<sub>s</sub> = 0?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan grup Lorentz SU(2)&times;SU(2) tidak dirinci.</p>
@@ -428,7 +428,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Prinsip Eksklusi Pauli dan Antimetri Fungsi Gelombang</h3></summary>
+  <summary><h3>B. Prinsip Eksklusi Pauli dan Antisimetri Fungsi Gelombang</h3></summary>
 
   <p><strong>Catatan:</strong> Menguraikan konsekuensi tanda minus saat dua fermion identik dipertukarkan.</p>
 
@@ -520,7 +520,7 @@
   <p>Helisitas h, operator kiralitas P<sub>L,R</sub> = (1 &mp; &gamma;<sub>5</sub>)/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan mengapa pengamat lebih cepat dapat membalik helisitas partikel bermassa tetapi tidak partikel tak bermassa. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Tunjukkan mengapa pengamat lebih cepat dapat membalik helisitas partikel bermassa tetapi tidak partikel tak bermassa. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan penekanan helisitas yang membuat pion bermuatan lebih suka meluruh ke muon (&pi;&rarr;&mu;&nu;) daripada elektron (&pi;&rarr;e&nu;). Latihan: bedakan &nu;<sub>L</sub> dari &nu;&macr;<sub>R</sub>.</p>
@@ -556,7 +556,7 @@
   <p>12 fermion (6 quark + 6 lepton), 12 boson gauge, 1 Higgs.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tabel pemetaan massa, spin, dan rentang jangkauan gaya dari keempat mediator gaya. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Buat tabel pemetaan massa, spin, dan rentang jangkauan gaya dari keempat mediator gaya. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan jangkauan gaya foton (m=0 &rarr; &infin;) dengan boson W (m=80.4 GeV &rarr; ~10<sup>&minus;18</sup> m). Latihan: mengapa gravitasi belum masuk daftar terkonfirmasi Model Standar?</p>
@@ -635,7 +635,7 @@
   <p>m<sub>e</sub>, g = 2(1 + a<sub>e</sub>), &alpha; &asymp; 1/137.036.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan suku orde pertama Schwinger a<sub>e</sub> &asymp; &alpha;/(2&pi;) &asymp; 0.0011614 untuk mengecek anomali elektron. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Gunakan suku orde pertama Schwinger a<sub>e</sub> &asymp; &alpha;/(2&pi;) &asymp; 0.0011614 untuk mengecek anomali elektron. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung nilai &alpha;/(2&pi;) dari &alpha; = 1/137.036 dan bandingkan dengan nilai terukur ~0.00115965. Latihan: mengapa kekekalan muatan menjamin elektron tidak bisa meluruh ke partikel lebih ringan?</p>
@@ -707,7 +707,7 @@
   <p>m<sub>&tau;</sub> = 1.777 GeV, &tau;<sub>&tau;</sub> = 290.3 fs, c&tau; = 87 &mu;m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan panjang peluruhan rata-rata &gamma;c&tau; untuk menilai bagaimana detektor silikon menemukan vertex sekunder tau. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Gunakan panjang peluruhan rata-rata &gamma;c&tau; untuk menilai bagaimana detektor silikon menemukan vertex sekunder tau. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung jarak terbang rata-rata tau 40 GeV (&gamma; &asymp; 22.5 &rarr; ~1.96 mm). Latihan: mengapa e dan &mu; tidak dapat meluruh menjadi pion sedangkan &tau; dapat?</p>
@@ -743,7 +743,7 @@
   <p>BR(Z &rarr; l<sup>+</sup>l<sup>&minus;</sup>) &asymp; 3.37% per rasa, R<sub>&tau;</sub> = &Gamma;(&tau;&rarr;&mu;)/&Gamma;(&tau;&rarr;e).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan laju peluruhan &Gamma;(Z&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>)/&Gamma;(Z&rarr;e<sup>+</sup>e<sup>&minus;</sup>) &asymp; 1 dengan data PDG terkini. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan laju peluruhan &Gamma;(Z&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>)/&Gamma;(Z&rarr;e<sup>+</sup>e<sup>&minus;</sup>) &asymp; 1 dengan data PDG terkini. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung total fraksi peluruhan leptonik Z<sup>0</sup> untuk ketiga rasa bermuatan (hasil: ~10.1%). Latihan: mengapa uji peluruhan B-meson meneliti kemungkinan pelanggaran universalitas lepton?</p>
@@ -786,7 +786,7 @@
   <p>N<sub>&nu;</sub> = 2.984, &Gamma;(Z&rarr;&nu;&nu;&macr;) &asymp; 167 MeV per rasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung N<sub>&nu;</sub> = &Gamma;<sub>inv</sub> / &Gamma;<sub>&nu;1,teori</sub>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung N<sub>&nu;</sub> = &Gamma;<sub>inv</sub> / &Gamma;<sub>&nu;1,teori</sub>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jika ada generasi keempat bermassa m<sub>&nu;</sub> &lt; m<sub>Z</sub>/2, berapa tambahan lebar puncak Z? (hasil: ~167 MeV). Latihan: mengapa eksperimen LEP tidak bisa melihat neutrino bermassa di atas 46 GeV?</p>
@@ -825,7 +825,7 @@
   <p>Gunakan panjang bebas rata-rata &lambda; = 1/(n&sigma;) untuk memperkirakan jarak tempuh neutrino di timbal padat. Sumber: Krane (1988, Bab 9, ISBN 978-0-471-80553-3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n &asymp; 3.3&times;10<sup>22</sup> atom/cm<sup>3</sup> dan &sigma; = 10<sup>&minus;43</sup> cm<sup>2</sup>, hitung &lambda; dalam satuan tahun cahaya (hasil: ~0.32 ly). Latihan: sebutkan sinyal cincin Cherenkov pembeda &nu;<sub>e</sub> vs &nu;<sub>&mu;</sub>.</p>
+  <p>Untuk n &asymp; 3.3&times;10<sup>22</sup> atom/cm<sup>3</sup> dan &sigma; = 10<sup>&minus;43</sup> cm<sup>2</sup>, hitung &lambda; dalam satuan tahun cahaya (hasil: &lambda; = 1/(3.3&times;10<sup>22</sup>&times;10<sup>&minus;43</sup>) = 3.03&times;10<sup>20</sup> cm &asymp; 320 tahun cahaya). Latihan: sebutkan sinyal cincin Cherenkov pembeda &nu;<sub>e</sub> vs &nu;<sub>&mu;</sub>.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rekayasa penggalian tambang detektor bawah tanah tidak dibahas.</p>
@@ -858,7 +858,7 @@
   <p>P(&nu;<sub>&alpha;</sub>&rarr;&nu;<sub>&beta;</sub>) = sin<sup>2</sup>(2&theta;) sin<sup>2</sup>(1.27 &Delta;m<sup>2</sup>[eV<sup>2</sup>] L[km] / E[GeV]).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusi parameter atmosfer (&Delta;m<sup>2</sup> &asymp; 2.5&times;10<sup>&minus;3</sup> eV<sup>2</sup>) untuk menemukan jarak puncak osilasi. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Substitusi parameter atmosfer (&Delta;m<sup>2</sup> &asymp; 2.5&times;10<sup>&minus;3</sup> eV<sup>2</sup>) untuk menemukan jarak puncak osilasi. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pada E = 1 GeV dan &Delta;m<sup>2</sup> = 2.5&times;10<sup>&minus;3</sup> eV<sup>2</sup>, hitung L pertama saat argumen sinus mencapai &pi;/2 (hasil: ~495 km). Latihan: mengapa osilasi hanya peka terhadap &Delta;m<sup>2</sup>, bukan massa absolut?</p>
@@ -894,7 +894,7 @@
   <p>Reaksi CC (peka &nu;<sub>e</sub>), NC (peka semua rasa), ES.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan rasio fluks terukur terhadap prediksi: &Phi;<sub>CC</sub>/&Phi;<sub>NC</sub> &asymp; 0.34. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan rasio fluks terukur terhadap prediksi: &Phi;<sub>CC</sub>/&Phi;<sub>NC</sub> &asymp; 0.34. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan secara ringkas mengapa &nu;<sub>e</sub> merasakan potensial ekstra di dalam matahari dibanding &nu;<sub>&mu;</sub> dan &nu;<sub>&tau;</sub>. Latihan: sebutkan dampak penemuan ini terhadap validitas model bintang.</p>
@@ -930,7 +930,7 @@
   <p>0&nu;&beta;&beta;, hierarki normal (m<sub>1</sub>&lt;m<sub>2</sub>&lt;m<sub>3</sub>) vs terbalik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan mekanisme seesaw yang menjelaskan rasio massa ekstrem m<sub>&nu;</sub>/m<sub>t</sub> &lt; 10<sup>&minus;11</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan mekanisme seesaw yang menjelaskan rasio massa ekstrem m<sub>&nu;</sub>/m<sub>t</sub> &lt; 10<sup>&minus;11</sup>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa jika 0&nu;&beta;&beta; teramati, hukum kekekalan bilangan lepton total L akan terlanggar oleh &Delta;L = 2. Latihan: sebutkan satu perbedaan eksperimental utama antara 2&nu;&beta;&beta; dan 0&nu;&beta;&beta;.</p>
@@ -1009,7 +1009,7 @@
   <p>m<sub>u</sub>, m<sub>d</sub> (MS-bar pada 2 GeV), energi ikat QCD.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio (2m<sub>u</sub> + m<sub>d</sub>) / m<sub>p</sub> (~9 MeV / 938 MeV di bawah 1%). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung rasio (2m<sub>u</sub> + m<sub>d</sub>) / m<sub>p</sub> (~9 MeV / 938 MeV di bawah 1%). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan secara singkat mengapa mekanisme Higgs bukan sumber utama massa bintang, planet, dan tubuh manusia. Latihan: mengapa neutron sedikit lebih berat daripada proton (m<sub>d</sub> &gt; m<sub>u</sub>)?</p>
@@ -1117,10 +1117,10 @@
   <p>SU(3)<sub>flavor</sub>, pemecahan massa ~150 MeV antar-lapisan hiperon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun pola selisih massa rata-rata: &Delta; &rarr; &Sigma;* &rarr; &Xi;* &rarr; &Omega;<sup>&minus;</sup> (~147 MeV per tambahan quark s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Susun pola selisih massa rata-rata: &Delta; &rarr; &Sigma;* &rarr; &Xi;* &rarr; &Omega;<sup>&minus;</sup> (~147 MeV per tambahan quark s). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Prediksi massa &Omega;<sup>&minus;</sup> dari &Xi;* (1533 MeV) ditambah selisih rata-rata (hasil: ~1680 MeV vs PDG 1672 MeV). Latihan: rangkum perbedaan utama gaya kuat vs lemah pada trio u, d, s.</p>
+  <p>Bandingkan selisih massa arus m<sub>s</sub>&minus;m<sub>d</sub> (~89 MeV) terhadap selisih massa hadron m<sub>&Lambda;</sub>&minus;m<sub>p</sub> (1116&minus;938 = 178 MeV) dan m<sub>K</sub>&minus;m<sub>&pi;</sub> (494&minus;140 = 354 MeV). Latihan: rangkum perbedaan utama gaya kuat vs lemah pada trio u, d, s.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 6 dan masuk ke quark berat (charm, bottom, top) Bab 7–9.</p>
@@ -1196,7 +1196,7 @@
   <p>m<sub>J/&psi;</sub> = 3096.9 MeV, lebar &Gamma; = 92.6 keV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung waktu hidup J/&psi; dari prinsip ketidakpastian &tau; = &hbar;/&Gamma;. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung waktu hidup J/&psi; dari prinsip ketidakpastian &tau; = &hbar;/&Gamma;. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan &hbar; = 6.582&times;10<sup>&minus;22</sup> MeV&middot;s dan &Gamma; = 0.0926 MeV, hitung &tau; (hasil: ~7.1&times;10<sup>&minus;21</sup> s, ~1000 kali lebih lama dari hadron kuat biasa!). Latihan: sebutkan alasan aturan OZI menghambat peluruhan J/&psi; ke tiga pion.</p>
@@ -1232,7 +1232,7 @@
   <p>m<sub>c</sub> = 1.27 GeV, D<sup>0</sup> (1864.8 MeV), D<sup>+</sup> (1869.6 MeV).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa ambang energi e<sup>+</sup>e<sup>&minus;</sup> &rarr; D<sup>+</sup>D<sup>&minus;</sup> (2 &times; 1.870 GeV = 3.74 GeV). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Periksa ambang energi e<sup>+</sup>e<sup>&minus;</sup> &rarr; D<sup>+</sup>D<sup>&minus;</sup> (2 &times; 1.870 GeV = 3.74 GeV). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan selisih massa antara &psi;(3770) di atas ambang DD dan J/&psi;(3097) di bawah ambang DD (lebar peluruhan melompat ribuan kali!). Latihan: tentukan komposisi quark baryon &Lambda;<sub>c</sub><sup>+</sup>.</p>
@@ -1268,7 +1268,7 @@
   <p>|V<sub>cs</sub>|<sup>2</sup> &asymp; 0.95, |V<sub>cd</sub>|<sup>2</sup> &asymp; 0.05.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio peluang peluruhan c &rarr; s terhadap c &rarr; d dengan asumsi ruang fase serupa: |V<sub>cs</sub>|<sup>2</sup>/|V<sub>cd</sub>|<sup>2</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung rasio peluang peluruhan c &rarr; s terhadap c &rarr; d dengan asumsi ruang fase serupa: |V<sub>cs</sub>|<sup>2</sup>/|V<sub>cd</sub>|<sup>2</sup>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tentukan perkiraan rasio tersebut (hasil: ~19:1). Latihan: gambarkan diagram quark untuk peluruhan D<sup>0</sup> &rarr; K<sup>&minus;</sup> + &pi;<sup>+</sup>.</p>
@@ -1304,7 +1304,7 @@
   <p>c&tau;(D<sup>+</sup>) &asymp; 312 &mu;m, c&tau;(D<sup>0</sup>) &asymp; 123 &mu;m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan jarak terbang rata-rata D<sup>+</sup> pada &gamma; = 20 terhadap resolusi detektor piksel modern (~10–20 &mu;m). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan jarak terbang rata-rata D<sup>+</sup> pada &gamma; = 20 terhadap resolusi detektor piksel modern (~10–20 &mu;m). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung jarak terbang rata-rata D<sup>+</sup> pada &gamma; = 20 (hasil: ~6.2 mm). Latihan: sebutkan perbedaan cara deteksi partikel s vs c di collider.</p>
@@ -1347,7 +1347,7 @@
   <p>Q<sub>b</sub> = &minus;1/3, m<sub>b</sub> &asymp; 4.18 GeV, m<sub>&Upsilon;</sub> = 9.460 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan rasio massa m<sub>&Upsilon;</sub>/m<sub>J/&psi;</sub> (~3.05) dengan perbandingan massa konstituen quark b terhadap c. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan rasio massa m<sub>&Upsilon;</sub>/m<sub>J/&psi;</sub> (~3.05) dengan perbandingan massa konstituen quark b terhadap c. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Sebutkan tiga tingkat eksitasi utama bottomonium (&Upsilon;(1S), 2S, 3S) dan mengapa &Upsilon;(4S) langsung meluruh ke B<sup>+</sup>B<sup>&minus;</sup>. Latihan: mengapa Q<sub>b</sub> bernilai &minus;1/3 bukan +2/3?</p>
@@ -1383,7 +1383,7 @@
   <p>&tau;<sub>B</sub> &asymp; 1.52–1.64 ps, c&tau; &asymp; 450–490 &mu;m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan laju peluruhan proporsional terhadap |V<sub>cb</sub>|<sup>2</sup> &middot; m<sub>b</sub><sup>5</sup> vs perkiraan jika tak tertekan CKM. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan laju peluruhan proporsional terhadap |V<sub>cb</sub>|<sup>2</sup> &middot; m<sub>b</sub><sup>5</sup> vs perkiraan jika tak tertekan CKM. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung rasio |V<sub>cb</sub>|<sup>2</sup>/|V<sub>cs</sub>|<sup>2</sup> (~0.0018), memperlihatkan betapa kuatnya penekanan lompatan generasi! Latihan: gambarkan diagram Feynman peluruhan B<sup>0</sup> &rarr; D<sup>&minus;</sup> + &mu;<sup>+</sup> + &nu;<sub>&mu;</sub>.</p>
@@ -1419,7 +1419,7 @@
   <p>Parameter dampak (impact parameter d<sub>0</sub>), efisiensi tag &epsilon;<sub>b</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung jarak terbang rata-rata B berenergi 50 GeV (&gamma; &asymp; 9.5 &rarr; ~4.6 mm). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung jarak terbang rata-rata B berenergi 50 GeV (&gamma; &asymp; 9.5 &rarr; ~4.6 mm). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa detektor piksel silikon wajib dipasang sedekat mungkin (beberapa cm) dari pipa berkas proton. Latihan: sebutkan penyebab latar belakang salah tag (mistag) dari jet charm.</p>
@@ -1455,7 +1455,7 @@
   <p>Sudut segitiga unitaritas (&alpha;, &beta;, &gamma;), parameter asimetri sin(2&beta;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi asimetri peluruhan A<sub>CP</sub>(t) = [&Gamma;(B&macr;&rarr;f) &minus; &Gamma;(B&rarr;f)] / [&Gamma;(B&macr;&rarr;f) + &Gamma;(B&rarr;f)]. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Evaluasi asimetri peluruhan A<sub>CP</sub>(t) = [&Gamma;(B&macr;&rarr;f) &minus; &Gamma;(B&rarr;f)] / [&Gamma;(B&macr;&rarr;f) + &Gamma;(B&rarr;f)]. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa pelanggaran CP dalam Model Standar terbukti nyata di lab namun belum cukup besar menjelaskan dominasi materi alam semesta. Latihan: sebutkan peran quark b pada deteksi asimetri waktu peluruhan.</p>
@@ -1491,10 +1491,10 @@
   <p>BR(H &rarr; bb&macr;) &asymp; 58.2%, BR(B<sub>s</sub>&rarr;&mu;<sup>+</sup>&mu;<sup>&minus;</sup>) &asymp; 3&times;10<sup>&minus;9</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan peluang H &rarr; bb&macr; (~58%) terhadap H &rarr; &gamma;&gamma; (~0.23%). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan peluang H &rarr; bb&macr; (~58%) terhadap H &rarr; &gamma;&gamma; (~0.23%). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung rasio lebar peluruhan perkiraan m<sub>b</sub><sup>2</sup> / m<sub>&tau;</sub><sup>2</sup> (dengan koreksi warna 3). Latihan: mengapa saluran H &rarr; bb&macr; lebih sulit diidentifikasi dibanding H &rarr; &gamma;&gamma; meski jauh lebih sering terjadi?</p>
+  <p>Dari 7 juta boson Higgs di LHC Run-2 (140 fb<sup>&minus;1</sup>), hitung jumlah pasangan H &rarr; bb&macr; (hasil: ~4.07 juta) dibanding peluruhan langka B<sub>s</sub><sup>0</sup> &rarr; &mu;<sup>+</sup>&mu;<sup>&minus;</sup> (BR &asymp; 3&times;10<sup>&minus;9</sup>). Latihan: mengapa saluran H &rarr; bb&macr; lebih sulit diidentifikasi dibanding H &rarr; &gamma;&gamma; meski jauh lebih sering terjadi?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 8 dan masuk ke quark terberat (top) di Bab 9.</p>
@@ -1534,7 +1534,7 @@
   <p>m<sub>t</sub> = 172.69 GeV, lebar peluruhan &Gamma;<sub>t</sub> &asymp; 1.42 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan rasio massa m<sub>t</sub>/m<sub>u</sub> (~80.000 kali!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan rasio massa m<sub>t</sub>/m<sub>u</sub> (~80.000 kali!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung energi ambang minimum untuk memproduksi sepasang tt&macr; (hasil: ~345.4 GeV). Latihan: mengapa penumbuk target diam tak mampu menghasilkan top quark?</p>
@@ -1570,7 +1570,7 @@
   <p>&tau;<sub>t</sub> &asymp; 0.5&times;10<sup>&minus;24</sup> s, &Lambda;<sub>QCD</sub> &asymp; 200–300 MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung &tau;<sub>t</sub> = &hbar;/&Gamma;<sub>t</sub> dari &Gamma;<sub>t</sub> = 1.42 GeV (hasil: ~4.6&times;10<sup>&minus;25</sup> s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung &tau;<sub>t</sub> = &hbar;/&Gamma;<sub>t</sub> dari &Gamma;<sub>t</sub> = 1.42 GeV (hasil: ~4.6&times;10<sup>&minus;25</sup> s). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan umur top terhadap waktu yang dibutuhkan cahaya menempuh 1 fm (3.3&times;10<sup>&minus;24</sup> s). Latihan: sebutkan dampak unik absennya hadronisasi terhadap pengukuran spin quark.</p>
@@ -1642,7 +1642,7 @@
   <p>v = 246.2 GeV, y<sub>t</sub> = 0.995.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusi m<sub>t</sub> = 172.7 GeV dan v = 246.2 GeV ke rumus y<sub>t</sub>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Substitusi m<sub>t</sub> = 172.7 GeV dan v = 246.2 GeV ke rumus y<sub>t</sub>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan nilai y<sub>t</sub> (~1) terhadap y<sub>e</sub> (m<sub>e</sub>=0.511 MeV &rarr; y<sub>e</sub> &asymp; 2.9&times;10<sup>&minus;6</sup>). Latihan: mengapa rasio ekstrem sebesar 3&times;10<sup>5</sup> disebut teka-teki rasa?</p>
@@ -1678,7 +1678,7 @@
   <p>Rentang massa 2.16 MeV &le; m<sub>q</sub> &le; 172.7 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel ringkas keenam quark memuat Q, m, I/S/C/B/T, dan tahun penemuan. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Susun tabel ringkas keenam quark memuat Q, m, I/S/C/B/T, dan tahun penemuan. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan rasio massa generasi: m<sub>c</sub>/m<sub>u</sub> (~590) vs m<sub>t</sub>/m<sub>c</sub> (~136). Latihan: sebutkan syarat penciptaan quark berat pada alam semesta dini.</p>
@@ -1793,10 +1793,10 @@
   <p>|V<sub>ud</sub>|&asymp;0.974, |V<sub>us</sub>|&asymp;0.225, |V<sub>ub</sub>|&asymp;0.0038, &lambda;&asymp;0.225.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa syarat unitaritas baris pertama: |V<sub>ud</sub>|<sup>2</sup> + |V<sub>us</sub>|<sup>2</sup> + |V<sub>ub</sub>|<sup>2</sup> = 1. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Periksa syarat unitaritas baris pertama: |V<sub>ud</sub>|<sup>2</sup> + |V<sub>us</sub>|<sup>2</sup> + |V<sub>ub</sub>|<sup>2</sup> = 1. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masukkan angka PDG ke uji unitaritas baris pertama dan verifikasi deviasinya terhadap 1. Latihan: mengapa dua generasi tidak cukup menyediakan fase kompleks pelanggar CP?</p>
+  <p>Masukkan angka PDG ke uji unitaritas baris pertama (hasil: 0.974<sup>2</sup> + 0.225<sup>2</sup> + 0.0038<sup>2</sup> &asymp; 0.9993, deviasi &lt;0.1% dari 1). Latihan: mengapa dua generasi tidak cukup menyediakan fase kompleks pelanggar CP?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Derivasi penuh parametrisasi Chau-Keung tidak diturunkan.</p>
@@ -1829,7 +1829,7 @@
   <p>J &asymp; 3.1&times;10<sup>&minus;5</sup>, puncak (&rho;&macr;, &eta;&macr;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tafsirkan ketidaktertutupan segitiga unitaritas sebagai indikasi kuat adanya fisika di luar Model Standar. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Tafsirkan ketidaktertutupan segitiga unitaritas sebagai indikasi kuat adanya fisika di luar Model Standar. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan makna fisis jika tinggi segitiga &eta;&macr; bernilai nol (hasil: pelanggaran CP menghilang). Latihan: sebutkan perbedaan nilai campur CKM (kecil) vs PMNS neutrino (besar).</p>
@@ -1865,7 +1865,7 @@
   <p>N<sub>gen</sub> = 3, batas produksi H &rarr; gg.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jelaskan dampak quark generasi keempat superberat pada loop produksi gluon-fusion Higgs (naik ~9 kali!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Jelaskan dampak quark generasi keempat superberat pada loop produksi gluon-fusion Higgs (naik ~9 kali!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun daftar 2 bukti utama penolakan generasi keempat tipe Model Standar klasik. Latihan: sebutkan alasan mengapa dua generasi awal sudah tampak cukup untuk kehidupan stabil.</p>
@@ -1901,7 +1901,7 @@
   <p>V<sub>CKM</sub> (hampir diagonal) vs U<sub>PMNS</sub> (sudut besar).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan nilai sin<sup>2</sup>&theta;<sub>13</sub> untuk kedua matriks (CKM ~10<sup>&minus;5</sup> vs PMNS ~0.022). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan nilai sin<sup>2</sup>&theta;<sub>13</sub> untuk kedua matriks (CKM ~10<sup>&minus;5</sup> vs PMNS ~0.022). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun tabel perbandingan tiga sudut pencampuran CKM dan PMNS. Latihan: sebutkan mengapa eksperimen DUNE/Hyper-K memburu fase pelanggaran CP di sektor PMNS.</p>
@@ -1980,7 +1980,7 @@
   <p>8 gluon, m<sub>g</sub> = 0, s = 1, &alpha;<sub>s</sub>(M<sub>Z</sub>) &asymp; 0.118.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan simpul QED (e<sup>&minus;</sup>e<sup>+</sup>&gamma;) dengan tiga jenis simpul dasar QCD (qqg, ggg, gggg). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan simpul QED (e<sup>&minus;</sup>e<sup>+</sup>&gamma;) dengan tiga jenis simpul dasar QCD (qqg, ggg, gggg). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan secara singkat mengapa tidak ada 'gluon kesembilan' singlet warna yang menjangkau jarak makroskopik. Latihan: gambarkan akibat simpul ggg terhadap kerapatan garis medan kuat.</p>
@@ -2016,10 +2016,10 @@
   <p>&alpha;<sub>s</sub>(Q<sup>2</sup>) &asymp; 12&pi;/[(33&minus;2N<sub>f</sub>) ln(Q<sup>2</sup>/&Lambda;<sub>QCD</sub><sup>2</sup>)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung nilai pendekatan &alpha;<sub>s</sub> pada Q = 91 GeV dengan N<sub>f</sub>=5 dan &Lambda;<sub>QCD</sub>=210 MeV. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung nilai pendekatan &alpha;<sub>s</sub> pada Q = 91 GeV dengan N<sub>f</sub>=5 dan &Lambda;<sub>QCD</sub>=210 MeV. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan nilai &alpha;<sub>s</sub>(10 GeV) terhadap &alpha;<sub>s</sub>(1 TeV). Latihan: mengapa teori perturbasi gagal pada energi rendah di dalam inti atom?</p>
+  <p>Bandingkan nilai &alpha;<sub>s</sub>(10 GeV) (&asymp;0.178) terhadap &alpha;<sub>s</sub>(1 TeV) (&asymp;0.089, turun setengah kali). Latihan: mengapa teori perturbasi gagal pada energi rendah di dalam inti atom?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fungsi beta QCD orde dua/tiga di luar ruang lingkup buku.</p>
@@ -2088,7 +2088,7 @@
   <p>T<sub>c</sub> &asymp; 155–160 MeV (~1.8&times;10<sup>12</sup> K), jet quenching.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi gejala jet quenching (pelemahan jet tinggi melintasi plasma panas). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Identifikasi gejala jet quenching (pelemahan jet tinggi melintasi plasma panas). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Konversikan energi suhu T<sub>c</sub> = 155 MeV ke kelvin memakai k<sub>B</sub> = 8.617&times;10<sup>&minus;5</sup> eV/K (hasil: ~1.8&times;10<sup>12</sup> K). Latihan: kapan QGP mengisi seluruh alam semesta muda?</p>
@@ -2203,7 +2203,7 @@
   <p>J<sup>PC</sup>, &pi;<sup>0</sup> &asymp; (uu&macr;&minus;dd&macr;)/&radic;2, &phi; &asymp; ss&macr;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung perkiraan rasio lebar peluruhan &Gamma;(&rho;&rarr;&pi;&pi;) ~149 MeV vs &Gamma;(&pi;<sup>0</sup>&rarr;&gamma;&gamma;) ~7.8 eV (gaya kuat vs elektromagnetik). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung perkiraan rasio lebar peluruhan &Gamma;(&rho;&rarr;&pi;&pi;) ~149 MeV vs &Gamma;(&pi;<sup>0</sup>&rarr;&gamma;&gamma;) ~7.8 eV (gaya kuat vs elektromagnetik). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Mengapa massa &rho; (775 MeV) jauh lebih besar daripada &pi; (140 MeV) meski komposisi quarknya sama persis? Latihan: jelaskan peluruhan dominan &phi; &rarr; KK&macr; dibanding &pi;&pi;&pi;.</p>
@@ -2239,7 +2239,7 @@
   <p>Aturan Okubo-Zweig-Iizuka (OZI), &psi;(3770), &Upsilon;(4S).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan rasio lebar peluruhan &Gamma;(&psi;(3770))/&Gamma;(J/&psi;) (~290 kali!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan rasio lebar peluruhan &Gamma;(&psi;(3770))/&Gamma;(J/&psi;) (~290 kali!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa aturan OZI juga menekan peluruhan &phi;(ss&macr;) menjadi tiga pion. Latihan: sebutkan perbedaan struktur energi ikat positronium vs charmonium.</p>
@@ -2275,7 +2275,7 @@
   <p>P<sub>c</sub>(4457)<sup>+</sup>, X(3872), molekul hadron vs keadaan kompak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah komposisi ccu&macr;d&macr; (T<sub>cc</sub><sup>+</sup>) memiliki total warna netral dan muatan bulat +1. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Periksa apakah komposisi ccu&macr;d&macr; (T<sub>cc</sub><sup>+</sup>) memiliki total warna netral dan muatan bulat +1. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa penemuan hadron eksotik tetap konsisten dengan aturan kurungan warna QCD. Latihan: sebutkan cara membedakan molekul D*D&macr; dari tetraquark kompak.</p>
@@ -2318,7 +2318,7 @@
   <p>m<sub>&gamma;</sub> = 0, s = 1, 2 polarisasi transversal (&plusmn;1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perkirakan jangkauan maksimum Yukawa R = &hbar;/(m<sub>&gamma;</sub>c) bila m<sub>&gamma;</sub> = 10<sup>&minus;18</sup> eV (hasil: &gt;2&times;10<sup>8</sup> km!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Perkirakan jangkauan maksimum Yukawa R = &hbar;/(m<sub>&gamma;</sub>c) bila m<sub>&gamma;</sub> = 10<sup>&minus;18</sup> eV (hasil: &gt;2&times;10<sup>8</sup> km!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Mengapa partikel foton adalah antipartikel bagi dirinya sendiri? Latihan: sebutkan implikasi jika foton memiliki massa kecil terhadap hukum Gauss listrik.</p>
@@ -2426,7 +2426,7 @@
   <p>&alpha;(M<sub>Z</sub>) &asymp; 1/127.9, screening listrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan tren arah perubahan &alpha;<sub>em</sub>(Q) vs &alpha;<sub>s</sub>(Q) pada rentang Q dari 1 MeV ke 1 TeV. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan tren arah perubahan &alpha;<sub>em</sub>(Q) vs &alpha;<sub>s</sub>(Q) pada rentang Q dari 1 MeV ke 1 TeV. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan secara kualitatif mengapa efek penyaringan QED berlawanan dengan anti-penyaringan dominan gluon di QCD. Latihan: berapa persen perubahan &alpha; dari skala atom ke skala massa Z?</p>
@@ -2474,7 +2474,7 @@
   <p>Menutup Bab 13 dan membuka gaya lemah pada Bab 14–15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menghindari salah tafsir bahwa gaya Coulomb statis berarti elektron 'menembakkan' foton nyata terus-menerus.</p>
+  <p>Salah menafsirkan bahwa gaya Coulomb statis berarti elektron menembakkan foton nyata terus-menerus.</p>
   </details>
 
 </details>
@@ -2613,7 +2613,7 @@
   <p>K<sub>S</sub><sup>0</sup>, K<sub>L</sub><sup>0</sup>, &epsilon;<sub>K</sub> &asymp; 2.2&times;10<sup>&minus;3</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi nilai CP untuk sistem &pi;<sup>+</sup>&pi;<sup>&minus;</sup> (+1) vs &pi;<sup>+</sup>&pi;<sup>&minus;</sup>&pi;<sup>0</sup> (&minus;1). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Verifikasi nilai CP untuk sistem &pi;<sup>+</sup>&pi;<sup>&minus;</sup> (+1) vs &pi;<sup>+</sup>&pi;<sup>&minus;</sup>&pi;<sup>0</sup> (&minus;1). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Sebutkan ketiga kondisi Sakharov untuk baryogenesis. Latihan: mengapa pelanggaran CP otomatis menyiratkan pelanggaran T agar teorema CPT tetap terjaga?</p>
@@ -2649,7 +2649,7 @@
   <p>T<sub>3</sub> = &plusmn;1/2, hipermuatan Y.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung nilai hipermuatan Y untuk doublet quark kiri (Q=+2/3,&minus;1/3 &rarr; Y=+1/3) dan lepton kiri (Y=&minus;1). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung nilai hipermuatan Y untuk doublet quark kiri (Q=+2/3,&minus;1/3 &rarr; Y=+1/3) dan lepton kiri (Y=&minus;1). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan nilai Y untuk elektron kanan e<sub>R</sub> (T<sub>3</sub>=0, Q=&minus;1 &rarr; Y=&minus;2). Latihan: mengapa neutrino kanan &nu;<sub>R</sub> tidak berinteraksi dengan foton, gluon, W, maupun Z?</p>
@@ -2692,7 +2692,7 @@
   <p>m<sub>W</sub> = 80.37 GeV, m<sub>Z</sub> = 91.19 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung energi transversal Jacobian peak ~m<sub>W</sub>/2 (&asymp;40 GeV) untuk elektron hasil peluruhan W saat diam. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung energi transversal Jacobian peak ~m<sub>W</sub>/2 (&asymp;40 GeV) untuk elektron hasil peluruhan W saat diam. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan rasio massa m<sub>W</sub>/m<sub>Z</sub> (~0.8815) dengan kosinus sudut Weinberg. Latihan: mengapa pencarian W lebih menantang dibanding Z secara kinematika massa invarian?</p>
@@ -2764,7 +2764,7 @@
   <p>&Gamma;<sub>W</sub> = 2.085 GeV, &Gamma;<sub>Z</sub> = 2.495 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung waktu hidup boson Z<sup>0</sup> (&tau; = &hbar;/&Gamma;<sub>Z</sub> &asymp; 2.6&times;10<sup>&minus;25</sup> s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung waktu hidup boson Z<sup>0</sup> (&tau; = &hbar;/&Gamma;<sub>Z</sub> &asymp; 2.6&times;10<sup>&minus;25</sup> s). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa quark top tidak pernah muncul sebagai produk peluruhan W<sup>+</sup> atau Z<sup>0</sup>. Latihan: hitung total fraksi peluruhan hadronik W<sup>+</sup> (2&times;3 / 9 = ~67%).</p>
@@ -2836,16 +2836,16 @@
   <p>sin<sup>2</sup>&theta;<sub>W</sub> &asymp; 0.231, &rho; = m<sub>W</sub><sup>2</sup>/(m<sub>Z</sub><sup>2</sup>cos<sup>2</sup>&theta;<sub>W</sub>) &asymp; 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi rasio m<sub>W</sub>/m<sub>Z</sub> (80.37/91.19 = 0.8814) terhadap &radic;(1&minus;0.231) (&asymp;0.877). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Verifikasi rasio m<sub>W</sub>/m<sub>Z</sub> (80.37/91.19 = 0.8814) terhadap &radic;(1&minus;0.231) (&asymp;0.877). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung nilai kopling g dan g&prime; jika e = 0.313 dan sin&theta;<sub>W</sub> = 0.481. Latihan: sebutkan mengapa foton tetap tak bermassa setelah pencampuran tersebut.</p>
+  <p>Hitung nilai kopling g = e/sin&theta;<sub>W</sub> (&asymp;0.651) dan g&prime; = e/cos&theta;<sub>W</sub> (&asymp;0.357) untuk e = 0.313 dan sin&theta;<sub>W</sub> = 0.481. Latihan: sebutkan mengapa foton tetap tak bermassa setelah pencampuran tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Menutup Bab 15 dan menjadi pembuka langsung bagi Mekanisme Higgs di Bab 16.</p>
+  <p>Penurunan penuh potensial medan kompleks elektrolemah diulas di cabang Fisika Kuantum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penurunan penuh potensial medan kompleks diulas di Fisika Kuantum.</p>
+  <p>Menutup Bab 15 dan menjadi pembuka langsung bagi Mekanisme Higgs di Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap elektromagnetik dan gaya lemah sudah disatukan menjadi satu kopling tunggal (masih terdapat dua kopling g dan g&prime;).</p>
@@ -2915,7 +2915,7 @@
   <p>m<sub>H</sub> = 125.25 GeV, J<sup>PC</sup> = 0<sup>++</sup>, &Gamma;<sub>H</sub> &asymp; 4.1 MeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung waktu hidup amat singkat Higgs &tau;<sub>H</sub> = &hbar;/&Gamma;<sub>H</sub> (~1.6&times;10<sup>&minus;22</sup> s). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung waktu hidup amat singkat Higgs &tau;<sub>H</sub> = &hbar;/&Gamma;<sub>H</sub> (~1.6&times;10<sup>&minus;22</sup> s). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa Higgs tidak dapat meluruh ke pasangan foton secara langsung di orde pohon (harus lewat loop W atau top). Latihan: sebutkan mengapa kanal H&rarr;ZZ*&rarr;4l disebut saluran emas.</p>
@@ -2951,7 +2951,7 @@
   <p>g<sub>Hff</sub> &prop; m<sub>f</sub>, g<sub>HVV</sub> &prop; m<sub>V</sub><sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan rasio laju peluruhan H &rarr; bb&macr; vs H &rarr; &tau;<sup>+</sup>&tau;<sup>&minus;</sup> menggunakan faktor 3(m<sub>b</sub>/m<sub>&tau;</sub>)<sup>2</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan rasio laju peluruhan H &rarr; bb&macr; vs H &rarr; &tau;<sup>+</sup>&tau;<sup>&minus;</sup> menggunakan faktor 3(m<sub>b</sub>/m<sub>&tau;</sub>)<sup>2</sup>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung rasio 3 &times; (4.18 / 1.777)<sup>2</sup> (hasil: ~16.6, mendekati data percabangan aktual 58% / 6.3% setelah koreksi QCD!). Latihan: mengapa Higgs tidak berpasangan dengan foton atau gluon secara langsung?</p>
@@ -2987,7 +2987,7 @@
   <p>ggF, VBF, BR(H&rarr;bb&macr;) = 58.2%, BR(H&rarr;&gamma;&gamma;) = 0.227%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan probabilitas menemukan puncak sinyal vs rasio latar belakang QCD pada ggF vs VBF. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan probabilitas menemukan puncak sinyal vs rasio latar belakang QCD pada ggF vs VBF. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung jumlah perkiraan peristiwa H&rarr;&gamma;&gamma; dari 1 juta boson Higgs yang diproduksi (hasil: ~2270 peristiwa). Latihan: mengapa produksi di collider elektron-positron (e<sup>+</sup>e<sup>&minus;</sup>&rarr;ZH) jauh lebih bersih daripada di LHC?</p>
@@ -3023,7 +3023,7 @@
   <p>Skala Planck M<sub>Pl</sub> &asymp; 1.2&times;10<sup>19</sup> GeV, fine-tuning.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan rasio kuadrat skala energi (M<sub>Pl</sub>/v)<sup>2</sup> (&asymp; 2&times;10<sup>33</sup>). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan rasio kuadrat skala energi (M<sub>Pl</sub>/v)<sup>2</sup> (&asymp; 2&times;10<sup>33</sup>). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan secara ringkas mengapa fermion dan foton terlindungi dari masalah hierarki kuadratik ini sedangkan skalar Higgs tidak. Latihan: sebutkan satu tujuan fisika pembangunan collider masa depan (FCC/ILC).</p>
@@ -3059,7 +3059,7 @@
   <p>&lambda;<sub>HHH</sub>, &sigma;(pp&rarr;HH) &asymp; 31 fb pada 13 TeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio peluang produksi Higgs tunggal (~50 pb) terhadap pasangan Higgs (~31 fb). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung rasio peluang produksi Higgs tunggal (~50 pb) terhadap pasangan Higgs (~31 fb). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hasil: rasio sekitar 1600:1, memperlihatkan tantangan besar pencarian HH. Latihan: jelaskan mengapa transisi orde satu penting bagi skenario baryogenesis elektrolemah.</p>
@@ -3102,7 +3102,7 @@
   <p>Gradien percepatan [MV/m], frekuensi RF [MHz/GHz].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung tegangan total yang diperlukan untuk mempercepat elektron hingga 50 GeV jika gradien rata-rata 25 MV/m (hasil: panjang ~2 km). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung tegangan total yang diperlukan untuk mempercepat elektron hingga 50 GeV jika gradien rata-rata 25 MV/m (hasil: panjang ~2 km). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa elektron sudah bergerak &gt;99.99% c pada energi 50 MeV sementara proton baru mencapai 31%. Latihan: sebutkan keunggulan linac sebagai injektor awal ke cincin besar.</p>
@@ -3138,7 +3138,7 @@
   <p>p [GeV/c] &asymp; 0.3 &middot; B [T] &middot; R [m].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung medan dipol maksimum yang dibutuhkan LHC (jari-jari efektif ~2800 m) untuk membelokkan proton 6.8 TeV (hasil: ~8.1 T). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung medan dipol maksimum yang dibutuhkan LHC (jari-jari efektif ~2800 m) untuk membelokkan proton 6.8 TeV (hasil: ~8.1 T). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jika magnet biasa dibatasi 2 T, hitung jari-jari cincin yang diperlukan untuk proton 6.8 TeV (hasil: ~11.3 km!). Latihan: mengapa magnet suprakonduktor wajib digunakan pada energy frontier?</p>
@@ -3210,7 +3210,7 @@
   <p>L [cm<sup>&minus;2</sup>s<sup>&minus;1</sup>], &sigma; [pb/fb], N = &sigma; &int;L dt.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung jumlah Higgs diproduksi (&sigma; &asymp; 50 pb) dalam set data LHC sebesar 140 fb<sup>&minus;1</sup> (hasil: ~7 juta boson Higgs!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung jumlah Higgs diproduksi (&sigma; &asymp; 50 pb) dalam set data LHC sebesar 140 fb<sup>&minus;1</sup> (hasil: ~7 juta boson Higgs!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Berapa lama waktu jalan yang dibutuhkan pada L = 2&times;10<sup>34</sup> cm<sup>&minus;2</sup>s<sup>&minus;1</sup> untuk mengumpulkan 100 fb<sup>&minus;1</sup>? (hasil: ~5&times;10<sup>6</sup> detik &asymp; 58 hari operasi murni). Latihan: sebutkan konsekuensi pile-up tumbukan ganda.</p>
@@ -3246,7 +3246,7 @@
   <p>HL-LHC (~3000 fb<sup>&minus;1</sup>), &radic;s = 240–250 GeV (ZH).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan presisi pengukuran kopling Higgs antara lingkungan hadronik LHC dan leptonik FCC-ee. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan presisi pengukuran kopling Higgs antara lingkungan hadronik LHC dan leptonik FCC-ee. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun dua keuntungan ilmiah utama menggabungkan data collider hadron dan lepton. Latihan: sebutkan satu tantangan rekayasa magnet 16 T untuk cincin 100 km.</p>
@@ -3289,7 +3289,7 @@
   <p>Medan solenoid 2–4 T, cakupan pseudorapiditas &eta;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaitkan setiap lapisan detektor dengan jenis interaksi energi (ionisasi, pancuran EM, pancuran hadron). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Kaitkan setiap lapisan detektor dengan jenis interaksi energi (ionisasi, pancuran EM, pancuran hadron). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa lapisan ruang muon selalu diletakkan di bagian paling luar detektor. Latihan: mengapa celah sudut di dekat pipa berkas menyulitkan pengukuran energi hilang?</p>
@@ -3325,7 +3325,7 @@
   <p>p<sub>T</sub>, sagitta lintasan s, resolusi &sigma;(p<sub>T</sub>)/p<sub>T</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung radius kelengkungan muon 100 GeV di medan B = 4 T (hasil: ~83 m; lengkungan amat tipis!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung radius kelengkungan muon 100 GeV di medan B = 4 T (hasil: ~83 m; lengkungan amat tipis!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa ketidakpastian momentum makin memburuk pada p<sub>T</sub> sangat tinggi (sagitta mendekati ukuran piksel). Latihan: sebutkan manfaat resolusi 10 &mu;m untuk vertex sekunder Bab 8.C.</p>
@@ -3361,7 +3361,7 @@
   <p>Panjang radiasi X<sub>0</sub>, panjang interaksi &lambda;<sub>I</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan tebal ECAL (~25 X<sub>0</sub> &asymp; 22 cm PbWO<sub>4</sub>) terhadap tebal HCAL (~7–10 &lambda;<sub>I</sub> &asymp; 1–1.5 m baja). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan tebal ECAL (~25 X<sub>0</sub> &asymp; 22 cm PbWO<sub>4</sub>) terhadap tebal HCAL (~7–10 &lambda;<sub>I</sub> &asymp; 1–1.5 m baja). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung perkiraan resolusi relatif ECAL pada E = 100 GeV bila suku stokastik 0.03/&radic;E (hasil: 0.3%). Latihan: mengapa foton dan elektron tampak mirip di ECAL namun beda di tracker?</p>
@@ -3433,7 +3433,7 @@
   <p>Tabel kombinasi 4 lapisan (Tracker, ECAL, HCAL, Muon).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji alur keputusan identifikasi untuk peristiwa H &rarr; ZZ* &rarr; e<sup>+</sup>e<sup>&minus;</sup>&mu;<sup>+</sup>&mu;<sup>&minus;</sup>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Uji alur keputusan identifikasi untuk peristiwa H &rarr; ZZ* &rarr; e<sup>+</sup>e<sup>&minus;</sup>&mu;<sup>+</sup>&mu;<sup>&minus;</sup>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Sebutkan tanda lengkap yang membedakan jet b-quark dari jet foton di detektor. Latihan: mengapa partikel seperti quark top atau W<sup>+</sup> tak pernah masuk ke matriks ini secara langsung?</p>
@@ -3476,7 +3476,7 @@
   <p>Data PDG 2024, skala eV hingga 173 GeV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rentang orde besaran massa di seluruh katalog fermion dari neutrino (~0.1 eV) hingga top (1.73&times;10<sup>11</sup> eV) (~12 orde besaran!). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung rentang orde besaran massa di seluruh katalog fermion dari neutrino (~0.1 eV) hingga top (1.73&times;10<sup>11</sup> eV) (~12 orde besaran!). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi jumlah derajat kebebasan warna&times;generasi untuk fermion kiral kiri. Latihan: urutkan enam quark dan tiga lepton bermuatan dari paling ringan hingga terberat.</p>
@@ -3512,7 +3512,7 @@
   <p>19 parameter bebas (+7 jika massa neutrino Dirac).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi kelompok parameter bebas utama: 3 kopling gauge, 2 parameter Higgs, 9 massa fermion, 4 parameter CKM, dan &theta;<sub>QCD</sub>. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Identifikasi kelompok parameter bebas utama: 3 kopling gauge, 2 parameter Higgs, 9 massa fermion, 4 parameter CKM, dan &theta;<sub>QCD</sub>. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan sifat fisik foton dan gluon (sama-sama tak bermassa spin-1 namun satu bebas dan satu terkurung). Latihan: mengapa parameter bebas Model Standar menunjukkan teori ini mungkin masih belum final?</p>
@@ -3584,7 +3584,7 @@
   <p>Uji &chi;<sup>2</sup> global, parameter obligat S, T, U.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jelaskan secara kualitatif bagaimana pergeseran 50 MeV pada m<sub>W</sub> dapat mengindikasikan partikel virtual baru. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Jelaskan secara kualitatif bagaimana pergeseran 50 MeV pada m<sub>W</sub> dapat mengindikasikan partikel virtual baru. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Berikan alasan mengapa pengukuran sangat presisi pada massa quark top penting bagi prediksi massa boson W. Latihan: sebutkan dampak anomali m<sub>W</sub> terhadap batas fisika baru.</p>
@@ -3620,7 +3620,7 @@
   <p>T<sub>freeze-out</sub> &asymp; 0.8 MeV, rasio n/p &asymp; 1/6.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan faktor Boltzmann n/p = exp(&minus;&Delta;m c<sup>2</sup> / k<sub>B</sub>T) pada T = 0.8 MeV dan &Delta;m = 1.29 MeV (hasil: ~0.20). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Gunakan faktor Boltzmann n/p = exp(&minus;&Delta;m c<sup>2</sup> / k<sub>B</sub>T) pada T = 0.8 MeV dan &Delta;m = 1.29 MeV (hasil: ~0.20). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan apa yang akan terjadi pada bintang dan kimia alam semesta jika proton lebih berat daripada neutron. Latihan: sebutkan peran gaya lemah dalam mempertahankan umur panjang matahari.</p>
@@ -3663,7 +3663,7 @@
   <p>Skala Planck M<sub>Pl</sub> = &radic;(&hbar;c/G), l<sub>Pl</sub> &asymp; 1.6&times;10<sup>&minus;35</sup> m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung energi skala Planck dalam GeV menggunakan G, &hbar;, dan c. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Hitung energi skala Planck dalam GeV menggunakan G, &hbar;, dan c. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan energi LHC (~10<sup>4</sup> GeV) terhadap skala Planck (10<sup>19</sup> GeV: masih terpisah 15 orde besaran!). Latihan: sebutkan dua pendekatan teoretis kandidat gravitasi kuantum.</p>
@@ -3699,7 +3699,7 @@
   <p>&Omega;<sub>b</sub> &asymp; 0.049, &Omega;<sub>DM</sub> &asymp; 0.265, &Omega;<sub>&Lambda;</sub> &asymp; 0.685.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan syarat sifat partikel kandidat materi gelap (netral listrik, stabil kosmik, non-relativistik/dingin) terhadap neutrino aktif. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan syarat sifat partikel kandidat materi gelap (netral listrik, stabil kosmik, non-relativistik/dingin) terhadap neutrino aktif. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa neutrino standar tak mungkin menjadi seluruh penyusun materi gelap dingin (terlalu ringan dan panas). Latihan: sebutkan tiga strategi pencarian materi gelap (langsung, tak langsung, collider).</p>
@@ -3735,7 +3735,7 @@
   <p>EDM neutron &lt; 1.8&times;10<sup>&minus;26</sup> e&middot;cm, mekanisme Peccei-Quinn (aksion).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jelaskan mengapa partikel hipotetis aksion dianggap mampu memecahkan dua masalah sekaligus (strong CP dan materi gelap). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Jelaskan mengapa partikel hipotetis aksion dianggap mampu memecahkan dua masalah sekaligus (strong CP dan materi gelap). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan ukuran pelanggaran CP teramati pada gaya lemah (besar) vs gaya kuat (hampir nol). Latihan: sebutkan mengapa penelitian EDM menjadi uji sensitif fisika baru.</p>
@@ -3771,7 +3771,7 @@
   <p>M<sub>GUT</sub> &asymp; 10<sup>16</sup> GeV, &tau;(p&rarr;e<sup>+</sup>&pi;<sup>0</sup>) &gt; 2.4&times;10<sup>34</sup> tahun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan batas bawah umur proton terhadap usia alam semesta (~1.38&times;10<sup>10</sup> tahun). Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan batas bawah umur proton terhadap usia alam semesta (~1.38&times;10<sup>10</sup> tahun). Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung rasio &tau;<sub>p</sub> / usia alam semesta (hasil: &gt;1.7&times;10<sup>24</sup> kali!). Latihan: bagaimana mungkin ilmuwan menguji umur lebih panjang dari usia alam semesta hanya dalam beberapa tahun? (menggunakan 10<sup>34</sup> proton sekaligus!).</p>
@@ -3807,7 +3807,7 @@
   <p>Tiga frontier: energi, intensitas/presisi, kosmologi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan kelebihan dan keterbatasan penemuan langsung di collider vs bukti tidak langsung via anomali presisi. Sumber: PDG (2024, Phys. Rev. D 110, 030001).</p>
+  <p>Bandingkan kelebihan dan keterbatasan penemuan langsung di collider vs bukti tidak langsung via anomali presisi. Sumber: PDG (2024, Review of Particle Physics, Phys. Rev. D 110, 030001, bagian terkait).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Susun pemetaan singkat: pertanyaan terbuka mana (massa neutrino, materi gelap, kopling Higgs) yang paling cocok dijawab oleh masing-masing frontier. Latihan: sebutkan batas cakupan buku ini terhadap teori medan kuantum (TQM).</p>
