@@ -2779,7 +2779,7 @@
   <p>1 - v/c ≈ (1/2)(m/E)². Langkah: evaluasi deviasi kecepatan neutrino terhadap cahaya pada energi MeV-GeV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk neutrino m = 0,05 eV dan E = 1 GeV (10⁹ eV), 1 - v/c ≈ 0,5 × (5×10⁻¹¹)² ≈ 1,25 × 10⁻²¹ (terlambat hanya ~4×10⁻²³ detik setelah menempuh 1.000 km!). Latihan: Mengapa anomali OPERA 2011 adalah contoh baik kerja koreksi diri sains? Kunci: Kolaborasi meminta verifikasi independen, menemukan kesalahan perangkat keras kabel dan jam, lalu merevisi hasilnya secara transparan.</p>
+  <p>Contoh: Untuk neutrino m = 0,05 eV dan E = 1 GeV (10⁹ eV), 1 - v/c ≈ 0,5 × (5×10⁻¹¹)² ≈ 1,25 × 10⁻²¹ (terlambat hanya ~4,2×10⁻²⁴ detik setelah menempuh 1.000 km!). Latihan: Mengapa anomali OPERA 2011 adalah contoh baik kerja koreksi diri sains? Kunci: Kolaborasi meminta verifikasi independen, menemukan kesalahan perangkat keras kabel dan jam, lalu merevisi hasilnya secara transparan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Klarifikasi singkat tanpa dramatisasi.</p>
