@@ -815,7 +815,7 @@
   <h4>Poin bahasan</h4><p>Kanal emas ZZ → 4ℓ, WZ → 3ℓν, WW → 2ℓ2ν; pertumbuhan amplitudo pada energi tinggi bila kopling anomali hadir; hamburan boson vektor (VBS).</p>
   <h4>Definisi &amp; notasi</h4><p>Penampang lintang ZZ di LHC √s = 13 TeV orde ~16–17 pb (jauh lebih kecil dari Z tunggal ~60 nb).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan rasio produksi tunggal vs diboson (orde penekanan ~α_W ≈ 1/30). 2) Petakan tiap proses ke jumlah lepton akhir dan MET. 3) Identifikasi fungsi WW sebagai latar belakang utama kanal H → WW*.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: proses ZZ → 4ℓ (ℓ = e, μ) memiliki rasio percabangan gabungan ~2 × (6,7%)² ≈ 0,45%, tetapi sangat bersih secara eksperimental sehingga menjadi latar belakang utama dan sekaligus alat kalibrasi bagi kanal Higgs H → ZZ* → 4ℓ. Latihan: hitung perkiraan rasio percabangan WZ → ℓνℓ'ℓ' memakai BR(W→ℓν) ≈ 0,109 dan BR(Z→ℓℓ) ≈ 0,0336.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: proses ZZ → 4ℓ (ℓ = e, μ) memiliki rasio percabangan gabungan (6,7%)² ≈ 0,45% (mencakup kanal 4e, 4μ, dan 2e2μ), tetapi sangat bersih secara eksperimental sehingga menjadi latar belakang utama dan sekaligus alat kalibrasi bagi kanal Higgs H → ZZ* → 4ℓ. Latihan: hitung perkiraan rasio percabangan WZ → ℓνℓ'ℓ' memakai BR(W→ℓν) ≈ 0,109 dan BR(Z→ℓℓ) ≈ 0,0336.</p>
   <h4>Batas Cakupan</h4><p>Pengukuran penampang lintang produksi Higgs itu sendiri dibahas tuntas pada Buku 28.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan pengujian TGC LEP2 (Bab 11E) ke skala multi-TeV di LHC. (Sumber: [S1]).</p>
   <h4>Kesalahan umum</h4><p>Menganggap produksi WW di LHC terpisah total dari produksi Higgs; interferensi dan latar belakang keduanya sangat erat.</p>
