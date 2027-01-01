@@ -84,7 +84,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan syarat sudut 90° listrik untuk menghasilkan torsi maksimum per ampere.</p>
   <h4>Poin bahasan</h4><p>Gaya Lorentz pada konduktor stator berarus di celah udara [S5]; menjaga vektor medan stator sekitar 90° listrik mendahului fluks rotor untuk torsi optimal [S5]; pengaruh pergeseran sudut terhadap penurunan torsi rata-rata [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>T = torsi poros (N·m); δ_e = sudut listrik antara fluks stator dan rotor (°); B = kerapatan fluks (T).</p>
-  <h4>Rumus &amp; prosedur</h4><p>T(δ_e) = T_maks · sin(δ_e). Maksimum terjadi saat sin(90°) = 1; pada komutasi 6-langkah, sudut bergoyang dalam jendela ±30° di sekitar 90° (rata-rata cos(15°) ≈ 0,955).</p>
+  <h4>Rumus &amp; prosedur</h4><p>T(δ_e) = T_maks · sin(δ_e). Maksimum terjadi saat sin(90°) = 1; pada komutasi 6-langkah, sudut bergoyang dalam jendela ±30° di sekitar 90° (rata-rata nilai sinusnya adalah 3/π ≈ 0,955).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika torsi puncak saat δ_e = 90° adalah 2,0 N·m, pada sudut 60° torsi turun menjadi 2,0 × sin(60°) = 1,732 N·m (turun 13,4%). Latihan: Hitung persentase penurunan torsi ketika sudut komutasi meleset menjadi 45° listrik.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan komponen torsi reluktansi karena rotor diasumsikan surface-mounted magnet.</p>
   <h4>Keterkaitan</h4><p>Landasan fisik mengapa sensor Hall harus dipasang presisi pada Bab 5.</p>
