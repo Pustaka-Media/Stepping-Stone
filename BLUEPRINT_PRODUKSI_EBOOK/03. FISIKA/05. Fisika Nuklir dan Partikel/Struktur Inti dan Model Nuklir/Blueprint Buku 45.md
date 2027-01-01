@@ -1,26 +1,24 @@
 <h1>Interaksi Nukleon-Nukleon: Potensial Yukawa dan Tensor</h1>
-
-<h2>Daftar Bab Buku 45</h2>
-
+<p><strong>Identitas Buku:</strong> Blueprint Produksi Ebook — Bidang 03. FISIKA | Cabang: 05. Fisika Nuklir dan Partikel | Rumpun: Struktur Inti dan Model Nuklir | Buku 45 | Struktur: 18 bab, 91 subbab.</p>
 <p><strong>Batas Cakupan:</strong> Potensial Yukawa e^(-mr)/r; komponen tensor; spin-orbit; isospin; pseudo-potential. TIDAK membahas QCD fundamental (di cabang Fisika Partikel)</p>
-
-<h2>Daftar Pustaka Utama</h2>
+<p><strong>Daftar Pustaka Utama:</strong></p>
 <ul>
-  <li><strong>Yukawa (1935)</strong> — H. Yukawa, <em>On the Interaction of Elementary Particles. I</em>, Proceedings of the Physico-Mathematical Society of Japan 17, 48–57.</li>
+<li><strong>Yukawa (1935)</strong> — H. Yukawa, <em>On the Interaction of Elementary Particles. I</em>, Proceedings of the Physico-Mathematical Society of Japan 17, 48–57.</li>
   <li><strong>Bethe &amp; Bacher (1936)</strong> — H. A. Bethe &amp; R. F. Bacher, <em>Nuclear Physics A. Stationary States of Nuclei</em>, Reviews of Modern Physics 8, 82–229.</li>
   <li><strong>Krane (1988)</strong> — K. S. Krane, <em>Introductory Nuclear Physics</em>, John Wiley &amp; Sons (sifat deuteron, hamburan NN energi rendah, dan model potensial).</li>
   <li><strong>Epelbaum et al. (2009)</strong> — E. Epelbaum, H.-W. Hammer, &amp; U.-G. Meißner, <em>Modern theory of nuclear forces</em>, Reviews of Modern Physics 81, 1773–1825.</li>
   <li><strong>Machleidt &amp; Entem (2011)</strong> — R. Machleidt &amp; D. R. Entem, <em>Chiral effective field theory and nuclear forces</em>, Physics Reports 503(1), 1–75.</li>
 </ul>
-
+<h2>Daftar Bab Buku 45</h2>
 <details>
 <summary><h2>Bab 1: Peta Konsep dan Sifat Umum Interaksi Nukleon-Nukleon</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini memetakan karakteristik eksperimental gaya nukleon-nukleon (NN) dan batas ruang lingkup Buku 45 terhadap QCD fundamental.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan karakteristik eksperimental gaya nukleon-nukleon (NN) dan batas ruang lingkup Buku 45 terhadap QCD fundamental.</p>
 
-<h3>A. Ciri Utama Gaya Nukleon-Nukleon di Bawah Skala GeV</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Ciri Utama Gaya Nukleon-Nukleon di Bawah Skala GeV</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ciri Utama Gaya Nukleon-Nukleon di Bawah Skala GeV.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum enam sifat kunci gaya NN yang diturunkan dari data massa inti dan hamburan energi rendah.</p>
   <h4>Poin bahasan</h4><p>Gaya NN berjangkauan pendek (~1–2 fm), sangat kuat pada jarak menengah, memiliki inti tolak keras di bawah ~0,5 fm, bergantung pada spin dan isospin, bersifat tidak murni sentral (mengandung suku tensor), serta hampir simetris muatan (Krane, 1988; Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Gaya NN</strong>: interaksi residu kuat antar nukleon | <strong>Jangkauan efektif</strong>: <code>1–2 fm</code> | <strong>Inti tolak</strong>: <code>r &lt; 0,5 fm</code>.</p>
@@ -31,9 +29,10 @@
   <h4>Kesalahan umum</h4><p>Mengira gaya NN sekadar versi kuat dari gaya sentral gravitasi atau Coulomb.</p>
 </details>
 
-<h3>B. Jangkauan Pendek dan Perbandingan Skala Panjang Compton</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Jangkauan Pendek dan Perbandingan Skala Panjang Compton</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah jangkauan Pendek dan Perbandingan Skala Panjang Compton.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan jangkauan gaya dengan massa partikel perantara melalui relasi ketidakpastian energi-waktu.</p>
   <h4>Poin bahasan</h4><p>Partikel virtual bermassa <code>m</code> hanya dapat hidup selama <code>Δt ≈ ℏ / (m c²)</code> sehingga jarak tempuh maksimumnya berskala <code>R ≈ c Δt = ℏ / (m c)</code>. Untuk foton (<code>m = 0</code>), jangkauannya tak hingga; untuk pion (<code>m_π c² ≈ 138–139,6 MeV</code>), jangkauannya ~1,4 fm (Yukawa, 1935).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>ℏc = 197,3 MeV·fm</code></strong> | <strong><code>R = ℏc / (m c²)</code></strong> | <strong><code>m_π± = 139,6 MeV/c²</code></strong> | <strong><code>m_π⁰ = 135,0 MeV/c²</code></strong>.</p>
@@ -44,9 +43,10 @@
   <h4>Kesalahan umum</h4><p>Keliru membagi <code>hc</code> (1.240 MeV·fm) alih-alih <code>ℏc</code> (197,3 MeV·fm).</p>
 </details>
 
-<h3>C. Ketidaktergantungan dan Simetri Muatan (p-p, n-n, n-p)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Ketidaktergantungan dan Simetri Muatan (p-p, n-n, n-p)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ketidaktergantungan dan Simetri Muatan (p-p, n-n, n-p).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kesamaan interaksi nuklir pada kanal isospin <code>T = 1</code> untuk pasangan <code>p-p</code>, <code>n-n</code>, dan <code>n-p</code>.</p>
   <h4>Poin bahasan</h4><p>Setelah gaya Coulomb dikurangkan, gaya nuklir murni pada keadaan spin-isospin yang sama terbukti hampir identik antara <code>p-p</code>, <code>n-n</code>, dan <code>n-p</code>. Fakta ini melahirkan konsep simetri isospin (<code>T</code>) yang menyatukan proton dan neutron sebagai dua keadaan partikel nukleon (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Simetri muatan</strong>: <code>V_pp ≈ V_nn</code> | <strong>Ketidaktergantungan muatan</strong>: <code>V_pp ≈ V_nn ≈ V_np(T=1)</code>.</p>
@@ -57,9 +57,10 @@
   <h4>Kesalahan umum</h4><p>Menyimpulkan interaksi <code>p-p</code> dan <code>n-p</code> identik di semua keadaan termasuk <code>³S₁</code> deuteron.</p>
 </details>
 
-<h3>D. Bukti Tidak Adanya Inti Terikat Dineutron dan Diproton</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Bukti Tidak Adanya Inti Terikat Dineutron dan Diproton</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah bukti Tidak Adanya Inti Terikat Dineutron dan Diproton.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara ringkas mengapa hanya pasangan <code>n-p</code> (deuteron) yang membentuk keadaan terikat.</p>
   <h4>Poin bahasan</h4><p>Prinsip larangan Pauli mengharuskan fungsi gelombang total dua nukleon identik bersifat antisimetris. Pada gelombang <code>S</code> (<code>L=0</code>, simetris), dua proton atau dua neutron wajib berada di keadaan spin singlet (<code>S=0</code>, <code>T=1</code>) di mana gaya NN kurang kuat untuk mengikat (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>³S₁</code> (<code>S=1, T=0</code>)</strong>: hanya <code>n-p</code> (terikat) | <strong><code>¹S₀</code> (<code>S=0, T=1</code>)</strong>: semua pasangan (tak terikat).</p>
@@ -70,9 +71,10 @@
   <h4>Kesalahan umum</h4><p>Mengira tidak adanya diproton disebabkan semata-mata oleh tolakan Coulomb padahal dineutron juga tak terikat.</p>
 </details>
 
-<h3>E. Ringkasan Historis: Yukawa (1935) hingga EFT Kiral Modern</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Historis: Yukawa (1935) hingga EFT Kiral Modern</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Historis: Yukawa (1935) hingga EFT Kiral Modern.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menelusuri perkembangan model gaya NN dari hipotesis meson tunggal hingga teori medan efektif modern.</p>
   <h4>Poin bahasan</h4><p>Hideki Yukawa (1935) memprediksi meson perantara untuk menjelaskan gaya inti pendek. Penemuan pion bermuatan (1947) mengonfirmasinya. Pada dekade 1960–1990 lahir potensial OBE (<em>one-boson-exchange</em>) dan fenomenologis presisi (Argonne v18, CD-Bonn), diikuti EFT kiral modern berbasis simetri QCD (Machleidt &amp; Entem, 2011; Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Tonggak</strong>: 1935 (Yukawa) → 1947 (pion) → 1960an (OBE) → 1990an (Av18/CD-Bonn) → 2000an (Chiral EFT).</p>
@@ -83,12 +85,13 @@
   <h4>Kesalahan umum</h4><p>Menganggap teori pertukaran pion sudah ditinggalkan sepenuhnya oleh EFT kiral modern.</p>
 </details>
 
-<h3>F. Batas Cakupan Buku 45 Terhadap QCD Fundamental</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>F. Batas Cakupan Buku 45 Terhadap QCD Fundamental</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah batas Cakupan Buku 45 Terhadap QCD Fundamental.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan batas disiplin antara interaksi nukleon-nukleon efektif dan kromodinamika kuantum (QCD) tingkat kuark-gluon.</p>
   <h4>Poin bahasan</h4><p>Buku 45 ini berfokus pada potensial NN efektif: Yukawa, pertukaran satu pion (OPEP), gaya tensor, spin-orbit, isospin, inti tolak pendek, sifat deuteron, dan analisis gelombang parsial hamburan energi rendah. Derajat kebebasan kuark-gluon, kebebasan asimtotik, dan konfinemen QCD dibahas di cabang Fisika Partikel.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Domain Buku 45</strong>: energi <code>E_lab ≲ 350 MeV</code> (di bawah ambang produksi pion kuat).</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Domain Buku 45</strong>: energi <code>E_lab ≲ 350 MeV</code> (di bawah ambang produksi pion kuat). (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan nukleon dan meson sebagai derajat kebebasan efektif pada energi nuklir rendah. 2. Hindari mencampur potensial Yukawa dengan diagram gluon di dalam buku ini. 3. Rujuk ke cabang Fisika Partikel untuk struktur dalam proton.</p>
   <h4>Contoh &amp; latihan</h4><p>Ambang kinetik produksi pion dalam tumbukan <code>p + p → p + p + π⁰</code> berada di sekitar <code>E_lab ≈ 280 MeV</code>; di bawah ambang ini potensial NN statis bekerja sangat akurat. Latihan: sebutkan batas energi utama berlakunya potensial NN non-relativistik. Jawaban: di bawah ~300–350 MeV.</p>
   <h4>Batas Cakupan</h4><p>Menetapkan batas tegas kurikulum Buku 45 terhadap cabang Fisika Partikel.</p>
@@ -101,11 +104,12 @@
 <details>
 <summary><h2>Bab 2: Potensial Yukawa dan Persamaan Klein-Gordon Statis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menurunkan bentuk baku potensial Yukawa V(r) = −g² e^(−μr)/(4πr) dari persamaan medan skalar masif dan menganalisis sifat ruang momentumnya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan bentuk baku potensial Yukawa V(r) = −g² e^(−μr)/(4πr) dari persamaan medan skalar masif dan menganalisis sifat ruang momentumnya.</p>
 
-<h3>A. Persamaan Klein-Gordon untuk Medan Meson Statis</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Persamaan Klein-Gordon untuk Medan Meson Statis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah persamaan Klein-Gordon untuk Medan Meson Statis.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan persamaan diferensial medan skalar bermassa dengan sumber titik nukleon.</p>
   <h4>Poin bahasan</h4><p>Dengan menganggap nukleon sebagai sumber statis (<code>∂_t ϕ = 0</code>), persamaan Klein-Gordon bermassa berubah menjadi persamaan Helmholtz termodifikasi (persamaan Poisson tersaring). Solusi simetris bolanya tepat memberikan potensial Yukawa (Yukawa, 1935; Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>(∇² − μ²) ϕ(r) = g δ³(r)</code></strong> | <strong><code>μ = m c / ℏ</code></strong> | <strong><code>g</code></strong>: konstanta kopling.</p>
@@ -116,12 +120,13 @@
   <h4>Kesalahan umum</h4><p>Mempertahankan suku <code>e^(+μr)</code> yang melanggar syarat peluruhan di jarak jauh.</p>
 </details>
 
-<h3>B. Konstanta Kopling dan Profil Spasial Potensial Yukawa</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Konstanta Kopling dan Profil Spasial Potensial Yukawa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah konstanta Kopling dan Profil Spasial Potensial Yukawa.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan penurunan cepat potensial Yukawa terhadap <code>1/r</code> Coulomb pada jarak 0,5 hingga 5 fm.</p>
   <h4>Poin bahasan</h4><p>Faktor eksponensial <code>e^(−μr)</code> memotong ekor potensial Yukawa secara tajam. Pada jarak <code>r = 1/μ</code> (~1,43 fm), nilainya sudah tereduksi sebesar <code>e⁻¹ ≈ 0,37</code> relatif terhadap <code>1/r</code>, dan pada <code>r = 5 fm</code> hampir padam seluruhnya.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong><code>V_Y(r) = −(g² / 4π) (e^(−μr) / r)</code></strong> | <strong><code>e^(−1) = 0,368</code></strong> | <strong><code>e^(−3) = 0,050</code></strong>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong><code>V_Y(r) = −(g² / 4π) (e^(−μr) / r)</code></strong> | <strong><code>e^(−1) = 0,368</code></strong> | <strong><code>e^(−3) = 0,050</code></strong>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi <code>μr</code> pada <code>r = 0,5; 1,43; 3,0; 5,0 fm</code>. 2. Hitung faktor redaman <code>e^(−μr)</code>. 3. Bandingkan dengan rasio penurunan <code>1/r</code> murni.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan <code>μ = 0,70 fm⁻¹</code>, faktor redaman pada <code>r = 5 fm</code> adalah <code>e^(−3,5) = 0,030</code> (hanya 3% dari bentuk Coulomb!). Latihan: pada jarak berapa faktor eksponensial tepat <code>1%</code>? Jawaban: <code>r = ln(100) / 0,70 ≈ 6,58 fm</code>.</p>
   <h4>Batas Cakupan</h4><p>Meninjau profil radial skalar murni tanpa inti tolak keras jarak pendek.</p>
@@ -129,9 +134,10 @@
   <h4>Kesalahan umum</h4><p>Mengira potensial Yukawa memiliki titik potong keras bernilai tepat nol di <code>r = 1,43 fm</code>.</p>
 </details>
 
-<h3>C. Transformasi Fourier: Propagator di Ruang Momentum</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Transformasi Fourier: Propagator di Ruang Momentum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah transformasi Fourier: Propagator di Ruang Momentum.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan bentuk ruang momentum potensial Yukawa <code>V(q) = −g² / (q² + μ²)</code> yang identik dengan propagator meson.</p>
   <h4>Poin bahasan</h4><p>Transformasi Fourier 3D terhadap potensial Yukawa menghubungkan secara langsung potensial non-relativistik dengan amplitudo diagram Feynman pertukaran satu boson bermassa (<code>q</code> adalah transfer momentum) (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>Ṽ_Y(q) = −g² / (q² + μ²)</code></strong> | <code>q = p' − p</code> (transfer momentum).</p>
@@ -142,9 +148,10 @@
   <h4>Kesalahan umum</h4><p>Lupa faktor <code>4π</code> pada konvensi transformasi Fourier atau salah tanda kuadrat pada <code>(q² + μ²)</code>.</p>
 </details>
 
-<h3>D. Perbedaan Medan Skalar vs Medan Vektor (Tanda Tarik/Tolak)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Perbedaan Medan Skalar vs Medan Vektor (Tanda Tarik/Tolak)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah perbedaan Medan Skalar vs Medan Vektor (Tanda Tarik/Tolak).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa pertukaran boson skalar selalu menarik antar dua nukleon identik sedangkan boson vektor (seperti ω) bersifat menolak.</p>
   <h4>Poin bahasan</h4><p>Sama seperti foton (vektor spin-1) yang menghasilkan tolakan antar dua muatan sejenis, pertukaran meson vektor netral <code>ω</code> menghasilkan tolakan kuat jarak pendek antar dua nukleon. Sebaliknya, boson skalar (<code>σ</code>) selalu menarik antar muatan sejenis (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Spin-0 (skalar)</strong>: selalu menarik | <strong>Spin-1 (vektor)</strong>: menolak untuk muatan sama.</p>
@@ -155,9 +162,10 @@
   <h4>Kesalahan umum</h4><p>Mengira setiap pertukaran partikel bermassa pasti menghasilkan gaya tarik.</p>
 </details>
 
-<h3>E. Ringkasan Perbandingan Potensial Yukawa, Persegi, dan Gaussian</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Perbandingan Potensial Yukawa, Persegi, dan Gaussian</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Perbandingan Potensial Yukawa, Persegi, dan Gaussian.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan tiga model potensial fenomenologis sederhana yang sering dipakai dalam soal nuklir dasar.</p>
   <h4>Poin bahasan</h4><p>Sumur persegi (<em>square well</em>) mudah diselesaikan secara analitik namun memiliki tepi tak fisik; potensial Gaussian meluruh terlalu cepat (<code>e^(−αr²)</code>); sedangkan potensial Yukawa memiliki ekor eksponensial yang tepat sesuai teori pertukaran pion (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Yukawa</strong>: <code>e^(−μr)/r</code> | <strong>Gaussian</strong>: <code>e^(−αr²)</code> | <strong>Sumur persegi</strong>: <code>−V₀ θ(b − r)</code>.</p>
@@ -173,11 +181,12 @@
 <details>
 <summary><h2>Bab 3: Deuteron: Laboratorium Tunggal Keadaan Terikat Dua Nukleon</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menganalisis seluruh observabel eksperimen deuteron (B, J^π, μ_d, Q_d) sebagai bukti langsung gaya sentral, spin, dan tensor.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis seluruh observabel eksperimen deuteron (B, J^π, μ_d, Q_d) sebagai bukti langsung gaya sentral, spin, dan tensor.</p>
 
-<h3>A. Energi Ikat Lemah B = 2,224 MeV dan Ukuran Deuteron</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Energi Ikat Lemah B = 2,224 MeV dan Ukuran Deuteron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah energi Ikat Lemah B = 2,224 MeV dan Ukuran Deuteron.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan persamaan Schrödinger radial deuteron untuk sumur persegi sederhana dan menunjukkan sifat terikat lemahnya.</p>
   <h4>Poin bahasan</h4><p>Deuteron hanya memiliki satu keadaan terikat dengan energi ikat <code>2,224 MeV</code> — jauh lebih kecil daripada kedalaman potensial nuklir (~35–40 MeV). Akibatnya, fungsi gelombang deuteron meluber jauh melampaui jangkauan gaya nuklir (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>B_d = 2,224 MeV</code></strong> | <strong><code>μ_red = m_N / 2 ≈ 469,5 MeV/c²</code></strong> | <strong><code>κ = √(2 μ_red B_d)/ℏ</code></strong>.</p>
@@ -188,9 +197,10 @@
   <h4>Kesalahan umum</h4><p>Mengira jari-jari deuteron lebih kecil daripada jari-jari jangkauan gaya kuat.</p>
 </details>
 
-<h3>B. Syarat Kedalaman Minimum Sumur Potensial Deuteron</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Syarat Kedalaman Minimum Sumur Potensial Deuteron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah syarat Kedalaman Minimum Sumur Potensial Deuteron.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung hubungan <code>V₀ b²</code> minimum agar satu keadaan terikat tepat muncul.</p>
   <h4>Poin bahasan</h4><p>Dari pencocokan syarat batas di tepi sumur <code>r = b</code> (<code>k cot(kb) = −κ</code>), untuk energi ikat kecil (<code>κ ≈ 0</code>) diperoleh syarat kritis <code>kb ≈ π/2</code> yang langsung menetapkan produk minimum <code>V₀ b²</code> (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V₀ b² ≈ π² ℏ² / (4 m_N) ≈ 102 MeV·fm²</code></strong>.</p>
@@ -201,9 +211,10 @@
   <h4>Kesalahan umum</h4><p>Lupa memakai massa tereduksi <code>m_N / 2</code> sehingga memperoleh <code>V₀ b²</code> setengah nilai benarnya.</p>
 </details>
 
-<h3>C. Spin, Paritas (J^π = 1⁺), dan Bukti Kebergantungan Spin</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Spin, Paritas (J^π = 1⁺), dan Bukti Kebergantungan Spin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah spin, Paritas (J^π = 1⁺), dan Bukti Kebergantungan Spin.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa tidak adanya keadaan terikat singlet <code>¹S₀</code> membuktikan gaya NN bergantung pada orientasi spin.</p>
   <h4>Poin bahasan</h4><p>Deuteron memiliki spin total <code>J = 1</code> dan paritas genap (<code>π = +1</code>), artinya keadaan dasarnya adalah triplet spin <code>³S₁</code> (<code>S=1, L=0</code>). Tidak ditemukannya keadaan terikat pada <code>¹S₀</code> (<code>S=0</code>) membuktikan bahwa gaya NN lebih kuat ketika spin proton dan neutron sejajar (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>J^π = 1⁺</code></strong> | <code>L = 0</code> (utama) atau <code>L = 2</code> (kecil), keduanya berparitas <code>(−1)^L = +1</code>.</p>
@@ -214,9 +225,10 @@
   <h4>Kesalahan umum</h4><p>Mengira paritas deuteron membolehkan pencampuran antara <code>S</code> dan <code>P</code>.</p>
 </details>
 
-<h3>D. Momen Magnetik Deuteron dan Taksiran Persentase Gelombang D</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Momen Magnetik Deuteron dan Taksiran Persentase Gelombang D</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah momen Magnetik Deuteron dan Taksiran Persentase Gelombang D.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung fraksi campuran gelombang <code>D</code> (<code>P_D</code>) dari selisih momen magnetik terukur terhadap jumlah <code>μ_p + μ_n</code>.</p>
   <h4>Poin bahasan</h4><p>Untuk keadaan murni <code>³S₁</code> (<code>L = 0</code>), momen magnetik seharusnya tepat <code>μ_p + μ_n = 2,793 − 1,913 = 0,880 μ_N</code>. Nilai eksperimen <code>μ_d = 0,857 μ_N</code> lebih kecil sebesar <code>0,023 μ_N</code> — tanda jelas adanya campuran kecil <code>³D₁</code> (~4%) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>μ_d = (1 − P_D)(μ_p + μ_n) + P_D [0,5 − 0,5(μ_p + μ_n)]</code></strong>.</p>
@@ -227,9 +239,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap selisih kecil 0,023 μ_N sekadar galat alat ukur eksperimen.</p>
 </details>
 
-<h3>E. Momen Kuadrupol Listrik Q_d = +0,286 fm² sebagai Bukti Gaya Tensor</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Momen Kuadrupol Listrik Q_d = +0,286 fm² sebagai Bukti Gaya Tensor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah momen Kuadrupol Listrik Q_d = +0,286 fm² sebagai Bukti Gaya Tensor.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa nilai <code>Q_d &gt; 0</code> secara mutlak mustahil dihasilkan oleh gaya sentral murni.</p>
   <h4>Poin bahasan</h4><p>Setiap keadaan gelombang <code>S</code> murni (<code>L = 0</code>) berbentuk bola sempurna sehingga momen kuadrupol listriknya tepat nol. Nilai terukur <code>Q_d = +0,286 fm²</code> membuktikan deuteron sedikit memanjang (prolat) akibat pencampuran <code>³S₁–³D₁</code> yang didorong gaya tensor (Krane, 1988; Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>Q_d = +0,286 fm²</code></strong> | <code>Q &gt; 0</code>: bentuk prolat (seperti bola rugbi).</p>
@@ -245,11 +258,12 @@
 <details>
 <summary><h2>Bab 4: Gaya Tensor Nukleon-Nukleon (S_12)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membangun operator tensor S_12 dari prinsip invariansi rotasi dan paritas, menurunkan sifat aljabarnya, serta menghitung pencampuran S-D.</p>
+<p><strong>Catatan:</strong> Bab ini membangun operator tensor S_12 dari prinsip invariansi rotasi dan paritas, menurunkan sifat aljabarnya, serta menghitung pencampuran S-D.</p>
 
-<h3>A. Bentuk Invarian Operator Tensor S_12</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Bentuk Invarian Operator Tensor S_12</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah bentuk Invarian Operator Tensor S_12.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan definisi baku operator tensor yang bergantung pada sudut antara vektor spin dan vektor posisi relatif <code>r̂</code>.</p>
   <h4>Poin bahasan</h4><p>Satu-satunya bentuk skalar invarian rotasi, paritas, dan pembalikan waktu yang bersifat linier pada masing-masing spin <code>σ₁, σ₂</code> dan berorde kuadratik pada <code>r̂</code> adalah operator tensor <code>S_12</code> (Krane, 1988; Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>S_12 = 3 (σ₁ · r̂)(σ₂ · r̂) − (σ₁ · σ₂)</code></strong>.</p>
@@ -260,9 +274,10 @@
   <h4>Kesalahan umum</h4><p>Keliru menganggap <code>S_12</code> dapat mengubah paritas sistem dua nukleon.</p>
 </details>
 
-<h3>B. Nilai Eigen S_12 pada Keadaan Singlet (S = 0) dan Triplet (S = 1)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Nilai Eigen S_12 pada Keadaan Singlet (S = 0) dan Triplet (S = 1)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah nilai Eigen S_12 pada Keadaan Singlet (S = 0) dan Triplet (S = 1).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa gaya tensor lenyap pada semua keadaan singlet spin (<code>S = 0</code>).</p>
   <h4>Poin bahasan</h4><p>Karena <code>S_12</code> merupakan kontraksi dua tensor pangkat-2 (<code>[σ₁ ⊗ σ₂]² · [r̂ ⊗ r̂]²</code>), maka secara aturan penjumlahan momentum sudut, nilai ekspektasinya pada keadaan <code>S = 0</code> identik nol (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Untuk <code>S = 0</code></strong>: <code>S_12 |S=0⟩ = 0</code> | <strong>Untuk <code>S = 1</code></strong>: <code>S_12² = 6 + 2 S_12</code>.</p>
@@ -273,9 +288,10 @@
   <h4>Kesalahan umum</h4><p>Menghitung nilai <code>S_12</code> tak nol pada keadaan spin singlet <code>S = 0</code>.</p>
 </details>
 
-<h3>C. Mengapa Bentuk Deuteron Memanjang (Prolat) Akibat Gaya Tensor</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Mengapa Bentuk Deuteron Memanjang (Prolat) Akibat Gaya Tensor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah mengapa Bentuk Deuteron Memanjang (Prolat) Akibat Gaya Tensor.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan tanda negatif koefisien OPEP tensor dengan konfigurasi spin sejajar sumbu <code>r̂</code> (ujung-ke-ujung).</p>
   <h4>Poin bahasan</h4><p>Dalam konfigurasi dua magnet batang yang disejajarkan ujung-ke-ujung (prolat, <code>S_12 = +2</code>), gaya tensor dalam kanal deuteron (<code>T = 0, S = 1</code>) bersifat menarik kuat. Sebaliknya pada konfigurasi berdampingan (oblat), gaya tensor justru menolak (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>S_12 = +2</code></strong> (ujung-ke-ujung, prolat) vs <strong><code>S_12 = −1</code></strong> (berdampingan, oblat).</p>
@@ -286,9 +302,10 @@
   <h4>Kesalahan umum</h4><p>Mengira konfigurasi spin berdampingan (oblat) lebih disukai secara energi pada deuteron.</p>
 </details>
 
-<h3>D. Elemen Matriks S_12 dan Persamaan Schrödinger Terkopel S-D</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Elemen Matriks S_12 dan Persamaan Schrödinger Terkopel S-D</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah elemen Matriks S_12 dan Persamaan Schrödinger Terkopel S-D.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan matriks <code>S_12</code> dalam basis <code>(³S₁, ³D₁)</code> dan menuliskan dua persamaan radial terkopel.</p>
   <h4>Poin bahasan</h4><p>Gaya tensor tidak mengkomutasi dengan <code>L²</code> sendiri, tetapi mengkomutasi dengan <code>J²</code>. Oleh sebab itu, dalam basis <code>J = 1</code>, <code>S_12</code> memiliki elemen off-diagonal <code>√8</code> yang mengkopel gelombang <code>u(r)</code> (S) dan <code>w(r)</code> (D) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Matriks <code>S_12</code> (<code>³S₁, ³D₁</code>)</strong>: <code>[[0, √8], [√8, −2]]</code>.</p>
@@ -299,9 +316,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap gaya tensor memberi pergeseran energi orde pertama pada gelombang <code>S</code> murni.</p>
 </details>
 
-<h3>E. Peran Vital Gaya Tensor pada Ikatan Deuteron</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Peran Vital Gaya Tensor pada Ikatan Deuteron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah peran Vital Gaya Tensor pada Ikatan Deuteron.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fakta mengejutkan bahwa tanpa gaya tensor, deuteron mungkin tidak terikat sama sekali dalam OPEP.</p>
   <h4>Poin bahasan</h4><p>Bagian sentral OPEP saja pada jarak menengah-panjang terlalu lemah untuk mengikat deuteron. Kopling <code>³S₁–³D₁</code> oleh gaya tensor menyumbangkan sekitar separuh hingga sebagian besar energi ikat efektif deuteron dalam model pertukaran meson (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Kontribusi tensor</strong>: sangat dominan dalam ikatan <code>³S₁</code> meski <code>P_D</code> hanya ~4%.</p>
@@ -317,11 +335,12 @@
 <details>
 <summary><h2>Bab 5: Potensial Pertukaran Satu Pion (OPEP) Lengkap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merakit bentuk penuh OPEP dengan memadukan propagator Yukawa, kopling pseudoskalar-isovektor, spin, tensor, dan isospin.</p>
+<p><strong>Catatan:</strong> Bab ini merakit bentuk penuh OPEP dengan memadukan propagator Yukawa, kopling pseudoskalar-isovektor, spin, tensor, dan isospin.</p>
 
-<h3>A. Sifat Pseudoskalar-Isovektor Pion</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Sifat Pseudoskalar-Isovektor Pion</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah sifat Pseudoskalar-Isovektor Pion.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa pion memiliki bilangan kuantum <code>J^π = 0⁻</code> dan isospin <code>T = 1</code>.</p>
   <h4>Poin bahasan</h4><p>Pion hadir dalam tiga keadaan muatan (<code>π⁺, π⁰, π⁻</code>) sehingga membentuk triplet isospin <code>T = 1</code>. Paritas intrinsiknya yang ganjil (<code>π = −1</code>) memaksa kopling pion-nukleon melibatkan operator spin <code>σ · q</code> (pseudoskalar), bukan sekadar skalar (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Pion</strong>: <code>J^π = 0⁻, T = 1</code> | <strong>Simpul <code>πNN</code></strong>: <code>∝ (f_π / m_π) (σ · q) τ_a</code>.</p>
@@ -332,9 +351,10 @@
   <h4>Kesalahan umum</h4><p>Mengira pion adalah boson skalar murni (<code>0⁺</code>) seperti meson sigma.</p>
 </details>
 
-<h3>B. Bentuk OPEP di Ruang Momentum</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Bentuk OPEP di Ruang Momentum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah bentuk OPEP di Ruang Momentum.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan persamaan penuh OPEP dalam ruang transfer momentum <code>q</code>.</p>
   <h4>Poin bahasan</h4><p>Menggabungkan dua simpul <code>πNN</code> dengan propagator meson masif langsung menghasilkan OPEP ruang momentum yang terdiri atas faktor isospin <code>τ₁·τ₂</code>, dua faktor spin-momentum <code>(σ₁·q)(σ₂·q)</code>, dan penyebut <code>q² + m_π²</code> (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V_OPEP(q) = −(f_π / m_π)² (τ₁ · τ₂) [(σ₁ · q)(σ₂ · q)] / (q² + m_π²)</code></strong> (dalam satuan alam <code>ℏ = c = 1</code>).</p>
@@ -345,9 +365,10 @@
   <h4>Kesalahan umum</h4><p>Lupa memisahkan suku fungsi delta <code>δ³(r)</code> saat menafsirkan OPEP di jarak pendek.</p>
 </details>
 
-<h3>C. OPEP di Ruang Koordinat: Bagian Sentral dan Tensor</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. OPEP di Ruang Koordinat: Bagian Sentral dan Tensor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah oPEP di Ruang Koordinat: Bagian Sentral dan Tensor.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan rumus klasik OPEP di ruang <code>r</code> lengkap dengan fungsi radial <code>Y(x)</code> dan <code>Z(x)</code>.</p>
   <h4>Poin bahasan</h4><p>Dengan mendefinisikan variabel tak berdimensi <code>x = μr</code> (<code>μ = m_π c / ℏ</code>), transformasi Fourier OPEP menghasilkan suku sentral <code>(σ₁·σ₂) Y(x)</code> dan suku tensor <code>S_12 Z(x)</code> (Krane, 1988; Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V_OPEP(r) = (f_π² / 4π) (m_π c² / 3) (τ₁·τ₂) [ (σ₁·σ₂) Y(x) + S_12 Z(x) ]</code></strong> | <code>Y(x) = e^(−x)/x</code> | <code>Z(x) = (1 + 3/x + 3/x²) Y(x)</code>.</p>
@@ -358,9 +379,10 @@
   <h4>Kesalahan umum</h4><p>Mengira komponen tensor OPEP lebih kecil daripada komponen sentral pada jarak 1–2 fm.</p>
 </details>
 
-<h3>D. Evaluasi Tanda OPEP di Keempat Kanal (S, T)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Evaluasi Tanda OPEP di Keempat Kanal (S, T)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah evaluasi Tanda OPEP di Keempat Kanal (S, T).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa nilai faktor <code>(τ₁·τ₂)(σ₁·σ₂)</code> untuk menentukan sifat tarik atau tolak OPEP sentral pada tiap kanal.</p>
   <h4>Poin bahasan</h4><p>Perkalian eigen <code>(τ₁·τ₂)(σ₁·σ₂)</code> sangat unik: untuk kedua kanal gelombang <code>S</code> (<code>³S₁</code> dan <code>¹S₀</code>), nilainya tepat sama yaitu <code>−3</code> (menarik!), sedangkan pada kanal ganjil-ganjil atau genap-genap tertentu menjadi menolak (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>³S₁</code> (<code>S=1, T=0</code>)</strong>: <code>(+1)(−3) = −3</code> | <strong><code>¹S₀</code> (<code>S=0, T=1</code>)</strong>: <code>(−3)(+1) = −3</code> | <strong><code>³P</code> (<code>S=1, T=1</code>)</strong>: <code>(+1)(+1) = +1</code> | <strong><code>¹P</code> (<code>S=0, T=0</code>)</strong>: <code>(−3)(−3) = +9</code>.</p>
@@ -371,9 +393,10 @@
   <h4>Kesalahan umum</h4><p>Salah menghitung tanda perkalian <code>(−3)(+1)</code> vs <code>(+1)(−3)</code>.</p>
 </details>
 
-<h3>E. Kekuatan dan Keterbatasan OPEP pada Jarak Pendek</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Kekuatan dan Keterbatasan OPEP pada Jarak Pendek</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah kekuatan dan Keterbatasan OPEP pada Jarak Pendek.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan bahwa OPEP sangat akurat di <code>r ≳ 2 fm</code> tetapi gagal sendirian pada <code>r &lt; 1,5 fm</code>.</p>
   <h4>Poin bahasan</h4><p>Di jarak jauh (<code>r ≳ 2 fm</code>), pertukaran satu pion mendominasi karena pion adalah boson teringan. Di jarak menengah (<code>1–2 fm</code>), pertukaran dua pion dan meson <code>σ</code> mengambil alih daya tarik utama; di bawah <code>~0,8 fm</code>, meson <code>ρ/ω</code> mendominasi (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Tiga zona Taketani</strong>: <code>r &gt; 2 fm</code> (OPEP) | <code>1–2 fm</code> (2π / σ) | <code>r &lt; 1 fm</code> (ρ, ω / inti keras).</p>
@@ -389,11 +412,12 @@
 <details>
 <summary><h2>Bab 6: Gaya Spin-Orbit Nukleon-Nukleon (L · S)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas asal, tanda, dan besaran gaya spin-orbit dua-benda serta perannya dalam melahirkan bilangan magic inti berat.</p>
+<p><strong>Catatan:</strong> Bab ini membahas asal, tanda, dan besaran gaya spin-orbit dua-benda serta perannya dalam melahirkan bilangan magic inti berat.</p>
 
-<h3>A. Bentuk Operator Spin-Orbit dan Eigenvaluenya</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Bentuk Operator Spin-Orbit dan Eigenvaluenya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah bentuk Operator Spin-Orbit dan Eigenvaluenya.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan bentuk standar potensial spin-orbit <code>V_LS(r) (L · S)</code> dan menghitung nilai eigennya untuk <code>J = L ± 1, L</code>.</p>
   <h4>Poin bahasan</h4><p>Invariansi rotasi dan paritas mengizinkan gaya yang bergantung pada kecepatan berupa kopling antara momentum sudut orbital relatif <code>L</code> dan spin total <code>S</code> (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V_LS = V_SO(r) (L · S)</code></strong> | <strong><code>⟨L · S⟩ = [J(J+1) − L(L+1) − S(S+1)] / 2</code></strong>.</p>
@@ -404,9 +428,10 @@
   <h4>Kesalahan umum</h4><p>Tertukar antara <code>L · S</code> dua-benda (<code>S = 0, 1</code>) dan <code>l · s</code> satu-benda pada Model Shell.</p>
 </details>
 
-<h3>B. Tanda Menarik Gaya Spin-Orbit untuk Spin Sejajar (J = L + 1)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Tanda Menarik Gaya Spin-Orbit untuk Spin Sejajar (J = L + 1)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah tanda Menarik Gaya Spin-Orbit untuk Spin Sejajar (J = L + 1).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan dari data eksperimen pergeseran fase <code>³P₂, ³P₁, ³P₀</code> bahwa gaya spin-orbit NN bersifat menarik kuat ketika <code>L</code> dan <code>S</code> sejajar.</p>
   <h4>Poin bahasan</h4><p>Pada energi hamburan sedang (<code>E_lab ≈ 150–300 MeV</code>), pergeseran fase <code>³P₂</code> tetap positif (menarik) sementara <code>³P₀</code> dan <code>³P₁</code> menjadi negatif (menolak). Pola ini adalah tanda khas kuat potensial spin-orbit <code>V_SO(r) &lt; 0</code> (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V_SO(r) &lt; 0</code></strong> → <code>J = L + 1</code> turun energinya (lebih menarik).</p>
@@ -417,9 +442,10 @@
   <h4>Kesalahan umum</h4><p>Menyamakan tanda spin-orbit nuklir dengan spin-orbit elektromagnetik atom (yang justru berlawanan tanda!).</p>
 </details>
 
-<h3>C. Asal Spin-Orbit dari Pertukaran Meson Vektor (ω dan ρ)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Asal Spin-Orbit dari Pertukaran Meson Vektor (ω dan ρ)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah asal Spin-Orbit dari Pertukaran Meson Vektor (ω dan ρ).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa pertukaran pion tunggal (OPEP) tidak menghasilkan gaya spin-orbit, melainkan muncul dari meson vektor dan <code>2π</code>.</p>
   <h4>Poin bahasan</h4><p>Sebagai boson pseudoskalar, OPEP tidak memunculkan suku <code>L · S</code> pada orde terendah. Dalam model OBE, gaya spin-orbit kuat berasal dari efek relativistik pertukaran meson vektor berat <code>ω</code> dan <code>ρ</code> (serta skalar <code>σ</code>) sehingga jangkauannya sangat pendek (<code>r &lt; 0,8 fm</code>) (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Jangkauan spin-orbit</strong>: <code>~0,25–0,4 fm</code> (sangat pendek, sebanding <code>1/m_ω</code>).</p>
@@ -430,9 +456,10 @@
   <h4>Kesalahan umum</h4><p>Mengira gaya spin-orbit nuklir berasal dari interaksi magnetik antar momen dipol proton dan neutron.</p>
 </details>
 
-<h3>D. Bukti Polarisasi pada Hamburan Nukleon-Nukleon</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Bukti Polarisasi pada Hamburan Nukleon-Nukleon</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah bukti Polarisasi pada Hamburan Nukleon-Nukleon.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana berkas proton tak terpolarisasi menjadi terpolarisasi setelah terhambur oleh target inti.</p>
   <h4>Poin bahasan</h4><p>Gaya sentral murni tidak dapat membedakan spin 'ke atas' dan spin 'ke bawah' relatif terhadap bidang hamburan. Adanya polarisasi signifikan pada sudut hamburan tertentu membuktikan secara langsung keberadaan suku <code>L · S</code> yang kuat (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>P(θ) = (σ_↑ − σ_↓) / (σ_↑ + σ_↓)</code></strong> | <code>n̂ = (p × p') / |p × p'|</code>.</p>
@@ -443,12 +470,13 @@
   <h4>Kesalahan umum</h4><p>Mengira polarisasi hamburan selalu nol jika berkas awal tidak terpolarisasi.</p>
 </details>
 
-<h3>E. Jembatan Konseptual Menuju Pemisahan Kulit di Model Shell</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Jembatan Konseptual Menuju Pemisahan Kulit di Model Shell</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah jembatan Konseptual Menuju Pemisahan Kulit di Model Shell.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana merata-ratakan gaya spin-orbit dua-benda terhadap inti sferis menghasilkan potensial <code>l · s</code> satu-benda.</p>
   <h4>Poin bahasan</h4><p>Di dalam interior inti seragam, kontribusi spin-orbit dari tetangga kiri dan kanan saling meniadakan karena gradien kerapatan <code>dρ/dr = 0</code>. Efek netto baru muncul tajam di permukaan inti di mana <code>dρ/dr ≠ 0</code> — tepat membentuk potensial spin-orbit permukaan Model Shell!</p>
-  <h4>Definisi &amp; notasi</h4><p><strong><code>V_SO^(1)(r) ∝ (1/r) (dρ/dr) (l · s)</code></strong>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong><code>V_SO^(1)(r) ∝ (1/r) (dρ/dr) (l · s)</code></strong>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bayangkan satu nukleon di tengah inti (simetri bola penuh → gaya netto nol). 2. Pindahkan ke kulit permukaan di mana kerapatan turun drastis. 3. Hubungkan besar <code>dρ/dr</code> dengan lahirnya bilangan magic <code>28, 50, 82, 126</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Di permukaan inti berat, pemisahan tingkat <code>j = l + 1/2</code> dan <code>j = l − 1/2</code> mencapai beberapa MeV — cukup besar untuk meruntuhkan tingkat <code>1g_9/2</code>, <code>1h_11/2</code>, dan <code>1i_13/2</code> ke kulit bawah! Latihan: mengapa efek spin-orbit satu-benda terkuat di permukaan inti? Jawaban: karena sebanding dengan gradien kerapatan <code>dρ/dr</code>.</p>
   <h4>Batas Cakupan</h4><p>Menyediakan jembatan konseptual tanpa mengulang isi Buku 43 (Model Shell).</p>
@@ -461,11 +489,12 @@
 <details>
 <summary><h2>Bab 7: Isospin dan Operator Pertukaran (Wigner, Majorana, Bartlett, Heisenberg)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menyistematisasi keempat operator pertukaran klasik dan merangkum syarat simetri total dua nukleon.</p>
+<p><strong>Catatan:</strong> Bab ini menyistematisasi keempat operator pertukaran klasik dan merangkum syarat simetri total dua nukleon.</p>
 
-<h3>A. Formalisme Isospin 1/2 untuk Proton dan Neutron</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Formalisme Isospin 1/2 untuk Proton dan Neutron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah formalisme Isospin 1/2 untuk Proton dan Neutron.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan vektor keadaan proton dan neutron dalam ruang isospin SU(2) serta operator Pauli isospin <code>τ</code>.</p>
   <h4>Poin bahasan</h4><p>Dalam formalisme Heisenberg-Cassen-Condon, proton dan neutron adalah dua proyeksi isospin <code>t = 1/2</code> dengan <code>t_z = +1/2</code> (atau konvensi fisika nuklir <code>−1/2</code>) dan <code>t_z = −1/2</code>. Gaya kuat bersifat invarian terhadap rotasi di ruang isospin (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>T = t₁ + t₂</code></strong> (<code>T = 0</code> singlet, <code>T = 1</code> triplet) | <strong><code>τ₁ · τ₂ = 2 T(T+1) − 3</code></strong>.</p>
@@ -476,9 +505,10 @@
   <h4>Kesalahan umum</h4><p>Tertukar bahwa <code>T = 1</code> bersifat antisimetris padahal <code>T = 1</code> bersifat simetris pertukaran.</p>
 </details>
 
-<h3>B. Empat Operator Pertukaran: W, M, B, H</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Empat Operator Pertukaran: W, M, B, H</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah empat Operator Pertukaran: W, M, B, H.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan operator identitas (Wigner), pertukaran posisi (Majorana), pertukaran spin (Bartlett), dan pertukaran isospin (Heisenberg).</p>
   <h4>Poin bahasan</h4><p>Secara historis, potensial NN sentral paling umum ditulis sebagai kombinasi linier empat operator pertukaran yang menukar ruang (<code>P_r</code>), spin (<code>P_σ</code>), dan muatan/isospin (<code>P_τ</code>) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>P_σ = (1 + σ₁·σ₂)/2</code></strong> | <strong><code>P_τ = (1 + τ₁·τ₂)/2</code></strong> | <strong><code>P_r = (−1)^L</code></strong> | <strong>Pauli: <code>P_r P_σ P_τ = −1</code></strong>.</p>
@@ -489,9 +519,10 @@
   <h4>Kesalahan umum</h4><p>Lupa tanda negatif pada aturan antisimetri total <code>P_r P_σ P_τ = −1</code>.</p>
 </details>
 
-<h3>C. Campuran Serber dan Hamburan Mundur n-p</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Campuran Serber dan Hamburan Mundur n-p</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah campuran Serber dan Hamburan Mundur n-p.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara fisik mengapa hamburan <code>n-p</code> pada energi ~100 MeV menunjukkan puncak ke belakang (<code>θ ≈ 180°</code>) hampir sama tinggi dengan puncak ke depan.</p>
   <h4>Poin bahasan</h4><p>Jika gaya NN hanya berupa potensial langsung (Wigner), hamburan energi tinggi akan terkonsentrasi di sudut kecil (<code>θ ≈ 0°</code>). Puncak besar di <code>θ ≈ 180°</code> adalah bukti bahwa neutron dan proton bertukar muatan/posisi (pertukaran pion bermuatan / komponen Majorana) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Potensial Serber</strong>: <code>V_S = (1/2)(1 + P_r) V(r)</code> (nol untuk <code>L</code> ganjil).</p>
@@ -502,9 +533,10 @@
   <h4>Kesalahan umum</h4><p>Mengira puncak di <code>180°</code> pada hamburan <code>n-p</code> berasal dari pemantulan bola keras biasa.</p>
 </details>
 
-<h3>D. Peran Gaya Pertukaran dalam Saturasi Materi Nuklir</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Peran Gaya Pertukaran dalam Saturasi Materi Nuklir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah peran Gaya Pertukaran dalam Saturasi Materi Nuklir.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana komponen Majorana yang menolak pada gelombang ganjil membantu mencegah kolaps materi nuklir.</p>
   <h4>Poin bahasan</h4><p>Jika seluruh interaksi NN bersifat tarik murni di semua keadaan <code>L</code>, materi nuklir akan runtuh menuju kerapatan tak terbatas. Sifat menolak gaya pada keadaan <code>L</code> ganjil (misalnya <code>¹P₁</code> pada OPEP) mengurangi jumlah pasangan tarik efektif dan membantu saturasi (Bethe &amp; Bacher, 1936).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Syarat saturasi awal</strong>: kombinasi gaya pertukaran Majorana + inti tolak keras jarak pendek.</p>
@@ -515,9 +547,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap saturasi hanya mungkin dijelaskan oleh salah satu mekanisme saja.</p>
 </details>
 
-<h3>E. Ringkasan Simetri Diskret dan Daftar Operator Diizinkan</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Simetri Diskret dan Daftar Operator Diizinkan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Simetri Diskret dan Daftar Operator Diizinkan.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum seluruh operator yang diizinkan oleh invariansi rotasi, paritas, pembalikan waktu, dan isospin.</p>
   <h4>Poin bahasan</h4><p>Dengan menggunakan seluruh simetri dasar, struktur potensial NN umum dapat disusun dalam beberapa operator kunci: sentral (<code>1, σ₁·σ₂</code>), tensor (<code>S_12</code>), spin-orbit (<code>L·S</code>), dan spin-orbit kuadratik (<code>(L·S)²</code>), masing-masing berpasangan dengan <code>1</code> atau <code>τ₁·τ₂</code> (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Basis operator lengkap</strong>: <code>{1, σ₁·σ₂, S_12, L·S, (L·S)²} ⊗ {1, τ₁·τ₂}</code>.</p>
@@ -533,11 +566,12 @@
 <details>
 <summary><h2>Bab 8: Inti Tolak Keras (Hard Core) dan Jarak Pendek</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas bukti eksperimen adanya repulsi sangat kuat pada r < 0,5 fm dari pergeseran fase gelombang ¹S₀ pada energi tinggi.</p>
+<p><strong>Catatan:</strong> Bab ini membahas bukti eksperimen adanya repulsi sangat kuat pada r < 0,5 fm dari pergeseran fase gelombang ¹S₀ pada energi tinggi.</p>
 
-<h3>A. Pergeseran Fase ¹S₀ Berubah Tanda di Sekitar 250 MeV</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Pergeseran Fase ¹S₀ Berubah Tanda di Sekitar 250 MeV</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah pergeseran Fase ¹S₀ Berubah Tanda di Sekitar 250 MeV.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bukti eksperimen paling tajam bagi inti tolak keras pada jarak sangat dekat.</p>
   <h4>Poin bahasan</h4><p>Jika potensial NN selalu menarik di segala jarak, pergeseran fase <code>δ(¹S₀)</code> akan selalu bernilai positif. Pada eksperimen hamburan <code>p-p</code>, <code>δ(¹S₀)</code> justru menembus nol dari positif ke negatif tepat di sekitar <code>E_lab ≈ 250 MeV</code> — bukti tegas adanya dinding repulsi keras di pusat potensial (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>δ(¹S₀) &gt; 0</code></strong> (<code>E_lab &lt; 250 MeV</code>, tarik) → <strong><code>δ(¹S₀) &lt; 0</code></strong> (<code>E_lab &gt; 250 MeV</code>, tolak).</p>
@@ -548,9 +582,10 @@
   <h4>Kesalahan umum</h4><p>Mengira pergeseran fase negatif hanya dapat terjadi pada gaya Coulomb.</p>
 </details>
 
-<h3>B. Model Inti Keras Jastrow vs Inti Lunak (Soft Core)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Model Inti Keras Jastrow vs Inti Lunak (Soft Core)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah model Inti Keras Jastrow vs Inti Lunak (Soft Core).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan model dinding tak hingga (<code>V = ∞</code> untuk <code>r &lt; r_c</code>) terhadap tolakan berhingga yang berasal dari pertukaran meson <code>ω</code>.</p>
   <h4>Poin bahasan</h4><p>Jastrow (1951) memperkenalkan inti keras tak hingga pada <code>r_c ≈ 0,4–0,5 fm</code>. Potensial modern memakai inti lunak berhingga (berorde ~1–2 GeV) yang jauh lebih realistis secara fisis dan lebih ramah bagi metode perhitungan banyak-benda (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Hard core</strong>: <code>V(r) = ∞</code> (<code>r &lt; 0,45 fm</code>) | <strong>Soft core</strong>: <code>V(r) ≈ 1–2 GeV</code> (Yukawa meson ω).</p>
@@ -561,9 +596,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap dua nukleon mustahil saling tumpang tindih pada tumbukan berenergi GeV.</p>
 </details>
 
-<h3>C. Dampak Inti Tolak pada Fungsi Gelombang dan Korelasi Jarak Pendek</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Dampak Inti Tolak pada Fungsi Gelombang dan Korelasi Jarak Pendek</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah dampak Inti Tolak pada Fungsi Gelombang dan Korelasi Jarak Pendek.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pembentukan 'lubang korelasi' di sekitar <code>r = 0</code> pada fungsi gelombang dua nukleon.</p>
   <h4>Poin bahasan</h4><p>Akibat tolakan keras, peluang menemukan dua nukleon pada jarak <code>r &lt; 0,5 fm</code> turun drastis mendekati nol. Hal ini menuntut modifikasi metode teori gangguan nuklir standar (melahirkan matriks-G Brueckner) karena elemen matriks potensial biasa menjadi sangat besar (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Lubang korelasi</strong>: <code>|ψ(r)|² → 0</code> saat <code>r → 0</code>.</p>
@@ -574,9 +610,10 @@
   <h4>Kesalahan umum</h4><p>Mengira nukleon di dalam inti atom terkemas rapat seperti bola biliar keras yang selalu bersentuhan.</p>
 </details>
 
-<h3>D. Menghubungkan Inti Tolak dengan Prinsip Pauli Kuark</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Menghubungkan Inti Tolak dengan Prinsip Pauli Kuark</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah menghubungkan Inti Tolak dengan Prinsip Pauli Kuark.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyebut secara ringkas pandangan modern mengapa tolakan muncul pada jarak di bawah ~0,5 fm.</p>
   <h4>Poin bahasan</h4><p>Pada jarak <code>r &lt; 0,5 fm</code>, dua nukleon yang masing-masing berjari-jari muatan ~0,84 fm mulai tumpang tindih kuat. Secara mikroskopik, selain pertukaran meson vektor <code>ω</code>, tolakan jarak pendek juga berkaitan dengan efek larangan Pauli antar kuark penyusun dan interaksi warna-magnetik (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Jari-jari muatan proton</strong>: <code>r_p ≈ 0,84 fm</code> (tumpang tindih mulai <code>r ≲ 1 fm</code>).</p>
@@ -587,9 +624,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap proton dan neutron sebagai partikel titik tanpa ukuran pada jarak <code>0,3 fm</code>.</p>
 </details>
 
-<h3>E. Ringkasan Profil Tiga Wilayah Taketani Lengkap</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Profil Tiga Wilayah Taketani Lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Profil Tiga Wilayah Taketani Lengkap.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyintesis bentuk lengkap potensial NN sentral dari <code>r = 0</code> hingga <code>r → ∞</code>.</p>
   <h4>Poin bahasan</h4><p>Menggabungkan inti tolak keras (<code>r &lt; 0,5 fm</code>), sumur tarik menengah kuat (<code>0,5–2,0 fm</code>, kedalaman ~40–100 MeV), dan ekor eksponensial OPEP (<code>r &gt; 2 fm</code>) menghasilkan kurva potensial NN ikonik yang mirip secara bentuk dengan potensial antarmolekul Lennard-Jones (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Profil NN</strong>: tolak keras (<code>&lt; 0,5 fm</code>) | minimum tarik (<code>~0,9–1,1 fm</code>) | ekor OPEP (<code>&gt; 2 fm</code>).</p>
@@ -605,11 +643,12 @@
 <details>
 <summary><h2>Bab 9: Hamburan Nukleon-Nukleon Energi Rendah dan Panjang Hamburan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas analisis gelombang parsial L = 0, panjang hamburan a, jangkauan efektif r_e, serta perbandingan kanal triplet dan singlet.</p>
+<p><strong>Catatan:</strong> Bab ini membahas analisis gelombang parsial L = 0, panjang hamburan a, jangkauan efektif r_e, serta perbandingan kanal triplet dan singlet.</p>
 
-<h3>A. Pendekatan Jangkauan Efektif (Effective Range Expansion)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Pendekatan Jangkauan Efektif (Effective Range Expansion)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah pendekatan Jangkauan Efektif (Effective Range Expansion).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan ekspansi Bethe untuk <code>k cot δ₀</code> pada energi rendah.</p>
   <h4>Poin bahasan</h4><p>Pada energi sangat rendah (<code>E_lab &lt; 10 MeV</code>), hanya gelombang <code>S</code> (<code>L = 0</code>) yang aktif karena penghalang sentrifugal. Seluruh rincian bentuk sumur potensial terangkum hanya dalam dua angka terukur: panjang hamburan <code>a</code> dan jangkauan efektif <code>r_e</code> (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>k cot δ₀ = −1/a + (1/2) r_e k² + O(k⁴)</code></strong>.</p>
@@ -620,9 +659,10 @@
   <h4>Kesalahan umum</h4><p>Tertukar tanda negatif pada <code>−1/a</code> sehingga salah menafsirkan keadaan terikat vs maya.</p>
 </details>
 
-<h3>B. Arti Fisis Tanda Panjang Hamburan (a_t &gt; 0 vs a_s &lt; 0)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Arti Fisis Tanda Panjang Hamburan (a_t &gt; 0 vs a_s &lt; 0)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah arti Fisis Tanda Panjang Hamburan (a_t &gt; 0 vs a_s &lt; 0).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan keadaan terikat sejati (deuteron, <code>a_t &gt; 0</code>) dari keadaan maya hampir terikat (<code>¹S₀</code>, <code>a_s &lt; 0</code>).</p>
   <h4>Poin bahasan</h4><p>Jika suatu sumur sedikit melampaui syarat ikatan, fungsi gelombang luar melengkung ke bawah sehingga perpotongan garis singgungnya di sumbu <code>r</code> positif (<code>a &gt; 0</code>). Jika sedikit kurang dalam, perpotongannya berada di negatif (<code>a &lt; 0</code>) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Triplet <code>³S₁</code></strong>: <code>a_t = +5,42 fm</code> | <strong>Singlet <code>¹S₀</code> (<code>np</code>)</strong>: <code>a_s = −23,7 fm</code>.</p>
@@ -633,9 +673,10 @@
   <h4>Kesalahan umum</h4><p>Mengira <code>|a_s| = 23,7 fm</code> berarti jangkauan gaya nuklir singlet selebar 23,7 fm.</p>
 </details>
 
-<h3>C. Mengapa Pengukuran Energi Rendah Saja Tidak Cukup</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Mengapa Pengukuran Energi Rendah Saja Tidak Cukup</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah mengapa Pengukuran Energi Rendah Saja Tidak Cukup.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsep <em>shape-independent approximation</em> dan alasan fisikawan harus memakai berkas berenergi hingga ratusan MeV.</p>
   <h4>Poin bahasan</h4><p>Selama panjang gelombang de Broglie proyektil jauh lebih besar daripada jangkauan gaya (<code>1/k ≫ 2 fm</code>), proyektil tidak sanggup melihat detail dalam potensial seperti inti tolak keras atau profil Yukawa. Untuk membedakan model potensial diperlukan energi hingga ~300 MeV (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Syarat resolusi spasial</strong>: <code>k · R ≳ 1</code> (untuk <code>R = 1 fm</code>, butuh <code>E_lab ≳ 80 MeV</code>).</p>
@@ -646,9 +687,10 @@
   <h4>Kesalahan umum</h4><p>Mengira menambah presisi data di bawah 1 MeV akan mengungkapkan bentuk inti tolak keras.</p>
 </details>
 
-<h3>D. Keadaan Maya (Virtual State) ¹S₀ pada n-p dan Resonansi Rendah</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Keadaan Maya (Virtual State) ¹S₀ pada n-p dan Resonansi Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah keadaan Maya (Virtual State) ¹S₀ pada n-p dan Resonansi Rendah.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung posisi kutub energi keadaan maya <code>¹S₀</code> tepat di dekat ambang nol.</p>
   <h4>Poin bahasan</h4><p>Meskipun kanal singlet <code>¹S₀</code> tidak membentuk inti terikat, besarnya <code>|a_s| = 23,7 fm</code> menempatkan suatu keadaan maya hanya ~66 keV di atas ambang pemisahan — menyebabkan penampang lintang <code>n-p</code> termal melambung besar (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>E_virtual ≈ ℏ² / (m_N a_s²) ≈ 0,07 MeV (70 keV)</code></strong>.</p>
@@ -659,9 +701,10 @@
   <h4>Kesalahan umum</h4><p>Menyamakan keadaan maya di lembar Riemann kedua dengan inti terikat stabil.</p>
 </details>
 
-<h3>E. Efek Coulomb pada Hamburan p-p Energi Rendah</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Efek Coulomb pada Hamburan p-p Energi Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah efek Coulomb pada Hamburan p-p Energi Rendah.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan modifikasi panjang hamburan akibat tolakan elektrostatis antara dua proton.</p>
   <h4>Poin bahasan</h4><p>Pada hamburan <code>p-p</code> energi rendah, tolakan Coulomb menghalangi kedua proton untuk saling mendekat sehingga panjang hamburan terukur (<code>a_pp^C ≈ −7,82 fm</code>) tampak jauh lebih kecil dibanding nilai nuklir murninya (<code>a_pp^N ≈ −17,3 fm</code>) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>a_pp^C ≈ −7,82 fm</code></strong> (dengan Coulomb) vs <strong><code>a_pp^N ≈ −17,3 fm</code></strong> (setelah koreksi Coulomb).</p>
@@ -677,11 +720,12 @@
 <details>
 <summary><h2>Bab 10: Model Pertukaran Satu Boson (OBEP: π, σ, ρ, ω)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan bagaimana empat meson utama bekerja sama mereproduksi seluruh fitur gaya NN dari 0 hingga >3 fm.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana empat meson utama bekerja sama mereproduksi seluruh fitur gaya NN dari 0 hingga >3 fm.</p>
 
-<h3>A. Arsitektur Empat Meson: π, σ, ρ, dan ω</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Arsitektur Empat Meson: π, σ, ρ, dan ω</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah arsitektur Empat Meson: π, σ, ρ, dan ω.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan peran fisik spesifik keempat meson utama dalam model OBEP.</p>
   <h4>Poin bahasan</h4><p>Setiap meson mengendalikan satu fitur khas gaya NN: <code>π</code> (ekor jauh &amp; tensor), <code>σ</code> (daya tarik menengah sentral), <code>ω</code> (inti tolak keras &amp; spin-orbit), dan <code>ρ</code> (memotong kekuatan tensor pion di jarak pendek) (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>π</code></strong> (<code>138 MeV, 0⁻, T=1</code>) | <strong><code>σ</code></strong> (<code>~550 MeV, 0⁺, T=0</code>) | <strong><code>ρ</code></strong> (<code>775 MeV, 1⁻, T=1</code>) | <strong><code>ω</code></strong> (<code>783 MeV, 1⁻, T=0</code>).</p>
@@ -692,12 +736,13 @@
   <h4>Kesalahan umum</h4><p>Mengira hanya pion saja yang terlibat dalam model pertukaran meson modern.</p>
 </details>
 
-<h3>B. Kompensasi σ − ω dan Asal Kedalaman Net ~50 MeV</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Kompensasi σ − ω dan Asal Kedalaman Net ~50 MeV</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah kompensasi σ − ω dan Asal Kedalaman Net ~50 MeV.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa daya tarik <code>σ</code> dan tolakan <code>ω</code> masing-masing bernilai ratusan MeV namun saling menghilangkan di jarak menengah.</p>
   <h4>Poin bahasan</h4><p>Salah satu wawasan paling indah dalam fisika nuklir relativistik (model Walecka) adalah bahwa potensial skalar menarik (<code>S ≈ −400 MeV</code>) dan potensial vektor menolak (<code>V ≈ +350 MeV</code>) hampir saling meniadakan untuk bagian sentral (<code>S + V ≈ −50 MeV</code>), namun <strong>saling menjumlahkan</strong> pada gaya spin-orbit (<code>S − V ≈ −750 MeV</code>)!</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Sentral</strong>: <code>V_0 ≈ V_ω + V_σ ≈ −50 MeV</code> | <strong>Spin-orbit</strong>: <code>∝ (V_ω − V_σ) ≈ 750 MeV</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Sentral</strong>: <code>V_0 ≈ V_ω + V_σ ≈ −50 MeV</code> | <strong>Spin-orbit</strong>: <code>∝ (V_ω − V_σ) ≈ 750 MeV</code>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jumlahkan tanda berlawanan untuk energi potensial sentral. 2. Kurangkan untuk komponen spin-orbit Dirac. 3. Pahami mengapa inti atom terikat relatif dangkal tetapi memiliki spin-orbit raksasa.</p>
   <h4>Contoh &amp; latihan</h4><p>Dua bilangan besar (<code>−400</code> dan <code>+350 MeV</code>) memberi selisih bersih <code>−50 MeV</code> namun selisih selisihnya <code>~750 MeV</code>! Latihan: mengapa sifat <code>σ</code> dianggap efektif? Jawaban: mewakili pertukaran dua pion terkorelasi (resonansi <code>f₀(500)</code>).</p>
   <h4>Batas Cakupan</h4><p>Menyajikan mekanisme inti relativistik <code>σ–ω</code> secara konseptual-numerik.</p>
@@ -705,9 +750,10 @@
   <h4>Kesalahan umum</h4><p>Mengira besar kopling <code>σ</code> dan <code>ω</code> secara terpisah sama kecilnya dengan energi ikat per nukleon (~8 MeV).</p>
 </details>
 
-<h3>C. Peran Meson ρ dalam Meredam Gaya Tensor Pion</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Peran Meson ρ dalam Meredam Gaya Tensor Pion</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah peran Meson ρ dalam Meredam Gaya Tensor Pion.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara aljabar mengapa tanda suku tensor dari pertukaran <code>ρ</code> tepat berlawanan dengan pion <code>π</code>.</p>
   <h4>Poin bahasan</h4><p>Pada jarak di bawah ~1 fm, gaya tensor OPEP tumbuh terlalu kuat (sebagai <code>1/r³</code>). Pertukaran meson <code>ρ</code> (spin-1, isospin-1) menghasilkan suku tensor dengan tanda <strong>berlawanan</strong> terhadap pion sehingga memotong kekuatan tensor jarak pendek dan menjaga nilai <code>P_D</code> deuteron tetap kecil (~4%) (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V_T^tot(r) = V_T^π(r) + V_T^ρ(r)</code></strong> (tanda berlawanan).</p>
@@ -718,9 +764,10 @@
   <h4>Kesalahan umum</h4><p>Mengira meson <code>ρ</code> dan <code>ω</code> memiliki efek identik pada gaya tensor.</p>
 </details>
 
-<h3>D. Faktor Bentuk (Form Factors) Monopole pada Simpul Meson-Nukleon</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Faktor Bentuk (Form Factors) Monopole pada Simpul Meson-Nukleon</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah faktor Bentuk (Form Factors) Monopole pada Simpul Meson-Nukleon.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa simpul interaksi dilengkapi faktor bentuk <code>F(q²) = (Λ² − m²)/(Λ² + q²)</code>.</p>
   <h4>Poin bahasan</h4><p>Nukleon bukan partikel titik sehingga pada transfer momentum besar (<code>q → ∞</code>), kopling meson-nukleon harus meluruh. Pemasangan faktor bentuk monopole dengan skala pemotongan <code>Λ ≈ 1,2–1,7 GeV</code> juga menghilangkan divergensi fungsi delta dan <code>1/r³</code> pada <code>r → 0</code> (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>F(q²) = (Λ² − m²) / (Λ² + q²)</code></strong> | <code>F(−m²) = 1</code> (on-shell).</p>
@@ -731,9 +778,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap nilai <code>Λ</code> merupakan massa partikel baru nyata yang dapat dideteksi.</p>
 </details>
 
-<h3>E. Transisi dari OBEP ke Potensial Presisi Tinggi</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Transisi dari OBEP ke Potensial Presisi Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah transisi dari OBEP ke Potensial Presisi Tinggi.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kelebihan model OBEP dibanding potensial murni fenomenologis dan apa keterbatasan akhirnya.</p>
   <h4>Poin bahasan</h4><p>OBEP hanya membutuhkan sekitar ~10–15 parameter meson yang bermakna fisis untuk mendekati ribuan data hamburan NN. Namun, untuk mencapai kecocokan presisi sangat tinggi (<code>χ²/N ≈ 1</code>), ditambahkan koreksi pertukaran dua pion atau operator fenomenologis jarak pendek (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>OBEP</strong> (~12–15 parameter fisik) vs <strong>Potensial presisi</strong> (~40 parameter).</p>
@@ -749,11 +797,12 @@
 <details>
 <summary><h2>Bab 11: Potensial Fenomenologis Presisi (Argonne v18, CD-Bonn, Nijmegen)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membandingkan arsitektur tiga potensial NN paling terkenal yang digunakan secara luas dalam perhitungan inti ringan ab initio.</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan arsitektur tiga potensial NN paling terkenal yang digunakan secara luas dalam perhitungan inti ringan ab initio.</p>
 
-<h3>A. Arsitektur 18 Operator Argonne v18 (Av18)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Arsitektur 18 Operator Argonne v18 (Av18)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah arsitektur 18 Operator Argonne v18 (Av18).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa potensial Argonne v18 memuat tepat 18 operator lokal di ruang koordinat.</p>
   <h4>Poin bahasan</h4><p>Argonne v18 adalah potensial ruang-koordinat lokal yang sangat populer untuk metode Quantum Monte Carlo. Sebanyak 14 operator pertamanya bersifat invarian muatan (sentral, spin, tensor, <code>L·S</code>, <code>L²</code>, <code>(L·S)²</code>), ditambah 4 operator khusus untuk memecahkan simetri dan ketidaktergantungan muatan kecil (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>Av18 = 14</code> operator CIB + <code>4</code> operator pelanggaran simetri muatan</strong>.</p>
@@ -764,9 +813,10 @@
   <h4>Kesalahan umum</h4><p>Mengira 18 operator berarti ada 18 gaya fundamental baru di alam.</p>
 </details>
 
-<h3>B. Perbandingan Lokal (Av18) vs Non-Lokal (CD-Bonn)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Perbandingan Lokal (Av18) vs Non-Lokal (CD-Bonn)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah perbandingan Lokal (Av18) vs Non-Lokal (CD-Bonn).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan potensial lokal di ruang <code>r</code> dari potensial non-lokal berbasis ruang momentum <code>p, p'</code>.</p>
   <h4>Poin bahasan</h4><p>Potensial CD-Bonn dibangun langsung dari diagram Feynman pertukaran boson secara relativistik sehingga bersifat non-lokal. Non-lokalitas membuat inti tolak jarak pendek CD-Bonn terasa lebih 'lunak' dibanding Av18 sehingga energi ikat inti <code>³H</code> dan <code>⁴He</code> sedikit berbeda (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Lokal</strong>: <code>V(r', r) = V(r) δ³(r' − r)</code> | <strong>Non-lokal</strong>: <code>V(p', p)</code> bergantung pada <code>p'</code> dan <code>p</code> terpisah.</p>
@@ -777,9 +827,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap dua potensial yang cocok dengan data hamburan 2-benda pasti memberi energi ikat 3-benda identik.</p>
 </details>
 
-<h3>C. Basis Data Nijmegen dan Kalibrasi χ²/N ≈ 1</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Basis Data Nijmegen dan Kalibrasi χ²/N ≈ 1</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah basis Data Nijmegen dan Kalibrasi χ²/N ≈ 1.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan standar ketat pencocokan data hamburan <code>pp</code> dan <code>np</code> modern.</p>
   <h4>Poin bahasan</h4><p>Kelompok Nijmegen menyusun basis data hamburan NN tersaring secara statistik ketat (~4.300 titik data di bawah <code>350 MeV</code>). Suatu potensial baru disebut 'berpresisi tinggi' hanya bila mampu mencapai <code>χ²/N ≈ 1</code> terhadap basis data ini (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Kriteria presisi</strong>: <code>χ² / N_data ≈ 1,0</code> untuk <code>E_lab ≤ 350 MeV</code>.</p>
@@ -790,9 +841,10 @@
   <h4>Kesalahan umum</h4><p>Menilai akurasi potensial hanya dari satu nilai energi ikat deuteron.</p>
 </details>
 
-<h3>D. Equivalence Off-Shell vs On-Shell</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Equivalence Off-Shell vs On-Shell</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah equivalence Off-Shell vs On-Shell.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan perilaku <em>on-shell</em> (terukur pada hamburan bebas) dari perilaku <em>off-shell</em> (berpengaruh di dalam inti kompleks).</p>
   <h4>Poin bahasan</h4><p>Dua potensial dapat menghasilkan pergeseran fase <em>on-shell</em> identik namun memiliki elemen matriks berbeda saat <code>|p'| ≠ |p|</code> (<em>off-shell</em>). Perbedaan inilah yang memunculkan selisih prediksi <code>³H</code> dan <code>⁴He</code> saat hanya memakai gaya 2-benda (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>On-shell</strong>: <code>|p'| = |p|</code> | <strong>Off-shell</strong>: <code>|p'| ≠ |p|</code>.</p>
@@ -803,9 +855,10 @@
   <h4>Kesalahan umum</h4><p>Mengira potensial nuklir <code>V(r)</code> seunik medan listrik <code>E(r)</code>.</p>
 </details>
 
-<h3>E. Ringkasan Pemilihan Potensial untuk Kebutuhan Komputasi</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Pemilihan Potensial untuk Kebutuhan Komputasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Pemilihan Potensial untuk Kebutuhan Komputasi.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memberikan panduan praktis memilih potensial berdasarkan metode perhitungan inti yang digunakan.</p>
   <h4>Poin bahasan</h4><p>Gunakan Av18 untuk metode QMC di ruang posisi, CD-Bonn untuk perhitungan matriks momentum, dan potensial EFT kiral (N³LO/N⁴LO) bila membutuhkan estimasi ketidakpastian teoretis sistematis dan konsistensi dengan gaya 3N (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>QMC</strong> → Av18 | <strong>Faddeev/Momentum</strong> → CD-Bonn | <strong>Ab initio modern</strong> → Chiral EFT.</p>
@@ -821,11 +874,12 @@
 <details>
 <summary><h2>Bab 12: Analisis Pergeseran Fase Gelombang Parsial (S, P, D, F)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan cara membaca grafik pergeseran fase δ_J(E) untuk setiap kanal guna memverifikasi sifat tarik, tolak, dan kopling gaya NN.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara membaca grafik pergeseran fase δ_J(E) untuk setiap kanal guna memverifikasi sifat tarik, tolak, dan kopling gaya NN.</p>
 
-<h3>A. Notasi Spektroskopi ²ˢ⁺¹L_J dan Paritas Kanal</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Notasi Spektroskopi ²ˢ⁺¹L_J dan Paritas Kanal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah notasi Spektroskopi ²ˢ⁺¹L_J dan Paritas Kanal.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan pembaca fasih membaca setiap kanal hamburan dua nukleon dan aturan Pauli yang mengaturnya.</p>
   <h4>Poin bahasan</h4><p>Setiap gelombang parsial diberi label <code>²ˢ⁺¹L_J</code> dengan <code>L = 0,1,2,3</code> masing-masing dilambangkan <code>S, P, D, F</code>. Paritasnya selalu <code>(−1)^L</code>, sedangkan isospinnya ditentukan otomatis oleh aturan Pauli <code>L + S + T = ganjil</code> (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>¹S₀</code></strong> (<code>T=1</code>) | <strong><code>³S₁</code></strong> (<code>T=0</code>) | <strong><code>³P₀,₁,₂</code></strong> (<code>T=1</code>) | <strong><code>¹P₁</code></strong> (<code>T=0</code>).</p>
@@ -836,9 +890,10 @@
   <h4>Kesalahan umum</h4><p>Tertukar huruf <code>S</code> (gelombang <code>L=0</code>) dengan spin total <code>S</code>.</p>
 </details>
 
-<h3>B. Membaca Kanal Tak Terkopel (¹S₀, ¹P₁, ³P₀, ³P₁, ¹D₂)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Membaca Kanal Tak Terkopel (¹S₀, ¹P₁, ³P₀, ³P₁, ¹D₂)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah membaca Kanal Tak Terkopel (¹S₀, ¹P₁, ³P₀, ³P₁, ¹D₂).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan tanda positif (menarik) dan negatif (menolak) pergeseran fase sebagai fungsi energi <code>E_lab</code>.</p>
   <h4>Poin bahasan</h4><p>Pada kanal <code>¹S₀</code>, fase mulai positif tinggi di energi rendah lalu menyeberang nol di ~250 MeV (inti tolak). Pada <code>¹P₁</code>, fase selalu negatif (OPEP menolak keras dengan faktor <code>+9</code>). Pada <code>³P₀</code> dan <code>³P₁</code>, kompetisi sentral-tensor-spin-orbit memisahkan keduanya tajam (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>δ &gt; 0</code></strong>: potensial efektif menarik | <strong><code>δ &lt; 0</code></strong>: potensial efektif menolak.</p>
@@ -849,9 +904,10 @@
   <h4>Kesalahan umum</h4><p>Mengira pergeseran fase positif tinggi di <code>¹S₀</code> menandakan adanya keadaan terikat.</p>
 </details>
 
-<h3>C. Kanal Terkopel (³S₁–³D₁) dan Sudut Pencampuran ε₁</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Kanal Terkopel (³S₁–³D₁) dan Sudut Pencampuran ε₁</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah kanal Terkopel (³S₁–³D₁) dan Sudut Pencampuran ε₁.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan parameter ketiga <code>ε₁</code> yang mengukur seberapa kuat gaya tensor mencampur gelombang <code>S</code> dan <code>D</code>.</p>
   <h4>Poin bahasan</h4><p>Pada kanal dengan <code>J = L ± 1</code> dan <code>S = 1</code>, matriks hamburan <code>S</code> berbentuk matriks uniter <code>2×2</code> yang memerlukan tiga parameter riil: dua pergeseran fase (<code>δ_S, δ_D</code>) dan satu sudut pencampuran (<code>ε₁</code>). Tanpa gaya tensor, <code>ε₁</code> tepat nol (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Kanal terkopel <code>J = 1</code></strong>: <code>(δ(³S₁), δ(³D₁), ε₁)</code>.</p>
@@ -862,12 +918,13 @@
   <h4>Kesalahan umum</h4><p>Mengira teorema Levinson memberi nilai awal <code>180°</code> pada semua gelombang <code>S</code> termasuk <code>¹S₀</code>.</p>
 </details>
 
-<h3>D. Gelombang Tinggi (L ≥ 3) sebagai Uji Murni OPEP</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Gelombang Tinggi (L ≥ 3) sebagai Uji Murni OPEP</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah gelombang Tinggi (L ≥ 3) sebagai Uji Murni OPEP.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa gelombang <code>F</code> dan <code>G</code> hanya menyelidiki ekor jarak jauh di mana OPEP berlaku hampir eksak.</p>
   <h4>Poin bahasan</h4><p>Untuk momentum sudut orbital tinggi, penghalang sentrifugal <code>L(L+1)ℏ²/(m_N r²)</code> mendorong nukleon tetap berada di jarak <code>r &gt; 2 fm</code>. Di wilayah ini, hanya pertukaran satu pion yang masih terasa sehingga pergeseran fase gelombang tinggi mengonfirmasi massa dan kopling pion tanpa parameter jarak pendek!</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Parameter dampak klasik</strong>: <code>b ≈ √[L(L+1)] / k</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Parameter dampak klasik</strong>: <code>b ≈ √[L(L+1)] / k</code>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung parameter dampak <code>b</code> untuk <code>L = 3</code> pada <code>E_lab = 100 MeV</code>. 2. Bandingkan dengan jangkauan meson <code>σ/ω</code> (~0,3 fm) vs pion (1,43 fm). 3. Verifikasi bahwa OPEP mereproduksi <code>δ(³F₄, ¹G₄)</code> secara presisi.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada <code>E_lab = 100 MeV</code> (<code>k ≈ 1,1 fm⁻¹</code>), gelombang <code>F</code> (<code>L=3</code>) memiliki parameter dampak <code>b ≈ √12 / 1,1 = 3,15 fm</code> — jauh di luar wilayah meson berat! Latihan: mengapa EFT kiral menguji orde pertamanya pada gelombang <code>F</code> dan <code>G</code>? Jawaban: bebas dari kontaminasi parameter kontak jarak pendek.</p>
   <h4>Batas Cakupan</h4><p>Menghitung taksiran parameter dampak semiklasik untuk gelombang tinggi.</p>
@@ -875,9 +932,10 @@
   <h4>Kesalahan umum</h4><p>Mengira gelombang tinggi (<code>F, G</code>) sensitif terhadap inti tolak keras <code>r &lt; 0,5 fm</code>.</p>
 </details>
 
-<h3>E. Ringkasan Verifikasi Silang Potensial NN Lewat Fase</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Verifikasi Silang Potensial NN Lewat Fase</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Verifikasi Silang Potensial NN Lewat Fase.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum bagaimana seluruh grafik <code>δ(E)</code> saling mengunci untuk memvalidasi satu Hamiltonian NN tunggal.</p>
   <h4>Poin bahasan</h4><p>Tidak ada satu pun kanal tunggal yang cukup: <code>³S₁</code> dan <code>ε₁</code> mengunci gaya tensor; <code>³P₀,₁,₂</code> mengunci gaya spin-orbit; <code>¹S₀</code> mengunci inti tolak keras; sedangkan gelombang <code>F, G</code> mengunci ekor OPEP (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Peta kunci</strong>: <code>¹S₀</code> (inti keras) | <code>ε₁</code> (tensor) | <code>³P</code> (spin-orbit) | <code>F, G</code> (OPEP).</p>
@@ -893,11 +951,12 @@
 <details>
 <summary><h2>Bab 13: Pseudopotensial dan Potensial Efektif Rendah-Momentum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan gagasan pseudopotensial (V_low k, SRG) dan interaksi efektif dalam medium inti tanpa kehilangan fisika energi rendah.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan gagasan pseudopotensial (V_low k, SRG) dan interaksi efektif dalam medium inti tanpa kehilangan fisika energi rendah.</p>
 
-<h3>A. Motivasi Melunakkan Inti Tolak Keras (Pseudopotensial)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Motivasi Melunakkan Inti Tolak Keras (Pseudopotensial)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah motivasi Melunakkan Inti Tolak Keras (Pseudopotensial).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa perhitungan inti berat membutuhkan potensial efektif yang jauh lebih halus daripada <code>V_NN</code> telanjang.</p>
   <h4>Poin bahasan</h4><p>Inti tolak keras pada <code>V_NN</code> telanjang mencampurkan keadaan berenergi sangat tinggi (&gt; 1 GeV), membuat ekspansi basis osilator harmonik standar lambat konvergen. Gagasan pseudopotensial adalah mengganti rincian jarak pendek yang tak teramati di energi rendah dengan suku efektif mulus (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Pemisahan skala</strong>: momentum rendah (<code>k &lt; Λ</code>) vs momentum tinggi (<code>k &gt; Λ</code>).</p>
@@ -908,9 +967,10 @@
   <h4>Kesalahan umum</h4><p>Mengira pelunakan potensial berarti membuang begitu saja kontribusi inti keras tanpa renormalisasi.</p>
 </details>
 
-<h3>B. Konsep Pseudopotensial Fermi untuk Hamburan Energi Rendah</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Konsep Pseudopotensial Fermi untuk Hamburan Energi Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah konsep Pseudopotensial Fermi untuk Hamburan Energi Rendah.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan contoh klasik paling sederhana dari pseudopotensial: potensial delta <code>4πaℏ²/m_N δ³(r)</code>.</p>
   <h4>Poin bahasan</h4><p>Ketika panjang gelombang sangat panjang, seluruh detail potensial sumur dapat digantikan oleh satu potensial titik delta yang kekuatannya tepat sebanding dengan panjang hamburan <code>a</code>. Ini adalah contoh paling jernih bagaimana fisika jarak jauh tidak peka terhadap bentuk jarak pendek (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>V_Fermi(r) = (4π ℏ² a / m_N) δ³(r)</code></strong> (dalam aproksimasi Born orde pertama).</p>
@@ -921,9 +981,10 @@
   <h4>Kesalahan umum</h4><p>Menerapkan pseudopotensial Fermi energi nol untuk hamburan berenergi ratusan MeV.</p>
 </details>
 
-<h3>C. Similarity Renormalization Group (SRG) Secara Konseptual</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Similarity Renormalization Group (SRG) Secara Konseptual</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah similarity Renormalization Group (SRG) Secara Konseptual.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara kualitatif bagaimana transformasi unitar kontinu membuat matriks Hamiltonian menjadi pita-diagonal.</p>
   <h4>Poin bahasan</h4><p>Metode SRG mengalirkan Hamiltonian <code>H(s)</code> melalui transformasi unitar sehingga elemen matriks yang mengkopel momentum rendah dan tinggi secara bertahap ditekan mendekati nol. Seluruh spektrum energi eigen tetap eksak tidak berubah (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>dH/ds = [η(s), H(s)]</code></strong> | <code>η(s) = [T_rel, H(s)]</code>.</p>
@@ -934,9 +995,10 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan gaya tiga-nukleon terinduksi saat menurunkan parameter aliran <code>s</code> terlalu jauh.</p>
 </details>
 
-<h3>D. Interaksi Efektif dalam Medium (Skyrme dan Gogny)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Interaksi Efektif dalam Medium (Skyrme dan Gogny)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah interaksi Efektif dalam Medium (Skyrme dan Gogny).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan potensial <code>V_NN</code> ruang bebas dari interaksi efektif yang dirancang khusus untuk di dalam inti atom.</p>
   <h4>Poin bahasan</h4><p>Dalam metode <em>Density Functional Theory</em> (DFT) untuk inti berat seperti <code>²⁰⁸Pb</code>, digunakan pseudopotensial efektif bergantung-kerapatan (seperti interaksi Skyrme) yang otomatis menangkap efek medium Pauli dan korelasi jarak pendek (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Interaksi Skyrme</strong>: pseudopotensial jangkauan nol dengan suku gradien dan kebergantungan kerapatan <code>ρ^α</code>.</p>
@@ -947,12 +1009,13 @@
   <h4>Kesalahan umum</h4><p>Mencampuradukkan parameter gaya NN ruang bebas dengan parameter interaksi efektif medium.</p>
 </details>
 
-<h3>E. Ringkasan Kegunaan dan Risiko Kehilangan Resolusi</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Kegunaan dan Risiko Kehilangan Resolusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Kegunaan dan Risiko Kehilangan Resolusi.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai kapan pseudopotensial aman dipakai dan kapan ia harus dihindari.</p>
   <h4>Poin bahasan</h4><p>Pseudopotensial sangat kuat untuk memprediksi energi dasar, spektrum eksitasi rendah, dan struktur kulit. Namun bila pembaca tertarik menyelidiki distribusi momentum sangat tinggi (<em>short-range correlations</em>) dalam hamburan elektron energi tinggi, operator harus turut berevolusi secara konsisten.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Prinsip konsistensi</strong>: operator teramati <code>O → U O U†</code> ikut ditransformasi.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Prinsip konsistensi</strong>: operator teramati <code>O → U O U†</code> ikut ditransformasi. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pseudopotensial lunak untuk konvergensi energi cepat. 2. Selalu transformasi operator transisi (seperti momen kuadrupol atau arus lemah) dengan <code>U</code> yang sama. 3. Awasi ketergantungan pada skala cutoff sebagai indikator galat pemotongan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada inti ringan, sensitivitas sisa terhadap nilai cutoff <code>Λ</code> justru memberi ukuran obyektif berapa besar gaya 3N atau 4N yang belum dimasukkan. Latihan: apa yang terjadi jika operator diubah tanpa mengikuti aliran unitar SRG? Jawaban: terjadi ketidakkonsistenan hasil observabel.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 13 secara kritis dan seimbang.</p>
@@ -965,11 +1028,12 @@
 <details>
 <summary><h2>Bab 14: Teori Medan Efektif Kiral (Chiral EFT) Sebagai Paradigma Modern</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini mengenalkan secara ringan bagaimana teori medan efektif kiral menghubungkan OPEP Yukawa dengan simetri QCD tanpa membahas Lagrangian QCD penuh.</p>
+<p><strong>Catatan:</strong> Bab ini mengenalkan secara ringan bagaimana teori medan efektif kiral menghubungkan OPEP Yukawa dengan simetri QCD tanpa membahas Lagrangian QCD penuh.</p>
 
-<h3>A. Gagasan Pemisahan Skala dan Parameter Ekspansi (Q / Λ_b)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Gagasan Pemisahan Skala dan Parameter Ekspansi (Q / Λ_b)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah gagasan Pemisahan Skala dan Parameter Ekspansi (Q / Λ_b).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip dasar EFT kiral yang menata gaya NN secara sistematis orde demi orde.</p>
   <h4>Poin bahasan</h4><p>Teori Medan Efektif Kiral memisahkan skala momentum lembut (<code>Q ~ m_π</code> atau momentum Fermi nuklir) dari skala keras QCD (<code>Λ_b ≈ 0,6–1 GeV</code>). Semua interaksi diurutkan berdasarkan pangkat rasio kecil <code>(Q / Λ_b)^ν</code> (Epelbaum et al., 2009; Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Rasio ekspansi</strong>: <code>Q / Λ_b ≈ 140 / 700 ≈ 0,2</code>.</p>
@@ -980,9 +1044,10 @@
   <h4>Kesalahan umum</h4><p>Mengira EFT kiral membuang OPEP Yukawa — padahal OPEP tepat menjadi suku utama pada LO!</p>
 </details>
 
-<h3>B. Struktur Orde Terdepan (LO): OPEP + Dua Suku Kontak</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Struktur Orde Terdepan (LO): OPEP + Dua Suku Kontak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah struktur Orde Terdepan (LO): OPEP + Dua Suku Kontak.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan betapa sederhananya struktur gaya NN pada orde terdepan (<em>Leading Order</em>).</p>
   <h4>Poin bahasan</h4><p>Pada LO (<code>ν = 0</code>), gaya NN terdiri tepat dari dua bagian: (1) pertukaran satu pion (OPEP) yang mengatur jarak panjang, dan (2) dua suku kontak berjangkauan nol yang menangkap semua fisika jarak pendek yang tidak terpecahkan (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>LO = <code>V_OPEP + C_S + C_T (σ₁ · σ₂)</code></strong>.</p>
@@ -993,9 +1058,10 @@
   <h4>Kesalahan umum</h4><p>Mengira suku kontak LO sama sekali tidak memuat informasi jarak pendek <code>ρ/ω</code>.</p>
 </details>
 
-<h3>C. Pertukaran Dua Pion (2π) pada Orde NLO dan N²LO</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Pertukaran Dua Pion (2π) pada Orde NLO dan N²LO</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah pertukaran Dua Pion (2π) pada Orde NLO dan N²LO.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana daya tarik jarak menengah (yang dulu diwakili meson efektif <code>σ</code>) muncul secara alami dari pertukaran dua pion.</p>
   <h4>Poin bahasan</h4><p>Pada NLO dan N²LO, diagram pertukaran dua pion (termasuk eksitasi virtual <code>Δ</code> yang diserap ke konstanta <code>c₁, c₃, c₄</code>) secara otomatis membangkitkan daya tarik jarak menengah di zona <code>1–2 fm</code> dan suku spin-orbit awal (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>2π</code> exchange</strong>: menggantikan sebagian besar peran meson efektif <code>σ</code> secara terkendali.</p>
@@ -1006,9 +1072,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap meson <code>σ</code> dan pertukaran <code>2π</code> adalah dua mekanisme terpisah yang harus dijumlahkan ganda.</p>
 </details>
 
-<h3>D. Estimasi Galat Teoretis Sistematis (Truncation Error)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Estimasi Galat Teoretis Sistematis (Truncation Error)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah estimasi Galat Teoretis Sistematis (Truncation Error).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan keunggulan terbesar EFT kiral: kemampuan menempelkan batang galat teoretis pada setiap prediksi perhitungan nuklir.</p>
   <h4>Poin bahasan</h4><p>Berbeda dari model OBEP atau Av18 yang tak memiliki cara formal menaksir kesalahan model, EFT kiral memungkinkan estimasi galat pemotongan dari selisih hasil antar orde berturutan (LO, NLO, N²LO, N³LO) (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Galat pemotongan N²LO</strong>: <code>ΔX ≈ (Q/Λ_b) |X_N²LO − X_NLO|</code> (secara skematis).</p>
@@ -1019,9 +1086,10 @@
   <h4>Kesalahan umum</h4><p>Mengira batang galat hanya dimiliki oleh data eksperimen sedangkan teori pasti eksak.</p>
 </details>
 
-<h3>E. Ringkasan Kesinambungan Yukawa (1935) hingga EFT Kiral</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Kesinambungan Yukawa (1935) hingga EFT Kiral</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Kesinambungan Yukawa (1935) hingga EFT Kiral.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan bahwa sepanjang hampir satu abad sejarah, intuisi Yukawa mengenai ekor pertukaran pion tetap tak tergoyahkan.</p>
   <h4>Poin bahasan</h4><p>Dari potensial Yukawa sederhana (1935) hingga potensial kiral N⁴LO (abad ke-21), ekor jarak jauh OPEP selalu menjadi tulang punggung tak tergantikan yang menjaga stabilitas, struktur, dan reaksi inti atom di alam semesta (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Benang merah</strong>: <code>Yukawa (1935)</code> → <code>OPEP (1950an)</code> → <code>OBEP (1960–90an)</code> → <code>Chiral EFT (2000an+)</code>.</p>
@@ -1037,11 +1105,12 @@
 <details>
 <summary><h2>Bab 15: Gaya Tiga-Nukleon (3N) dan Batas Potensial Dua-Benda</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan mengapa gaya dua-nukleon saja belum cukup untuk menjelaskan ³H, ⁴He, dan materi nuklir padat secara akurat.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mengapa gaya dua-nukleon saja belum cukup untuk menjelaskan ³H, ⁴He, dan materi nuklir padat secara akurat.</p>
 
-<h3>A. Kekurangan Energi Ikat ³H dan ⁴He pada Gaya 2N Murni</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Kekurangan Energi Ikat ³H dan ⁴He pada Gaya 2N Murni</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah kekurangan Energi Ikat ³H dan ⁴He pada Gaya 2N Murni.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bukti paling tegas perlunya gaya tiga-nukleon dari perhitungan eksak sistem <code>A = 3</code> dan <code>A = 4</code>.</p>
   <h4>Poin bahasan</h4><p>Ketika Hamiltonian yang hanya memuat gaya dua-benda presisi (Av18 atau CD-Bonn) diselesaikan secara eksak untuk triton (<code>³H</code>), energi ikat yang dihasilkan selalu kurang ~0,5–0,9 MeV dibanding nilai eksperimen <code>8,48 MeV</code>. Defisit serupa terjadi pada <code>⁴He</code> (~2–4 MeV di bawah <code>28,30 MeV</code>) (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>B_eks(³H) = 8,48 MeV</code></strong> vs <strong><code>2N murni ≈ 7,6–8,0 MeV</code></strong> | <strong><code>B_eks(⁴He) = 28,30 MeV</code></strong> vs <strong><code>2N ≈ 24–26 MeV</code></strong>.</p>
@@ -1052,9 +1121,10 @@
   <h4>Kesalahan umum</h4><p>Mengira kekurangan energi ikat <code>³H</code> disebabkan semata-mata oleh ketidakakuratan parameter OPEP.</p>
 </details>
 
-<h3>B. Mekanisme Fujita-Miyazawa (Pertukaran 2π Melalui Eksitasi Δ)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Mekanisme Fujita-Miyazawa (Pertukaran 2π Melalui Eksitasi Δ)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah mekanisme Fujita-Miyazawa (Pertukaran 2π Melalui Eksitasi Δ).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan gambaran fisis paling klasik tentang bagaimana tiga nukleon dapat berinteraksi tak-teruraikan menjadi pasangan.</p>
   <h4>Poin bahasan</h4><p>Jika nukleon 1 memancarkan pion yang diserap nukleon 2 sehingga sementara mengeksitasi nukleon 2 menjadi resonansi <code>Δ(1232)</code>, lalu <code>Δ</code> meluruh kembali dengan memancarkan pion ke nukleon 3, lahirlah gaya tiga-nukleon murni yang tak bisa ditulis sebagai <code>V_12 + V_23 + V_13</code> (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Gaya Fujita-Miyazawa (1957)</strong>: <code>N₁ → (π) → N₂* (Δ) → (π) → N₃</code>.</p>
@@ -1065,9 +1135,10 @@
   <h4>Kesalahan umum</h4><p>Menganggap gaya 3N adalah bentuk interaksi misterius yang melanggar kekekalan energi.</p>
 </details>
 
-<h3>C. Dampak Gaya 3N pada Titik Saturasi Materi Nuklir</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Dampak Gaya 3N pada Titik Saturasi Materi Nuklir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah dampak Gaya 3N pada Titik Saturasi Materi Nuklir.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa perhitungan materi nuklir dengan gaya 2N murni cenderung memprediksi kerapatan terlalu tinggi (<em>Coester band</em>).</p>
   <h4>Poin bahasan</h4><p>Ketika potensial 2N murni dipakai menghitung materi nuklir tak terbatas, hasilnya jatuh pada pita sempit (<em>Coester band</em>) yang selalu meleset dari titik saturasi empiris (<code>ρ₀ ≈ 0,16–0,17 fm⁻³</code>, <code>E/A ≈ −16 MeV</code>). Komponen tolak gaya 3N pada kerapatan tinggi mendorong kurva kembali ke titik saturasi benar (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Titik saturasi empiris</strong>: <code>ρ₀ ≈ 0,16 fm⁻³</code>, <code>E/A ≈ −16 MeV</code>.</p>
@@ -1078,9 +1149,10 @@
   <h4>Kesalahan umum</h4><p>Mengira gaya 3N selalu menarik di semua kerapatan materi nuklir.</p>
 </details>
 
-<h3>D. Mengapa Gaya 3N Menjelaskan Garis Tetesan Oksigen (²⁴O)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Mengapa Gaya 3N Menjelaskan Garis Tetesan Oksigen (²⁴O)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah mengapa Gaya 3N Menjelaskan Garis Tetesan Oksigen (²⁴O).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyebut contoh sukses modern gaya 3N dalam memprediksi batas stabilitas isotop oksigen.</p>
   <h4>Poin bahasan</h4><p>Tanpa gaya 3N, banyak model memperkirakan isotop oksigen tetap terikat hingga <code>²⁸O</code> (<code>N = 20</code>). Penambahan gaya 3N tolak antara neutron-neutron-proton secara akurat mendorong garis tetesan oksigen berhenti tepat di <code>²⁴O</code> (<code>N = 16</code>) sesuai fakta eksperimen (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Anomali oksigen</strong>: <code>²⁴O</code> terikat, <code>²⁵O, ²⁶O, ²⁸O</code> tak terikat.</p>
@@ -1091,12 +1163,13 @@
   <h4>Kesalahan umum</h4><p>Menganggap gaya 3N hanya relevan pada inti <code>³H</code> dan <code>⁴He</code> saja.</p>
 </details>
 
-<h3>E. Ringkasan Hierarki Gaya: 2N ≫ 3N ≫ 4N</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Hierarki Gaya: 2N ≫ 3N ≫ 4N</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Hierarki Gaya: 2N ≫ 3N ≫ 4N.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan peran proporsional gaya dua-benda, tiga-benda, dan empat-benda dalam anggaran energi inti.</p>
   <h4>Poin bahasan</h4><p>Secara keseluruhan, gaya 2N tetap menjadi tulang punggung dominan (~85–95% energi potensial), gaya 3N menyumbang koreksi esensial (~5–15%), sedangkan gaya 4N muncul sangat kecil (&lt; 1%) pada orde lebih tinggi (Machleidt &amp; Entem, 2011).</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Hierarki EFT</strong>: <code>|V_2N| ≫ |V_3N| ≫ |V_4N|</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Hierarki EFT</strong>: <code>|V_2N| ≫ |V_3N| ≫ |V_4N|</code> (Machleidt &amp; Entem, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi besaran kontribusi masing-masing pada <code>³H</code> dan <code>⁴He</code>. 2. Pastikan gaya 2N selalu dihitung dengan presisi tertinggi lebih dulu. 3. Tambahkan 3N secara konsisten saat target presisi di bawah ~1 MeV.</p>
   <h4>Contoh &amp; latihan</h4><p>Dalam inti <code>⁴He</code> (<code>B = 28,30 MeV</code>), kontribusi 3N menyumbang beberapa MeV sementara kontribusi 4N hanya beberapa ratus keV saja. Latihan: mengapa hierarki ini membenarkan fokus utama Buku 45 pada gaya 2N? Jawaban: gaya 2N mendominasi lebih dari 85% dinamika nuklir.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 15 dengan proporsi kuantitatif yang seimbang.</p>
@@ -1109,11 +1182,12 @@
 <details>
 <summary><h2>Bab 16: Aplikasi: Deuteron, Arus Pertukaran Meson, dan Astrofisika</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menunjukkan peran langsung gaya NN dalam reaksi pembakaran matahari (p + p → d), nukleosintesis BBN, dan kestabilan bintang neutron.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan peran langsung gaya NN dalam reaksi pembakaran matahari (p + p → d), nukleosintesis BBN, dan kestabilan bintang neutron.</p>
 
-<h3>A. Reaksi Fusi p + p → d + e⁺ + ν_e di Inti Matahari</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Reaksi Fusi p + p → d + e⁺ + ν_e di Inti Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah reaksi Fusi p + p → d + e⁺ + ν_e di Inti Matahari.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana sifat lemah gaya NN (<code>B_d = 2,224 MeV</code>) dan ketiadaan diproton mengatur usia panjang matahari.</p>
   <h4>Poin bahasan</h4><p>Rantai reaksi proton-proton di inti matahari dikendalikan oleh penggabungan dua proton yang bersamaan berubah menjadi satu proton dan satu neutron membentuk deuteron. Karena ini adalah proses interaksi lemah tanpa keadaan terikat diproton, laju pembakaran matahari menjadi sangat lambat (~10 miliar tahun) (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>p + p → d + e⁺ + ν_e + 0,42 MeV</code></strong> | syarat energi: <code>B_d &gt; 1,29 + 0,51 = 1,80 MeV</code>.</p>
@@ -1124,12 +1198,13 @@
   <h4>Kesalahan umum</h4><p>Mengira reaksi <code>p + p → d</code> berlangsung lewat gaya kuat murni.</p>
 </details>
 
-<h3>B. Penghalang Deuteron (Deuterium Bottleneck) di Big Bang</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Penghalang Deuteron (Deuterium Bottleneck) di Big Bang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah penghalang Deuteron (Deuterium Bottleneck) di Big Bang.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan peran <code>B_d = 2,224 MeV</code> dalam menentukan waktu dimulainya Nukleosintesis Big Bang (BBN).</p>
   <h4>Poin bahasan</h4><p>Pada alam semesta dini, setiap deuteron yang terbentuk dari <code>n + p → d + γ</code> langsung dihancurkan kembali oleh foton berenergi tinggi karena jumlah foton melampaui baryon sebesar <code>~10⁹×</code>. Sintesis <code>⁴He</code> baru dimulai ketika suhu turun cukup jauh hingga <code>k_B T ≈ 0,07 MeV</code> (<code>~3 menit</code> pasca Big Bang).</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Ambang BBN</strong>: <code>k_B T ≈ 0,07 MeV</code> (<code>~1/30 B_d</code>).</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Ambang BBN</strong>: <code>k_B T ≈ 0,07 MeV</code> (<code>~1/30 B_d</code>). (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan <code>B_d = 2,224 MeV</code> dengan suhu foton <code>k_B T</code>. 2. Karena ekor distribusi Planck memuat sangat banyak foton di <code>E &gt; B_d</code>, fotodisintegrasi tetap menang hingga suhu jatuh ke ~0,07 MeV. 3. Hitung sisa rasio <code>n/p</code> yang membentuk <code>~25%</code> massa helium alam semesta.</p>
   <h4>Contoh &amp; latihan</h4><p>Andaikata energi ikat deuteron hanya 1 MeV lebih tinggi atau lebih rendah, komposisi hidrogen-helium purba alam semesta akan berubah drastis. Latihan: mengapa suhu BBN (~0,07 MeV) jauh lebih rendah daripada <code>B_d = 2,224 MeV</code>? Jawaban: rasio foton-terhadap-baryon yang sangat besar (<code>~1,6 × 10⁹</code>).</p>
   <h4>Batas Cakupan</h4><p>Membahas peran energetika deuteron dalam BBN tanpa menyelesaikan jaringan persamaan diferensial reaksi.</p>
@@ -1137,9 +1212,10 @@
   <h4>Kesalahan umum</h4><p>Mengira nukleosintesis Big Bang langsung dimulai tepat saat <code>k_B T = 2,224 MeV</code>.</p>
 </details>
 
-<h3>C. Arus Pertukaran Meson (Meson Exchange Currents / MEC)</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Arus Pertukaran Meson (Meson Exchange Currents / MEC)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah arus Pertukaran Meson (Meson Exchange Currents / MEC).</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bukti eksperimen paling jernih bahwa pion benar-benar 'terbang' di antara dua nukleon di dalam deuteron.</p>
   <h4>Poin bahasan</h4><p>Pada tangkapan neutron termal <code>n + p → d + γ</code>, perhitungan impuls klasik (hanya melibatkan foton berinteraksi dengan proton dan neutron tunggal) meleset sekitar ~10% dari penampang lintang terukur (<code>334 mb</code>). Kekurangan 10% itu tepat ditutup ketika foton diizinkan berinteraksi dengan pion bermuatan yang sedang dipertukarkan! (Machleidt &amp; Entem, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>σ_eks(np → dγ) = 334,2 ± 0,5 mb</code></strong> | <strong>Teori impuls</strong>: <code>~302 mb</code> (+10% dari MEC).</p>
@@ -1150,9 +1226,10 @@
   <h4>Kesalahan umum</h4><p>Mengira foton hanya dapat berinteraksi dengan nukleon saja dan tidak pernah dengan pion penghubung.</p>
 </details>
 
-<h3>D. Energi Simetri Nuklir dan Radius Bintang Neutron</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Energi Simetri Nuklir dan Radius Bintang Neutron</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah energi Simetri Nuklir dan Radius Bintang Neutron.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan perbedaan gaya NN pada kanal <code>T = 0</code> (<code>n-p</code>) dan <code>T = 1</code> (<code>n-n</code>) dengan kekakuan bintang neutron.</p>
   <h4>Poin bahasan</h4><p>Materi bintang neutron hampir seluruhnya terdiri dari neutron (<code>T = 1</code>). Karena gaya NN pada kanal <code>T = 1</code> lebih lemah dibanding kanal <code>T = 0</code> (dan terpengaruh kuat oleh gaya 3N tolak), tekanan materi neutron menentukan seberapa besar radius bintang neutron bermassa <code>1,4 M_☉</code> (~11–13 km) (Epelbaum et al., 2009).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Materi neutron murni</strong>: dikuasai kanal <code>T = 1</code> (<code>¹S₀, ³P₀,₁,₂</code>) dan gaya 3N.</p>
@@ -1163,12 +1240,13 @@
   <h4>Kesalahan umum</h4><p>Mengira bintang neutron tersusun terutama oleh interaksi kuat <code>T = 0</code>.</p>
 </details>
 
-<h3>E. Ringkasan Cakupan Multi-Skala dari fm ke Tahun Cahaya</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Ringkasan Cakupan Multi-Skala dari fm ke Tahun Cahaya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah ringkasan Cakupan Multi-Skala dari fm ke Tahun Cahaya.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum bagaimana gaya yang berjangkauan <code>1,4 fm</code> mengendalikan fenomena skala bintang dan kosmos.</p>
   <h4>Poin bahasan</h4><p>Dari ikatan deuteron sebesar <code>2,224 MeV</code> hingga usia matahari miliaran tahun dan massa maksimum bintang neutron (~2–2,3 massa matahari), seluruhnya dapat dilacak kembali ke keseimbangan halus antara pertukaran pion, gaya tensor, spin-orbit, inti tolak keras, dan gaya 3N.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Jembatan skala</strong>: <code>1,4 fm</code> (pion) → <code>4,3 fm</code> (deuteron) → <code>12 km</code> (bintang neutron).</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Jembatan skala</strong>: <code>1,4 fm</code> (pion) → <code>4,3 fm</code> (deuteron) → <code>12 km</code> (bintang neutron). (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hubungkan setiap fenomena makroskopik dengan komponen NN penggeraknya. 2. Verifikasi setiap angka kunci (<code>m_π, B_d, Q_d, a_s, a_t</code>). 3. Gunakan pemahaman ini sebelum memasuki komputasi numerik di Bab 17.</p>
   <h4>Contoh &amp; latihan</h4><p>Keseimbangan tipis yang membuat <code>³S₁</code> tepat terikat dan <code>¹S₀</code> tepat gagal terikat merupakan salah satu penyesuaian alam paling mencolok dalam fisika. Latihan: komponen mana yang menyebabkan deuteron tidak sferis? Jawaban: gaya tensor <code>S_12</code>.</p>
   <h4>Batas Cakupan</h4><p>Menutup pembahasan aplikasi fisika Buku 45.</p>
@@ -1181,11 +1259,12 @@
 <details>
 <summary><h2>Bab 17: Implementasi Numerik: Persamaan Radial Yukawa dan Deuteron</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini memandu pembaca menyelesaikan persamaan Schrödinger radial secara numerik (metode Numerov) untuk menguji potensial Yukawa dan sumur persegi.</p>
+<p><strong>Catatan:</strong> Bab ini memandu pembaca menyelesaikan persamaan Schrödinger radial secara numerik (metode Numerov) untuk menguji potensial Yukawa dan sumur persegi.</p>
 
-<h3>A. Algoritma Numerov untuk Persamaan Schrödinger Radial</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Algoritma Numerov untuk Persamaan Schrödinger Radial</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah algoritma Numerov untuk Persamaan Schrödinger Radial.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun skema integrasi orde keempat yang sangat akurat dan sederhana untuk persamaan <code>u''(r) = g(r) u(r)</code>.</p>
   <h4>Poin bahasan</h4><p>Persamaan Schrödinger radial gelombang <code>S</code> tidak mengandung turunan pertama <code>u'(r)</code>, menjadikannya kandidat ideal bagi metode Numerov yang memiliki ketelitian tinggi <code>O(h⁶)</code> per langkah dengan biaya komputasi minimal (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>u''(r) = (2μ/ℏ²)[V(r) − E] u(r) = −k²(r) u(r)</code></strong> | langkah grid <code>h</code>.</p>
@@ -1196,9 +1275,10 @@
   <h4>Kesalahan umum</h4><p>Menggunakan <code>R(0) = 0</code> alih-alih <code>u(0) = 0</code> pada koordinat radial tereduksi.</p>
 </details>
 
-<h3>B. Metode Menembak (Shooting Method) untuk Menemukan B_d</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Metode Menembak (Shooting Method) untuk Menemukan B_d</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah metode Menembak (Shooting Method) untuk Menemukan B_d.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencari nilai eigen <code>E = −B_d</code> dengan memastikan <code>u(r) → 0</code> secara eksponensial di <code>r_max</code>.</p>
   <h4>Poin bahasan</h4><p>Untuk energi tebakan yang meleset sedikit saja dari nilai eigen sejati, komponen solusi tumbuh <code>e^(+κr)</code> akan mendominasi di jarak jauh sehingga <code>u(r_max)</code> meledak ke <code>+∞</code> atau <code>−∞</code>. Metode bagi-dua (<em>bisection</em>) menjepit perubahan tanda <code>u(r_max)</code> hingga konvergen (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Syarat batas</strong>: <code>u(0) = 0</code> dan <code>u(r_max) → 0</code> tanpa simpul (keadaan dasar).</p>
@@ -1209,9 +1289,10 @@
   <h4>Kesalahan umum</h4><p>Mengintegrasikan ke depan hingga <code>r_max</code> terlalu besar sehingga presisi hilang akibat ledakan <code>e^(+κr)</code>.</p>
 </details>
 
-<h3>C. Menghitung Pergeseran Fase δ₀(E) dari Fungsi Gelombang Luar</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Menghitung Pergeseran Fase δ₀(E) dari Fungsi Gelombang Luar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah menghitung Pergeseran Fase δ₀(E) dari Fungsi Gelombang Luar.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengekstrak <code>δ₀(E)</code> secara numerik pada energi positif <code>E &gt; 0</code> dengan mencocokkan dua titik grid luar.</p>
   <h4>Poin bahasan</h4><p>Di luar jangkauan gaya nuklir (<code>r &gt; R_max</code>), solusi tepat berupa gelombang sinus tergeser <code>u(r) ∝ sin(kr + δ₀)</code>. Membandingkan nilai <code>u</code> di dua titik luar <code>r₁</code> dan <code>r₂</code> langsung menghasilkan <code>tan δ₀</code> tanpa perlu normalisasi (Krane, 1988).</p>
   <h4>Definisi &amp; notasi</h4><p><strong><code>K = [r₁ u(r₂)] / [r₂ u(r₁)]</code></strong> (bentuk gelombang bola) atau <code>u(r₂)/u(r₁) = sin(kr₂ + δ₀)/sin(kr₁ + δ₀)</code>.</p>
@@ -1222,12 +1303,13 @@
   <h4>Kesalahan umum</h4><p>Keliru memilih <code>r₁</code> di dalam wilayah jangkauan ekor Yukawa (<code>r₁ &lt; 4 fm</code>).</p>
 </details>
 
-<h3>D. Menghindari Singularitas 1/r pada Potensial Yukawa di r = 0</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Menghindari Singularitas 1/r pada Potensial Yukawa di r = 0</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah menghindari Singularitas 1/r pada Potensial Yukawa di r = 0.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menangani secara bersih pembagian nol pada <code>r = 0</code> dalam kode Numerov potensial Yukawa.</p>
   <h4>Poin bahasan</h4><p>Karena <code>V_Y(r) ∝ e^(−μr)/r</code> divergen di <code>r = 0</code>, evaluasi langsung pada titik grid pertama menyebabkan galat <em>division by zero</em>. Cara terbaik adalah memulai evaluasi dari <code>r = h</code> atau memakai nilai rata-rata/inti lunak kecil di <code>r &lt; r_c</code>.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Penanganan titik asal</strong>: gunakan grid <code>r_n = n h</code> (<code>n = 1, 2, ...</code>) dengan <code>u(0) = 0, u(h) = h</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Penanganan titik asal</strong>: gunakan grid <code>r_n = n h</code> (<code>n = 1, 2, ...</code>) dengan <code>u(0) = 0, u(h) = h</code>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jangan pernah mengevaluasi <code>V_Y(0)</code> secara eksplisit. 2. Di titik <code>r₁ = h</code>, <code>f_1</code> masih berhingga karena <code>h &gt; 0</code>. 3. Pastikan konvergensi hasil ketika <code>h</code> diperkecil dua kali lipat (<code>h = 0,02 → 0,01 fm</code>).</p>
   <h4>Contoh &amp; latihan</h4><p>Uji sensitivitas grid: jika nilai eigen <code>B_d</code> berubah kurang dari <code>0,001 MeV</code> saat <code>h</code> dibelah dua, solusi sudah terverifikasi konvergen! Latihan: pada potensial dengan inti keras <code>r_c = 0,4 fm</code>, di mana kita harus menetapkan <code>u = 0</code>? Jawaban: tepat di <code>r = r_c</code>.</p>
   <h4>Batas Cakupan</h4><p>Menyediakan trik praktis bebas bug untuk implementasi numerik potensial Yukawa.</p>
@@ -1235,12 +1317,13 @@
   <h4>Kesalahan umum</h4><p>Memasang <code>V_Y(0) = 0</code> secara sembarangan tanpa memeriksa konvergensi grid.</p>
 </details>
 
-<h3>E. Daftar Periksa Validasi Kode Sebelum Produksi</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Daftar Periksa Validasi Kode Sebelum Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah daftar Periksa Validasi Kode Sebelum Produksi.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun lima uji wajib agar hasil kode dua-nukleon terpercaya sepenuhnya.</p>
   <h4>Poin bahasan</h4><p>Lima uji wajib: (1) uji sumur persegi analitik terhadap <code>k cot(kb) = −κ</code>, (2) uji konvergensi grid <code>h</code>, (3) uji <code>r_max</code>, (4) uji pelanggaran tanda <code>a_t &gt; 0</code> vs <code>a_s &lt; 0</code>, dan (5) uji kecocokan panjang ekor <code>1/κ = 4,31 fm</code>.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>5 titik audit</strong>: solusi analitik | ukuran grid <code>h</code> | batas <code>r_max</code> | tanda <code>a</code> | ekor <code>4,31 fm</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>5 titik audit</strong>: solusi analitik | ukuran grid <code>h</code> | batas <code>r_max</code> | tanda <code>a</code> | ekor <code>4,31 fm</code>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi kode pada sumur persegi dulu sebelum mengganti ke Yukawa. 2. Simpan grafik <code>u(r)</code> untuk pemeriksaan visual tanpa simpul. 3. Bandingkan <code>σ(0) = 4π a²</code> dengan nilai standar <code>20,4 barn</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika kode yang sama menghasilkan <code>r_rms</code> deuteron terlalu jauh dari <code>~2,1 fm</code> (muatan), periksa kembali konstanta <code>ℏc = 197,3 MeV·fm</code> dan massa tereduksi <code>m_N / 2</code>. Latihan: berapa nilai <code>2μ/ℏ²</code> untuk pasangan <code>n-p</code>? Jawaban: <code>938,9 / 197,3² = 0,02412 MeV⁻¹·fm⁻²</code>.</p>
   <h4>Batas Cakupan</h4><p>Menutup aspek komputasi praktis Buku 45.</p>
@@ -1253,14 +1336,15 @@
 <details>
 <summary><h2>Bab 18: Sintesis Akhir, Daftar Periksa, dan Jembatan ke Sistem Banyak-Benda</h2></summary>
 
-<p><em>Konteks bab:</em> Bab penutup ini merangkum seluruh peta konsep gaya nukleon-nukleon Yukawa dan Tensor serta menegaskan batasnya menuju fisika nuklir lanjut dan QCD.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh peta konsep gaya nukleon-nukleon Yukawa dan Tensor serta menegaskan batasnya menuju fisika nuklir lanjut dan QCD.</p>
 
-<h3>A. Peta Konsep Terpadu Gaya Nukleon-Nukleon</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>A. Peta Konsep Terpadu Gaya Nukleon-Nukleon</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah peta Konsep Terpadu Gaya Nukleon-Nukleon.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum benang merah utuh dari jangkauan pion hingga sifat inti terikat dan bintang neutron.</p>
   <h4>Poin bahasan</h4><p>Gaya NN dipahami secara utuh sebagai sistem multi-zona: ekor jauh OPEP (<code>π</code>, 1,43 fm) lengkap dengan gaya tensor kuat <code>S_12</code>, tarikan menengah (<code>2π/σ</code>), dan inti tolak pendek disertai spin-orbit kuat (<code>ω/ρ</code>), yang seluruhnya tervalidasi lewat deuteron dan grafik fase <code>δ(E)</code>.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Rantai logika</strong>: <code>R = ℏc/mc²</code> → Yukawa → Deuteron → <code>S_12, L·S, τ₁·τ₂</code> → OBEP/Chiral EFT → Gaya 3N.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Rantai logika</strong>: <code>R = ℏc/mc²</code> → Yukawa → Deuteron → <code>S_12, L·S, τ₁·τ₂</code> → OBEP/Chiral EFT → Gaya 3N. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gambarkan ulang peta tiga zona jarak beserta boson dominannya. 2. Hubungkan tiap operator (<code>σ, S_12, L·S, τ</code>) dengan bukti eksperimen utamanya. 3. Pastikan tak ada satu pun bukti eksperimen yang terlewat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh sintesis cepat: <code>Q_d = +0,286 fm²</code> → campuran <code>³S₁–³D₁</code> → gaya tensor <code>S_12</code> → pertukaran pion pseudoskalar (OPEP)! Latihan: bukti mana yang membuktikan inti tolak keras? Jawaban: <code>δ(¹S₀)</code> berubah tanda di ~250 MeV.</p>
   <h4>Batas Cakupan</h4><p>Menyatukan peta konsep Buku 45 tanpa memperkenalkan teori baru.</p>
@@ -1268,12 +1352,13 @@
   <h4>Kesalahan umum</h4><p>Menghafal daftar operator terpisah tanpa mengaitkannya pada bukti eksperimennya.</p>
 </details>
 
-<h3>B. Lembar Referensi Cepat Konstanta dan Observabel Kunci</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>B. Lembar Referensi Cepat Konstanta dan Observabel Kunci</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah lembar Referensi Cepat Konstanta dan Observabel Kunci.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan rekapitulasi terverifikasi seluruh angka referensi utama gaya nukleon-nukleon.</p>
   <h4>Poin bahasan</h4><p>Daftar angka kunci Buku 45: <code>ℏc = 197,3 MeV·fm</code>, <code>m_π ≈ 138 MeV/c²</code> (<code>R_π = 1,43 fm</code>), <code>B_d = 2,224 MeV</code>, <code>J^π = 1⁺</code>, <code>μ_d = 0,857 μ_N</code>, <code>Q_d = +0,286 fm²</code>, <code>P_D ≈ 4%</code>, <code>a_t = +5,42 fm</code>, <code>a_s = −23,7 fm</code>.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Faktor konversi radial</strong>: <code>2μ_red / ℏ² = m_N / (ℏc)² ≈ 0,02412 MeV⁻¹·fm⁻²</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Faktor konversi radial</strong>: <code>2μ_red / ℏ² = m_N / (ℏc)² ≈ 0,02412 MeV⁻¹·fm⁻²</code>. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan lembar ringkas ini saat menyelesaikan latihan numerik. 2. Periksa satuan setiap konstanta (MeV, fm, fm², barn). 3. Selalu catat konvensi <code>τ₁·τ₂</code> dan <code>f_π²/(4π) ≈ 0,075</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Uji konsistensi cepat: <code>1/κ = 1/√(0,02412 × 2,224) = 4,31 fm</code>; <code>σ_np(0) ≈ π(23,7² + 3×5,42²) ≈ 20,4 barn</code>. Latihan: berapa nilai <code>m_ω</code> dan jangkauan Comptonnya? Jawaban: <code>783 MeV/c²</code> dan <code>0,25 fm</code>.</p>
   <h4>Batas Cakupan</h4><p>Menyajikan lembar rujukan angka terverifikasi tanpa menambah parameter baru.</p>
@@ -1281,12 +1366,13 @@
   <h4>Kesalahan umum</h4><p>Menggunakan massa proton tunggal alih-alih massa tereduksi <code>m_N / 2</code> dalam perhitungan deuteron.</p>
 </details>
 
-<h3>C. Lima Alasan Mengapa Buku Ini Berhenti Sebelum QCD Fundamental</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>C. Lima Alasan Mengapa Buku Ini Berhenti Sebelum QCD Fundamental</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah lima Alasan Mengapa Buku Ini Berhenti Sebelum QCD Fundamental.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan batas yang sehat antara model efektif nukleon-meson dan teori fundamental kuark-gluon.</p>
   <h4>Poin bahasan</h4><p>Kelima alasan tersebut: (1) pemisahan skala energi (MeV vs GeV), (2) efektivitas luar biasa nukleon-pion sebagai derajat kebebasan, (3) sifat non-perturbatif QCD di energi rendah, (4) kesesuaian kurikulum fisika nuklir dasar, dan (5) kesiapan konsep menuju metode inti banyak-benda.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Transisi disiplin</strong>: Gaya NN efektif (Buku 45) → cabang Fisika Partikel (QCD) atau Struktur Inti lanjut.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Transisi disiplin</strong>: Gaya NN efektif (Buku 45) → cabang Fisika Partikel (QCD) atau Struktur Inti lanjut. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami kapan derajat kebebasan kuark-gluon menjadi wajib (<code>E ≳ 1 GeV</code>). 2. Gunakan EFT kiral sebagai jembatan paling bersih di antara keduanya. 3. Melangkah ke topik lanjutan dengan kesadaran batas model.</p>
   <h4>Contoh &amp; latihan</h4><p>Bahkan di era superkomputer modern, menghitung sifat <code>²⁰⁸Pb</code> langsung dari kuark-gluon di kisi QCD masih jauh di luar jangkauan — potensial NN+3N tetap mutlak diperlukan. Latihan: cabang mana yang membahas konfinemen warna dan gluon? Jawaban: Fisika Partikel.</p>
   <h4>Batas Cakupan</h4><p>Menutup secara simetris janji batas cakupan di Bab 1F.</p>
@@ -1294,9 +1380,10 @@
   <h4>Kesalahan umum</h4><p>Mengira model efektif tak berguna hanya karena ada teori lebih fundamental di skala energi jauh lebih tinggi.</p>
 </details>
 
-<h3>D. Daftar Pustaka dan Panduan Bacaan Lanjutan</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>D. Daftar Pustaka dan Panduan Bacaan Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah daftar Pustaka dan Panduan Bacaan Lanjutan.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menautkan kembali lima sumber primer yang dirujuk di sepanjang buku dengan rekomendasi bacaan lanjutan.</p>
   <h4>Poin bahasan</h4><p>Kelima sumber utama mencakup makalah klasik Yukawa (1935), buku teks standar Krane (1988), tinjauan modern Epelbaum, Hammer, &amp; Meißner (2009), tinjauan EFT kiral Machleidt &amp; Entem (2011), serta tinjauan historis-teoritis Bethe &amp; Bacher (1936).</p>
   <h4>Definisi &amp; notasi</h4><p><strong>Rujukan utama</strong>: <em>Rev. Mod. Phys.</em> 81, 1773 (2009) &amp; <em>Phys. Rep.</em> 503, 1 (2011).</p>
@@ -1307,12 +1394,13 @@
   <h4>Kesalahan umum</h4><p>Mengutip rumus OPEP tanpa menyebutkan konvensi kopling <code>f_π</code> vs <code>g_πNN</code>.</p>
 </details>
 
-<h3>E. Kuis Refleksi Akhir 5 Pertanyaan Cepat</h3>
-<details>
-<summary>Brief subbab</summary>
+  <details>
+  <summary><h3>E. Kuis Refleksi Akhir 5 Pertanyaan Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus bahasan subbab ini ialah kuis Refleksi Akhir 5 Pertanyaan Cepat.</p>
+  <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan lima pertanyaan evaluasi diri menyeluruh sebelum pembaca melanjutkan ke topik berikutnya.</p>
   <h4>Poin bahasan</h4><p>Lima pertanyaan mencakup: (1) hubungan massa pion dan jangkauan 1,43 fm, (2) mengapa hanya <code>n-p</code> yang terikat, (3) bukti utama gaya tensor, (4) perubahan tanda <code>δ(¹S₀)</code> di 250 MeV, dan (5) alasan gaya 3N diperlukan pada <code>³H/⁴He</code>.</p>
-  <h4>Definisi &amp; notasi</h4><p><strong>Evaluasi mandiri</strong>: target penguasaan 5/5.</p>
+  <h4>Definisi &amp; notasi</h4><p><strong>Evaluasi mandiri</strong>: target penguasaan 5/5. (Krane, 1988)</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Jawab kelima pertanyaan tanpa membuka catatan. 2. Cocokkan dengan kunci ringkas di bawah. 3. Ulangi bab terkait bila ada konsep yang ragu.</p>
   <h4>Contoh &amp; latihan</h4><p>Kunci cepat: (1) <strong><code>R = ℏc / m_π c² = 197,3 / 138 = 1,43 fm</code></strong>; (2) <strong>Pauli melarang <code>³S₁</code> bagi <code>pp/nn</code>, sedangkan <code>¹S₀</code> tak terikat</strong>; (3) <strong><code>Q_d = +0,286 fm²</code> &amp; <code>P_D ≈ 4%</code></strong>; (4) <strong>keberadaan inti tolak keras di <code>r &lt; 0,5 fm</code></strong>; (5) <strong>gaya 2N murni selalu kurang mengikat <code>³H</code> (~0,5–0,9 MeV) dan <code>⁴He</code> (~2–4 MeV)</strong>.</p>
   <h4>Batas Cakupan</h4><p>Mencakup lima pertanyaan evaluasi mandiri lintas bab Buku 45.</p>
