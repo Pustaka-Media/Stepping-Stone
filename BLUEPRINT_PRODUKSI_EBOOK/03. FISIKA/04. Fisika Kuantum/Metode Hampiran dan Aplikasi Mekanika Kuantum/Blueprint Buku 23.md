@@ -497,7 +497,7 @@
   <h4>Poin bahasan</h4><p>Bentuk dua lobus simetris di kiri dan kanan pusat pita $\tilde{\nu}_0$; lokasi puncak cabang R dan P yang sangat dekat dengan $J_{\max} = \sqrt{k_B T/(2hc\tilde{B})} - 1/2$; aplikasi termometri gas non-kontak.</p>
   <h4>Definisi &amp; notasi</h4><p>$T \approx \frac{2hc\tilde{B}}{k_B}\left(J_{\max} + \frac{1}{2}\right)^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi nomor garis paling intens pada cabang R; substitusi ke rumus suhu; bandingkan estimasi suhu dari cabang P dan R untuk memeriksa kesetimbangan termal lokal [S-1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada spektrum IR CO, puncak intensitas cabang R muncul di $R(7)$ ($J_{\max}=7$), memberi $T \approx 2(1{,}4388\text{ cm}\cdot\text{K})(1{,}922\text{ cm}^{-1})(7{,}5)^2 = 311\text{ K}$. Latihan: Jika puncak cabang R HCl ($	ilde{B} = 10{,}44\text{ cm}^{-1}$) berada pada $R(3)$, estimasikan suhu gas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada spektrum IR CO, puncak intensitas cabang R muncul di $R(7)$ ($J_{\max}=7$), memberi $T \approx 2(1{,}4388\text{ cm}\cdot\text{K})(1{,}922\text{ cm}^{-1})(7{,}5)^2 = 311\text{ K}$. Latihan: Jika puncak cabang R HCl ($\tilde{B} = 10{,}44\text{ cm}^{-1}$) berada pada $R(3)$, estimasikan suhu gas.</p>
   <h4>Batas Cakupan</h4><p>Hanya akurat bila sampel optis tipis (tanpa kejenuhan absorpsi) dan berada dalam kesetimbangan termal.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Subbab 2E dan 7D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan indeks $m$ atau frekuensi mutlak puncak alih-alih bilangan kuantum tingkat awal $J_{\max}$ saat menghitung suhu.</p>
@@ -637,7 +637,7 @@
   <h4>Poin bahasan</h4><p>Perubahan polarisabilitas terhadap koordinat ikatan; aturan seleksi $\Delta v = \pm 1$ dan $\Delta J = 0, \pm 2$ (cabang O: $-2$, Q: $0$, S: $+2$); mengapa N$_2$ dan O$_2$ aktif Raman walau tidak aktif IR; prinsip saling eksklusif pada molekul bersimetri pusat.</p>
   <h4>Definisi &amp; notasi</h4><p>$\tilde{\nu}_S(J) = \tilde{\nu}_0 + 4\tilde{B}\left(J + \frac{3}{2}\right)$; $\tilde{\nu}_O(J) = \tilde{\nu}_0 - 4\tilde{B}\left(J - \frac{1}{2}\right)$ ($J \ge 2$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan perubahan momen dipol dan perubahan polarisabilitas selama getaran regangan molekul homonuklir; hitung rasio intensitas anti-Stokes terhadap Stokes $\propto e^{-hc\tilde{\nu}_0/k_B T}$ [S-1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada N$_2$ ($	ilde{\nu}_0 = 2331\text{ cm}^{-1}$) pada $T = 300\text{ K}$, rasio populasi anti-Stokes terhadap Stokes adalah $e^{-2331/208{,}5} \approx 1{,}4\times 10^{-5}$. Latihan: Jelaskan secara kualitatif mengapa garis Stokes jauh lebih kuat daripada anti-Stokes pada suhu ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada N$_2$ ($\tilde{\nu}_0 = 2331\text{ cm}^{-1}$) pada $T = 300\text{ K}$, rasio populasi anti-Stokes terhadap Stokes adalah $e^{-2331/208{,}5} \approx 1{,}4\times 10^{-5}$. Latihan: Jelaskan secara kualitatif mengapa garis Stokes jauh lebih kuat daripada anti-Stokes pada suhu ruang.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas diatomik; analisis simetri teori grup untuk molekul poliatomik berada di ranah Fisika Molekul.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Subbab 5D dan 9C.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan hamburan Raman adalah absorpsi foton diikuti emisi foton kedua melalui keadaan nyata; sebenarnya merupakan hamburan melalui keadaan virtual.</p>
@@ -790,7 +790,7 @@
   <h4>Poin bahasan</h4><p>Hanya fraksi $k_B T / E_F$ elektron di sekitar permukaan Fermi yang dapat tereksitasi secara termal; hukum Wiedemann-Franz; keterbatasan utama: tidak menjelaskan tanda positif koefisien Hall beberapa logam.</p>
   <h4>Definisi &amp; notasi</h4><p>$C_{V,e} = \frac{\pi^2}{2} n k_B \left(\frac{T}{T_F}\right) = \gamma T$; $\sigma = \frac{n e^2 \tau}{m_e}$; bilangan Lorenz $L = \frac{\kappa}{\sigma T} = \frac{\pi^2}{3}\left(\frac{k_B}{e}\right)^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi $\gamma$ dalam satuan $\text{mJ/(mol}\cdot\text{K}^2)$ untuk logam monovalen; bandingkan dengan kontribusi fonon $\beta T^3$ pada suhu rendah [S-11].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $T = 300\text{ K}$, $T/T_F \approx 0{,}0037$ untuk Cu, sehingga panas jenis elektronik hanya sekitar $0{,}6\%$ dari prediksi klasik $\frac{3}{2}R$, menyelesaikan paradoks kapasitas panas logam. Latihan: Hitung waktu relaksasi $\tau$ dan lintasan bebas rata-rata $\ell = v_F\tau$ untuk Cu ($\sigma = 5{,}96\times 10^7\text{ S/m}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $T = 300\text{ K}$, $T/T_F \approx 0{,}0037$ untuk Cu, sehingga panas jenis elektronik hanya sekitar $1{,}2\%$ dari prediksi klasik $\frac{3}{2}R$, menyelesaikan paradoks kapasitas panas logam. Latihan: Hitung waktu relaksasi $\tau$ dan lintasan bebas rata-rata $\ell = v_F\tau$ untuk Cu ($\sigma = 5{,}96\times 10^7\text{ S/m}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan transport Boltzmann secara formal.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Subbab 11B dan 11C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh elektron konduksi logam berpartisipasi menyerap kalor sebesar $\frac{3}{2}k_B$ per elektron pada suhu ruang.</p>
@@ -954,7 +954,7 @@
 <summary><h2>Bab 14: Model Kronig-Penney untuk Potensial Periodik Satu Dimensi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyelesaikan secara analitik sebuah potensial periodik sumur-penghalang persegi guna memperlihatkan secara gamblang kemunculan pita energi dan celah pita terlarang.</p>
   <details>
-  <summary><h3>A. Formulasi potensial periodik persegi dan syarat kontinuinitas sel</h3></summary>
+  <summary><h3>A. Formulasi potensial periodik persegi dan syarat kontinuitas sel</h3></summary>
   <p><strong>Catatan:</strong> Menetapkan masalah nilai batas pada satu sel primitif berperiode $a = w + b$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menuliskan fungsi gelombang umum di daerah sumur dan penghalang serta menerapkan syarat Bloch pada batas sel [S-6, S-10].</p>
@@ -1150,7 +1150,7 @@
   <p><strong>Catatan:</strong> Mengapa keadaan menumpuk padat di dasar dan puncak pita.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menurunkan rapat keadaan $g(E)$ rantai 1D dan menunjukkan kemunculan divergensi pada tepi pita [S-8].</p>
-  <h4>Poin bahasan</h4><p>Definisi $g(E) = \frac{2}{2\pi}\left|\frac{dE}{dk}\right|^{-1}$ (termasuk spin, faktor $2$ karena $\pm k$); rumus eksplisit $g(E) = \frac{1}{\pi a \sqrt{4t^2 - (E - E_0)^2}}$; puncak tajam di $E = E_0 \pm 2t$ (singularitas van Hove 1D).</p>
+  <h4>Poin bahasan</h4><p>Definisi $g(E) = \frac{2}{2\pi}\left|\frac{dE}{dk}\right|^{-1}$ (termasuk spin, faktor $2$ karena $\pm k$); rumus eksplisit $g(E) = \frac{2}{\pi a \sqrt{4t^2 - (E - E_0)^2}}$; puncak tajam di $E = E_0 \pm 2t$ (singularitas van Hove 1D).</p>
   <h4>Definisi &amp; notasi</h4><p>$g(E) = \frac{2}{\pi a \sqrt{4t^2 - (E - E_0)^2}}$ (per panjang $a$, termasuk spin 2 dan $\pm k$) [S-8].</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan $\sin(ka) = \sqrt{1 - \cos^2(ka)} = \sqrt{1 - ((E-E_0)/(2t))^2}$ dalam $g(E) = \frac{2}{\pi}\left|\frac{dk}{dE}\right|$; verifikasi integral $\int_{E_0-2t}^{E_0+2t} g(E)\,dE = 2/a$ [S-8].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pusat pita ($E = E_0$), rapat keadaan mencapai minimum sebesar $\frac{1}{\pi a t}$ (per sel, termasuk spin), sedangkan di dekat tepi pita ($E = E_0 \pm 1{,}9t$), nilainya melonjak tajam. Latihan: Tunjukkan secara analitik bahwa luas di bawah kurva $g(E)$ tepat sama dengan $2$ elektron per atom.</p>
@@ -1362,7 +1362,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara konseptual mekanisme isolator Mott akibat tolakan Coulomb di-situs $U$ yang lebih besar dari lebar pita $W$ [S-12].</p>
   <h4>Poin bahasan</h4><p>Batasan model elektron independen; model Hubbard: kompetisi antara energi kinetik delokalisasi ($t$, lebar pita $W$) dan tolakan Coulomb di satu atom ($U$); ketika $U \gg W$, elektron terlokalisasi meski pita setengah penuh (contoh: NiO, CoO).</p>
   <h4>Definisi &amp; notasi</h4><p>Hamiltonian Hubbard: $H = -t\sum_{\langle i,j\rangle,\sigma}(c_{i,\sigma}^\dagger c_{j,\sigma} + \text{h.c.}) + U\sum_i n_{i\uparrow} n_{i\downarrow}$; kriteria transisi Mott $U/W \sim 1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan estimasi energi energi delokalisasi ($\sim -t$) dengan penalti energi penggandaan okupansi satu situs ($\sim +U$) pada pengisian satu elektron per atom [S-12].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan estimasi energi delokalisasi ($\sim -t$) dengan penalti energi penggandaan okupansi satu situs ($\sim +U$) pada pengisian satu elektron per atom [S-12].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Teori pita sederhana memprediksi NiO (kulit $3d$ terisi sebagian) adalah logam, tetapi eksperimen menunjukkan ia isolator dengan celah optik $\approx 4\text{ eV}$ akibat korelasi elektron kuat. Latihan: Mengapa material bersistem pita-$s$ lebar seperti Na jarang mengalami efek isolator Mott?</p>
   <h4>Batas Cakupan</h4><p>Hanya pengantar batas teori pita satu-elektron; tidak memecahkan model Hubbard atau DMFT.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Subbab 16F dan 19A.</p>
