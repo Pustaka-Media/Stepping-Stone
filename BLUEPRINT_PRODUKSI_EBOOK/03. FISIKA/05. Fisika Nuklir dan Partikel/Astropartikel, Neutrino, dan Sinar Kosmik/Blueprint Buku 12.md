@@ -3278,7 +3278,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Program Short-Baseline Neutrino (SBN: SBND, MicroBooNE, ICARUS) di Fermilab dirancang khusus menggunakan tiga detektor teknologi LArTPC identik pada jarak berbeda untuk menutup tuntas misteri LSND/MiniBooNE! Latihan: sebutkan perbedaan utama bukti SNO vs bukti MiniBooNE.</p>
+  <p>Program Short-Baseline Neutrino (SBN) di Fermilab menggunakan tiga detektor teknologi LArTPC identik pada jarak <em>baseline</em> berbeda dari target Booster Neutrino Beam—SBND (~110 m), MicroBooNE (~470 m), dan ICARUS (~600 m)—untuk menutup tuntas misteri LSND/MiniBooNE! Latihan: sebutkan perbedaan utama bukti SNO vs bukti MiniBooNE.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menambahkan klaim spekulatif di luar data terverifikasi.</p>
@@ -4027,7 +4027,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <ol>
 
-    <li>Tutup pembahasan contoh Bab 16A–16B lalu kerjakan ulang dari awal.</li>
+    <li>Tutup pembahasan contoh Bab 15A–15B lalu kerjakan ulang dari awal.</li>
 
     <li>Bandingkan hasil hitung terhadap verifikasi Python Bab 10B.</li>
 
@@ -4584,7 +4584,7 @@
 
     <li>Gunakan skrip verifikasi Python Bab 10B saat menyusun grafik buku.</li>
 
-    <li>Lanjutkan eksplorasi ke Blueprint Buku 13 (*Neutrino Matahari dan Neutrino Reaktor*).</li>
+    <li>Lanjutkan eksplorasi ke Blueprint Buku 13 (<em>Neutrino Matahari dan Neutrino Reaktor</em>).</li>
 
   </ol>
 
