@@ -1,5653 +1,1284 @@
-<h1>Model Tetes Cair: Formula Massa Bethe-Weizsäcker</h1>
-
+<h1>Blueprint Buku 42: Model Tetes Cair: Formula Massa Bethe-Weizsäcker</h1>
+<p><strong>Catatan:</strong> Cetak biru produksi buku teks sarjana fisika nuklir mengenai Model Tetes Cair (Liquid Drop Model) dan Formula Massa Semi-Empiris Bethe-Weizsäcker: suku volume, permukaan, Coulomb, asimetri, pasangan, lembah kestabilan beta, energi pemisahan nukleon, serta mekanisme fisi nuklir via deformasi. TIDAK membahas model shell (dibahas di Buku 43 Fisika Nuklir dan Partikel).</p>
 <h2>Daftar Bab Buku 42</h2>
-
-<p><strong>Batas Cakupan:</strong> Volum; surface; Coulomb; asymmetry; pairing terms; liquid drop model; fisi nuklir via deformasi. TIDAK membahas model shell (dibahas di Buku 43 (Fisika Nuklir dan Partikel))</p>
-
+<ol>
+  <li>Bab 1: Kerapatan Nuklir dan Analogi Tetes Cair (6 subbab)</li>
+  <li>Bab 2: Suku Volume ($a_v A$) (5 subbab)</li>
+  <li>Bab 3: Suku Permukaan ($-a_s A^{2/3}$) (5 subbab)</li>
+  <li>Bab 4: Suku Coulomb ($-a_c Z(Z-1)/A^{1/3}$) (5 subbab)</li>
+  <li>Bab 5: Suku Asimetri ($-a_a (A-2Z)^2/A$) (5 subbab)</li>
+  <li>Bab 6: Suku Pasangan ($\delta(A,Z)$) (5 subbab)</li>
+  <li>Bab 7: Lembah Kestabilan Beta dan Parabola Isobar (5 subbab)</li>
+  <li>Bab 8: Energi Pemisahan Nukleon dan Evaluasi Akurasi SEMF (5 subbab)</li>
+  <li>Bab 9: Pengukuran Massa Presisi dan Evaluasi Tabel AME (5 subbab)</li>
+  <li>Bab 10: Komputasi Numerik dan Studi Kasus Massa SEMF (5 subbab)</li>
+  <li>Bab 11: Ekspansi Permukaan dan Deformasi Tetes Cair (5 subbab)</li>
+  <li>Bab 12: Teori Fisi Bohr-Wheeler dan Parameter Fisibilitas (5 subbab)</li>
+  <li>Bab 13: Energetika dan Dinamika Fragmen Fisi (5 subbab)</li>
+  <li>Bab 14: Getaran Klasik Tetes Cair (Ringkasan Fenomenologis) (5 subbab)</li>
+  <li>Bab 15: Ekstensi Model Tetes Cair: Droplet Model dan Kulit Neutron (5 subbab)</li>
+  <li>Bab 16: Kesalahan Umum dan Miskonsepsi Model Tetes Cair (5 subbab)</li>
+  <li>Bab 17: Latihan Komprehensif dan Soal Analitis Terpadu (5 subbab)</li>
+  <li>Bab 18: Sintesis dan Transisi ke Model Shell (Buku 43) (5 subbab)</li>
+</ol>
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li><strong>[S1]</strong> Krane, K. S. (1987). <em>Introductory Nuclear Physics</em> (3rd ed.). John Wiley &amp; Sons. ISBN 978-0-471-80553-3.</li>
+  <li><strong>[S2]</strong> Bertulani, C. A. (2007). <em>Nuclear Physics in a Nutshell</em>. Princeton University Press. ISBN 978-0-691-12505-3.</li>
+  <li><strong>[S3]</strong> Ring, P., &amp; Schuck, P. (2004). <em>The Nuclear Many-Body Problem</em>. Springer. ISBN 978-3-540-21206-5.</li>
+</ul>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Kerapatan Nuklir dan Analogi Tetes Cair</h2></summary>
+<p><strong>Catatan:</strong> Sifat saturasi gaya inti, kerapatan konstan, dan dasar analogi makroskopik tetes cairan.</p>
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Jari-Jari Nuklir dan Hukum $R = r_0 A^{1/3}$</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jari-jari dan volume inti dari jumlah nukleon $A$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Eksperimen hamburan elektron menunjukkan volume inti sebanding dengan $A$ dan rapat nukleon hampir konstan [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung jari-jari dan volume inti dari jumlah nukleon $A$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$R$: jari-jari inti (fm); $r_0\approx 1,2\text{--}1,25$ fm; $A=Z+N$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>$V=\frac{4}{3}\pi R^3 = \frac{4}{3}\pi r_0^3 A$, sehingga rapat $\rho_0\approx 0,17$ nukleon/fm$^3$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{56}$Fe ($A=56$, $r_0=1,2$ fm), $R=1,2\times 56^{1/3}=4,59$ fm. Latihan: hitung $R$ untuk $^{208}$Pb ($A=208$); jawaban: $7,11$ fm.</p>
+  <h4>Batas Cakupan</h4><p>Model jari-jari seragam; tidak membahas halo neutron.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat suku volume dan Coulomb (Bab 2 dan 4).</p>
+  <h4>Kesalahan umum</h4><p>Mengira jari-jari inti bertambah linier dengan $A$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Massa Atom, Satuan Massa Atom (u), dan Defek Massa</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi defek massa menjadi energi ikat dalam MeV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Energi ikat muncul karena massa inti lebih kecil daripada jumlah massa proton dan neutron penyusunnya [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengonversi defek massa menjadi energi ikat dalam MeV. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$1\text{ u}=931,494$ MeV/$c^2$; $m_p=1,007276$ u; $m_n=1,008665$ u; $m_e=0,000549$ u.</p>
+  <h4>Rumus &amp; prosedur</h4><p>$B(Z,A)=[Z m_H + N m_n - M(Z,A)]c^2$ memakai massa atom netral [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Deuteron ($M=2,014102$ u): $\Delta m=1,007825+1,008665-2,014102=0,002388$ u, sehingga $B=2,224$ MeV. Latihan: hitung $B/A$ deuteron; jawaban: $1,112$ MeV/nukleon.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi energi ikat elektron skala eV.</p>
+  <h4>Keterkaitan</h4><p>Dipakai di seluruh bab formula massa.</p>
+  <h4>Kesalahan umum</h4><p>Mencampurkan massa inti telanjang dengan massa atom netral.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Saturasi Gaya Nuklir Jangka Pendek</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa tiap nukleon hanya berinteraksi kuat dengan tetangga terdekat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Berbeda dari gaya Coulomb jangka panjang, gaya nuklir kuat meluruh dalam jangkauan $\sim 2$ fm sehingga $B/A$ relatif datar $\approx 8$ MeV [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan mengapa tiap nukleon hanya berinteraksi kuat dengan tetangga terdekat. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Jangkauan interaksi $\sim 1,4$ fm (pion); bilangan koordinasi lokal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan energi potensial total $N$-benda interaksi penuh ($\propto A^2$) vs tersaturasi ($\propto A$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=100$, pasangan total $\binom{100}{2}=4950$, namun karena saturasi setiap nukleon hanya berikatan dengan ~12 tetangga terdekat. Latihan: mengapa inti berat tidak runtuh menjadi satu titik?; jawaban: inti tolak keras (hard core) pada $r<0,5$ fm.</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan fenomologis tanpa potensi QCD.</p>
+  <h4>Keterkaitan</h4><p>Dasar langsung suku volume Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gaya kuat tumbuh tak terbatas terhadap $A$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Analogi Tegangan Permukaan dan Ketidakmampatan</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan sifat makroskopik tetes cairan klasik ke materi nuklir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Sifat kerapatan konstan, energi ikat per nukleon konstan, dan energi permukaan sebanding $A^{2/3}$ sejajar dengan tetes air [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memetakan sifat makroskopik tetes cairan klasik ke materi nuklir. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\gamma_s$: tegangan permukaan efektif (MeV/fm$^2$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungkan luas permukaan $4\pi R^2$ dengan pengurangan ikatan nukleon tepi [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=208$, rasio nukleon permukaan $\propto A^{-1/3}=0,169$; untuk $A=27$, $A^{-1/3}=0,333$ (dua kali lebih dominan). Latihan: mengapa inti ringan mempunyai $B/A$ lebih rendah dari besi?; jawaban: fraksi nukleon permukaan jauh lebih besar.</p>
+  <h4>Batas Cakupan</h4><p>Analogi berhenti pada fenomena kuantum shell (Buku 43).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan suku permukaan Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tetes inti memiliki batas tajam sempurna tanpa ketebalan kulit.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Kurva Energi Ikat per Nukleon ($B/A$)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan puncak kestabilan sekitar $A\approx 56\text{--}62$ dan konsekuensinya bagi fusi/fisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Kurva $B/A$ naik tajam di inti ringan, mencapai puncak $\approx 8,8$ MeV di $^{62}$Ni/$^{56}$Fe, lalu turun perlahan ke $\approx 7,6$ MeV di $^{238}$U [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memetakan puncak kestabilan sekitar $A\approx 56\text{--}62$ dan konsekuensinya bagi fusi/fisi. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B/A$: energi ikat per nukleon (MeV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan selisih $B/A$ untuk memperkirakan pelepasan energi per nukleon pada fusi vs fisi [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada fisi $^{235}$U ($B/A\approx 7,6$ MeV) menjadi dua fragmen ($B/A\approx 8,5$ MeV), energi dilepas $\approx 235\times 0,9\approx 211$ MeV. Latihan: mengapa fusi dua inti besi bersifat endotermik?; jawaban: karena produk di atas $A=62$ memiliki $B/A$ lebih kecil.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada tren makroskopik halus.</p>
+  <h4>Keterkaitan</h4><p>Landasan visual seluruh buku.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan lokal $^{4}$He, $^{12}$C, $^{16}$O.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>F. Ringkasan Formula Massa Semi-Empiris (SEMF)</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan lima suku Bethe-Weizsäcker dan arti fisis masing-masing.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Formula $B(Z,A)=a_v A - a_s A^{2/3} - a_c \frac{Z(Z-1)}{A^{1/3}} - a_a \frac{(A-2Z)^2}{A} + \delta(A,Z)$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menuliskan lima suku Bethe-Weizsäcker dan arti fisis masing-masing. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$a_v, a_s, a_c, a_a, a_p$: konstanta empiris (MeV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan set parameter standar Rohlf/Krane: $a_v=15,5$, $a_s=16,8$, $a_c=0,72$, $a_a=23$, $a_p=34$ MeV ($A^{-3/4}$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung $B/A$ aproksimasi $^{56}$Fe ($Z=26, A=56$): $868-246-75-1,1+1,7\approx 492$ MeV ($8,79$ MeV/nukleon). Latihan: sebutkan suku yang selalu positif pada inti stabil; jawaban: hanya suku volume $a_v A$ (dan suku pairing untuk genap-genap).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas suku koreksi shell Strutinsky.</p>
+  <h4>Keterkaitan</h4><p>Peta bab 2 sampai bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan set konstanta berbeda-beda dalam satu perhitungan.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar surface". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 2: Pertanyaan terbuka seputar surface</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian surface dan kedudukannya dalam bab ini; Mekanisme surface langkah demi langkah; Bukti, data, dan contoh pendukung surface; Batas keabsahan dan kegagalan model surface. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar surface sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Suku Volume ($a_v A$)</h2></summary>
+<p><strong>Catatan:</strong> Energi ikat curah proporsional jumlah nukleon dan batas materi nuklir tak hingga.</p>
   <details>
-  <summary><h3>A. Pengertian surface dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Asal Fisis Suku Volume dan Saturasi</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan ketergantungan linier $B_v = a_v A$ dari gaya nuklir jangka pendek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian pertanyaan terbuka seputar surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian surface dalam pertanyaan terbuka seputar surface</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar surface dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme surface langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, surface meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar surface. Ke depan, hasilnya diteruskan ke "Mekanisme surface langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Setiap nukleon di bagian dalam merasakan jumlah tetangga tetap [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menurunkan ketergantungan linier $B_v = a_v A$ dari gaya nuklir jangka pendek. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_v=a_v A$; $a_v\approx 15,5\text{--}15,8$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kontribusi $a_v$ pada materi nuklir simetris tak hingga ($A\to\infty, N=Z$, tanpa Coulomb) [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{120}$Sn ($A=120$, $a_v=15,5$ MeV), $B_v=1860$ MeV. Latihan: berapa $B_v$ untuk $^{238}$U?; jawaban: $3689$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Model materi nuklir ideal.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan terhadap $a_s$ di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $a_v=8$ MeV (itu nilai bersih setelah dikurangi suku lain).</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme surface langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Perbedaan $a_v\approx 15,5$ MeV vs $B/A\approx 8$ MeV</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi pengurangan energi curah akibat permukaan, Coulomb, dan asimetri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian pertanyaan terbuka seputar surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme surface langkah demi langkah dalam pertanyaan terbuka seputar surface</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti surface sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur surface diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi surface pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus surface dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada surface, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data surface yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang surface dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian surface dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian surface dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil surface sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada surface rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar surface. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Energi curah tereduksi hampir separuh pada inti berat oleh gaya tolak Coulomb dan asimetri [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengkuantifikasi pengurangan energi curah akibat permukaan, Coulomb, dan asimetri. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta(B/A)=a_v - B/A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rinci persen reduksi tiap suku pada $^{238}$U [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{238}$U ($a_v=15,5$): permukaan $-4,37$, Coulomb $-6,58$, asimetri $-1,62$, sisa $\sim 7,6$? Cek: dengan koreksi $a_c=0,72$: $0,72\times 92\times 91/6,20=972$ MeV ($4,08$/nukleon), asimetri $23\times 54^2/238=282$ ($1,18$/nukleon), permukaan $16,8\times 38,4/238=2,71$/nukleon; $15,5-2,71-4,08-1,18=7,53$ MeV/nukleon! Latihan: suku reduksi mana terbesar di $^{238}$U?; jawaban: suku Coulomb.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada inti berat stabil.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 2–5.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengira $a_v$ adalah energi ikat total per nukleon.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung surface</h3></summary>
-
+  <summary><h3>C. Hubungan $a_v$ dengan Gas Fermi Nukleon</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung energi kinetik Fermi rata-rata materi nuklir simetris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian pertanyaan terbuka seputar surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar surface</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung surface pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar surface. Ruang subbab sebelumnya ("Mekanisme surface langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme surface langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar surface dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Energi ikat curah merupakan selisih antara potensial tarik kuat (~$-39$ MeV) dan energi kinetik Fermi positif (~$+23$ MeV) [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung energi kinetik Fermi rata-rata materi nuklir simetris. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$E_F\approx 38$ MeV; $\langle T\rangle=\frac{3}{5}E_F\approx 22,8$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi potensi efektif per nukleon $\langle V\rangle = -(a_v+\langle T\rangle)$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $a_v=15,7$ MeV dan $\langle T\rangle=22,8$ MeV, potensi efektif $\approx -38,5$ MeV. Latihan: berapa energi kinetik Fermi rata-rata bila $E_F=33$ MeV?; jawaban: $19,8$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada gambaran rata-rata gas Fermi.</p>
+  <h4>Keterkaitan</h4><p>Relevan dengan suku asimetri Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan energi kinetik nol-titik Pauli.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model surface</h3></summary>
-
+  <summary><h3>D. Kompresibilitas Materi Nuklir ($K_\infty$)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan kekakuan tetes cairan inti terhadap perubahan rapat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian pertanyaan terbuka seputar surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar surface</li>
-    <li>Pokok kegagalan model surface pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung surface") dan subbab berikutnya ("Pertanyaan terbuka terkait surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar surface dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Modulus kompresi $K_\infty=9\rho_0^2\frac{d^2(E/A)}{d\rho^2}\approx 230\text{--}250$ MeV [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mendefinisikan kekakuan tetes cairan inti terhadap perubahan rapat. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$K_\infty$: kompresibilitas materi nuklir (MeV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan perubahan energi saat kerapatan inti ditekan 10% [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Perubahan $\Delta(E/A)\approx \frac{K_\infty}{18}(\Delta\rho/\rho_0)^2$. Untuk $K_\infty=240$ MeV dan $\Delta\rho/\rho_0=0,1$, $\Delta(E/A)=0,13$ MeV. Latihan: jika $\Delta\rho/\rho_0=0,2$, berapa $\Delta(E/A)$?; jawaban: $0,53$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan konseptual tanpa EoS bintang neutron rinci.</p>
+  <h4>Keterkaitan</h4><p>Mendukung teori mode deformasi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tetes inti sangat mudah dimampatkan seperti gas ideal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait surface</h3></summary>
-
+  <summary><h3>E. Sensitivitas Fit Global terhadap Parameter $a_v$</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis korelasi kuat antara $a_v$ dan $a_s$ dalam pencocokan massa eksperimen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian pertanyaan terbuka seputar surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait surface dalam pertanyaan terbuka seputar surface</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar surface. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model surface") dan subbab berikutnya ("Sintesis sementara mengenai surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Perubahan kecil $a_v$ dapat dikompensasi perubahan $a_s$ pada rentang massa tertentu [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menganalisis korelasi kuat antara $a_v$ dan $a_s$ dalam pencocokan massa eksperimen. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio $a_s/a_v\approx 1,1\text{--}1,2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji dua set parameter standar (Krane vs Myers-Swiatecki) pada $^{16}$O dan $^{208}$Pb [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Selisih $a_v=15,5$ vs $15,8$ MeV menghasilkan beda $+62$ MeV pada $^{208}$Pb sebelum dikompensasi $a_s$. Latihan: mengapa kedua set tetap cocok di massa menengah?; jawaban: korelasi negatif antara koefisien volume dan permukaan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemahaman statistik fit.</p>
+  <h4>Keterkaitan</h4><p>Dasar evaluasi galat SEMF Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengutip satu angka $a_v$ seolah konstanta alam universal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai surface</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian pertanyaan terbuka seputar surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai surface dalam pertanyaan terbuka seputar surface</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar surface. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar surface untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan volum". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar surface dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 3: Contoh penerapan gagasan volum</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar volum; Mekanisme volum langkah demi langkah; Bukti, data, dan contoh pendukung volum; Batas keabsahan dan kegagalan model volum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan volum sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Suku Permukaan ($-a_s A^{2/3}$)</h2></summary>
+<p><strong>Catatan:</strong> Pengurangan energi ikat akibat ikatan nukleon yang tidak jenuh di permukaan inti.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar volum</h3></summary>
-
+  <summary><h3>A. Penurunan Ketergantungan $A^{2/3}$</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan luas permukaan bola $4\pi R^2$ ke suku $-a_s A^{2/3}$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan volum</li>
-    <li>Pokok hubungan dasar volum pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — volum — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan volum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan volum diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan volum. Ruang subbab berikutnya ("Mekanisme volum langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, volum meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan volum. Ke depan, hasilnya diteruskan ke "Mekanisme volum langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan volum dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada volum, kekeliruan khas pembaca adalah tertukar antara volum dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Nukleon tepi kehilangan sekitar separuh tetangga dibandingkan nukleon dalam [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghubungkan luas permukaan bola $4\pi R^2$ ke suku $-a_s A^{2/3}$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_s=-a_s A^{2/3}$; $a_s\approx 16,8\text{--}18,3$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung tegangan permukaan nuklir $\sigma_s=a_s/(4\pi r_0^2)$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $a_s=17,2$ MeV dan $r_0=1,2$ fm, $\sigma_s=17,2/(4\pi\times 1,44)=0,95$ MeV/fm$^2$. Latihan: hitung $B_s$ untuk $^{64}$Zn ($A=64$, $a_s=16,8$ MeV); jawaban: $-268,8$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Bola sempurna tanpa deformasi.</p>
+  <h4>Keterkaitan</h4><p>Dasar perubahan permukaan saat fisi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah memakai eksponen $A^{1/3}$ bukannya $A^{2/3}$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme volum langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Efek Tegangan Permukaan pada Penggabungan Dua Tetes</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung keuntungan energi permukaan ketika dua inti ringan bergabung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme volum langkah demi langkah dalam contoh penerapan gagasan volum</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan volum. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar volum") dan subbab berikutnya ("Bukti, data, dan contoh pendukung volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada volum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan volum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Penggabungan mengurangi luas permukaan total karena $(A_1+A_2)^{2/3} < A_1^{2/3}+A_2^{2/3}$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung keuntungan energi permukaan ketika dua inti ringan bergabung. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta B_s = a_s(A_1^{2/3}+A_2^{2/3}-A^{2/3})$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi keuntungan permukaan saat dua inti $A=100$ bergabung menjadi $A=200$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $a_s=16,8$ MeV: $2\times 100^{2/3}-200^{2/3}=43,09-34,20=8,89$; keuntungan $\Delta B_s=+149$ MeV. Latihan: apakah perubahan permukaan menguntungkan fisi atau fusi?; jawaban: menguntungkan fusi (melawan fisi).</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan gaya Coulomb untuk isolasi efek.</p>
+  <h4>Keterkaitan</h4><p>Dipakai menghitung parameter fisibilitas Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tegangan permukaan mendorong inti berat membelah diri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung volum</h3></summary>
-
+  <summary><h3>C. Ketebalan Kulit Nuklir vs Model Bola Tajam</h3></summary>
+  <p><strong>Catatan:</strong> Menilai batas aproksimasi distribusi rapat Fermi (Woods-Saxon).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok volum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan volum</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung volum pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — volum — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan volum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan volum. Ruang subbab sebelumnya ("Mekanisme volum langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme volum langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Profil rapat nyata meluruh dari 90% ke 10% dalam ketebalan kulit $t\approx 2,3$ fm [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menilai batas aproksimasi distribusi rapat Fermi (Woods-Saxon). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$a$: diffuseness parameter ($\approx 0,52$ fm); $t=4,4a$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketebalan kulit terhadap jari-jari $^{12}$C vs $^{208}$Pb [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio $t/R$ pada $^{12}$C ($R=2,7$ fm) adalah 0,85 (hampir seluruh inti adalah kulit!), sedangkan pada $^{208}$Pb ($R=7,1$ fm) hanya 0,32. Latihan: mengapa tetes cair kurang akurat untuk inti sangat ringan?; jawaban: porsi nukleon permukaan terlalu besar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan potensial Woods-Saxon.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan deviasi SEMF di $A<20$ (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan inti ringan seperti $^{4}$He punya bagian dalam curah konstan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model volum</h3></summary>
-
+  <summary><h3>D. Perubahan Luas Permukaan Akibat Deformasi Kuadrupol</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung faktor koreksi $B_s(\alpha_2)$ saat bola inti memanjang menjadi elipsoid.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan volum</li>
-    <li>Pokok kegagalan model volum pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — volum — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan volum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan volum. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung volum") dan subbab berikutnya ("Salah tafsir yang lazim mengenai volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Deformasi prolat/oblat menaikkan luas permukaan sebesar $1+\frac{2}{5}\alpha_2^2$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung faktor koreksi $B_s(\alpha_2)$ saat bola inti memanjang menjadi elipsoid. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$E_s(\varepsilon)=E_s^0(1+\frac{2}{5}\alpha_2^2)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kenaikan energi permukaan pada $\alpha_2=0,3$ untuk $^{236}$U [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $E_s^0=16,8\times 236^{2/3}=642$ MeV dan $\frac{2}{5}(0,09)=0,036$, $\Delta E_s=+23,1$ MeV. Latihan: berapa $\Delta E_s$ untuk $\alpha_2=0,2$?; jawaban: $+10,3$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi deformasi kecil hingga orde kuadratik.</p>
+  <h4>Keterkaitan</h4><p>Separuh pertama penurunan parameter fisibilitas Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan deformasi memperkecil luas permukaan bola.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai volum</h3></summary>
-
+  <summary><h3>E. Pengukuran Empiris $a_s$ dari Kurva Massa</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan nilai $a_s$ dari selisih energi ikat inti simetris $N=Z$ setelah dikoreksi Coulomb.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai volum dalam contoh penerapan gagasan volum</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan volum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model volum") dan subbab berikutnya ("Pertanyaan terbuka terkait volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada volum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan volum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Plot $(B+B_c)/A$ terhadap $A^{-1/3}$ menghasilkan garis lurus dengan gradien $-a_s$ dan intersep $a_v$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menentukan nilai $a_s$ dari selisih energi ikat inti simetris $N=Z$ setelah dikoreksi Coulomb. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Regresi linier $y=a_v - a_s x$ dengan $x=A^{-1/3}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan metode grafik tersebut untuk sekelompok inti $N=Z$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pada $A^{-1/3}=0,30$ didapat $y=10,46$ dan pada $A^{-1/3}=0,40$ didapat $y=8,78$, maka $a_s=(10,46-8,78)/0,10=16,8$ MeV dan $a_v=15,5$ MeV. Latihan: berapa nilai $y$ pada $x=0$?; jawaban: $a_v=15,5$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Analisis data sederhana.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi uji numerik Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menghapus koreksi Coulomb sebelum melakukan regresi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait volum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil volum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait volum dalam contoh penerapan gagasan volum</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan volum yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan volum. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai volum") dan subbab berikutnya ("Sejarah singkat pemahaman tentang volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang volum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian contoh penerapan gagasan volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang volum dalam contoh penerapan gagasan volum</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan volum diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan volum. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan volum untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada asymmetry". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan volum dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 4: Parameter penentu dan sensitivitasnya pada asymmetry</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian asymmetry dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar asymmetry; Bukti, data, dan contoh pendukung asymmetry; Penerapan asymmetry pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada asymmetry sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Suku Coulomb ($-a_c Z(Z-1)/A^{1/3}$)</h2></summary>
+<p><strong>Catatan:</strong> Energi tolak elektrostatik antar-proton dalam bola bermuatan seragam.</p>
   <details>
-  <summary><h3>A. Pengertian asymmetry dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penurunan Energi Elektrostatik Bola Bermuatan Seragam</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan $E_c=\frac{3}{5}\frac{Z^2 e^2}{4\pi\varepsilon_0 R}$ dengan integral cangkang konsentris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Pada akhir subbab, pembaca sanggup membedakan asymmetry dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada asymmetry.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian asymmetry dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: asymmetry dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — asymmetry — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada asymmetry, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada asymmetry bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal asymmetry dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada asymmetry diambil kasus yang memuat asymmetry, lalu asymmetry dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data asymmetry dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga asymmetry harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada asymmetry. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar asymmetry") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, asymmetry meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar asymmetry", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada asymmetry dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Energi merakit bola muatan $Q=Ze$ menghasilkan koefisien $a_c=\frac{3}{5}\frac{e^2}{4\pi\varepsilon_0 r_0}$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menurunkan $E_c=\frac{3}{5}\frac{Z^2 e^2}{4\pi\varepsilon_0 R}$ dengan integral cangkang konsentris. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$e^2/(4\pi\varepsilon_0)=1,440$ MeV$\cdot$fm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai teoretis $a_c$ untuk $r_0=1,2$ fm dan $1,25$ fm [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $r_0=1,2$ fm: $a_c=0,6\times 1,440/1,2=0,720$ MeV. Untuk $r_0=1,25$ fm: $a_c=0,691$ MeV. Latihan: hitung $B_c$ untuk $^{208}$Pb ($Z=82$, $a_c=0,72$ MeV); jawaban: $808,9$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Muatan kontinu; koreksi diskrit $Z(Z-1)$ di subbab B.</p>
+  <h4>Keterkaitan</h4><p>Inti perhitungan inti cermin Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor geometri $3/5$ bola pejal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar asymmetry</h3></summary>
-
+  <summary><h3>B. Koreksi Swainteraksi $Z(Z-1)$ vs $Z^2$</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penghilangan interaksi diri proton pada inti ringan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Pada akhir subbab, pembaca sanggup membedakan asymmetry dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada asymmetry.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Pokok hubungan dasar asymmetry pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah asymmetry, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — asymmetry — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada asymmetry, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks asymmetry.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada asymmetry, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada asymmetry yang memuat asymmetry: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada asymmetry baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada asymmetry diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada asymmetry, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada asymmetry. Ruang subbab sebelumnya ("Pengertian asymmetry dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung asymmetry") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian asymmetry dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, asymmetry kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung asymmetry", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada asymmetry ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Ada $Z(Z-1)/2$ pasangan proton unik, bukan $Z^2/2$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan penghilangan interaksi diri proton pada inti ringan. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_c=-a_c \frac{Z(Z-1)}{A^{1/3}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan persen perbedaan $Z(Z-1)$ vs $Z^2$ pada $^4$He ($Z=2$) dan $^{238}$U ($Z=92$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^4$He, $Z(Z-1)=2$ vs $Z^2=4$ (selisih 50%!). Pada $^{238}$U, $92\times 91=8372$ vs $8464$ (hanya 1,1%). Latihan: untuk $Z=1$ (hidrogen), berapa $B_c$ dengan rumus $Z(Z-1)$?; jawaban: $0$ MeV (tepat fisis).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada koreksi swainteraksi klasik.</p>
+  <h4>Keterkaitan</h4><p>Penting pada inti cermin ringan.</p>
+  <h4>Kesalahan umum</h4><p>Memakai $Z^2$ untuk inti ringan $Z<6$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung asymmetry</h3></summary>
-
+  <summary><h3>C. Koreksi Pertukaran Coulomb (Exchange Term)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal koreksi kecil akibat prinsip Pauli antar-proton.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil asymmetry dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung asymmetry pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: asymmetry dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (asymmetry) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada asymmetry umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada asymmetry bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal asymmetry dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada asymmetry diambil kasus yang memuat asymmetry, lalu asymmetry dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data asymmetry dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga asymmetry harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada asymmetry dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar asymmetry") dan subbab berikutnya ("Penerapan asymmetry pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar asymmetry" sebagai bekal masuk; tanpa bekal itu, asymmetry kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan asymmetry pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada asymmetry dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Efek pertukaran kuantum sedikit mengurangi tolak Coulomb sebanding $Z^{4/3}/A^{1/3}$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengenal koreksi kecil akibat prinsip Pauli antar-proton. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta E_{ex}=-\frac{3}{4}\left(\frac{3}{2\pi}\right)^{2/3}\frac{e^2}{4\pi\varepsilon_0 r_0}\frac{Z^{4/3}}{A^{1/3}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Taksir besar koreksi pertukaran relatif terhadap suku Coulomb utama [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{208}$Pb ($Z=82$), faktor pertukaran sekitar $-20$ MeV dibanding Coulomb langsung $+810$ MeV ($pprox 2,5\%$). Latihan: mengapa koreksi pertukaran mengurangi energi tolak?; jawaban: fungsi gelombang antisimetris menjaga proton paralel sedikit lebih berjauhan.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi sekunder; tak perlu dihitung pada SEMF dasar.</p>
+  <h4>Keterkaitan</h4><p>Menambah ketelitian fit massa.</p>
+  <h4>Kesalahan umum</h4><p>Mengira koreksi pertukaran memperbesar energi tolak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan asymmetry pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Perubahan Energi Coulomb pada Deformasi Kuadrupol</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung penurunan energi tolak Coulomb saat bola memanjang menjadi elipsoid.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Pada akhir subbab, pembaca sanggup membedakan asymmetry dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada asymmetry.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan asymmetry pada kasus nyata dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: asymmetry dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — asymmetry — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada asymmetry, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada asymmetry bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal asymmetry dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada asymmetry diambil kasus yang memuat asymmetry, lalu asymmetry dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data asymmetry dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga asymmetry harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada asymmetry dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung asymmetry") dan subbab berikutnya ("Pertanyaan terbuka terkait asymmetry") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung asymmetry" sebagai bekal masuk; tanpa bekal itu, asymmetry kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait asymmetry", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada asymmetry dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada asymmetry, kekeliruan khas pembaca adalah tertukar antara asymmetry dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memanjangkan bola memperbesar jarak rata-rata proton sehingga energi Coulomb turun: $E_c(\alpha_2)=E_c^0(1-\frac{1}{5}\alpha_2^2)$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung penurunan energi tolak Coulomb saat bola memanjang menjadi elipsoid. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta E_c=-\frac{1}{5}\alpha_2^2 E_c^0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\Delta E_c$ untuk $^{236}$U ($E_c^0=950$ MeV) pada $\alpha_2=0,3$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $\frac{1}{5}(0,09)=0,018$, $\Delta E_c=-0,018\times 950=-17,1$ MeV. Latihan: bandingkan dengan $\Delta E_s=+23,1$ MeV di Bab 3.D; apakah deformasi kecil ini stabil?; jawaban: ya, total $+6,0$ MeV (penghalang belum terlampaui).</p>
+  <h4>Batas Cakupan</h4><p>Orde kuadratik deformasi aksial.</p>
+  <h4>Keterkaitan</h4><p>Separuh kedua penurunan parameter fisibilitas Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan deformasi menaikkan energi Coulomb.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait asymmetry</h3></summary>
-
+  <summary><h3>E. Keseimbangan $N > Z$ dan Batas Stabilitas Muatan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana suku Coulomb mendorong inti berat memiliki lebih banyak neutron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Pada akhir subbab, pembaca sanggup membedakan asymmetry dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada asymmetry.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait asymmetry dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti asymmetry sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (asymmetry) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada asymmetry umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur asymmetry diringkas oleh pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi asymmetry pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus asymmetry dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada asymmetry, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data asymmetry yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang asymmetry dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada asymmetry dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan asymmetry pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang asymmetry") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan asymmetry pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, asymmetry kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang asymmetry", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil asymmetry sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Rasio $N/Z$ naik dari 1,0 pada $^{40}$Ca menjadi 1,54 pada $^{208}$Pb untuk meredam tolak Coulomb [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memahami bagaimana suku Coulomb mendorong inti berat memiliki lebih banyak neutron. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_c/A\propto Z^2/A^{4/3}\propto A^{2/3}$ (naik terus terhadap $A$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $N/Z$ pada $^{16}$O, $^{56}$Fe, $^{120}$Sn, dan $^{208}$Pb [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio $N/Z$: $^{16}$O (1,00), $^{56}$Fe (1,15), $^{120}$Sn (1,40), $^{208}$Pb (1,54). Latihan: mengapa tidak ada inti stabil dengan $Z>83$?; jawaban: energi tolak Coulomb dan peluruhan alpha mendominasi.</p>
+  <h4>Batas Cakupan</h4><p>Menjembatani ke lembah kestabilan beta Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Kunci memahami kurva $N$ vs $Z$.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $N=Z$ selalu paling stabil untuk semua massa.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang asymmetry</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Pada akhir subbab, pembaca sanggup membedakan asymmetry dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada asymmetry.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang asymmetry dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah asymmetry, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — asymmetry — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada asymmetry. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks asymmetry.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada asymmetry, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada asymmetry yang memuat asymmetry: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada asymmetry baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada asymmetry diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada asymmetry, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada asymmetry. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait asymmetry") dan subbab berikutnya ("Sintesis sementara mengenai asymmetry") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait asymmetry" sebagai bekal masuk; tanpa bekal itu, asymmetry kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai asymmetry", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai asymmetry</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asymmetry secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada asymmetry. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok asymmetry tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai asymmetry dalam parameter penentu dan sensitivitasnya pada asymmetry</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: asymmetry dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (asymmetry) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada asymmetry umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada asymmetry bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal asymmetry dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada asymmetry diambil kasus yang memuat asymmetry, lalu asymmetry dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data asymmetry dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga asymmetry harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada asymmetry. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang asymmetry") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang asymmetry" sebagai bekal masuk; tanpa bekal itu, asymmetry kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada asymmetry untuk dipakai pada bab berikutnya, "Volum". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada asymmetry dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 5: Volum</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui mekanisme volum langkah demi langkah; Bukti, data, dan contoh pendukung volum; Batas keabsahan dan kegagalan model volum; Salah tafsir yang lazim mengenai volum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan volum sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Suku Asimetri ($-a_a (A-2Z)^2/A$)</h2></summary>
+<p><strong>Catatan:</strong> Efek kuantum prinsip larangan Pauli yang menghukum ketidakseimbangan $N$ dan $Z$.</p>
   <details>
-  <summary><h3>A. Mekanisme volum langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Asal Prinsip Larangan Pauli pada Gas Fermi Dua Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan ketergantungan kuadrat $(N-Z)^2/A$ dari pengisian tingkat Fermi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian volum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil volum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme volum langkah demi langkah dalam volum</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi volum diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam volum. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, volum meletakkan bekal bagi seluruh rangkaian volum. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan volum dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada volum, kekeliruan khas pembaca adalah tertukar antara volum dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memindahkan $\Delta=(N-Z)/2$ proton ke keadaan neutron berenergi lebih tinggi menambah energi kinetik $\propto \Delta^2/A$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menurunkan ketergantungan kuadrat $(N-Z)^2/A$ dari pengisian tingkat Fermi. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$N-Z=A-2Z$; $B_a=-a_a\frac{(A-2Z)^2}{A}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turunkan ekspresi energi kinetik selisih dua gas Fermi pada $A$ tetap [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{208}$Pb ($A=208, Z=82, N-Z=44$) dan $a_a=23$ MeV: $B_a=-23\times 1936/208=-214,1$ MeV. Latihan: berapa $B_a$ untuk inti simetris $^{40}$Ca ($N=Z=20$)?; jawaban: $0$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Termasuk kontribusi kinetik dan potensial isospin.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi 4 suku makroskopik utama.</p>
+  <h4>Kesalahan umum</h4><p>Mengira suku asimetri berasal dari gaya gravitasi atau elektrostatik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung volum</h3></summary>
-
+  <summary><h3>B. Kontribusi Kinetik vs Potensial dalam $a_a\approx 23$ MeV</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan komponen gas Fermi ideal (~12 MeV) dan interaksi isospin (~11 MeV).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian volum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil volum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam volum</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung volum pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang volum yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam volum. Ruang subbab sebelumnya ("Mekanisme volum langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme volum langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Gas Fermi murni hanya menjelaskan sekitar separuh $a_a$; separuhnya berasal dari gaya nuklir bergantung isospin [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memisahkan komponen gas Fermi ideal (~12 MeV) dan interaksi isospin (~11 MeV). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$a_a = a_a^{kin}+a_a^{pot}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $a_a^{kin}=E_F/3$ untuk $E_F=36$ MeV [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilai $a_a^{kin}=36/3=12,0$ MeV; sisanya $\approx 11$ MeV dari interaksi kuat yang lebih menyukai pasangan $np$ dibanding $nn$/$pp$. Latihan: mengapa pasangan $np$ lebih terikat daripada $pp$ atau $nn$?; jawaban: kanal triplet spin-isospin ($S=1, T=0$) terbuka pada $np$.</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan semi-kuantitatif.</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan pemahaman fisika nuklir.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan gas Fermi bebas saja sudah memberi $a_a=23$ MeV.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model volum</h3></summary>
-
+  <summary><h3>C. Suku Asimetri Permukaan pada Model Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan perbaikan ketergantungan massa pada energi simetri efektif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian volum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil volum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam volum</li>
-    <li>Pokok kegagalan model volum pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam volum. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung volum") dan subbab berikutnya ("Salah tafsir yang lazim mengenai volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pada inti menengah/ringan, permukaan mengurangi energi simetri efektif menjadi $a_a(A)=a_a^V - a_a^S A^{-1/3}$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memperkenalkan perbaikan ketergantungan massa pada energi simetri efektif. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbandingan $S(A)$ efektif inti kecil vs curah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi tren nilai energi simetri efektif dari $A=16$ hingga $A=208$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $a_a^V=32$ MeV dan $a_a^S=48$ MeV, pada $^{208}$Pb ($A^{-1/3}=0,169$) didapat $S=32-8,1=23,9$ MeV. Latihan: berapa $S$ pada $^{27}$Al ($A^{-1/3}=0,333$)?; jawaban: $16,0$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan model tetesan diperluas (liquid drop extended).</p>
+  <h4>Keterkaitan</h4><p>Membantu interpretasi kulit neutron (neutron skin).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan suku simetri volume vs permukaan pada inti kaya neutron.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai volum</h3></summary>
-
+  <summary><h3>D. Kurva Energi Parabola Isobarik ($A$ Tetap)</h3></summary>
+  <p><strong>Catatan:</strong> Melihat bagaimana suku Coulomb dan asimetri membentuk parabola massa $M(Z)$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai volum dalam volum</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang volum yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam volum. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model volum") dan subbab berikutnya ("Sejarah singkat pemahaman tentang volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada volum ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Untuk $A$ tetap, $M(Z)$ berbentuk fungsi kuadratik terhadap $Z$ dengan minimum di $Z_{min}$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Melihat bagaimana suku Coulomb dan asimetri membentuk parabola massa $M(Z)$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$Z_{min}\approx \frac{A}{2+0,0156 A^{2/3}}$ (dengan $a_c=0,72, a_a=23$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai $Z_{min}$ untuk isobar $A=101$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilai $101/(2+0,0156\times 21,7)=101/2,338=43,2$ (isotop stabil terdekat $^{101}$Ru, $Z=44$). Latihan: hitung $Z_{min}$ untuk $A=125$; jawaban: $\approx 52,3$ ($^{125}$Te, $Z=52$).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan parabola lengkap ada di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke lembah kestabilan beta.</p>
+  <h4>Kesalahan umum</h4><p>Salah memilih $A/2$ untuk inti berat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang volum</h3></summary>
-
+  <summary><h3>E. Drip Line Proton dan Neutron dari Suku Asimetri</h3></summary>
+  <p><strong>Catatan:</strong> Memperkirakan batas maksimum neutron/proton sebelum energi pemisahan menjadi nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang volum dalam volum</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini volum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai volum") dan subbab berikutnya ("Sintesis sementara mengenai volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Di luar batas tertentu, suku asimetri membuat penambahan satu neutron lagi justru tak terikat ($S_n<0$) [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memperkirakan batas maksimum neutron/proton sebelum energi pemisahan menjadi nol. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat neutron drip line: $S_n(Z,N)=0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung posisi kasar batas neutron pada $Z=20$ menggunakan SEMF sederhana [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Semakin jauh $N$ dari $Z$, turunan $\partial B_a/\partial N$ makin negatif hingga mengalahkan $a_v$; SEMF memprediksi drip line kasar namun mengabaikan koreksi shell. Latihan: mengapa eksperimen masih memetakan drip line untuk $Z>10$?; jawaban: inti sangat kaya neutron berumur sangat singkat dan memiliki efek kulit/shell kuat.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi makroskopik kasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok 4 suku utama sebelum pairing.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap SEMF eksak menentukan batas drip line.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai volum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian volum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil volum dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai volum dalam volum</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini volum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal volum untuk dipakai pada bab berikutnya, "Teknik analisis terkait fisi nuklir via deformasi". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 6: Teknik analisis terkait fisi nuklir via deformasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian fisi nuklir via deformasi dan kedudukannya dalam bab ini; Mekanisme fisi nuklir via deformasi langkah demi langkah; Salah tafsir yang lazim mengenai fisi nuklir via deformasi; Pertanyaan terbuka terkait fisi nuklir via deformasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait fisi nuklir via deformasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Suku Pasangan ($\delta(A,Z)$)</h2></summary>
+<p><strong>Catatan:</strong> Efek korelasi spin-pasangan nukleon yang memisahkan massa inti genap-genap, ganjil-$A$, dan ganjil-ganjil.</p>
   <details>
-  <summary><h3>A. Pengertian fisi nuklir via deformasi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Klasifikasi Empat Paritas Inti ($Z, N$)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan nilai $\delta$ positif, nol, dan negatif berdasarkan kegenapan proton/neutron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fisi nuklir via deformasi secara tepat dalam rangkaian teknik analisis terkait fisi nuklir via deformasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fisi nuklir via deformasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fisi nuklir via deformasi dalam teknik analisis terkait fisi nuklir via deformasi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fisi nuklir via deformasi dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — fisi nuklir via deformasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait fisi nuklir via deformasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fisi nuklir via deformasi bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fisi nuklir via deformasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait fisi nuklir via deformasi diambil kasus yang memuat fisi nuklir via deformasi, lalu fisi nuklir via deformasi dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fisi nuklir via deformasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fisi nuklir via deformasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait fisi nuklir via deformasi. Ruang subbab berikutnya ("Mekanisme fisi nuklir via deformasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fisi nuklir via deformasi meletakkan bekal bagi seluruh rangkaian teknik analisis terkait fisi nuklir via deformasi. Ke depan, hasilnya diteruskan ke "Mekanisme fisi nuklir via deformasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait fisi nuklir via deformasi dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Inti genap-genap ($+\delta$) paling terikat, ganjil-$A$ ($0$), dan ganjil-ganjil ($-\delta$) paling tak stabil [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Membedakan nilai $\delta$ positif, nol, dan negatif berdasarkan kegenapan proton/neutron. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\delta=+a_p A^{-3/4}$ (ee), $0$ (ganjil-$A$), $-a_p A^{-3/4}$ (oo); $a_p\approx 34$ MeV (atau $11,2\,A^{-1/2}$ MeV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi $|\delta|$ untuk $^{56}$Fe (ee), $^{57}$Fe (eo), dan $^{58}$Co (oo) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $a_p A^{-3/4}$ ($a_p=34$ MeV), pada $A=56$: $56^{-0,75}=0,0489$, sehingga $\delta=+1,66$ MeV. Latihan: berapa $\delta$ untuk $^{238}$U (ee) dengan rumus sama?; jawaban: $+0,56$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Dua konvensi pangkat ($A^{-1/2}$ vs $A^{-3/4}$) sama-sama umum.</p>
+  <h4>Keterkaitan</h4><p>Penting untuk parabola isobar ganda Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Lupa tanda minus pada inti ganjil-ganjil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme fisi nuklir via deformasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Bukti Empiris Kelimpahan Inti Stabil</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan suku pasangan dengan fakta hanya ada 4 inti ganjil-ganjil ringan yang stabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fisi nuklir via deformasi secara tepat dalam rangkaian teknik analisis terkait fisi nuklir via deformasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fisi nuklir via deformasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fisi nuklir via deformasi langkah demi langkah dalam teknik analisis terkait fisi nuklir via deformasi</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fisi nuklir via deformasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — fisi nuklir via deformasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait fisi nuklir via deformasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fisi nuklir via deformasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fisi nuklir via deformasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait fisi nuklir via deformasi yang memuat fisi nuklir via deformasi: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada fisi nuklir via deformasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fisi nuklir via deformasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fisi nuklir via deformasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait fisi nuklir via deformasi. Ruang subbab sebelumnya ("Pengertian fisi nuklir via deformasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fisi nuklir via deformasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fisi nuklir via deformasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fisi nuklir via deformasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fisi nuklir via deformasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fisi nuklir via deformasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Dari ~250+ nuklida stabil, >150 adalah genap-genap, ~100 ganjil-$A$, dan hanya 4 ganjil-ganjil ($^2$H, $^6$Li, $^{10}$B, $^{14}$N) [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghubungkan suku pasangan dengan fakta hanya ada 4 inti ganjil-ganjil ringan yang stabil. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Celah pasangan (pairing gap) $\Delta\approx 12/\sqrt{A}$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jelaskan mengapa $^{238}$U dan $^{232}$Th stabil terhadap beta sedangkan $^{239}$Np cepat meluruh [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=100$, celah energi $2\delta\approx 2,4$ MeV memisahkan parabola ganjil-ganjil di atas parabola genap-genap. Latihan: mengapa inti ganjil-ganjil berat selalu mengalami peluruhan beta?; jawaban: dapat meluruh turun ke dua sisi menuju tetangga genap-genap yang lebih rendah energinya.</p>
+  <h4>Batas Cakupan</h4><p>Fokus empiris SEMF.</p>
+  <h4>Keterkaitan</h4><p>Mendasari dua parabola isobar genap Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $^{14}$N tidak stabil karena ganjil-ganjil.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai fisi nuklir via deformasi</h3></summary>
-
+  <summary><h3>C. Efek Ganjil-Genap pada Energi Pemisahan Neutron ($S_n$)</h3></summary>
+  <p><strong>Catatan:</strong> Melihat pola gigi gergaji $S_n(Z,N)$ sebagai bukti langsung energi pasangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fisi nuklir via deformasi secara tepat dalam rangkaian teknik analisis terkait fisi nuklir via deformasi. Pada akhir subbab, pembaca sanggup membedakan fisi nuklir via deformasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait fisi nuklir via deformasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fisi nuklir via deformasi dalam teknik analisis terkait fisi nuklir via deformasi</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fisi nuklir via deformasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — fisi nuklir via deformasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait fisi nuklir via deformasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fisi nuklir via deformasi diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fisi nuklir via deformasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fisi nuklir via deformasi dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada fisi nuklir via deformasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fisi nuklir via deformasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fisi nuklir via deformasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait fisi nuklir via deformasi. Ruang subbab sebelumnya ("Mekanisme fisi nuklir via deformasi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait fisi nuklir via deformasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fisi nuklir via deformasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fisi nuklir via deformasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fisi nuklir via deformasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fisi nuklir via deformasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fisi nuklir via deformasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait fisi nuklir via deformasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Energi untuk melepas neutron terakhir dari inti $N$ genap selalu lebih tinggi sekitar $2\delta$ daripada $N$ ganjil [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Melihat pola gigi gergaji $S_n(Z,N)$ sebagai bukti langsung energi pasangan. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$S_n(Z,N)=B(Z,N)-B(Z,N-1)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $S_n$ $^{235}$U ($N=143$) vs $^{236}$U ($N=144$) dan hubungkan dengan fisi termal [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika $^{235}$U menangkap neutron termal membentuk $^{236}$U, dilepas $S_n\approx 6,55$ MeV (melebihi penghalang fisi $\sim 5,7$ MeV), sedangkan $^{238}$U+$n\to^{239}$U hanya melepas $\approx 4,81$ MeV! Latihan: mengapa $^{235}$U mudah difisi neutron termal?; jawaban: tambahan energi pasangan $2\delta$ mengangkat eksitasi di atas penghalang fisi.</p>
+  <h4>Batas Cakupan</h4><p>Konsep dasar yang menghubungkan SEMF ke fisi Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi paling ikonik suku pairing.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan alasan fisis perbedaan $^{235}$U vs $^{238}$U.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fisi nuklir via deformasi</h3></summary>
-
+  <summary><h3>D. Konvensi Alternatif $A^{-1/2}$ vs $A^{-3/4}$</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan prediksi kedua bentuk empiris pairing pada $A=20$ dan $A=200$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fisi nuklir via deformasi secara tepat dalam rangkaian teknik analisis terkait fisi nuklir via deformasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fisi nuklir via deformasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fisi nuklir via deformasi dalam teknik analisis terkait fisi nuklir via deformasi</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fisi nuklir via deformasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (fisi nuklir via deformasi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait fisi nuklir via deformasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fisi nuklir via deformasi diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fisi nuklir via deformasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fisi nuklir via deformasi dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada fisi nuklir via deformasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fisi nuklir via deformasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fisi nuklir via deformasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait fisi nuklir via deformasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fisi nuklir via deformasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fisi nuklir via deformasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fisi nuklir via deformasi" sebagai bekal masuk; tanpa bekal itu, fisi nuklir via deformasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fisi nuklir via deformasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fisi nuklir via deformasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Krane memakai $34\,A^{-3/4}$ MeV, sedangkan banyak teks lain memakai $11,2\text{--}12\,A^{-1/2}$ MeV [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Membandingkan prediksi kedua bentuk empiris pairing pada $A=20$ dan $A=200$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\delta_1=34 A^{-3/4}$; $\delta_2=12 A^{-1/2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan hasil keduanya pada $A=16$ dan $A=200$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=16$: $\delta_1=4,25$ MeV vs $\delta_2=3,00$ MeV. Pada $A=200$: $\delta_1=0,64$ MeV vs $\delta_2=0,85$ MeV. Latihan: mana yang memberi energi pasangan lebih besar untuk inti berat?; jawaban: $12\,A^{-1/2}$.</p>
+  <h4>Batas Cakupan</h4><p>Klarifikasi notasi buku teks.</p>
+  <h4>Keterkaitan</h4><p>Menghindari kebingungan saat mencocokkan pustaka.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan koefisien $34$ dengan pangkat $-1/2$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan fisi nuklir via deformasi</h3></summary>
-
+  <summary><h3>E. Keterbatasan Suku Pasangan Klasik</h3></summary>
+  <p><strong>Catatan:</strong> Menyadari bahwa $\delta$ murni empiris dan memerlukan pasangan kuantum BCS di teori lanjut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fisi nuklir via deformasi secara tepat dalam rangkaian teknik analisis terkait fisi nuklir via deformasi. Pada akhir subbab, pembaca sanggup membedakan fisi nuklir via deformasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait fisi nuklir via deformasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fisi nuklir via deformasi dalam teknik analisis terkait fisi nuklir via deformasi</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fisi nuklir via deformasi, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — fisi nuklir via deformasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait fisi nuklir via deformasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fisi nuklir via deformasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fisi nuklir via deformasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait fisi nuklir via deformasi yang memuat fisi nuklir via deformasi: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada fisi nuklir via deformasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fisi nuklir via deformasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fisi nuklir via deformasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait fisi nuklir via deformasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fisi nuklir via deformasi") dan subbab berikutnya ("Sintesis sementara mengenai fisi nuklir via deformasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fisi nuklir via deformasi" sebagai bekal masuk; tanpa bekal itu, fisi nuklir via deformasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fisi nuklir via deformasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fisi nuklir via deformasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Model tetes cair tidak menurunkan celah pasangan dari mekanika klasik; ini jembatan menuju korelasi kuantum [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menyadari bahwa $\delta$ murni empiris dan memerlukan pasangan kuantum BCS di teori lanjut. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala celah $\Delta\approx 1,1$ MeV di timah ($A\approx 120$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat kapan celah pasangan eksperimen melenceng di sekitar bilangan magic [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{208}$Pb (double magic), energi pemisahan melompat jauh melampaui prediksi SEMF + pairing. Latihan: ke buku mana penjelasan tingkat tunggal dan bilangan magic diserahkan?; jawaban: Buku 43 (Model Shell).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga batas cakupan terhadap Buku 43.</p>
+  <h4>Keterkaitan</h4><p>Penutup 5 suku SEMF.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tetes air klasik dapat menjelaskan pairing spin.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai fisi nuklir via deformasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fisi nuklir via deformasi secara tepat dalam rangkaian teknik analisis terkait fisi nuklir via deformasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fisi nuklir via deformasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fisi nuklir via deformasi dalam teknik analisis terkait fisi nuklir via deformasi</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fisi nuklir via deformasi sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — fisi nuklir via deformasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait fisi nuklir via deformasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fisi nuklir via deformasi diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fisi nuklir via deformasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fisi nuklir via deformasi dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada fisi nuklir via deformasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fisi nuklir via deformasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fisi nuklir via deformasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait fisi nuklir via deformasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fisi nuklir via deformasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fisi nuklir via deformasi" sebagai bekal masuk; tanpa bekal itu, fisi nuklir via deformasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait fisi nuklir via deformasi untuk dipakai pada bab berikutnya, "Studi kasus: volum pada sistem nyata". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fisi nuklir via deformasi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Studi kasus: volum pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian volum dan kedudukannya dalam bab ini; Penerapan volum pada kasus nyata; Batas keabsahan dan kegagalan model volum; Salah tafsir yang lazim mengenai volum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: volum pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Lembah Kestabilan Beta dan Parabola Isobar</h2></summary>
+<p><strong>Catatan:</strong> Memprediksi jenis peluruhan $\beta^-$, $\beta^+$, EC, dan isotop stabil untuk setiap $A$.</p>
   <details>
-  <summary><h3>A. Pengertian volum dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Parabola Massa untuk Isobar $A$ Ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan satu parabola tunggal dengan tepat satu inti stabil per massa ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian studi kasus: volum pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok volum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian volum dalam studi kasus: volum pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: volum pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: volum pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan volum pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, volum meletakkan bekal bagi seluruh rangkaian studi kasus: volum pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan volum pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Karena $\delta=0$, massa $M(Z)=\alpha+\beta Z+\gamma Z^2$ membentuk satu parabola dengan satu minimum [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menurunkan satu parabola tunggal dengan tepat satu inti stabil per massa ganjil. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$Q_{\beta^-}=[M(Z)-M(Z+1)]c^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan inti stabil tunggal untuk $A=101$ dari persamaan parabola [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan minimum $Z_{min}=43,2$, $^{101}$Mo ($Z=42$) dan $^{101}$Tc ($Z=43$) meluruh $\beta^-$ ke $^{101}$Ru ($Z=44$)? Cek: jarak $|44-43,2|=0,8$ vs $|43-43,2|=0,2$ — SEMF sederhana memprediksi $^{101}$Tc (eksperimen $^{101}$Ru karena efek shell!). Latihan: mengapa eksperimen kadang berbeda $\pm 1$ satuan $Z$?; jawaban: efek shell mikroskopik.</p>
+  <h4>Batas Cakupan</h4><p>Analisis isobar murni dari SEMF.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 4 dan 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap isobar ganjil punya dua inti stabil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan volum pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Parabola Ganda untuk Isobar $A$ Genap</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keberadaan 2 hingga 3 isobar stabil pada massa genap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian studi kasus: volum pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok volum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan volum pada kasus nyata dalam studi kasus: volum pada sistem nyata</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada studi kasus: volum pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: volum pada sistem nyata yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: volum pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian volum dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian volum dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada volum ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Suku $\pm\delta$ memisahkan parabola genap-genap di bawah parabola ganjil-ganjil sebesar $2\delta$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan keberadaan 2 hingga 3 isobar stabil pada massa genap. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak vertikal dua parabola: $2\delta=2a_p A^{-3/4}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Telusuri rantai peluruhan pada $A=124$ atau $A=64$ ($^{64}$Cu bisa $\beta^-$ ke $^{64}$Zn maupun $\beta^+$/EC ke $^{64}$Ni) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=64$ ($Z_{min}\approx 28,6$), $^{64}$Cu ($Z=29$, oo) duduk di parabola atas di antara dua inti genap-genap stabil $^{64}$Ni ($Z=28$) dan $^{64}$Zn ($Z=30$). Latihan: jenis peluruhan apa yang mungkin bagi $^{64}$Cu?; jawaban: $\beta^-$, $\beta^+$, dan penangkapan elektron (EC).</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan aturan isobar Mattauch.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi ikonik suku pairing Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pemisahan dua parabola pada massa genap.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model volum</h3></summary>
-
+  <summary><h3>C. Persyaratan Energi $Q$-Value untuk $\beta^-$, $\beta^+$, dan EC</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung ambang massa atom untuk setiap kanal peluruhan beta.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian studi kasus: volum pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: volum pada sistem nyata</li>
-    <li>Pokok kegagalan model volum pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: volum pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: volum pada sistem nyata diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: volum pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan volum pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan volum pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: volum pada sistem nyata dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Untuk $\beta^-$ dan EC syaratnya $M(Z)>M(Z\pm 1)$; untuk $\beta^+$ diperlukan selisih massa $>2m_e c^2=1,022$ MeV [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung ambang massa atom untuk setiap kanal peluruhan beta. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$Q_{\beta^+}=[M(Z)-M(Z-1)-2m_e]c^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah inti dengan selisih massa 0,8 MeV dapat meluruh $\beta^+$ atau hanya EC [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $[M(Z)-M(Z-1)]c^2=0,8$ MeV, maka $Q_{EC}=+0,8$ MeV (diizinkan) sedangkan $Q_{\beta^+}=0,8-1,022=-0,222$ MeV (terlarang!). Latihan: berapa ambang minimum agar $\beta^+$ mungkin terjadi?; jawaban: $>1,022$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas bentuk spektrum energi beta.</p>
+  <h4>Keterkaitan</h4><p>Kriteria penentu kanal di subbab A dan B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan $2m_e c^2$ saat memakai massa atom netral untuk $\beta^+$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai volum</h3></summary>
-
+  <summary><h3>D. Analisis Inti Cermin (Mirror Nuclei) dan Penentuan $r_0$</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan $r_0$ langsung dari selisih massa dua inti cermin ($Z_1=N_2, N_1=Z_2$).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian studi kasus: volum pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok volum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai volum dalam studi kasus: volum pada sistem nyata</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: volum pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: volum pada sistem nyata yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: volum pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model volum") dan subbab berikutnya ("Pertanyaan terbuka terkait volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada volum ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pada pasangan inti cermin, suku volume, permukaan, asimetri, dan pairing identik sehingga selisih energi murni berasal dari suku Coulomb [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menentukan $r_0$ langsung dari selisih massa dua inti cermin ($Z_1=N_2, N_1=Z_2$). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta B_c=\frac{3}{5}\frac{e^2}{4\pi\varepsilon_0 r_0}\frac{A-1}{A^{1/3}}$ (memakai $Z^2-(Z-1)^2=2Z-1=A$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $r_0$ dari selisih energi Coulomb $^{15}$O-$^{15}$N ($\Delta E=3,54$ MeV) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $\Delta E=\frac{0,864}{r_0}\frac{15}{15^{1/3}}=\frac{5,256}{r_0}$ MeV, $r_0=5,256/3,54=1,48$ fm (koreksi pertukaran memberi $\sim 1,25$ fm). Latihan: mengapa inti cermin menguji simetri muatan gaya kuat?; jawaban: jika gaya kuat sama bagi $pp$ dan $nn$, selisih massa murni Coulomb + $(m_n-m_H)$.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi klasik tanpa koreksi Thomas-Ehrman.</p>
+  <h4>Keterkaitan</h4><p>Pengukuran eksperimental independen $a_c$.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memperhitungkan selisih massa neutron-proton ($0,782$ MeV).</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait volum</h3></summary>
-
+  <summary><h3>E. Peta Nuklida (Chart of Nuclides) dari Sudut Pandang SEMF</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan seluruh pita kestabilan dari hidrogen hingga uranium.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian studi kasus: volum pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait volum dalam studi kasus: volum pada sistem nyata</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: volum pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: volum pada sistem nyata yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: volum pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai volum") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>SEMF berhasil memetakan kemiringan lembah kestabilan $N/Z$ dari 1 hingga 1,54 secara halus tanpa parameter per-isotop [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memvisualisasikan seluruh pita kestabilan dari hidrogen hingga uranium. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis $N=Z$ vs garis stabilitas aktual.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi wilayah di mana inti meluruh $\beta^-$ (atas lembah) vs $\beta^+$/EC (bawah lembah) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=40$, $^{40}$K ($Z=19, oo$) meluruh baik ke $^{40}$Ca ($Z=20$) maupun $^{40}$Ar ($Z=18$). Latihan: di sisi mana garis $N=Z$ letak isotop pemancar $\beta^-$ berat?; jawaban: sisi kaya neutron ($N>Z$, jauh di atas garis $N=Z$).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar kualitatif-kuantitatif peta nuklida.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh nuklida stabil terletak tepat di garis $N=Z$.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan volum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian studi kasus: volum pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok volum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan volum dalam studi kasus: volum pada sistem nyata</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — volum — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: volum pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: volum pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: volum pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada liquid drop model". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada volum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: volum pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 8: Parameter penentu dan sensitivitasnya pada liquid drop model</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar liquid drop model; Mekanisme liquid drop model langkah demi langkah; Salah tafsir yang lazim mengenai liquid drop model; Pertanyaan terbuka terkait liquid drop model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada liquid drop model sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Energi Pemisahan Nukleon dan Evaluasi Akurasi SEMF</h2></summary>
+<p><strong>Catatan:</strong> Menghitung $S_n, S_p, Q_\alpha$ dan memetakan selisih eksperimen vs model tetes cair.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar liquid drop model</h3></summary>
-
+  <summary><h3>A. Energi Pemisahan Neutron ($S_n$) dan Proton ($S_p$)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus $S_n$ dan $S_p$ langsung dari tabel massa maupun SEMF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok liquid drop model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Pokok hubungan dasar liquid drop model pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — liquid drop model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada liquid drop model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme liquid drop model langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, liquid drop model meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Ke depan, hasilnya diteruskan ke "Mekanisme liquid drop model langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada liquid drop model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>$S_n=[M(Z,N-1)+m_n-M(Z,N)]c^2$; $S_p=[M(Z-1,N)+m_H-M(Z,N)]c^2$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menurunkan rumus $S_n$ dan $S_p$ langsung dari tabel massa maupun SEMF. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas stabilitas terhadap emisi spontan: $S_n>0, S_p>0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $S_n$ rata-rata untuk inti menengah ($B/A\approx 8$ MeV) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena kurva $B/A$ hampir datar di $A=50\text{--}150$, melepas 1 neutron umumnya butuh $\approx 8$ MeV. Latihan: mengapa $S_p$ cenderung sedikit lebih kecil daripada $S_n$ pada inti berat?; jawaban: tolak Coulomb membantu proton lepas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas emisi proton terunda.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan evaluasi deviasi shell di subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan $S_n$ dengan $B/A$ tanpa melihat perubahan suku lain.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme liquid drop model langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Energi Peluruhan Alpha ($Q_\alpha$) dari SEMF</h3></summary>
+  <p><strong>Catatan:</strong> Memprediksi kapan inti berat menjadi tidak stabil terhadap emisi $^4$He.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil liquid drop model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme liquid drop model langkah demi langkah dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — liquid drop model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada liquid drop model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar liquid drop model") dan subbab berikutnya ("Salah tafsir yang lazim mengenai liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada liquid drop model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>$Q_\alpha=B(^4\text{He})+B(Z-2,A-4)-B(Z,A)$ bernilai positif untuk hampir semua $A>150$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memprediksi kapan inti berat menjadi tidak stabil terhadap emisi $^4$He. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B(^4\text{He})=28,296$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi tren $Q_\alpha$ terhadap $A$ memakai penurunan gradien $B/A$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{238}$U ($A=238$), $Q_\alpha\approx 4,27$ MeV (ditembus lewat tunneling penghalang Coulomb). Latihan: mengapa $^{208}$Pb tidak meluruh alpha meski SEMF memprediksi $Q_\alpha>0$?; jawaban: energi ikat ekstra bilangan magic membuatnya jauh lebih stabil dari prediksi tetes cair.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan energetika saja, bukan laju tunneling Gamow.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan titik awal ketidakakuratan SEMF di $Z>82$.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $Q_\alpha>0$ berarti inti langsung meledak seketika.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai liquid drop model</h3></summary>
-
+  <summary><h3>C. Uji Numerik Akurasi Global SEMF</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur simpangan akar kuadrat rata-rata (RMS error) SEMF terhadap ~2000 massa terukur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Pada akhir subbab, pembaca sanggup membedakan liquid drop model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada liquid drop model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai liquid drop model dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: liquid drop model dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada liquid drop model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada liquid drop model bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal liquid drop model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada liquid drop model diambil kasus yang memuat liquid drop model, lalu liquid drop model dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data liquid drop model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga liquid drop model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada liquid drop model. Ruang subbab sebelumnya ("Mekanisme liquid drop model langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme liquid drop model langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada liquid drop model dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada liquid drop model, kekeliruan khas pembaca adalah tertukar antara liquid drop model dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>SEMF 5-parameter klasik mencapai deviasi massa RMS sekitar $2\text{--}3$ MeV di seluruh peta nuklida [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengukur simpangan akar kuadrat rata-rata (RMS error) SEMF terhadap ~2000 massa terukur. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\sigma_{RMS}=\sqrt{\frac{1}{N}\sum (M_{exp}-M_{SEMF})^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan akurasi relatif $\sigma_{RMS}/B_{total}$ untuk $^{208}$Pb [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{208}$Pb ($B_{total}=1636$ MeV), deviasi ~12 MeV hanya merupakan galat relatif $0,73\%$, namun sangat berarti untuk energi reaksi! Latihan: mengapa galat 3 MeV tetap terlalu besar untuk memprediksi $Q$-value reaksi presisi?; jawaban: $Q$-value sendiri umumnya berorde beberapa MeV.</p>
+  <h4>Batas Cakupan</h4><p>Tolok ukur kritis model makroskopik.</p>
+  <h4>Keterkaitan</h4><p>Memotivasi koreksi mikroskopik Buku 43.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap SEMF sudah akurat hingga skala keV.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait liquid drop model</h3></summary>
-
+  <summary><h3>D. Peta Residu $B_{exp} - B_{SEMF}$ dan Puncak Magic</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan jejak kuat bilangan magic 2, 8, 20, 28, 50, 82, 126 dari residu SEMF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai liquid drop model — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait liquid drop model dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada liquid drop model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada liquid drop model. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai liquid drop model") dan subbab berikutnya ("Sejarah singkat pemahaman tentang liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Plot selisih energi ikat eksperimen dikurangi SEMF menunjukkan puncak tajam positif (+10–12 MeV) tepat di $Z$ atau $N$ tertentu [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menemukan jejak kuat bilangan magic 2, 8, 20, 28, 50, 82, 126 dari residu SEMF. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta B_{res}=B_{exp}-B_{SEMF}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi lokasi residu maksimum di sekitar $^{208}$Pb ($Z=82, N=126$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{208}$Pb, $B_{exp}\approx 1636,4$ MeV sedangkan prediksi SEMF halus $\approx 1624$ MeV, memberi koreksi positif sekitar $+12$ MeV. Latihan: mengapa inti di antara bilangan magic justru tampak sedikit terdeformasi dan berbeda dari bola SEMF?; jawaban: interaksi nukleon valensi memicu deformasi kolektif (Buku 44).</p>
+  <h4>Batas Cakupan</h4><p>Hanya menunjukkan bukti residu; teori shell ada di Buku 43.</p>
+  <h4>Keterkaitan</h4><p>Jembatan utama menuju Buku 43 dan 44.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut puncak residu sebagai kesalahan pengukuran massa.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang liquid drop model</h3></summary>
-
+  <summary><h3>E. Batas Wilayah Keberlakuan Model Tetes Cair</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum kapan SEMF unggul dan kapan model mikroskopik wajib diambil alih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Pada akhir subbab, pembaca sanggup membedakan liquid drop model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada liquid drop model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang liquid drop model dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — liquid drop model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada liquid drop model. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait liquid drop model") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>SEMF unggul untuk tren makroskopik global ($A>20$), energetika reaksi kasar, dan penghalang fisi, namun gagal pada spektrum tingkat eksitasi, spin/paritas, dan puncak magic [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Merangkum kapan SEMF unggul dan kapan model mikroskopik wajib diambil alih. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel perbandingan cakupan: SEMF vs koreksi shell.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih model yang tepat untuk tiga soal: estimasi energi fisi, penentuan spin $^{17}$O, dan posisi pita rotasi $^{154}$Sm [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Energi fisi $\to$ SEMF; spin $^{17}$O $\to$ Model Shell (Buku 43); pita rotasi $^{154}$Sm $\to$ Model Kolektif (Buku 44). Latihan: mengapa SEMF tetap diajarkan di awal setiap mata kuliah fisika nuklir?; jawaban: karena memberi intuisi fisis dan prediksi 99% energi ikat hanya dengan 5 angka.</p>
+  <h4>Batas Cakupan</h4><p>Kepatuhan batas antar-buku seri.</p>
+  <h4>Keterkaitan</h4><p>Penutup blok analisis SEMF statis.</p>
+  <h4>Kesalahan umum</h4><p>Memakai SEMF untuk memprediksi spin dan paritas keadaan dasar inti.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan liquid drop model</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil liquid drop model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan liquid drop model dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah liquid drop model, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (liquid drop model) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada liquid drop model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks liquid drop model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada liquid drop model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada liquid drop model yang memuat liquid drop model: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada liquid drop model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada liquid drop model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada liquid drop model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada liquid drop model. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang liquid drop model") dan subbab berikutnya ("Sintesis sementara mengenai liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada liquid drop model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai liquid drop model</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada liquid drop model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil liquid drop model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai liquid drop model dalam parameter penentu dan sensitivitasnya pada liquid drop model</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — liquid drop model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada liquid drop model. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada liquid drop model untuk dipakai pada bab berikutnya, "Model teoretis untuk pairing terms". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 9: Model teoretis untuk pairing terms</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar pairing terms; Mekanisme pairing terms langkah demi langkah; Penerapan pairing terms pada kasus nyata; Salah tafsir yang lazim mengenai pairing terms. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk pairing terms sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Pengukuran Massa Presisi dan Evaluasi Tabel AME</h2></summary>
+<p><strong>Catatan:</strong> Bagaimana data massa eksperimen untuk mengkalibrasi lima konstanta SEMF diperoleh.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pairing terms</h3></summary>
-
+  <summary><h3>A. Spektrometer Massa Sektor Magnetik dan Waktu Terbang</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip dasar pemisahan ion berdasarkan rasio massa-terhadap-muatan ($m/q$).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pairing terms secara tepat dalam rangkaian model teoretis untuk pairing terms. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pairing terms — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk pairing terms</li>
-    <li>Pokok hubungan dasar pairing terms pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pairing terms, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — pairing terms — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pairing terms, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pairing terms.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pairing terms, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pairing terms yang memuat pairing terms: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada pairing terms baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pairing terms diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pairing terms, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pairing terms dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pairing terms langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pairing terms meletakkan bekal bagi seluruh rangkaian model teoretis untuk pairing terms. Ke depan, hasilnya diteruskan ke "Mekanisme pairing terms langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pairing terms ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Ion bergerak dalam medan magnet homogen dengan jari-jari $\rho=mv/(qB)$ sehingga massa diukur relatif terhadap standar $^{12}$C [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan prinsip dasar pemisahan ion berdasarkan rasio massa-terhadap-muatan ($m/q$). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$1\text{ u}\equiv \frac{1}{12}M(^{12}\text{C})$; $\rho$: jari-jari lintasan (m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio $m/q$ untuk memisahkan isobar $^{14}$N$^+$ vs $^{14}$C$^+$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Selisih massa isobar $A=14$ hanya $\Delta m=0,000168$ u ($\sim 156$ keV), sehingga dibutuhkan resolusi massa $m/\Delta m\ge 10^5$. Latihan: berapa energi ikat perbedaan kedua atom tersebut?; jawaban: $0,156$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip fisika pengukuran massa.</p>
+  <h4>Keterkaitan</h4><p>Sumber data empiris bagi kalibrasi Bab 1–6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua spektrometer massa sanggup memisahkan isobar tanpa resolusi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme pairing terms langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Perangkap Ion Penning (Penning Trap Mass Spectrometry)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana frekuensi siklotron $\omega_c=qB/m$ memberikan presisi massa sub-keV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pairing terms secara tepat dalam rangkaian model teoretis untuk pairing terms. Pada akhir subbab, pembaca sanggup membedakan pairing terms dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pairing terms.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pairing terms langkah demi langkah dalam model teoretis untuk pairing terms</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pairing terms dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — pairing terms — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pairing terms, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pairing terms bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pairing terms dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pairing terms diambil kasus yang memuat pairing terms, lalu pairing terms dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pairing terms dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pairing terms harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pairing terms. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pairing terms") dan subbab berikutnya ("Penerapan pairing terms pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pairing terms" sebagai bekal masuk; tanpa bekal itu, pairing terms kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pairing terms pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk pairing terms dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pairing terms, kekeliruan khas pembaca adalah tertukar antara pairing terms dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengukur frekuensi gerak ion tunggal dalam perangkap magnetik-elektrostatik mencapai ketelitian relatif $\Delta m/m\sim 10^{-8}\text{--}10^{-9}$ [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memahami bagaimana frekuensi siklotron $\omega_c=qB/m$ memberikan presisi massa sub-keV. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\omega_c=qB/m$; $B$: medan magnet homogen superkonduktor (T).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung frekuensi siklotron proton dalam medan 7 T [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $q/m=9,579\times 10^7$ C/kg dan $B=7$ T, $f_c=\frac{qB}{2\pi m}=106,7$ MHz. Latihan: berapa $f_c$ untuk ion $^{12}$C$^+$ di medan sama?; jawaban: $\approx 8,9$ MHz.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar metode eksperimental modern.</p>
+  <h4>Keterkaitan</h4><p>Memungkinkan pemetaan residu shell sub-keV.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan efek fluktuasi medan magnet terhadap akurasi $\omega_c$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan pairing terms pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Atomic Mass Evaluation (AME) dan Konsistensi Jaringan Data</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana ratusan reaksi dan pengukuran massa digabung secara statistik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pairing terms secara tepat dalam rangkaian model teoretis untuk pairing terms. Pada akhir subbab, pembaca sanggup membedakan pairing terms dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pairing terms.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pairing terms pada kasus nyata dalam model teoretis untuk pairing terms</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pairing terms dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (pairing terms) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pairing terms umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pairing terms bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pairing terms dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pairing terms diambil kasus yang memuat pairing terms, lalu pairing terms dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pairing terms dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pairing terms harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pairing terms. Ruang subbab sebelumnya ("Mekanisme pairing terms langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pairing terms") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pairing terms langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pairing terms kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pairing terms", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk pairing terms dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pairing terms, kekeliruan khas pembaca adalah tertukar antara pairing terms dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>AME menerapkan least-squares adjustment global atas massa langsung, $Q$-value reaksi, dan energi peluruhan beta/alpha [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan bagaimana ratusan reaksi dan pengukuran massa digabung secara statistik. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelebihan massa (mass excess): $\Delta=[M(Z,A)-A]c^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan massa $^{56}$Fe ($55,934937$ u) ke mass excess dalam MeV [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Selisih $-0,065063\text{ u}\times 931,494=-60,606$ MeV. Latihan: berapa mass excess standar $^{12}$C menurut definisi?; jawaban: tepat $0$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi tabel data publik.</p>
+  <h4>Keterkaitan</h4><p>Rujukan utama verifikasi SEMF.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan mass excess $\Delta$ dengan energi ikat total $B$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pairing terms</h3></summary>
-
+  <summary><h3>D. Pemetaan Massa Isotop Eksotik di Jalur r-Process</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan peran pengukuran massa inti kaya neutron berumur milidetik bagi astrofisika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pairing terms secara tepat dalam rangkaian model teoretis untuk pairing terms. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pairing terms — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pairing terms dalam model teoretis untuk pairing terms</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pairing terms dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — pairing terms — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pairing terms. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pairing terms bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pairing terms dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pairing terms diambil kasus yang memuat pairing terms, lalu pairing terms dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pairing terms dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pairing terms harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pairing terms. Ruang subbab sebelumnya ("Penerapan pairing terms pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pairing terms") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pairing terms pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pairing terms kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pairing terms", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk pairing terms dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pairing terms, kekeliruan khas pembaca adalah tertukar antara pairing terms dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Ketidakpastian massa $<100$ keV menentukan jalur sintesis unsur berat (emas, platinum, uranium) saat penggabungan bintang neutron [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan peran pengukuran massa inti kaya neutron berumur milidetik bagi astrofisika. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu paruh eksotik: $T_{1/2}\sim 1\text{--}100$ ms.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kebutuhan presisi massa r-process vs kesalahan SEMF klasik ($\sim 2,5$ MeV) [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Galat 2,5 MeV mengubah laju penangkapan neutron berlipat ganda sehingga SEMF murni harus dilengkapi eksperimen dan koreksi shell. Latihan: mengapa eksperimen di fasilitas RIB (Radioactive Ion Beam) mahal dan sulit?; jawaban: inti sangat jauh dari lembah stabilitas cepat meluruh.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan aplikasi riset modern.</p>
+  <h4>Keterkaitan</h4><p>Memperjelas relevansi ilmiah SEMF.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh massa inti di alam sudah terukur presisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pairing terms</h3></summary>
-
+  <summary><h3>E. Validasi Silang SEMF terhadap Data AME Terbaru</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi bahwa set parameter klasik tetap menangkap 99% massa inti stabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pairing terms secara tepat dalam rangkaian model teoretis untuk pairing terms. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pairing terms dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pairing terms dalam model teoretis untuk pairing terms</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pairing terms dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — pairing terms — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pairing terms, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pairing terms bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pairing terms dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pairing terms diambil kasus yang memuat pairing terms, lalu pairing terms dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pairing terms dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pairing terms harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pairing terms dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pairing terms") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pairing terms" sebagai bekal masuk; tanpa bekal itu, pairing terms kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pairing terms untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada volum". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk pairing terms dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Plot $B_{AME}-B_{SEMF}$ mengisolasi dengan jelas efek kulit kuantum (Buku 43) di atas tren makroskopik mulus [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memverifikasi bahwa set parameter klasik tetap menangkap 99% massa inti stabil. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Metrik: galat maksimum, bias rerata, dan $\sigma_{RMS}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung persen galat relatif $^{16}$O ($B_{exp}=127,6$ MeV, $B_{SEMF}\approx 125$ MeV) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Galat relatif $(127,6-125)/127,6=2,0\%$, jauh lebih besar dibanding pada $^{208}$Pb ($0,7\%$). Latihan: mengapa galat relatif SEMF membesar pada inti ringan?; jawaban: efek kulit dan struktur klaster alpha mendominasi.</p>
+  <h4>Batas Cakupan</h4><p>Analisis statistik sederhana.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok eksperimen dan data.</p>
+  <h4>Kesalahan umum</h4><p>Menghakimi kualitas data eksperimen hanya karena menyimpang dari SEMF.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 10: Besaran dan hubungan kunci pada volum</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui bukti, data, dan contoh pendukung volum; Penerapan volum pada kasus nyata; Batas keabsahan dan kegagalan model volum; Salah tafsir yang lazim mengenai volum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada volum sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Komputasi Numerik dan Studi Kasus Massa SEMF</h2></summary>
+<p><strong>Catatan:</strong> Menghitung tabel massa, kurva $B/A$, dan $Q$-value lengkap secara terstruktur.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung volum</h3></summary>
-
+  <summary><h3>A. Protokol Perhitungan Massa Atom dan $B(Z,A)$</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun langkah terstandar agar terhindar dari kesalahan konversi satuan u vs MeV.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada volum</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung volum pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada volum yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada volum dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan volum pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, volum meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada volum. Ke depan, hasilnya diteruskan ke "Penerapan volum pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Gunakan $M(Z,A)=Z m_H + N m_n - B(Z,A)/c^2$ dengan 6 digit signifikan [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menyusun langkah terstandar agar terhindar dari kesalahan konversi satuan u vs MeV. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$m_H=1,007825$ u; $m_n=1,008665$ u.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan cek penuh pada $^{56}$Fe ($Z=26, N=30$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil $B\approx 492,3$ MeV ($0,5285$ u) memberi $M(^{56}\text{Fe})\approx 55,9349$ u (eksperimen $55,934937$ u). Latihan: hitung $B/A$ dari nilai $B=492,3$ MeV; jawaban: $8,79$ MeV/nukleon.</p>
+  <h4>Batas Cakupan</h4><p>Latihan perhitungan tangan/skrip.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1–6.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan $A^{1/3}$ hanya satu desimal hingga galat belasan MeV.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan volum pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Studi Kasus Seri Isotop Timah ($Z=50$)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis variasi $B/A$ dan $S_n$ sepanjang rantai isotop $A=112\text{--}124$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan volum pada kasus nyata dalam besaran dan hubungan kunci pada volum</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada volum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung volum") dan subbab berikutnya ("Batas keabsahan dan kegagalan model volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada volum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada volum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pada $Z$ tetap, suku Coulomb hampir datar ($\propto A^{-1/3}$) sehingga lengkungan didominasi suku asimetri dan pairing [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menganalisis variasi $B/A$ dan $S_n$ sepanjang rantai isotop $A=112\text{--}124$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>10 isotop stabil timah adalah yang terbanyak di alam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $S_n$ genap vs ganjil di rantai $^{116}$Sn hingga $^{120}$Sn [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{118}$Sn (ee) $\to$ $^{119}$Sn (eo) $\to$ $^{120}$Sn (ee), $S_n$ melompat dari $\approx 6,5$ ke $9,1$ MeV akibat suku pairing. Latihan: mengapa timah memiliki begitu banyak isotop stabil?; jawaban: $Z=50$ memberikan tambahan kestabilan shell (dibahas di Buku 43).</p>
+  <h4>Batas Cakupan</h4><p>Kaitan tanpa melampaui batas cakupan Buku 43.</p>
+  <h4>Keterkaitan</h4><p>Contoh nyata rantai isotop.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua isotop satu unsur memiliki energi ikat per nukleon identik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model volum</h3></summary>
-
+  <summary><h3>C. Studi Kasus Energi Reaksi Nuklir ($Q$-Value) Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mengestimasi $Q$-value reaksi tangkapan neutron dan (d,p) dengan SEMF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada volum</li>
-    <li>Pokok kegagalan model volum pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (volum) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada volum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada volum diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada volum. Ruang subbab sebelumnya ("Penerapan volum pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan volum pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada volum dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>$Q=[B_{produk}-B_{reaktan}]$, memudahkan estimasi energetika reaksi tanpa mencari tabel [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengestimasi $Q$-value reaksi tangkapan neutron dan (d,p) dengan SEMF. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$Q>0$ eksotermik; $Q<0$ endotermik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Estimasi $Q$ reaksi fisi biner simetris $^{236}$U $\to$ 2 $^{118}$Pd [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{236}$U, $B\approx 1790$ MeV; dua $^{118}$Pd memiliki total $2\times 995\approx 1990$ MeV, sehingga $Q\approx +200$ MeV. Latihan: ke mana sebagian besar energi $200$ MeV itu mengalir?; jawaban: energi kinetik fragmen fisi (~168 MeV).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada neraca energi.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke fisi Bab 10–12.</p>
+  <h4>Kesalahan umum</h4><p>Terbalik mengurangkan reaktan dikurangi produk untuk energi ikat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai volum</h3></summary>
-
+  <summary><h3>D. Analisis Sensitivitas Parameter SEMF</h3></summary>
+  <p><strong>Catatan:</strong> Melihat seberapa besar pergeseran prediksi $B$ saat salah satu konstanta diubah 1%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai volum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai volum dalam besaran dan hubungan kunci pada volum</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada volum diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada volum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model volum") dan subbab berikutnya ("Pertanyaan terbuka terkait volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada volum dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada volum, kekeliruan khas pembaca adalah tertukar antara volum dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Suku terbesar ($a_v A$) memiliki sensitivitas absolut paling tinggi ($\pm 37$ MeV pada $^{238}$U) [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Melihat seberapa besar pergeseran prediksi $B$ saat salah satu konstanta diubah 1%. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\partial B/\partial a_v = A$; $\partial B/\partial a_s = -A^{2/3}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sensitivitas $^{238}$U terhadap perubahan 1% masing-masing $a_v$ dan $a_c$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Perubahan 1% $a_v$ ($0,155$ MeV) menggeser $B$ sebesar $36,9$ MeV; perubahan 1% $a_c$ menggeser $B$ sebesar $9,7$ MeV. Latihan: parameter mana paling sensitif terhadap $Z$?; jawaban: $a_c$ dan $a_a$.</p>
+  <h4>Batas Cakupan</h4><p>Analisis sensitivitas linier.</p>
+  <h4>Keterkaitan</h4><p>Praktik baik pemodelan fisika.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah parameter tanpa menguji efek kompensasi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait volum</h3></summary>
-
+  <summary><h3>E. Pembangunan Skrip Python SEMF Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Merancang alur kerja komputasi untuk memplot kurva $B/A$ dan lembah kestabilan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok volum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait volum dalam besaran dan hubungan kunci pada volum</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: volum dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada volum bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal volum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada volum diambil kasus yang memuat volum, lalu volum dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data volum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga volum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada volum. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai volum") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada volum dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Masukan array $(Z, A)$, hitung lima suku vektorisasi, lalu bandingkan dengan tabel massa AME [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Merancang alur kerja komputasi untuk memplot kurva $B/A$ dan lembah kestabilan. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi: `B_semf(Z, A, params)`.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi keluaran kode pada $^4$He, $^{56}$Fe, $^{120}$Sn, dan $^{238}$U [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil kode untuk $^{208}$Pb harus mendekati $B/A\approx 7,8$ MeV dan $Z_{min}(208)\approx 82,2$. Latihan: apa uji unit paling dasar fungsi `B_semf`?; jawaban: memeriksa $B(1,1)=0$ dan simetri $(Z,N)$ saat $a_c=0$.</p>
+  <h4>Batas Cakupan</h4><p>Konseptual algoritma, bukan pengembangan software penuh.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan analisis data nuklir.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menangani pembagian nol pada $A=0$.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam volum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam volum dalam besaran dan hubungan kunci pada volum</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti volum sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur volum diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi volum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus volum dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada volum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data volum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang volum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada volum. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait volum") dan subbab berikutnya ("Sintesis sementara mengenai volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai volum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil volum sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai volum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan volum secara tepat dalam rangkaian besaran dan hubungan kunci pada volum. Pada akhir subbab, pembaca sanggup membedakan volum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada volum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai volum dalam besaran dan hubungan kunci pada volum</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah volum, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — volum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada volum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks volum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada volum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada volum yang memuat volum: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada volum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada volum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada volum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada volum. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam volum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam volum" sebagai bekal masuk; tanpa bekal itu, volum kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada volum untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan surface". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 11: Contoh penerapan gagasan surface</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui bukti, data, dan contoh pendukung surface; Penerapan surface pada kasus nyata; Batas keabsahan dan kegagalan model surface; Perbandingan dengan pendekatan lain dalam surface. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan surface sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Ekspansi Permukaan dan Deformasi Tetes Cair</h2></summary>
+<p><strong>Catatan:</strong> Deskripsi geometris inti tak bulat menggunakan harmonik bola $Y_{\lambda\mu}$.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung surface</h3></summary>
-
+  <summary><h3>A. Ekspansi Jari-Jari $R(\theta,\phi)$ dalam Harmonik Bola</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan bentuk permukaan inti dengan koefisien deformasi multipol $\alpha_{\lambda\mu}$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian contoh penerapan gagasan surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan surface</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung surface pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan surface. Ruang subbab berikutnya ("Penerapan surface pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, surface meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan surface. Ke depan, hasilnya diteruskan ke "Penerapan surface pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan surface dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>$R(\theta,\phi)=R_0\left(1+\sum_{\lambda,\mu}\alpha_{\lambda\mu}Y_{\lambda\mu}(\theta,\phi)\right)$ dengan syarat kekekalan volume [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menyatakan bentuk permukaan inti dengan koefisien deformasi multipol $\alpha_{\lambda\mu}$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\lambda=2$: kuadrupol; $\lambda=3$: oktupol; $\lambda=4$: heksadekapul.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jelaskan mengapa suku $\lambda=0$ dan $\lambda=1$ tidak menyatakan deformasi bentuk [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>$\lambda=0$ mengubah volume (kompresi), sedangkan $\lambda=1$ hanya menggeser pusat massa inti tanpa mengubah bentuk. Latihan: orde multipol terendah apa yang mendeskripsikan pemanjangan elipsoid?; jawaban: kuadrupol ($\lambda=2$).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada deformasi aksial simetris ($\mu=0$).</p>
+  <h4>Keterkaitan</h4><p>Bahasa matematis penghalang fisi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $\lambda=1$ sebagai deformasi peregangan inti.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan surface pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Deformasi Prolat, Oblat, dan Parameter $\beta_2$</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan bentuk cerutu (prolat, $\beta_2>0$) dan cakram/labu (oblat, $\beta_2<0$).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian contoh penerapan gagasan surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan surface pada kasus nyata dalam contoh penerapan gagasan surface</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung surface") dan subbab berikutnya ("Batas keabsahan dan kegagalan model surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan surface dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada surface, kekeliruan khas pembaca adalah tertukar antara surface dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pada deformasi aksial $\alpha_{20}=\beta_2$, sumbu panjang $a=R_0(1+\sqrt{\frac{5}{4\pi}}\beta_2)$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Membedakan bentuk cerutu (prolat, $\beta_2>0$) dan cakram/labu (oblat, $\beta_2<0$). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\beta_2$: parameter deformasi kuadrupol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio sumbu panjang/pendek $a/b$ untuk $\beta_2=0,3$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $\sqrt{5/(4\pi)}=0,631$, $a/R_0=1+0,189=1,189$ dan $b/R_0\approx 1-0,095=0,905$, sehingga rasio $a/b=1,31$. Latihan: apa bentuk inti bila $\beta_2=-0,3$?; jawaban: oblat ($a<b$).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pita rotasi kuantum (Buku 44).</p>
+  <h4>Keterkaitan</h4><p>Digunakan pada perhitungan fisi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan $\beta_2$ dengan kecepatan relativistik $\beta=v/c$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model surface</h3></summary>
-
+  <summary><h3>C. Kekekalan Volume Saat Deformasi</h3></summary>
+  <p><strong>Catatan:</strong> Mempertahankan kerapatan nuklir konstan melalui suku koreksi $c(\alpha)$ orde dua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian contoh penerapan gagasan surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan surface</li>
-    <li>Pokok kegagalan model surface pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan surface pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan surface pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan surface dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Agar $V=\frac{4}{3}\pi R_0^3$ tetap, faktor skala $c(\alpha)=1-\frac{1}{4\pi}\sum|\alpha_{\lambda\mu}|^2$ diterapkan [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mempertahankan kerapatan nuklir konstan melalui suku koreksi $c(\alpha)$ orde dua. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta V=0$ karena nuklir hampir tak termampatkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan bagaimana perubahan volume kecil tanpa $c(\alpha)$ merusak perhitungan energi permukaan [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa faktor koreksi volume, energi volume akan ikut berubah secara palsu sebesar orde $\alpha_2^2$ dan mengacaukan penghalang fisi. Latihan: sifat fisis tetes inti apa yang menjamin $V$ tetap?; jawaban: kompresibilitas tinggi materi nuklir ($K_\infty\approx 240$ MeV).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi geometris dasar.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat penurunan eksak $\Delta E_s$ dan $\Delta E_c$.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan koreksi volume hingga mengacaukan tanda energi deformasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam surface</h3></summary>
-
+  <summary><h3>D. Energi Deformasi Total $E_{def}(\beta_2)$</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan perubahan permukaan ($+\frac{2}{5}$) dan Coulomb ($-\frac{1}{5}$) ke satu kurva energi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian contoh penerapan gagasan surface. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai surface — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam surface dalam contoh penerapan gagasan surface</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti surface sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur surface diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi surface pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus surface dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada surface, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data surface yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang surface dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan surface. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model surface") dan subbab berikutnya ("Sintesis sementara mengenai surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil surface sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>$\Delta E=E_s^0\left(\frac{2}{5}\alpha_2^2 - \frac{1}{5}\frac{E_c^0}{E_s^0}\alpha_2^2\right)=\frac{1}{5}E_s^0\alpha_2^2(2-\frac{E_c^0}{E_s^0})$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menggabungkan perubahan permukaan ($+\frac{2}{5}$) dan Coulomb ($-\frac{1}{5}$) ke satu kurva energi. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas ketidakstabilan bola: $E_c^0/E_s^0 \ge 2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah tanda koefisien $\alpha_2^2$ positif (bola stabil) atau negatif (fisi spontan) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $E_c^0/E_s^0=1,48$ ($^{238}$U), koefisien $(2-1,48)=+0,52>0$ sehingga bentuk bola masih stabil terhadap gangguan sangat kecil. Latihan: pada nilai $E_c^0/E_s^0$ berapa inti membelah tanpa penghalang?; jawaban: $\ge 2$.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi harmonik kecil.</p>
+  <h4>Keterkaitan</h4><p>Langsung melahirkan parameter fisibilitas $x$ di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $^{238}$U langsung tidak stabil di titik bola $\beta_2=0$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai surface</h3></summary>
-
+  <summary><h3>E. Deformasi Besar dan Pembentukan Leher (Necking)</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri perubahan bentuk tetes dari bola $\to$ elipsoid $\to$ kacang (peanut) $\to$ titik pisah (scission).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian contoh penerapan gagasan surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai surface dalam contoh penerapan gagasan surface</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan surface. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan surface untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang liquid drop model". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan surface dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Suku orde tinggi ($\lambda=4, 6$) membentuk leher sempit di tengah sebelum dua fragmen terpisah oleh gaya Coulomb [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menelusuri perubahan bentuk tetes dari bola $\to$ elipsoid $\to$ kacang (peanut) $\to$ titik pisah (scission). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik sadel (saddle point) dan titik pisah (scission point).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan energi potensial di bola, saddle point, dan scission point [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{238}$U, penghalang di saddle point sekitar $5,7\text{--}6$ MeV di atas keadaan bola, sementara energi fragmen jauh setelah scission sekitar $-200$ MeV. Latihan: mengapa inti harus melewati bukit dulu sebelum melepas 200 MeV?; jawaban: energi permukaan awalnya naik lebih cepat daripada penurunan Coulomb.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar kualitatif visual.</p>
+  <h4>Keterkaitan</h4><p>Persiapan model Bohr-Wheeler Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira energi fisi langsung turun monoton saat bola sedikit ditarik.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 12: Sejarah perkembangan pemahaman tentang liquid drop model</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar liquid drop model; Mekanisme liquid drop model langkah demi langkah; Bukti, data, dan contoh pendukung liquid drop model; Teknik pengukuran yang terkait dengan liquid drop model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang liquid drop model sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Teori Fisi Bohr-Wheeler dan Parameter Fisibilitas</h2></summary>
+<p><strong>Catatan:</strong> Kriteria kuantitatif kapan tetes cair nuklir membelah secara spontan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar liquid drop model</h3></summary>
-
+  <summary><h3>A. Parameter Fisibilitas ($x$) dan Batas $(Z^2/A)_{crit}$</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan parameter tak berdimensi $x=\frac{E_c^0}{2E_s^0}=\frac{Z^2/A}{(Z^2/A)_{crit}}$ [S1].</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang liquid drop model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai liquid drop model — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang liquid drop model</li>
-    <li>Pokok hubungan dasar liquid drop model pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang liquid drop model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang liquid drop model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme liquid drop model langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, liquid drop model meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang liquid drop model. Ke depan, hasilnya diteruskan ke "Mekanisme liquid drop model langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada liquid drop model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang liquid drop model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Ketika $x=1$, penghalang fisi runtuh menjadi nol dan inti langsung membelah seketika [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menurunkan parameter tak berdimensi $x=\frac{E_c^0}{2E_s^0}=\frac{Z^2/A}{(Z^2/A)_{crit}}$ [S1]. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$(Z^2/A)_{crit}=\frac{2a_s}{a_c}\approx 47\text{--}50$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $Z^2/A$ dan $x$ untuk $^{235}$U ($Z=92, A=235$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{235}$U, $Z^2/A=8464/235=36,02$; dengan $(Z^2/A)_{crit}=48,0$, maka $x=0,750$. Latihan: hitung $x$ untuk $^{252}$Cf ($Z=98, A=252$); jawaban: $Z^2/A=38,11$, $x=0,794$.</p>
+  <h4>Batas Cakupan</h4><p>Batas klasik tanpa stabilisasi shell superberat.</p>
+  <h4>Keterkaitan</h4><p>Pilar utama teori fisi tetes cair.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor 2 pada definisi $x=E_c^0/(2E_s^0)$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme liquid drop model langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Tinggi Penghalang Fisi ($B_f$) sebagai Fungsi $x$</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan aproksimasi Bohr-Wheeler untuk memperkirakan tinggi bukit energi fisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang liquid drop model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai liquid drop model — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme liquid drop model langkah demi langkah dalam sejarah perkembangan pemahaman tentang liquid drop model</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah liquid drop model, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (liquid drop model) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang liquid drop model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks liquid drop model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada liquid drop model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang liquid drop model yang memuat liquid drop model: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada liquid drop model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada liquid drop model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada liquid drop model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang liquid drop model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar liquid drop model") dan subbab berikutnya ("Bukti, data, dan contoh pendukung liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada liquid drop model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Di dekat $x=1$, $B_f\approx \frac{98}{135}E_s^0(1-x)^3$, turun sangat curam menuju nol saat $Z$ meningkat [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menggunakan aproksimasi Bohr-Wheeler untuk memperkirakan tinggi bukit energi fisi. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_f$: energi aktivasi fisi (MeV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan $B_f$ model tetes cair untuk $x=0,75$ vs $x=0,85$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat $(1-x)$ turun dari 0,25 ke 0,15, faktor $(1-x)^3$ jatuh dari 0,0156 ke 0,00338 (turun $4,6\times$!). Latihan: mengapa inti $Z=104$ memiliki waktu paruh fisi spontan jauh lebih pendek daripada uranium?; jawaban: nilai $x$ mendekati 1 sehingga penghalang menyempit tajam.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi di sekitar $x\to 1$.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan tren waktu paruh Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $B_f$ turun linier terhadap $Z^2/A$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung liquid drop model</h3></summary>
-
+  <summary><h3>C. Fisi Termal vs Fisi Cepat: Perbandingan $^{235}$U dan $^{238}$U</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan ambang neutron fisi menggunakan $B_f$ dan $S_n$ dari SEMF.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang liquid drop model. Pada akhir subbab, pembaca sanggup membedakan liquid drop model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang liquid drop model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang liquid drop model</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung liquid drop model pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — liquid drop model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang liquid drop model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang liquid drop model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme liquid drop model langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme liquid drop model langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Fisi terinduksi neutron terjadi bila energi eksitasi $S_n+K_n \ge B_f$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan ambang neutron fisi menggunakan $B_f$ dan $S_n$ dari SEMF. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$S_n(^{236}\text{U})\approx 6,55$ MeV; $S_n(^{239}\text{U})\approx 4,81$ MeV; $B_f\approx 5,7\text{--}6,0$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung energi neutron minimum agar $^{238}$U dapat mengalami fisi cepat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{238}$U, selisih $B_f-S_n=6,0-4,8=1,2$ MeV sehingga dibutuhkan neutron cepat $\sim 1,2$ MeV. Latihan: mengapa $^{235}$U tidak butuh neutron cepat?; jawaban: karena $S_n=6,55$ MeV sudah melampaui $B_f\approx 5,7$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aplikasi desain reaktor.</p>
+  <h4>Keterkaitan</h4><p>Penerapan gabungan Bab 6 dan 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan isotop $^{235}$U dan $^{238}$U sebagai bahan fisi termal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan liquid drop model</h3></summary>
-
+  <summary><h3>D. Fisi Spontan dan Penembusan Penghalang (Tunneling)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami mengapa $^{238}$U masih dapat membelah spontan dengan $T_{1/2}\sim 10^{16}$ tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang liquid drop model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok liquid drop model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan liquid drop model dalam sejarah perkembangan pemahaman tentang liquid drop model</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang liquid drop model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang liquid drop model. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung liquid drop model") dan subbab berikutnya ("Sintesis sementara mengenai liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada liquid drop model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang liquid drop model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Secara mekanika kuantum, deformasi inti menembus penghalang $B_f$ dengan probabilitas WKB eksponensial [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memahami mengapa $^{238}$U masih dapat membelah spontan dengan $T_{1/2}\sim 10^{16}$ tahun. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$P\propto \exp\left(-\frac{2}{\hbar}\int\sqrt{2B_{eff}(V-E)}\,d\alpha\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan waktu paruh fisi spontan $^{238}$U ($x=0,74$) vs $^{252}$Cf ($x=0,79$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kenaikan kecil $Z^2/A$ dari 35,6 ke 38,1 memangkas waktu paruh fisi spontan dari $\sim 8\times 10^{15}$ tahun ($^{238}$U) menjadi hanya $\sim 85$ tahun ($^{252}$Cf)! Latihan: mengapa waktu paruh fisi berubah begitu ekstrem terhadap $Z^2/A$?; jawaban: muncul di dalam eksponen WKB.</p>
+  <h4>Batas Cakupan</h4><p>Fokus konsep tunneling penghalang tetes cair.</p>
+  <h4>Keterkaitan</h4><p>Menutup teori Bohr-Wheeler.</p>
+  <h4>Kesalahan umum</h4><p>Mengira fisi spontan membutuhkan eksitasi termal dari luar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai liquid drop model</h3></summary>
-
+  <summary><h3>E. Pembatasan Model Tetes Cair pada Asimetri Massa Fisi</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat anomali bahwa tetes cair memprediksi fisi simetris, padahal $^{235}$U membelah asimetris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang liquid drop model. Pada akhir subbab, pembaca sanggup membedakan liquid drop model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang liquid drop model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai liquid drop model dalam sejarah perkembangan pemahaman tentang liquid drop model</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: liquid drop model dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang liquid drop model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada liquid drop model bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal liquid drop model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang liquid drop model diambil kasus yang memuat liquid drop model, lalu liquid drop model dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data liquid drop model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga liquid drop model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang liquid drop model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang liquid drop model untuk dipakai pada bab berikutnya, "Model teoretis untuk coulomb". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang liquid drop model dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Secara klasik, fisi $^{236}$U paling mudah membentuk dua fragmen sama ($A\approx 118$), namun eksperimen menunjukkan puncak ganda $A\approx 95$ dan $140$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mencatat anomali bahwa tetes cair memprediksi fisi simetris, padahal $^{235}$U membelah asimetris. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Distribusi massa fragmen fisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat mengapa eksperimen menghasilkan $A\approx 132\text{--}140$ (pengaruh struktur inti tertutup $Z=50, N=82$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat energi eksitasi dinaikkan tinggi (>50 MeV), pengaruh shell memudar dan distribusi fisi kembali menjadi simetris sesuai prediksi tetes cair! Latihan: apa makna fisis munculnya kembali fisi simetris pada energi tinggi?; jawaban: model tetes cair adalah latar makroskopik yang benar.</p>
+  <h4>Batas Cakupan</h4><p>Batas transisi ke struktur shell (Buku 43).</p>
+  <h4>Keterkaitan</h4><p>Kejujuran batas cakupan ilmiah.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim model tetes cair murni mampu menurunkan puncak ganda $^{235}$U.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Model teoretis untuk coulomb</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian coulomb dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung coulomb; Penerapan coulomb pada kasus nyata; Salah tafsir yang lazim mengenai coulomb. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk coulomb sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Energetika dan Dinamika Fragmen Fisi</h2></summary>
+<p><strong>Catatan:</strong> Distribusi energi fisi antara energi kinetik fragmen, neutron prompt, dan gamma.</p>
   <details>
-  <summary><h3>A. Pengertian coulomb dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tolak Coulomb pada Titik Pisah (Scission) dan TKE</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung energi kinetik total dua fragmen fisi dari energi tolak Coulomb dua bola bersentuhan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk coulomb.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian coulomb dalam model teoretis untuk coulomb</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah coulomb, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — coulomb — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk coulomb. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks coulomb.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada coulomb, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk coulomb yang memuat coulomb: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada coulomb baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada coulomb diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada coulomb, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk coulomb. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, coulomb meletakkan bekal bagi seluruh rangkaian model teoretis untuk coulomb. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>$TKE\approx \frac{Z_1 Z_2 e^2}{4\pi\varepsilon_0 (R_1+R_2+d)}$ dengan $d$ jarak antar-pusat tambahan [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung energi kinetik total dua fragmen fisi dari energi tolak Coulomb dua bola bersentuhan. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$TKE$: Total Kinetic Energy (~168 MeV untuk $^{235}$U).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $TKE$ untuk pembelahan $^{236}$U menjadi $^{94}$Kr ($Z_1=36$) dan $^{142}$Ba ($Z_2=56$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $R_1+R_2\approx 1,2(94^{1/3}+142^{1/3})=11,7$ fm dan koreksi deformasi $d\approx 3$ fm ($D=14,7$ fm): $TKE=36\times 56\times 1,44/14,7=197$ MeV (aproksimasi kasar, eksperimen ~168 MeV akibat elongasi fragmen). Latihan: bagaimana kekekalan momentum membagi $TKE$ antara fragmen ringan dan berat?; jawaban: $K_1/K_2 = A_2/A_1$, sehingga fragmen ringan lebih cepat.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada fisika energetika.</p>
+  <h4>Keterkaitan</h4><p>Tidak membahas rekayasa PLTN.</p>
+  <h4>Kesalahan umum</h4><p>Mengira energi fisi dibagi rata 50:50 ke kedua fragmen.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung coulomb</h3></summary>
-
+  <summary><h3>B. Anggaran Lengkap Energi ~200 MeV per Fisi</h3></summary>
+  <p><strong>Catatan:</strong> Merinci pembagian energi kinetik fragmen, neutron prompt, gamma, dan neutrino.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai coulomb — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk coulomb</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung coulomb pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti coulomb sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk coulomb, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur coulomb diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi coulomb pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus coulomb dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada coulomb, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data coulomb yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang coulomb dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk coulomb. Ruang subbab sebelumnya ("Pengertian coulomb dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan coulomb pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian coulomb dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan coulomb pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil coulomb sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Dari ~200 MeV: TKE ~168 MeV, gamma prompt ~7 MeV, neutron prompt ~5 MeV, beta ~7 MeV, gamma tunda ~6 MeV, antineutrino ~11 MeV [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Merinci pembagian energi kinetik fragmen, neutron prompt, gamma, dan neutrino. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi terpulihkan lokal vs lolos (antineutrino).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung berapa persen energi total fisi yang langsung menjadi kinetik fragmen [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio $168/204=82,4\%$. Antineutrino membawa $\sim 5\%$ yang lepas tak terserap. Latihan: mengapa fragmen fisi kaya neutron sehingga meluruh $\beta^-$?; jawaban: rasio $N/Z$ uranium ($1,55$) terlalu tinggi bagi inti massa menengah ($1,3\text{--}1,4$).</p>
+  <h4>Batas Cakupan</h4><p>Neraca energi fisika nuklir.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aplikasi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mencatat energi antineutrino yang tak terpulihkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan coulomb pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Energi Deformasi Fragmen dan Emisi Neutron Prompt</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana energi regangan permukaan fragmen berubah menjadi panas dan neutron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok coulomb tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan coulomb pada kasus nyata dalam model teoretis untuk coulomb</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (coulomb) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk coulomb umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk coulomb diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk coulomb. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung coulomb") dan subbab berikutnya ("Salah tafsir yang lazim mengenai coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk coulomb dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada coulomb, kekeliruan khas pembaca adalah tertukar antara coulomb dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Di titik pisah, kedua fragmen sangat terdeformasi; saat kembali bulat, energi deformasi berubah menjadi eksitasi termal lalu menguapkan ~2,4 neutron [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjelaskan bagaimana energi regangan permukaan fragmen berubah menjadi panas dan neutron. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\bar{\nu}\approx 2,43$ untuk fisi termal $^{235}$U.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah energi eksitasi yang dibutuhkan untuk menguapkan 2–3 neutron [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan energi pemisahan neutron rata-rata $\sim 6$ MeV dan energi kinetik $\sim 2$ MeV per neutron, 2,4 neutron membuang sekitar 19 MeV energi eksitasi. Latihan: mengapa neutron diuapkan dalam waktu $<10^{-14}$ s?; jawaban: proses emisi gaya kuat jauh lebih cepat daripada peluruhan gamma atau beta.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada mekanisme tetes cair.</p>
+  <h4>Keterkaitan</h4><p>Kunci memahami rantai de-eksitasi fragmen.</p>
+  <h4>Kesalahan umum</h4><p>Mengira neutron prompt berasal langsung dari pemotongan leher tanpa eksitasi fragmen.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai coulomb</h3></summary>
-
+  <summary><h3>D. Fisi Terner dan Pengaruh Tegangan Permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal kemungkinan jarang (~1:300) pelepasan partikel ketiga ringan (umumnya $^4$He).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai coulomb — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai coulomb dalam model teoretis untuk coulomb</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk coulomb, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk coulomb diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk coulomb. Ruang subbab sebelumnya ("Penerapan coulomb pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan coulomb pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk coulomb dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada coulomb, kekeliruan khas pembaca adalah tertukar antara coulomb dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Di leher tipis saat scission, fluktuasi permukaan sesekali memutus partikel alpha berenergi ~16 MeV tegak lurus sumbu fragmen [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengenal kemungkinan jarang (~1:300) pelepasan partikel ketiga ringan (umumnya $^4$He). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Partikel terner: didominasi alpha ($\sim 90\%$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jelaskan arah sudut emisi alpha terner terhadap kedua fragmen berat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Gaya tolak Coulomb dari kedua fragmen berat di kiri dan kanan memfokuskan alpha keluar hampir tegak lurus ($\sim 85^\circ$) terhadap sumbu pisah. Latihan: mengapa emisi proton terner jauh lebih jarang daripada alpha?; jawaban: energi ikat $^4$He sangat tinggi (28,3 MeV).</p>
+  <h4>Batas Cakupan</h4><p>Wawasan lanjutan fenomena fisi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira alpha terner keluar searah sumbu salah satu fragmen.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait coulomb</h3></summary>
-
+  <summary><h3>E. Stabilitas Unsur Superberat Klasik vs Pulau Stabilitas</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa model tetes cair memprediksi batas unsur berakhir sekitar $Z\approx 104\text{--}110$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai coulomb — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait coulomb dalam model teoretis untuk coulomb</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah coulomb, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (coulomb) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk coulomb umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks coulomb.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada coulomb, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk coulomb yang memuat coulomb: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada coulomb baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada coulomb diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada coulomb, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk coulomb dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai coulomb") dan subbab berikutnya ("Sejarah singkat pemahaman tentang coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Di atas $x=1$ ($Z\approx 110\text{--}120$), penghalang fisi klasik lenyap sepenuhnya [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menunjukkan mengapa model tetes cair memprediksi batas unsur berakhir sekitar $Z\approx 104\text{--}110$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_f^{LDM}\to 0$ pada $Z\approx 118$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nasib unsur $Z=114$ menurut tetes cair murni vs dengan tambahan koreksi shell [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Tetes cair murni memprediksi waktu paruh $<10^{-20}$ s di $Z=114$; namun stabilisasi shell kuantum memungkinkannya bertahan hingga detik/menit! Latihan: di buku mana fenomena stabilisasi magic unsur superberat dijelaskan?; jawaban: Buku 43 (Model Shell).</p>
+  <h4>Batas Cakupan</h4><p>Batas makroskopik yang jujur.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan keterkaitan ke Buku 43.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap unsur superberat tidak mungkin ada sama sekali menurut fisika nuklir.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok coulomb tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang coulomb dalam model teoretis untuk coulomb</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti coulomb sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (coulomb) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk coulomb umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur coulomb diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi coulomb pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus coulomb dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada coulomb, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data coulomb yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang coulomb dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk coulomb dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait coulomb") dan subbab berikutnya ("Sintesis sementara mengenai coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil coulomb sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian model teoretis untuk coulomb. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk coulomb.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai coulomb dalam model teoretis untuk coulomb</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — coulomb — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk coulomb. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk coulomb diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk coulomb dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk coulomb untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang surface". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk coulomb dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang surface</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar surface; Bukti, data, dan contoh pendukung surface; Penerapan surface pada kasus nyata; Salah tafsir yang lazim mengenai surface. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang surface sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Getaran Klasik Tetes Cair (Ringkasan Fenomenologis)</h2></summary>
+<p><strong>Catatan:</strong> Frekuensi osilasi permukaan klasik Rayleigh tanpa teori kuantisasi penuh (yang ada di Buku 44).</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar surface</h3></summary>
-
+  <summary><h3>A. Osilasi Permukaan Rayleigh dan Parameter Kekakuan $C_\lambda$</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan energi potensial pemulih getaran kecil bola tetes cair.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang surface</li>
-    <li>Pokok hubungan dasar surface pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang surface. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, surface meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang surface. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang surface dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada surface, kekeliruan khas pembaca adalah tertukar antara surface dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Untuk mode kuadrupol $\lambda=2$, $C_2=\frac{1}{\pi}(E_s^0 - \frac{1}{2}E_c^0)$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menyatakan energi potensial pemulih getaran kecil bola tetes cair. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$C_2$: kekakuan kuadrupol (MeV); $B_2$: parameter massa inersia.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji tanda $C_2$ saat $x=E_c^0/(2E_s^0)$ mendekati 1 [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika $x\to 1$, kekakuan $C_2\propto (1-x)\to 0$, menandakan bola menjadi lunak dan mudah bergetar atau membelah! Latihan: apakah inti berat memiliki kekakuan kuadrupol lebih lunak daripada inti ringan?; jawaban: ya, karena $E_c^0/(2E_s^0)$ lebih besar.</p>
+  <h4>Batas Cakupan</h4><p>Hanya batas klasik tetes cair; kuantisasi fonon dibahas di Buku 44.</p>
+  <h4>Keterkaitan</h4><p>Penghubung konseptual ke Buku 44.</p>
+  <h4>Kesalahan umum</h4><p>Melangkah masuk ke aljabar operator bosonic (ranah Buku 44).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung surface</h3></summary>
-
+  <summary><h3>B. Parameter Massa Inersia Aliran Irotasional ($B_\lambda$)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung energi kinetik aliran fluida tak termampatkan di dalam tetes inti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai surface — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang surface</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung surface pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar surface") dan subbab berikutnya ("Penerapan surface pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan surface pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang surface dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Asumsi aliran potensial irotasional memberi $B_\lambda=\frac{1}{\lambda}\frac{3}{4\pi}AM R_0^2$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung energi kinetik aliran fluida tak termampatkan di dalam tetes inti. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$T=\frac{1}{2}B_\lambda|\dot{\alpha}_\lambda|^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan prediksi energi getar Rayleigh dengan eksperimen energi $2_1^+$ inti genap-genap [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Model fluida irotasional murni memprediksi $B_\lambda$ terlalu kecil sekitar faktor 2–5 dibanding eksperimen karena gesekan/viskositas kuantum di dalam inti. Latihan: bagaimana akibat $B_\lambda$ terlalu kecil terhadap frekuensi $\omega=\sqrt{C/B}$?; jawaban: frekuensi prediksi terlalu tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan kritis batas model tetes.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca untuk Buku 44.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap aliran nukleon dalam inti persis tanpa viskositas seperti superfluid klasik ideal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan surface pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Resonansi Dipol Raksasa (GDR) sebagai Osilasi Dua Fluida</h3></summary>
+  <p><strong>Catatan:</strong> Memahami osilasi kolektif proton berlawanan arah terhadap neutron (Model Goldhaber-Teller).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan surface pada kasus nyata dalam salah tafsir yang lazim tentang surface</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung surface") dan subbab berikutnya ("Salah tafsir yang lazim mengenai surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang surface dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada surface, kekeliruan khas pembaca adalah tertukar antara surface dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Energi eksitasi GDR berbanding terbalik $R\propto A^{-1/3}$: $E_{GDR}\approx 78\,A^{-1/3}$ MeV [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memahami osilasi kolektif proton berlawanan arah terhadap neutron (Model Goldhaber-Teller). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$E_{GDR}$: energi puncak penyerapan foton gamma (MeV).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung energi puncak GDR pada $^{16}$O dan $^{208}$Pb [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{16}$O ($A^{1/3}=2,52$), $E_{GDR}\approx 31$ MeV; untuk $^{208}$Pb ($A^{1/3}=5,93$), $E_{GDR}\approx 13,2$ MeV (eksperimen ~13,5 MeV). Latihan: suku SEMF mana yang berperan sebagai gaya pemulih GDR?; jawaban: suku asimetri ($a_a$).</p>
+  <h4>Batas Cakupan</h4><p>Gambaran makroskopik dua tetes cair.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi langsung suku asimetri Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengira GDR mengubah posisi pusat massa inti total.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai surface</h3></summary>
-
+  <summary><h3>D. Resonansi Monopol Raksasa (GMR) dan Pengukuran $K_\infty$</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan mode bernapas (breathing mode) untuk mengukur kompresibilitas materi nuklir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai surface dalam salah tafsir yang lazim tentang surface</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan surface pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan surface pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang surface dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada surface, kekeliruan khas pembaca adalah tertukar antara surface dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Energi mode monopol $\lambda=0$ berbanding lurus $\sqrt{K_\infty}/A^{1/3}$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menggunakan mode bernapas (breathing mode) untuk mengukur kompresibilitas materi nuklir. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$E_{GMR}\approx 80\,A^{-1/3}$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi energi $E_{GMR}$ untuk $^{208}$Pb [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan rumus pendekatan $80\,A^{-1/3}$, pada $^{208}$Pb didapat $E_{GMR}\approx 13,5$ MeV (sangat dekat dengan nilai eksperimen 13,9 MeV). Latihan: mengapa eksperimen GMR penting bagi astrofisika?; jawaban: menentukan kekakuan persamaan keadaan (EoS) materi bintang neutron.</p>
+  <h4>Batas Cakupan</h4><p>Tautan singkat ke astrofisika nuklir.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali ke Bab 2.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bola inti tidak dapat berosilasi secara radial.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan surface</h3></summary>
-
+  <summary><h3>E. Perbedaan Cakupan Getaran Tetes Cair vs Model Kolektif (Buku 44)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas tegas antara frekuensi klasik dan pita energi kuantum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan surface dalam salah tafsir yang lazim tentang surface</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang surface. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai surface") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang surface dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada surface, kekeliruan khas pembaca adalah tertukar antara surface dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Buku 42 berhenti pada stabilitas klasik dan energi makroskopik; kuantisasi fonon $\hbar\omega_2$, pita rotasi $J(J+1)$, dan transisi E2 dibahas penuh di Buku 44 [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menegaskan batas tegas antara frekuensi klasik dan pita energi kuantum. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasik ($C_\lambda, B_\lambda$) vs kuantum ($|J, M\rangle, B(E2)$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan konsep yang diserahkan ke Buku 44 agar tidak terjadi tumpang tindih [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Frekuensi GDR $\sim 13$ MeV dari dua tetes cair masuk ranah Buku 42, sedangkan band rotasi $0^+, 2^+, 4^+, 6^+$ dari $^{154}$Sm masuk ranah Buku 44. Latihan: sebutkan satu besaran eksperimen utama yang tidak dapat diturunkan dari model tetes cair klasik; jawaban: rasio probabilitas transisi $B(E2)$ antar-tingkat kuantum.</p>
+  <h4>Batas Cakupan</h4><p>Kepatuhan batas cakupan antar-buku.</p>
+  <h4>Keterkaitan</h4><p>Jembatan rapi ke Buku 44.</p>
+  <h4>Kesalahan umum</h4><p>Mengulang penurunan pita rotasi di buku ini.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam surface</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam surface dalam salah tafsir yang lazim tentang surface</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang surface. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan surface") dan subbab berikutnya ("Sintesis sementara mengenai surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang surface dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai surface</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian salah tafsir yang lazim tentang surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai surface dalam salah tafsir yang lazim tentang surface</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang surface untuk dipakai pada bab berikutnya, "Keterkaitan liquid drop model dengan bahasan lain di buku ini". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 15: Keterkaitan liquid drop model dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian liquid drop model dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar liquid drop model; Batas keabsahan dan kegagalan model liquid drop model; Teknik pengukuran yang terkait dengan liquid drop model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan liquid drop model dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Ekstensi Model Tetes Cair: Droplet Model dan Kulit Neutron</h2></summary>
+<p><strong>Catatan:</strong> Perbaikan generasi baru untuk memisahkan efek volume, permukaan, dan kulit neutron.</p>
   <details>
-  <summary><h3>A. Pengertian liquid drop model dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Keterbatasan Asumsi Rapat Seragam Proton dan Neutron</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa di inti kaya neutron, neutron membentuk lapisan tipis di luar proton (neutron skin).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil liquid drop model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian liquid drop model dalam keterkaitan liquid drop model dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: liquid drop model dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (liquid drop model) diurai lebih dulu, sebab kekeliruan pada keterkaitan liquid drop model dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada liquid drop model bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal liquid drop model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan liquid drop model dengan bahasan lain di buku ini diambil kasus yang memuat liquid drop model, lalu liquid drop model dikerjakan mengikuti pakem hukum peluruhan eksponensial; aktivitas dalam becquerel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data liquid drop model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga liquid drop model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan liquid drop model dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, liquid drop model meletakkan bekal bagi seluruh rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan liquid drop model dengan bahasan lain di buku ini dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Suku asimetri mendorong kelebihan neutron ke permukaan agar energi total minimum, menghasilkan $\Delta r_{np}=r_n-r_p>0$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memahami bahwa di inti kaya neutron, neutron membentuk lapisan tipis di luar proton (neutron skin). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta r_{np}$: ketebalan kulit neutron (fm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi ketebalan kulit neutron khas pada $^{208}$Pb [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Eksperimen modern dan model droplet menunjukkan $^{208}$Pb memiliki $\Delta r_{np}\approx 0,15\text{--}0,28$ fm. Latihan: mengapa inti ringan $N=Z$ seperti $^{16}$O tidak punya kulit neutron positif?; jawaban: jumlah proton dan neutron sama, bahkan tolak Coulomb membuat $r_p$ sedikit lebih besar.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan konseptual ekstensi Myers-Swiatecki.</p>
+  <h4>Keterkaitan</h4><p>Memperkaya pemahaman di luar SEMF 5-suku.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap $r_n=r_p$ selalu eksak di $^{208}$Pb.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar liquid drop model</h3></summary>
-
+  <summary><h3>B. Efek Kelengkungan Permukaan (Curvature Term)</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan koreksi orde $A^{1/3}$ pada energi permukaan bola kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok liquid drop model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan liquid drop model dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar liquid drop model pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: liquid drop model dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (liquid drop model) diurai lebih dulu, sebab kekeliruan pada keterkaitan liquid drop model dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada liquid drop model bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal liquid drop model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan liquid drop model dengan bahasan lain di buku ini diambil kasus yang memuat liquid drop model, lalu liquid drop model dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data liquid drop model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga liquid drop model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan liquid drop model dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian liquid drop model dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian liquid drop model dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan liquid drop model dengan bahasan lain di buku ini dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada liquid drop model, kekeliruan khas pembaca adalah tertukar antara liquid drop model dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>SEMF dapat diperluas dengan suku kelengkungan $a_{curv} A^{1/3}$ untuk memperbaiki deskripsi inti sedang/ringan [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menambahkan koreksi orde $A^{1/3}$ pada energi permukaan bola kecil. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Ekspansi leptodermous: $A$, $A^{2/3}$, $A^{1/3}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan rasio $A^{1/3}/A^{2/3}$ pada $A=27$ vs $A=216$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio $A^{-1/3}$ bernilai $0,333$ pada $A=27$ dan turun menjadi $0,167$ pada $A=216$. Latihan: apa makna fisik mengapa ekspansi berhenti di orde kecil untuk inti sangat berat?; jawaban: inti besar semakin mendekati materi nuklir datar.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan matematis ringkas.</p>
+  <h4>Keterkaitan</h4><p>Pelengkap teori lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan terlalu banyak parameter tanpa verifikasi statistik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model liquid drop model</h3></summary>
-
+  <summary><h3>C. Difusivitas Permukaan dan Koreksi Coulomb $B_c^{diff}$</h3></summary>
+  <p><strong>Catatan:</strong> Memperbaiki energi tolak Coulomb akibat tepi distribusi muatan yang kabur (Woods-Saxon).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai liquid drop model — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan liquid drop model dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model liquid drop model pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti liquid drop model sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan liquid drop model dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur liquid drop model diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi liquid drop model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus liquid drop model dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada liquid drop model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data liquid drop model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang liquid drop model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan liquid drop model dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar liquid drop model") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil liquid drop model sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Energi elektrostatik bola bertepi halus sedikit lebih rendah daripada bola tajam: $\Delta E_c = -\frac{\pi^2}{2}\frac{a^2}{R^2}\dots$ (ekspansi orde $Z^2/A$) [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memperbaiki energi tolak Coulomb akibat tepi distribusi muatan yang kabur (Woods-Saxon). Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$a$: diffuseness ($\approx 0,52$ fm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Taksir apakah energi Coulomb bola halus lebih besar atau lebih kecil dibanding bola tajam dengan radius sama [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Muatan tersebar sedikit ke luar menurunkan gaya tolak puncak di permukaan, sehingga $E_c$ turun sekitar 1–2%. Latihan: bagaimana parameter ini muncul dalam pencocokan massa global?; jawaban: sering digabung dalam konstanta efektif $a_c$ dan suku $Z^2/A$.</p>
+  <h4>Batas Cakupan</h4><p>Catatan akurasi lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan perbedaan halus nilai $a_c$.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan makna fisis beda $a_c$ empiris vs teoretis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan liquid drop model</h3></summary>
-
+  <summary><h3>D. Metode Makroskopik-Mikroskopik (Strutinsky)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan latar halus tetes cair dengan koreksi shell kuantum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok liquid drop model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan liquid drop model dalam keterkaitan liquid drop model dengan bahasan lain di buku ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: liquid drop model dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (liquid drop model) diurai lebih dulu, sebab kekeliruan pada keterkaitan liquid drop model dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada liquid drop model bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal liquid drop model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan liquid drop model dengan bahasan lain di buku ini diambil kasus yang memuat liquid drop model, lalu liquid drop model dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data liquid drop model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga liquid drop model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan liquid drop model dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model liquid drop model") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan liquid drop model dengan bahasan lain di buku ini dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada liquid drop model, kekeliruan khas pembaca adalah tertukar antara liquid drop model dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Massa nuklir presisi modern ditulis $E(Z,N,\beta)=E_{LDM}(Z,N,\beta)+\delta E_{shell}(Z,N,\beta)$ [S3].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menggabungkan latar halus tetes cair dengan koreksi shell kuantum. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh: Finite-Range Droplet Model (FRDM).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jelaskan mengapa metode ini menjadi standar peta massa bintang r-process [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>FRDM menurunkan simpangan massa RMS global dari $\sim 2,5$ MeV (SEMF klasik) menjadi hanya $\sim 0,6$ MeV! Latihan: bagian mana dari rumus tersebut yang dibahas di Buku 42?; jawaban: $E_{LDM}(Z,N,\beta)$.</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan konseptual; perhitungan $\delta E_{shell}$ ada di Buku 43.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan posisi SEMF dalam fisika nuklir modern.</p>
+  <h4>Kesalahan umum</h4><p>Mengira koreksi shell menggantikan model tetes cair sepenuhnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam liquid drop model</h3></summary>
-
+  <summary><h3>E. Penerapan Makroskopik pada Astrofisika Bintang Neutron</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan konstanta $a_v, a_a, K_\infty$ tetes inti ke skala bintang bermassa matahari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan liquid drop model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan liquid drop model dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam liquid drop model dalam keterkaitan liquid drop model dengan bahasan lain di buku ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah liquid drop model, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (liquid drop model) diurai lebih dulu, sebab kekeliruan pada keterkaitan liquid drop model dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks liquid drop model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada liquid drop model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan liquid drop model dengan bahasan lain di buku ini yang memuat liquid drop model: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada liquid drop model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada liquid drop model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada liquid drop model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan liquid drop model dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan liquid drop model") dan subbab berikutnya ("Sintesis sementara mengenai liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai liquid drop model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Bintang neutron dapat dipandang sebagai satu 'inti raksasa' ($A\sim 10^{57}$) di mana gravitasi menggantikan tegangan permukaan [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghubungkan konstanta $a_v, a_a, K_\infty$ tetes inti ke skala bintang bermassa matahari. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kepadatan inti bintang neutron: $\sim 2\text{--}5\,\rho_0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jari-jari perkiraan bintang neutron jika memakai skala $R=r_0 A^{1/3}$ ($A=10^{57}, r_0=1,2$ fm) [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diperoleh $R=1,2\times 10^{-15}\times 10^{19}=12.000$ m ($12$ km!) — tepat sekali dengan ukuran bintang neutron nyata! Latihan: mengapa bintang neutron didominasi neutron dan bukan proton?; jawaban: tolak Coulomb raksasa pada $Z\approx A/2$ tidak tertahan gravitasi.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi astrofisika pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan keagungan skala hukum $A^{1/3}$.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa dalam bintang neutron, gravitasi yang menahan gaya tolak/tekanan Fermi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai liquid drop model</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan liquid drop model secara tepat dalam rangkaian keterkaitan liquid drop model dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai liquid drop model — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai liquid drop model dalam keterkaitan liquid drop model dengan bahasan lain di buku ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah liquid drop model, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — liquid drop model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan liquid drop model dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks liquid drop model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada liquid drop model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan liquid drop model dengan bahasan lain di buku ini yang memuat liquid drop model: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada liquid drop model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada liquid drop model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada liquid drop model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan liquid drop model dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam liquid drop model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam liquid drop model" sebagai bekal masuk; tanpa bekal itu, liquid drop model kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan liquid drop model dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Model teoretis untuk surface". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 16: Model teoretis untuk surface</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian surface dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar surface; Penerapan surface pada kasus nyata; Batas keabsahan dan kegagalan model surface. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk surface sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Kesalahan Umum dan Miskonsepsi Model Tetes Cair</h2></summary>
+<p><strong>Catatan:</strong> Katalog kesalahan konseptual dan matematis paling sering dalam perhitungan SEMF.</p>
   <details>
-  <summary><h3>A. Pengertian surface dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kesalahan Massa Atom Netral vs Massa Inti Telanjang</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah galat $Z m_e c^2$ dalam perhitungan energi ikat dan $Q$-value.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian model teoretis untuk surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian surface dalam model teoretis untuk surface</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk surface dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, surface meletakkan bekal bagi seluruh rangkaian model teoretis untuk surface. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk surface dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Jika memakai massa atom netral $M(Z,A)$, wajib menggunakan massa hidrogen $m_H$, bukan proton telanjang $m_p$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mencegah galat $Z m_e c^2$ dalam perhitungan energi ikat dan $Q$-value. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$m_H - m_p = m_e = 0,511$ MeV/$c^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung besar galat jika seseorang keliru memakai $m_p$ bersama $M(^{238}\text{U})$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $^{238}$U ($Z=92$), galat mencapai $92\times 0,511=47,0$ MeV! Latihan: pada reaksi $\beta^+$, berapa banyak $m_e c^2$ yang tidak saling meniadakan?; jawaban: $2m_e c^2=1,022$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Checklist wajib sebelum ujian.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1 dan 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan 0,511 MeV karena merasa kecil dibanding ratusan GeV.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar surface</h3></summary>
-
+  <summary><h3>B. Salah Mengutip Satuan, Pangkat, dan Koefisien</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa tiga jebakan aljabar: $A^{2/3}$ vs $A^{1/3}$, $Z(Z-1)$ vs $Z^2$, dan tanda $\delta$.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian model teoretis untuk surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk surface</li>
-    <li>Pokok hubungan dasar surface pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk surface. Ruang subbab sebelumnya ("Pengertian surface dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan surface pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian surface dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan surface pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada surface ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Kesalahan satu pangkat atau tanda dapat menggeser energi ikat ratusan MeV [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memeriksa tiga jebakan aljabar: $A^{2/3}$ vs $A^{1/3}$, $Z(Z-1)$ vs $Z^2$, dan tanda $\delta$. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji dimensi: semua koefisien $a_i$ bersatuan MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Deteksi kesalahan dalam ekspresi fiktif $B=15,5 A - 16,8 A^{1/3} - 0,72 Z^2/A^{2/3}$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua kesalahan: permukaan harus $A^{2/3}$ (bukan $A^{1/3}$) dan Coulomb harus $A^{-1/3}$ (bukan $A^{-2/3}$). Latihan: jika seseorang memasukkan $A=64$ ke rumus keliru $A^{1/3}$, berapa kali lipat terlalu kecil suku permukaannya?; jawaban: $4\times$ terlalu kecil.</p>
+  <h4>Batas Cakupan</h4><p>Diagnostik cepat kesalahan ujian.</p>
+  <h4>Keterkaitan</h4><p>Menutup celah teknis Bab 2–6.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal rumus tanpa mengecek arti geometris tiap pangkat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan surface pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menganggap SEMF Menghasilkan Energi Keadaan Dasar Eksak</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga ekspektasi tepat mengenai ketidakpastian 2–3 MeV model makroskopik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian model teoretis untuk surface. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai surface — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan surface pada kasus nyata dalam model teoretis untuk surface</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar surface") dan subbab berikutnya ("Batas keabsahan dan kegagalan model surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada surface ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>SEMF adalah rata-rata halus; selisih kecil energi di dekat bilangan magic sangat menentukan kestabilan atau umur paruh [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menjaga ekspektasi tepat mengenai ketidakpastian 2–3 MeV model makroskopik. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat tipikal: $\pm 2\text{--}3$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri contoh inti di mana prediksi SEMF berbeda dari fakta eksperimen ($^{208}$Pb atau $^{101}$Ru) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Di $^{208}$Pb, energi pemisahan neutron eksperimen $7,37$ MeV sedangkan di $^{209}$Pb turun tajam menjadi $3,94$ MeV — lompatan $3,4$ MeV yang tak tertangkap SEMF halus! Latihan: mengapa lompatan besar itu terjadi?; jawaban: penutupan shell neutron $N=126$ (Buku 43).</p>
+  <h4>Batas Cakupan</h4><p>Kejujuran epistemologis fisika.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan SEMF untuk memprediksi peluruhan beta orde 100 keV.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model surface</h3></summary>
-
+  <summary><h3>D. Miskonsepsi Tentang Arah Gaya Permukaan vs Coulomb</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pemisahan jelas mana gaya pemersatu dan mana gaya pemecah inti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian model teoretis untuk surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk surface</li>
-    <li>Pokok kegagalan model surface pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti surface sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur surface diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi surface pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus surface dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada surface, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data surface yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang surface dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk surface. Ruang subbab sebelumnya ("Penerapan surface pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan surface pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil surface sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Tegangan permukaan selalu melawan deformasi/fisi (mempertahankan bola), sedangkan tolak Coulomb mendorong pemanjangan/fisi [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memastikan pemisahan jelas mana gaya pemersatu dan mana gaya pemecah inti. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kompetisi $2E_s^0$ vs $E_c^0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nasib inti hipotesis jika $a_s=0$ atau $a_c=0$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $a_c=0$, bahkan inti dengan $A=1000$ tidak akan pernah membelah secara spontan; jika $a_s=0$, semua inti bermuatan langsung terpecah berkeping-keping. Latihan: sifat apakah yang membuat dua gaya tersebut seimbang pada $x=1$?; jawaban: $E_c^0=2E_s^0$.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi intuisi fisis.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 10–11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tegangan permukaan seperti pegas yang melempar fragmen fisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang surface</h3></summary>
-
+  <summary><h3>E. Melewati Batas Cakupan ke Model Shell dan Kolektif</h3></summary>
+  <p><strong>Catatan:</strong> Mempertegas konsep mana yang milik Buku 42 vs Buku 43 dan 44.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian model teoretis untuk surface. Pada akhir subbab, pembaca sanggup membedakan surface dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk surface.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang surface dalam model teoretis untuk surface</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk surface. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk surface untuk dipakai pada bab berikutnya, "Studi kasus: coulomb pada sistem nyata". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan model teoretis untuk surface dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Buku 42 fokus pada tetes cair dan formula massa; bilangan magic masuk Buku 43 dan pita rotasi/vibrasi kuantum masuk Buku 44 [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mempertegas konsep mana yang milik Buku 42 vs Buku 43 dan 44. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga buku komplementer struktur inti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji klasifikasi 3 pertanyaan fisika nuklir ke buku yang tepat [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Formula Bethe-Weizsäcker (Buku 42), bilangan magic 2,8,20,28,50,82,126 (Buku 43), pita rotasi $E(J)\propto J(J+1)$ (Buku 44). Latihan: mengapa ketiga model tersebut hidup berdampingan dan bukan saling meniadakan?; jawaban: masing-masing menangkap derajat kebebasan berbeda (makroskopik, partikel independen, kolektif).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga kerapian seri buku.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 17–18.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan satu model untuk semua fenomena nuklir.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 17: Studi kasus: coulomb pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui bukti, data, dan contoh pendukung coulomb; Penerapan coulomb pada kasus nyata; Salah tafsir yang lazim mengenai coulomb; Pertanyaan terbuka terkait coulomb. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: coulomb pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Latihan Komprehensif dan Soal Analitis Terpadu</h2></summary>
+<p><strong>Catatan:</strong> Kumpulan masalah kuantitatif lintas bab dari perhitungan massa hingga fisi.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung coulomb</h3></summary>
-
+  <summary><h3>A. Soal Terpadu 1: Energi Ikat dan Massa $^{27}$Al serta $^{197}$Au</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penghitungan penuh 5 suku SEMF dengan dua rentang massa berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian studi kasus: coulomb pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: coulomb pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: coulomb pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung coulomb pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (coulomb) diurai lebih dulu, sebab kekeliruan pada studi kasus: coulomb pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: coulomb pada sistem nyata diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: coulomb pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan coulomb pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, coulomb meletakkan bekal bagi seluruh rangkaian studi kasus: coulomb pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan coulomb pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: coulomb pada sistem nyata dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Terapkan parameter standar Krane pada $A=27$ dan $A=197$ untuk membandingkan $B/A$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Melatih penghitungan penuh 5 suku SEMF dengan dua rentang massa berbeda. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter: $a_v=15,5, a_s=16,8, a_c=0,72, a_a=23, a_p=34\,A^{-3/4}$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung tiap suku terpisah lalu jumlahkan sebelum membagi dengan $A$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $^{197}$Au ($Z=79, N=118$): $B_v=3053,5$, $B_s=-569,1$, $B_c=-761,5$, $B_a=-177,6$, $\delta=0$; total $B=1545,3$ MeV ($7,84$ MeV/nukleon, eksperimen $7,92$). Latihan: hitung $B/A$ $^{27}$Al ($Z=13, N=14$); jawaban: $B\approx 224$ MeV ($8,3$ MeV/nukleon).</p>
+  <h4>Batas Cakupan</h4><p>Latihan evaluasi numerik.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 1–6.</p>
+  <h4>Kesalahan umum</h4><p>Tidak mengecek kembali tanda negatif suku $B_s, B_c, B_a$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan coulomb pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Soal Terpadu 2: Penentuan Isobar Stabil $A=95$ dan $A=136$</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan rumus minimum parabola untuk massa ganjil dan genap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian studi kasus: coulomb pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: coulomb pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan coulomb pada kasus nyata dalam studi kasus: coulomb pada sistem nyata</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (coulomb) diurai lebih dulu, sebab kekeliruan pada studi kasus: coulomb pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: coulomb pada sistem nyata diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: coulomb pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung coulomb") dan subbab berikutnya ("Salah tafsir yang lazim mengenai coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: coulomb pada sistem nyata dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada coulomb, kekeliruan khas pembaca adalah tertukar antara coulomb dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Bandingkan posisi minimum teoretis $Z_{min}$ terhadap tabel nuklida aktual [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menerapkan rumus minimum parabola untuk massa ganjil dan genap. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$Z_{min}=\frac{A}{2+0,0156 A^{2/3}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $Z_{min}$ untuk kedua massa dan periksa keberadaan isobar genap-genap [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=95$: $Z_{min}=95/2,325=40,86$ (terdekat $^{95}$Nb/$^{95}$Mo, stabil $^{95}$Mo $Z=42$). Untuk $A=136$: $Z_{min}=136/2,412=56,38$ (genap stabil $^{136}$Xe $Z=54$ dan $^{136}$Ba $Z=56$). Latihan: mengapa $^{136}$Cs ($Z=55, oo$) tak stabil?; jawaban: terletak di parabola atas ganjil-ganjil.</p>
+  <h4>Batas Cakupan</h4><p>Latihan analitis parabola.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa paritas genap-ganap pada $A$ genap.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai coulomb</h3></summary>
-
+  <summary><h3>C. Soal Terpadu 3: Energi Pemisahan dan Peluruhan Alpha $^{226}$Ra</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $Q_\alpha$ dari energi ikat dan membandingkannya dengan eksperimen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian studi kasus: coulomb pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: coulomb pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai coulomb dalam studi kasus: coulomb pada sistem nyata</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: coulomb pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: coulomb pada sistem nyata diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: coulomb pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan coulomb pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan coulomb pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: coulomb pada sistem nyata dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada coulomb, kekeliruan khas pembaca adalah tertukar antara coulomb dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Gunakan $Q_\alpha=B(^4\text{He})+B(^{222}\text{Rn})-B(^{226}\text{Ra})$ [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menghitung $Q_\alpha$ dari energi ikat dan membandingkannya dengan eksperimen. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$B(^4\text{He})=28,30$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi perubahan tiap suku SEMF ketika $A$ turun 4 dan $Z$ turun 2 [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari data eksperimen, $^{226}$Ra meluruh alpha dengan $Q_\alpha=4,87$ MeV (energi kinetik alpha $\approx 4,78$ MeV karena pentalan inti anak $^{222}$Rn). Latihan: berapa fraksi energi kinetik yang dibawa partikel alpha pada peluruhan $^{226}$Ra?; jawaban: $222/226=98,2\%$.</p>
+  <h4>Batas Cakupan</h4><p>Latihan energetika peluruhan.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan energi kinetik pentalan inti anak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait coulomb</h3></summary>
-
+  <summary><h3>D. Soal Terpadu 4: Ambang Fisi dan Parameter $x$ Actinide</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan $x$, $B_f$, dan kemudahan fisi pada $^{232}$Th, $^{235}$U, dan $^{239}$Pu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian studi kasus: coulomb pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: coulomb pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait coulomb dalam studi kasus: coulomb pada sistem nyata</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: coulomb pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: coulomb pada sistem nyata diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: coulomb pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai coulomb") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: coulomb pada sistem nyata dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Hitung $Z^2/A$ dan evaluasi tren kelayakan fisi termal [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Membandingkan $x$, $B_f$, dan kemudahan fisi pada $^{232}$Th, $^{235}$U, dan $^{239}$Pu. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$(Z^2/A)_{crit}=48,0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan ketiga inti dari yang paling mudah membelah secara spontan [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilai $Z^2/A$: $^{232}$Th ($34,91$, $x=0,727$), $^{235}$U ($36,02$, $x=0,750$), $^{239}$Pu ($37,00$, $x=0,771$). Latihan: mengapa $^{239}$Pu memiliki probabilitas fisi termal tinggi seperti $^{235}$U?; jawaban: nilai $x$ lebih tinggi dan $^{239}$Pu+$n$ membentuk $^{240}$Pu genap-genap dengan $S_n$ besar.</p>
+  <h4>Batas Cakupan</h4><p>Latihan komparatif.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 11–12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan efek ganjil-genap $S_n$ saat membandingkan isotop actinide.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan coulomb</h3></summary>
-
+  <summary><h3>E. Soal Terpadu 5: Estimasi Kecepatan Fragmen Fisi Simetris</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan $TKE$ dari energi Coulomb dengan hukum kekekalan momentum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian studi kasus: coulomb pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai coulomb — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan coulomb dalam studi kasus: coulomb pada sistem nyata</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah coulomb, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: coulomb pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks coulomb.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada coulomb, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: coulomb pada sistem nyata yang memuat coulomb: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada coulomb baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada coulomb diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada coulomb, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: coulomb pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait coulomb") dan subbab berikutnya ("Sintesis sementara mengenai coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada coulomb ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Untuk $^{236}$U $\to$ $^{118}$Pd+$^{118}$Pd, hitung $K$ dan $v/c$ setiap fragmen [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menggabungkan $TKE$ dari energi Coulomb dengan hukum kekekalan momentum. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>$m_0 c^2\approx 118\times 931,5$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan energi kinetik non-relativistik $v/c=\sqrt{2K/(mc^2)}$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $TKE=168$ MeV dibagi dua ($K=84$ MeV/fragmen) dan $mc^2\approx 109.900$ MeV, maka $v/c=\sqrt{168/109.900}=0,039$ ($3,9\%$ kecepatan cahaya!). Latihan: jika fisi asimetris $A_1=94, A_2=142$ dengan $TKE=168$ MeV, berapa $K_1$?; jawaban: $168\times 142/236=101,1$ MeV.</p>
+  <h4>Batas Cakupan</h4><p>Uji akhir mekanika klasik + nuklir.</p>
+  <h4>Keterkaitan</h4><p>Penutup latihan terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus relativistik rumit padahal $v/c\approx 0,04$ cukup non-relativistik.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian studi kasus: coulomb pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: coulomb pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai coulomb dalam studi kasus: coulomb pada sistem nyata</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti coulomb sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — coulomb — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: coulomb pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur coulomb diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi coulomb pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus coulomb dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada coulomb, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data coulomb yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang coulomb dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: coulomb pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: coulomb pada sistem nyata untuk dipakai pada bab berikutnya, "Mekanisme di balik surface". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil coulomb sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 18: Mekanisme di balik surface</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui pengertian surface dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung surface; Penerapan surface pada kasus nyata; Salah tafsir yang lazim mengenai surface. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik surface sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis dan Transisi ke Model Shell (Buku 43)</h2></summary>
+<p><strong>Catatan:</strong> Merangkum capaian Model Tetes Cair dan membuka jalan ke struktur mikroskopik.</p>
   <details>
-  <summary><h3>A. Pengertian surface dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Lima Pilar Model Tetes Cair dalam Satu Peta Konsep</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan volume, permukaan, Coulomb, asimetri, dan pairing secara utuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian mekanisme di balik surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian surface dalam mekanisme di balik surface</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti surface sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur surface diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi surface pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus surface dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada surface, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data surface yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang surface dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik surface dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, surface meletakkan bekal bagi seluruh rangkaian mekanisme di balik surface. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil surface sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Setiap suku mencerminkan fisika nyata: saturasi, tegangan permukaan, tolak listrik, prinsip Pauli, dan korelasi spin [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Mengintegrasikan volume, permukaan, Coulomb, asimetri, dan pairing secara utuh. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>5 konstanta $\to$ prediksi 99% energi ikat seluruh peta nuklida.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi keterkaitan lima suku dengan fenomena stabilitas beta dan fisi [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Peta kestabilan menyimpang ke $N>Z$ (Coulomb vs asimetri), inti berat membelah (Coulomb vs permukaan), dan fisi termal $^{235}$U terbuka (pairing). Latihan: sebutkan satu fakta eksperimen yang didukung oleh masing-masing suku SEMF; jawaban: datar $B/A$ (volume), turun di ringan (permukaan), turun di berat (Coulomb), $N=Z$ ringan (asimetri), 4 inti oo stabil (pairing).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan terpadu.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi buku.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal lima suku sebagai deret matematika tanpa arti fisik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung surface</h3></summary>
-
+  <summary><h3>B. Daftar Fenomena yang Dijawab Baik oleh Buku 42</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan nilai praktis abadi Model Tetes Cair dalam fisika nuklir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian mekanisme di balik surface. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai surface — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik surface</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung surface pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik surface. Ruang subbab sebelumnya ("Pengertian surface dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan surface pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian surface dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan surface pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik surface dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Kurva $B/A$, energi reaksi kasar, lembah kestabilan beta, parameter fisibilitas, serta energi GDR/GMR dijelaskan akurat [S2].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menegaskan nilai praktis abadi Model Tetes Cair dalam fisika nuklir. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala ketepatan: $\pm 2\text{--}3$ MeV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar ini untuk memilih apakah proyek memerlukan tetes cair atau model lebih rumit [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika menghitung energi lepas fisi kasar (~200 MeV), ketelitian 2 MeV hanya galat 1%, sehingga SEMF sudah sangat memadai. Latihan: kapan SEMF gagal memberi jawaban kualitatif yang tepat?; jawaban: saat memprediksi bilangan magic, spin, dan momen magnetik inti.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi kekuatan model.</p>
+  <h4>Keterkaitan</h4><p>Acuan akhir bagi mahasiswa.</p>
+  <h4>Kesalahan umum</h4><p>Meremehkan model klasik hanya karena ada teori kuantum lebih maju.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan surface pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Lima Anomali Utama Pembuka Jalan Model Shell</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun bukti kuat perlunya model partikel independen pada Buku 43.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian mekanisme di balik surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan surface pada kasus nyata dalam mekanisme di balik surface</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik surface dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung surface") dan subbab berikutnya ("Salah tafsir yang lazim mengenai surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada surface ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Anomali: bilangan magic (2, 8, 20, 28, 50, 82, 126), lompatan $S_n/S_p$, energi $2_1^+$ tinggi di inti magic, momen kuadrupol nol, dan puncak residu massa [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Menyusun bukti kuat perlunya model partikel independen pada Buku 43. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Korelasi residu: $\Delta B\approx +10$ MeV di $^{208}$Pb.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hubungkan kelima anomali dengan konsep penutupan kulit kuantum [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Energi tingkat eksitasi pertama $2_1^+$ pada $^{208}$Pb melonjak hingga $2,6$ MeV dibanding $<0,1$ MeV pada tetangganya yang terdeformasi! Latihan: mengapa analogi elektron atom membantu memahami anomali tersebut?; jawaban: atom gas mulia (Z=2, 10, 18, 36...) menunjukkan kestabilan serupa akibat penutupan kulit.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar menuju Buku 43 tanpa mengambil alih materinya.</p>
+  <h4>Keterkaitan</h4><p>Tautan erat ke Buku 43.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menjelaskan bilangan magic dengan memodifikasi nilai $a_s$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai surface</h3></summary>
-
+  <summary><h3>D. Peta Hubungan Seri Struktur Inti: Buku 42, 43, dan 44</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kohesi trilogi Struktur Inti dan Model Nuklir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian mekanisme di balik surface. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil surface dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai surface dalam mekanisme di balik surface</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah surface, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — surface — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik surface, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks surface.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada surface, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik surface yang memuat surface: diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada surface baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada surface diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada surface, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik surface. Ruang subbab sebelumnya ("Penerapan surface pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan surface pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada surface ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Buku 42 (Tetes Cair/SEMF) $\to$ Buku 43 (Model Shell) $\to$ Buku 44 (Model Kolektif Rotasi/Vibrasi) [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Memastikan kohesi trilogi Struktur Inti dan Model Nuklir. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Makroskopik $\to$ Mikroskopik $\to$ Kolektif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi input yang diwariskan Buku 42 ke kedua buku berikutnya [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jari-jari $R_0 A^{1/3}$ dan kerapatan konstan diwariskan ke potensial shell (Buku 43), sedangkan parameter deformasi $\beta_2$ dan kekakuan $C_2$ menjadi dasar getaran/rotasi (Buku 44). Latihan: mengapa urutan belajar 42 $\to$ 43 $\to$ 44 paling efektif secara pedagogis?; jawaban: bergerak dari intuisi energi global menuju struktur kuantum.</p>
+  <h4>Batas Cakupan</h4><p>Kohesi seri.</p>
+  <h4>Keterkaitan</h4><p>Penutup struktur lintas buku.</p>
+  <h4>Kesalahan umum</h4><p>Mempelajari pita rotasi sebelum memahami energi deformasi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait surface</h3></summary>
-
+  <summary><h3>E. Penutup dan Peta Bacaan Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum kompetensi akhir dan mengarahkan pembaca ke literatur klasik maupun modern.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian mekanisme di balik surface. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok surface tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait surface dalam mekanisme di balik surface</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: surface dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (surface) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik surface umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada surface bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal surface dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik surface diambil kasus yang memuat surface, lalu surface dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data surface dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga surface harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik surface. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai surface") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan surface", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik surface dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca siap menerapkan SEMF untuk analisis energi ikat, kestabilan beta, dan energetika fisi secara mandiri [S1].</p>
+  <h4>Poin bahasan</h4><p>Membahas secara sistematis: Merangkum kompetensi akhir dan mengarahkan pembaca ke literatur klasik maupun modern. Rujukan utama pada [S1] dan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan utama: Krane [S1], Bertulani [S2], Ring & Schuck [S3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan uji akhir: rangkum seluruh sifat $^{208}$Pb yang dapat dan tidak dapat dijelaskan oleh tetes cair [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Tetes cair menjelaskan $B\approx 1624$ MeV (hampir tepat) dan rasio $N/Z=1,54$, namun gagal menjelaskan ekstra $+12$ MeV stabilitas serta energi eksitasi pertamanya yang tinggi. Latihan: sebutkan langkah berikutnya dalam memahami $^{208}$Pb; jawaban: lanjut ke Buku 43 (Model Shell).</p>
+  <h4>Batas Cakupan</h4><p>Penutup buku.</p>
+  <h4>Keterkaitan</h4><p>Selesai.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pemahaman fisika nuklir tuntas hanya di SEMF.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan surface</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan surface secara tepat dalam rangkaian mekanisme di balik surface. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai surface — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan surface dalam mekanisme di balik surface</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti surface sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — surface — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik surface. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur surface diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi surface pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus surface dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada surface, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data surface yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang surface dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik surface. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait surface") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait surface" sebagai bekal masuk; tanpa bekal itu, surface kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik surface untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang coulomb". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil surface sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada surface rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik surface. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Salah tafsir yang lazim tentang coulomb</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar coulomb; Penerapan coulomb pada kasus nyata; Sejarah singkat pemahaman tentang coulomb; Teknik pengukuran yang terkait dengan coulomb. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang coulomb sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian salah tafsir yang lazim tentang coulomb. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil coulomb dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang coulomb</li>
-    <li>Pokok hubungan dasar coulomb pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — coulomb — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang coulomb. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang coulomb diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang coulomb dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan coulomb pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, coulomb meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang coulomb. Ke depan, hasilnya diteruskan ke "Penerapan coulomb pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang coulomb dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada coulomb, kekeliruan khas pembaca adalah tertukar antara coulomb dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan coulomb pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian salah tafsir yang lazim tentang coulomb. Pada akhir subbab, pembaca sanggup membedakan coulomb dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang coulomb.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan coulomb pada kasus nyata dalam salah tafsir yang lazim tentang coulomb</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti coulomb sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang coulomb, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur coulomb diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi coulomb pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus coulomb dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada coulomb, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data coulomb yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang coulomb dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang coulomb. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar coulomb") dan subbab berikutnya ("Sejarah singkat pemahaman tentang coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil coulomb sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada coulomb rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang coulomb. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian salah tafsir yang lazim tentang coulomb. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil coulomb dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang coulomb dalam salah tafsir yang lazim tentang coulomb</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah coulomb, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (coulomb) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang coulomb umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks coulomb.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada coulomb, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang coulomb yang memuat coulomb: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada coulomb baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada coulomb diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada coulomb, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang coulomb dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan coulomb pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan coulomb pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian salah tafsir yang lazim tentang coulomb. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai coulomb — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan coulomb dalam salah tafsir yang lazim tentang coulomb</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti coulomb sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang coulomb, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur coulomb diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi coulomb pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus coulomb dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada coulomb, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data coulomb yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang coulomb dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang coulomb. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang coulomb") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil coulomb sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada coulomb rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang coulomb. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peluruhan alfa menembus penghalang Coulomb (Gamow), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian salah tafsir yang lazim tentang coulomb. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok coulomb tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam coulomb dalam salah tafsir yang lazim tentang coulomb</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: coulomb dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — coulomb — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang coulomb, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada coulomb bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal coulomb dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang coulomb diambil kasus yang memuat coulomb, lalu coulomb dikerjakan mengikuti pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data coulomb dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga coulomb harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang coulomb dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan coulomb") dan subbab berikutnya ("Sintesis sementara mengenai coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai coulomb", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang coulomb dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai coulomb</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan coulomb secara tepat dalam rangkaian salah tafsir yang lazim tentang coulomb. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai coulomb — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai coulomb dalam salah tafsir yang lazim tentang coulomb</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti coulomb sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — coulomb — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang coulomb. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur coulomb diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi coulomb pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus coulomb dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada coulomb, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data coulomb yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang coulomb dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang coulomb. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam coulomb") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam coulomb" sebagai bekal masuk; tanpa bekal itu, coulomb kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang coulomb untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil coulomb sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Tetes Cair: Formula Massa Bethe-Weizsäcker" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Struktur Inti dan Model Nuklir). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: model Tetes Cair: Formula Massa Bethe-Weizsäcker dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Struktur Inti dan Model Nuklir. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
