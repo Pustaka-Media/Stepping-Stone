@@ -81,7 +81,7 @@
   <h4>Poin bahasan</h4><p>Gagasan Markov 1960; pembangunan AMANDA; penyelesaian ANTARES Mei 2008; penemuan 28 kejadian IceCube 2013 (IceCube Collaboration, 2013).</p>
   <h4>Definisi &amp; notasi</h4><p>Durasi dataset pionir IceCube 2013: $662\text{ hari}$ (28 kejadian, $30\text{--}1200\text{ TeV}$, signifikansi $4{,}1\sigma$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah kejadian teramati (28) terhadap ekspektasi latar atmosferik ($6{,}0\pm 3{,}4$ muon dan $4{,}6$ neutrino) (IceCube Collaboration, 2013).</p>
-  <h4>Contoh &amp; latihan</h4><p>Hitung kelebihan kejadian (excess) di atas rata-rata latar total pada sampel 662 hari tersebut ($\approx 15{,}9$ kejadian).</p>
+  <h4>Contoh &amp; latihan</h4><p>Hitung kelebihan kejadian (excess) di atas rata-rata latar total pada sampel 662 hari tersebut ($\approx 17{,}4$ kejadian).</p>
   <h4>Batas Cakupan</h4><p>Sejarah fisika neutrino reaktor dan penemuan awal tidak diulang.</p>
   <h4>Keterkaitan</h4><p>Menutup bab pengantar menuju fisika produksi neutrino di sumber kosmik pada Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Mengklaim 28 kejadian pertama IceCube seluruhnya pasti berasal dari sumber ekstragalaktik tanpa mengurangkan fraksi latar.</p>
@@ -729,7 +729,7 @@
   <h4>Poin bahasan</h4><p>Estimasi awal line-fit cepat; penyempurnaan Multi-Photoelectron (MPE) likelihood; peran foton terhambur (ANTARES Collaboration, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Residual waktu $t_{\text{res}} = t_{\text{hit}} - t_{\text{geom}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Minimalkan $-\ln\mathcal{L} = -\sum_i \ln p(t_{\text{res},i}|\mathbf{a})$ terhadap parameter posisi dan arah trek (ANTARES Collaboration, 2011).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa puncak $p(t_{\text{res}})$ jauh lebih tajam di air laut Mediterania dibandingkan es dalam Kutub Selatan. Contoh angka: lebar distribusi waktu residu $t_{\text{res}}$ di air laut ($\sim 1\text{–}2\text{ ns}$) jauh lebih tajam dibanding di es ($\sim 10\text{–}20\text{ ns}$) akibat hamburan lebih rendah, sehingga arah muon terestruksi lebih presisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jelaskan mengapa puncak $p(t_{\text{res}})$ jauh lebih tajam di air laut Mediterania dibandingkan es dalam Kutub Selatan. Contoh angka: lebar distribusi waktu residu $t_{\text{res}}$ di air laut ($\sim 1\text{–}2\text{ ns}$) jauh lebih tajam dibanding di es ($\sim 10\text{–}20\text{ ns}$) akibat hamburan lebih rendah, sehingga arah muon terekonstruksi lebih presisi.</p>
   <h4>Batas Cakupan</h4><p>Algoritma grid search global pada GPU tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Menjadi penentu ketajaman pencarian sumber titik pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan fit kuadrat terkecil Gaussian biasa pada distribusi $t_{\text{res}}$ yang sangat asimetris (ber-ekor panjang ke kanan).</p>
