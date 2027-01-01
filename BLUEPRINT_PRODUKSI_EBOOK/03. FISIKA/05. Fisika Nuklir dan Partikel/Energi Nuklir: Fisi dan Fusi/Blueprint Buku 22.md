@@ -156,25 +156,25 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi kriteria Lawson umum GLC ≈ (P τ) / (P τ)_ig ≥ 1</li>
-    <li>Ambang khas hot spot D-T: P τ ≈ 20–30 Gbar·ps ≈ 2–3 MPa·s</li>
+    <li>Ambang khas hot spot D-T: P τ ≈ 20.000–30.000 Gbar·ps ≈ 2–3 MPa·s (20–30 atm·s)</li>
     <li>Perbandingan produk tiga n T τ terhadap ~3–5 × 10²¹ m⁻³·keV·s</li>
     <li>Hubungan GLC terhadap perolehan target dan pemanasan diri alfa</li>
     <li>Kaitan historis dengan hasil eksperimen N210808 NIF [S3]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P τ_ig(T) ≥ 24 k_B T / (E_α ⟨σv⟩ / 4); pada T ≈ 5–10 keV bernilai sekitar 20–30 Gbar·ps.</p>
+  <p>P τ_ig(T) ≥ 24 k_B T / (E_α ⟨σv⟩ / 4); pada T ≈ 5–10 keV bernilai sekitar 20.000–30.000 Gbar·ps (2–3 MPa·s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Identifikasi tekanan hot spot P (Gbar) dan durasi bakar τ (ps)</li>
     <li>Hitung produk P τ dalam Gbar·ps</li>
-    <li>Bandingkan terhadap nilai ambang ignisi ~25 Gbar·ps</li>
+    <li>Bandingkan terhadap nilai ambang ignisi ~25.000 Gbar·ps (2,5 MPa·s)</li>
     <li>Periksa apakah pemanasan alfa melampaui rugi radiasi dan konduksi</li>
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam rezim ignisi tinggi dengan tekanan stagnasi P = 350 Gbar dan waktu kurungan efektif τ = 80 ps, produk P τ = 350 × 80 = 28.000 Gbar·ps? Koreksi satuan: 1 Gbar = 10¹⁴ Pa, 1 ps = 10⁻¹² s, sehingga 1 Gbar·ps = 100 Pa·s = 10⁻⁴ MPa·s? Cek: 350 Gbar × 80 ps = 2,8 × 10⁴ Gbar·ps = 2,8 × 10⁶ Pa·s ≈ 2,8 MPa·s (28 atm·s)! Ambang ignisi 2–3 MPa·s (20–30 atm·s = 2000–3000 Gbar·ps? Periksa: 1 atm = 10⁵ Pa, 1 Gbar = 10⁹ atm → 1 Gbar·ps = 10⁻³ atm·s; maka 20 atm·s = 20.000 Gbar·ps). Nilai 28.000 Gbar·ps = 28 atm·s tepat melampaui ambang ~20 atm·s! Latihan: konversikan P = 250 Gbar dan τ = 60 ps ke satuan atm·s.</p>
+  <p>Dalam rezim ignisi tinggi dengan tekanan stagnasi P = 350 Gbar dan waktu kurungan efektif τ = 80 ps, produk P τ = 350 Gbar × 80 ps = 28.000 Gbar·ps = 2,8 × 10⁶ Pa·s = 2,8 MPa·s (28 atm·s), karena 1 Gbar·ps = 10¹⁴ Pa × 10⁻¹² s = 100 Pa·s = 10⁻⁴ MPa·s = 10⁻³ atm·s. Nilai ini melampaui ambang ignisi ~20.000 Gbar·ps (~2,0 MPa·s atau 20 atm·s). Latihan: konversikan P = 250 Gbar dan τ = 60 ps ke satuan atm·s.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Definisi ambang Lawson berbeda tipis antara literatur berdasarkan perlakuan kehilangan konduksi dan radiasi Bremsstrahlung.</p>
@@ -391,7 +391,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada T = 10 keV dan n_e = n_i = 1,0×10³¹ m⁻³ dengan D-T murni (Z_eff = 1): daya alfa p_α = 0,2 × 7,75×10²⁸ = 1,55 × 10²⁸ W/m³. Daya rugi Bremsstrahlung p_Brem = 5,34×10⁻³⁷ × 1 × (10³¹)² × √10 = 1,69 × 10²⁶ W/m³ (sekitar 1,1% dari p_α — sangat aman!). Namun jika terdapat 1% pengotor emas (Z = 79) yang terionisasi penuh, Z_eff melonjak menjadi ~63, sehingga p_Brem meroket lebih dari 60 kali lipat! Latihan: hitung Z_eff untuk 2% pengotor karbon (Z = 6) dalam D-T.</p>
+  <p>Pada T = 10 keV dan n_e = n_i = 1,0×10³¹ m⁻³ dengan D-T murni (Z_eff = 1): daya alfa p_α = 0,2 × 7,75×10²⁸ = 1,55 × 10²⁸ W/m³. Daya rugi Bremsstrahlung p_Brem = 5,34×10⁻³⁷ × 1 × (10³¹)² × √10 = 1,69 × 10²⁶ W/m³ (sekitar 1,1% dari p_α — sangat aman!). Namun jika terdapat 1% pengotor emas (Z = 79) yang terionisasi penuh, kerapatan elektron meningkat menjadi n_e = (0,99 + 0,79) n_i = 1,78 n_i dan Z_eff = (0,99 × 1² + 0,01 × 79²) / 1,78 ≈ 35,6, sehingga laju Bremsstrahlung (p_Brem ∝ Z_eff n_e²) melonjak sebesar 35,6 × 1,78² ≈ 113 kali lipat! Latihan: hitung Z_eff untuk 2% pengotor karbon (Z = 6) dalam D-T.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan plasma optis tipis terhadap foton Bremsstrahlung (pada ρR sangat besar sebagian radiasi terserap ulang).</p>
@@ -475,7 +475,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada eksperimen ignisi laser NIF dengan E_laser = 2,05 MJ: efisiensi laser ke sinar-X ~85% (~1,74 MJ), sinar-X ke energi kinetik kapsul ~12% (~21 kJ? Periksa: 1,74 MJ × 0,012 ≈ 21 kJ; efisiensi ke hot spot ~10 kJ–15 kJ!). Bila energi fusi mencapai E_fus = 3,15 MJ (shot Des 2022), maka target gain G = 3,15 / 2,05 = 1,54. Namun karena efisiensi wall-plug laser kaca ~0,5% (~400 MJ listrik), Q_eng masih jauh di bawah 1. Latihan: hitung target gain G minimum yang dibutuhkan pembangkit komersial jika efisiensi laser 15% dan konversi termal 40% (syarat η_L η_T G ≥ 10).</p>
+  <p>Pada eksperimen ignisi laser NIF dengan E_laser = 2,05 MJ: efisiensi laser ke sinar-X ~85% (~1,74 MJ), sinar-X yang diserap permukaan kapsul ~12% (~209 kJ), lalu efisiensi hidrodinamika roket ke energi kinetik cangkang ~10% (~21 kJ), dan akhirnya energi dalam hot spot ~10–15 kJ. Bila energi fusi mencapai E_fus = 3,15 MJ (shot Des 2022), maka target gain G = 3,15 / 2,05 = 1,54. Namun karena efisiensi wall-plug laser kaca ~0,5% (~400 MJ listrik), Q_eng masih jauh di bawah 1. Latihan: hitung target gain G minimum yang dibutuhkan pembangkit komersial jika efisiensi laser 15% dan konversi termal 40% (syarat η_L η_T G ≥ 10).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Angka efisiensi laser kaca NIF mencerminkan fasilitas sains tunggal, bukan reaktor komersial berbasis laser dioda (DPSSL).</p>
@@ -1693,7 +1693,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai gambaran pulsa 2,05 MJ berdurasi 8 ns (desain HDC): picket + foot (~4,5 ns pada daya rata-rata ~40 TW) menyumbang ~0,18 MJ (9%), fase kenaikan (~1,0 ns pada ~200 TW) menyumbang ~0,20 MJ (10%), dan fase puncak (~3,8 ns pada ~440 TW) menyumbang ~1,67 MJ (81%)! Total tepat 2,05 MJ. Latihan: hitung fraksi energi yang terpakai di fase puncak untuk pulsa 1,9 MJ jika picket + foot + rise memakan 0,35 MJ.</p>
+  <p>Sebagai gambaran pulsa 2,05 MJ berdurasi ~9,3 ns (desain HDC): picket + foot (~4,5 ns pada daya rata-rata ~40 TW) menyumbang ~0,18 MJ (9%), fase kenaikan (~1,0 ns pada ~200 TW) menyumbang ~0,20 MJ (10%), dan fase puncak (~3,8 ns pada ~440 TW) menyumbang ~1,67 MJ (81%)! Total tepat 2,05 MJ. Latihan: hitung fraksi energi yang terpakai di fase puncak untuk pulsa 1,9 MJ jika picket + foot + rise memakan 0,35 MJ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Profil pulsa harus disesuaikan dengan ketebalan dan jenis ablator kapsul (HDC vs CH vs Be).</p>
@@ -2211,7 +2211,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam model isobarik dengan P = 300 Gbar: hot spot bersuhu 5 keV memiliki densitas ~78 g/cm³, sedangkan cangkang dingin bersuhu 0,05 keV memiliki densitas ~780 g/cm³ (10× lebih rapat). Pada model isokorik, seluruh bahan bakar dikompresi ke ~400 g/cm³ dulu lalu satu titik dipanaskan cepat ke 10 keV — tekanan lokalnya melesat 10× lebih tinggi (3000 Gbar)! Latihan: hitung tekanan lokal hot spot isokorik pada ρ = 400 g/cm³ dan T = 10 keV.</p>
+  <p>Dalam model isobarik dengan P = 300 Gbar: hot spot bersuhu 5 keV memiliki densitas ~78 g/cm³, sedangkan cangkang dingin bersuhu ~0,05–0,2 keV didominasi tekanan degenerasi elektron Fermi (sebagaimana Subbab 10.D), sehingga keseimbangan isobarik tercapai pada densitas ~780 g/cm³ (10× lebih rapat). Pada model isokorik, seluruh bahan bakar dikompresi ke ~400 g/cm³ dulu lalu satu titik dipanaskan cepat ke 10 keV — tekanan lokalnya melesat 10× lebih tinggi (3000 Gbar)! Latihan: hitung tekanan lokal hot spot isokorik pada ρ = 400 g/cm³ dan T = 10 keV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model isokorik memerlukan teknologi pemanas tambahan ultra-singkat yang belum sematang implosi isobarik NIF.</p>
