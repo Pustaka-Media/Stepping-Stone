@@ -14,6 +14,16 @@
   <li>Perkins, D. H. (2000). <em>Introduction to High Energy Physics</em> (4th ed.). Cambridge University Press. ISBN 978-0-521-62196-0.</li>
 
   <li>Particle Data Group (PDG). <em>Review of Particle Physics</em> (Cosmic Rays, Passage of Particles, &amp; Dark Matter).</li>
+  <li>Albrecht, J., et al. (2022). The Muon Puzzle in cosmic-ray induced air showers and its connection to the Large Hadron Collider. <em>Astrophysics and Space Science</em>, 367, 27.</li>
+  <li>Heck, D., Knapp, J., Capdevielle, J. N., Schatz, G., &amp; Thouw, T. (1998). <em>CORSIKA: A Monte Carlo Code to Simulate Extensive Air Showers</em>. Forschungszentrum Karlsruhe Report FZKA 6019.</li>
+  <li>Heitler, W. (1954). <em>The Quantum Theory of Radiation</em> (3rd ed.). Oxford University Press.</li>
+  <li>Hillas, A. M. (1984). The origin of ultra-high-energy cosmic rays. <em>Annual Review of Astronomy and Astrophysics</em>, 22, 425–444.</li>
+  <li>Honda, M., Sajjad Athar, M., Kajita, T., Kasahara, K., &amp; Midorikawa, S. (2015). Atmospheric neutrino flux calculation using the NRLMSISE-00 atmospheric model. <em>Physical Review D</em>, 92, 023004.</li>
+  <li>Leo, W. R. (1994). <em>Techniques for Nuclear and Particle Physics Experiments</em> (2nd ed.). Springer. ISBN 978-3-540-57280-0.</li>
+  <li>Matthews, J. (2005). A Heitler model of extensive air showers. <em>Astroparticle Physics</em>, 22(5–6), 387–397.</li>
+  <li>Mei, D.-M., &amp; Hime, A. (2006). Muon-induced background study for underground laboratories. <em>Physical Review D</em>, 73, 053004.</li>
+  <li>Morishima, K., et al. (2017). Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons. <em>Nature</em>, 552, 386–390.</li>
+  <li>Tanaka, H. K. M. (2014). Particle geophysics. <em>Annual Review of Earth and Planetary Sciences</em>, 42, 535–549.</li>
 
 </ul>
 
@@ -1381,53 +1391,30 @@
   </details>
 
   <details>
-  <summary><h3>C. Cahaya fluoresensi nitrogen dan Cherenkov atmosfer</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan dua mekanisme optik utama observasi pancuran: pendaran UV isotropik molekul N₂ (Auger/TA) dan kilatan Cherenkov sempit terarah (HESS/MAGIC/CTA).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung sudut buka Cherenkov di udara (~1°) dan keuntungan pengamatan malam tanpa bulan.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>C. Cahaya fluoresensi nitrogen isotropik pada EAS energi ultra-tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan mekanisme eksitasi molekul nitrogen (N₂) atmosfer oleh elektron sekunder pancuran energi EeV yang menghasilkan emisi fluoresensi UV isotropik.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menghitung jumlah foton fluoresensi per meter lintasan partikel bermuatan (~4 foton/m per elektron) dan keuntungan pengamatan samping di Pierre Auger/Telescope Array.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Indeks bias udara permukaan laut: n − 1 ≈ 2,9×10⁻⁴ → θ_C ≈ 1,4°.</li>
-
-    <li>Cahaya fluoresensi N₂ dipancarkan isotropik pada pita 300–400 nm.</li>
-
-    <li>Hanya dapat diamati pada malam gelap cerah (duty cycle ~10–15%).</li>
-
+    <li>Elektron dan positron sekunder mengeksitasi molekul N₂ yang meluruh pada pita UV dekat 300–400 nm.</li>
+    <li>Berbeda dari radiasi Cherenkov yang terarah ke depan, fluoresensi N₂ dipancarkan isotropik ke segala arah.</li>
+    <li>Profil cahaya fluoresensi sepanjang lintasan mengukur langsung perkembangan longitudinal dE/dX(X) dan energi total pancuran.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>cos θ_C = 1/(nβ) → θ_C ≈ √[2(n − 1)] ≈ 1,4° (di udara laut).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>Y_fl ≈ 4,0 foton/m per partikel bermuatan; N_γ = Y_fl · N_e(X) · Δl.</p>
   <ol>
-
-    <li>Hitung n − 1 atmosfer di ketinggian teleskop.</li>
-
-    <li>Evaluasi sudut kerucut Cherenkov θ_C ≈ √(2(n−1)).</li>
-
-    <li>Bandingkan sifat terarah Cherenkov vs isotropik fluoresensi N₂.</li>
-
+    <li>Ukur fluks foton UV per bin waktu pada teleskop fluoresensi (FD) dan jarak tegak lurus sumbu pancuran R_p.</li>
+    <li>Koreksi atenuasi hamburan Rayleigh dan aerosol sepanjang jalur pandang.</li>
+    <li>Integrasikan profil dE/dX terhadap kedalaman atmosfer X guna memperoleh energi kalorimetrik E_cal.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada teleskop gamma Cherenkov seperti HESS/CTA, pancuran foton gamma energi TeV membentuk citra elips sempit mengarah tepat ke sumber langit, sementara pancuran proton membentuk citra acak lebar yang mudah dibuang! Latihan: berapa θ_C di ketinggian gunung 4 km (ρ ≈ 0,6 ρ₀)?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rekonstruksi stereoskopik multi-teleskop dirujuk ke astrofisika gamma.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi teknik deteksi pancuran. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 15 &amp; Ch. 16.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira teleskop fluoresensi hanya peka terhadap cahaya yang menuju lurus ke arah cermin.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Pada puncak pancuran 10¹⁹ eV dengan N_max ≈ 6 × 10⁹ elektron, setiap 100 m lintasan memancarkan sekitar 2,4 × 10¹² foton UV secara isotropik. Pada jarak detektor 10 km (luas bola 4πr² ≈ 1,26 × 10⁹ m²), kerapatan fotonnya sekitar 1.900 foton/m². Latihan: hitung kerapatan foton pada jarak 20 km.</p>
+  <p><strong>Batas cakupan:</strong> Rincian sudut dan ambang radiasi Cherenkov udara dibahas khusus pada Bab 14B.</p>
+  <p><strong>Keterkaitan:</strong> Menunjang metode deteksi hibrida Pierre Auger dan Telescope Array pada Bab 9C.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 15</p>
+  <p><strong>Kesalahan umum:</strong> Menganggap cahaya fluoresensi N₂ terfokus dalam kerucut sempit 1,4° seperti cahaya Cherenkov.</p>
+</details>
 
   <details>
   <summary><h3>D. Kandungan muon vs elektron untuk pemisahan gamma/hadron</h3></summary>
@@ -1936,53 +1923,30 @@
   </details>
 
   <details>
-  <summary><h3>D. Penanggalan kosmogenik permukaan bumi (¹⁰Be, ¹⁴C, ²⁶Al)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan secara singkat bagaimana sisa neutron dan proton sekunder sinar kosmik membentuk isotop radioaktif langka langsung di dalam kristal batuan permukaan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung hubungan ketebalan erosi dan umur paparan batuan dari kelimpahan isotop kosmogenik.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>D. Produksi in-situ isotop kosmogenik di batuan permukaan untuk laju erosi</h3></summary>
+  <p><strong>Catatan:</strong> Membahas produksi in-situ ¹⁰Be dan ²⁶Al langsung di dalam kisi kristal kuarsa (SiO₂) batuan permukaan oleh neutron spalasi dan penangkapan muon negatif.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menghitung laju erosi maksimum ε permukaan batuan dari konsentrasi kesetimbangan ¹⁰Be terukur.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Produksi ¹⁴C di atmosfer dari n + ¹⁴N → ¹⁴C + p.</li>
-
-    <li>Produksi ¹⁰Be in-situ di kristal kuarsa permukaan untuk menanggalkan gletser.</li>
-
-    <li>Variasi laju produksi terhadap ketinggian dan lintang geomagnetik.</li>
-
+    <li>Neutron spalasi mendominasi produksi di beberapa meter teratas dengan panjang atenuasi Λ_n ≈ 160 g/cm².</li>
+    <li>Muon negatif lambat dan cepat menembus jauh lebih dalam (Λ_μ ≈ 1.500–4.300 g/cm²).</li>
+    <li>Rasio ²⁶Al/¹⁰Be di dalam kuarsa mengungkap sejarah penguburan sedimen atau glasiasi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>N(t) = (P / λ) [1 − exp(−λ t)] (bila erosi diabaikan).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>N(ε) = P_0 / (λ + ρ · ε / Λ); P_0(¹⁰Be kuarsa, laut) ≈ 4,0 atom/(g·tahun); Λ_n ≈ 160 g/cm².</p>
   <ol>
-
-    <li>Ukur rasio isotop kosmogenik di sampel memakai Accelerator Mass Spectrometry (AMS).</li>
-
-    <li>Hitung laju produksi lokal P terkoreksi ketinggian dan cutoff lintang.</li>
-
-    <li>Selesaikan untuk umur paparan batuan t.</li>
-
+    <li>Ukur konsentrasi isotop kosmogenik N (atom/g kuarsa) dengan akselerator spektrometri massa (AMS).</li>
+    <li>Tentukan laju produksi lokal P_0 sesuai ketinggian dan lintang geomagnetik.</li>
+    <li>Selesaikan persamaan kesetimbangan terhadap laju erosi ε (cm/tahun) dengan rapat massa batuan ρ ≈ 2,65 g/cm³.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Laju produksi ¹⁰Be di permukaan laut hanya ~4 atom per gram kuarsa per tahun, namun melonjak lebih dari 10× lipat di puncak pegunungan tinggi (4000 m) akibat tipisnya perisai atmosfer! Latihan: mengapa umur paruh ¹⁴C (5730 tahun) hanya cocok untuk penanggalan &lt; 50.000 tahun?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Detail kimia pemurnian kuarsa AMS berada pada bidang geokronologi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan dampak kimia atmosfer dari kaskade hadronik Bab 3. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ¹⁴C berasal dari cahaya UV Matahari alih-alih neutron sekunder sinar kosmik.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Pada granit (ρ = 2,65 g/cm³) di permukaan laut (P_0 = 4,0 atom/(g·th), λ = 5,0 × 10⁻⁷ th⁻¹) dengan N = 1,0 × 10⁵ atom/g, diperoleh ρ ε / Λ ≈ 3,95 × 10⁻⁵ th⁻¹ sehingga ε ≈ 2,38 × 10⁻³ cm/th (~24 m/juta tahun). Latihan: hitung N jika erosi nol (ε = 0).</p>
+  <p><strong>Batas cakupan:</strong> Inventaris atmosfer global ¹⁴C/¹⁰Be serta rekonstruksi aktivitas Matahari masa lampau dibahas terpisah pada Bab 17E.</p>
+  <p><strong>Keterkaitan:</strong> Mengaitkan komponen neutron dan muon sekunder dengan aplikasi geomorfologi bumi.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6</p>
+  <p><strong>Kesalahan umum:</strong> Mengabaikan kontribusi muon negatif pada kedalaman batuan >2 m.</p>
+</details>
 
   <details>
   <summary><h3>E. Keterbatasan efek latar dan optimasi teleskop muon portabel</h3></summary>
@@ -2090,53 +2054,30 @@
   </details>
 
   <details>
-  <summary><h3>B. Monitor neutron (NM64) dan pemantauan cuaca antariksa</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguraikan jaringan global monitor neutron permukaan bumi yang melacak modulasi matahari dan peristiwa peningkatan ground-level enhancement (GLE).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa monitor neutron paling peka pada energi primer ~1–20 GeV.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>B. Desain instrumen monitor neutron (NM64): target timbal, moderator, dan tabung ³He</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan arsitektur fisik stasiun monitor neutron standar internasional tipe NM64 yang mengubah hadron berenergi ratusan MeV menjadi pulsa termal terhitung.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menghitung peluang tangkapan neutron termal pada tabung proporsional BF₃/³He dan fungsi masing-masing lapisan pelindung.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Target timbal (produksi neutron ganda) dikelilingi moderator polietilen dan tabung ³He/BF₃.</li>
-
-    <li>Jaringan stasiun global (Oulu, Rome, Jang Bogo) dengan cutoff rigiditas berbeda.</li>
-
-    <li>Deteksi langsung badai partikel energi tinggi Matahari (SEP).</li>
-
+    <li>Lapisan luar polietilen reflektor memblokir neutron termal latar lingkungan sekaligus memoderasi neutron penguapan.</li>
+    <li>Cincin timbal memperbanyak neutron melalui reaksi spalasi (n, xn) dari nukleon kosmik berenergi tinggi.</li>
+    <li>Moderator dalam menurunkan energi neutron hingga termal (~0,025 eV) agar mudah ditangkap tabung ³He/BF₃.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Energi tanggap efektif NM64: ~1–15 GV (bergantung cutoff lokasi).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>n + ³He → p (0,57 MeV) + ³H (0,19 MeV) + 0,764 MeV; efisiensi 1 − exp(−n σ L).</p>
   <ol>
-
-    <li>Bandingkan laju hitung stasiun kutub (cutoff ~0,8 GV) vs ekuator (~15 GV).</li>
-
-    <li>Amati penurunan tiba-tiba beberapa % saat Forbush decrease.</li>
-
-    <li>Tandai lonjakan tajam sebagai peristiwa GLE (badai proton surya).</li>
-
+    <li>Tentukan ketebalan reflektor luar polietilen (biasanya 7,5 cm) dan ketebalan cincin timbal.</li>
+    <li>Hitung jumlah atom ³He per cm³ dari tekanan gas tabung pada suhu ruang.</li>
+    <li>Evaluasi koreksi tekanan barometer lokal exp(−β ΔP) dengan β ≈ 0,7%/hPa.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jaringan monitor neutron Oulu di Finlandia (cutoff 0,8 GV) telah beroperasi kontinu sejak 1964—menjadi catatan paling panjang di bumi untuk memantau dinamika perisai matahari terhadap sinar kosmik galaksi! Latihan: mengapa stasiun di ketinggian gunung mencatat laju jauh lebih tinggi?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan dampak radiasi terhadap navigasi satelit berada di teknik antariksa.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 1E. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira monitor neutron mendeteksi langsung neutron primer dari luar angkasa (neutron bebas meluruh dalam 15 menit!).</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Pada 1 atm dan 293 K, kerapatan ³He ≈ 2,5 × 10¹⁹ atom/cm³. Dengan σ = 5.333 barn dan diameter tabung L = 5 cm, n σ L = 0,667 sehingga efisiensi tangkapan mencapai 48,7%. Latihan: hitung efisiensi pada tekanan 3 atm.</p>
+  <p><strong>Batas cakupan:</strong> Analisis deret waktu kejadian Forbush decrease dan GLE dibahas khusus pada Bab 17D.</p>
+  <p><strong>Keterkaitan:</strong> Melengkapi metode deteksi komponen lunak/keras pada Bab 9A dan Bab 9C.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6</p>
+  <p><strong>Kesalahan umum:</strong> Mengira monitor neutron NM64 mengukur neutron energi rendah dari tanah, bukan produk spalasi di dalam timbal.</p>
+</details>
 
   <details>
   <summary><h3>C. Detektor permukaan raksasa: Pierre Auger &amp; Telescope Array</h3></summary>
@@ -2188,53 +2129,30 @@
   </details>
 
   <details>
-  <summary><h3>D. Pengukuran sinar kosmik di luar angkasa (AMS-02 &amp; DAMPE)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan keunggulan menempatkan spektrometer magnetik di atas atmosfer (Stasiun Luar Angkasa ISS) untuk mengukur langsung komposisi dan antimateri primer.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memahami penemuan kelebihan positron energi tinggi di atas 10 GeV sebagai kandidat astrofisika pulsar atau dark matter.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>D. Perbandingan instrumen antariksa: spektrometer magnetik (AMS-02) vs kalorimeter dalam (DAMPE)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan rancangan perangkat keras detektor sinar kosmik di orbit: magnet permanen dengan pelacak silikon pada AMS-02 versus kalorimeter kristal BGO ultra-dalam pada DAMPE.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menilai trade-off antara kemampuan membedakan tanda muatan (AMS-02) dan jangkauan energi elektron/gamma hingga multi-TeV (DAMPE).</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>AMS-02: magnet permanen kuat, mencatat &gt; 200 miliar sinar kosmik primer.</li>
-
-    <li>Pengukuran presisi rasio boron/karbon (B/C) untuk mengunci waktu tinggal di galaksi.</li>
-
-    <li>Bebas dari distorsi interaksi hadronik atmosfer.</li>
-
+    <li>AMS-02 menggabungkan magnet permanen, tracker silikon 9 lapis, TRD, TOF, dan ECAL untuk pemisahan partikel-antipartikel.</li>
+    <li>DAMPE tidak membawa magnet, namun mengandalkan kalorimeter BGO sedalam 32 panjang radiasi (32 X₀) guna menekan kebocoran pancuran.</li>
+    <li>Keterbatasan berat payload orbit membatasi ukuran geometrik dibandingkan array permukaan.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio B/C ∝ E^(−δ) (δ ≈ 0,3–0,5, menunjukkan difusi galaksi).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>σ_E/E ≈ a/√E ⊕ b; kedalaman DAMPE = 32 X₀ (≈1,6 λ_int).</p>
   <ol>
-
-    <li>Ukur kekakuan magnetik R dan tanda muatan partikel dari arah lengkungan jejak.</li>
-
-    <li>Hitung rasio partikel sekunder/primer (mis. B/C atau e⁺/(e⁺+e⁻)).</li>
-
-    <li>Tafsirkan waktu tinggal difusi sinar kosmik di dalam cakram Bima Sakti (~10⁷ tahun).</li>
-
+    <li>Bandingkan faktor geometris (G) dan kedalaman panjang radiasi X₀ kedua instrumen.</li>
+    <li>Identifikasi keunggulan resolusi energi elektron/foton pada 1 TeV (&lt;1,5% di DAMPE).</li>
+    <li>Pilih konfigurasi yang tepat sesuai sasaran fisika: tanda muatan vs puncak energi TeV.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Penurunan tajam rasio boron-ke-karbon seiring naiknya energi membuktikan bahwa sinar kosmik berenergi tinggi lebih cepat lolos keluar dari medan magnet galaksi kita! Latihan: mengapa boron tergolong inti sekunder sedangkan karbon primer?</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan detail interpretasi dark matter pada positron berlebih masih diperdebatkan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian eksperimen langsung primer. <strong>Sumber:</strong> PDG (Cosmic Rays) &amp; Gaisser et al. (2016), Ch. 9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira seluruh positron di sinar kosmik berasal dari ledakan bintang biasa tanpa komponen sekunder.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Kalorimeter BGO setebal 32 X₀ mencapai resolusi energi ~1,2% pada 1 TeV dibanding ~3% pada ECAL 17 X₀, namun tanpa medan magnet tidak dapat memisahkan e⁺ dari e⁻ per lintasan. Latihan: berapa cm tebal BGO jika X₀(BGO) = 1,12 cm?</p>
+  <p><strong>Batas cakupan:</strong> Analisis fisika rasio B/C serta kekakuan potong maksimum (MDR) dibahas khusus pada Bab 16C dan Bab 16D.</p>
+  <p><strong>Keterkaitan:</strong> Menutup perbandingan arsitektur detektor permukaan (Bab 9A–9C) dengan platform orbit.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 9</p>
+  <p><strong>Kesalahan umum:</strong> Menganggap detektor kalorimetrik murni seperti DAMPE dapat membedakan partikel dari antipartikelnya per lintasan.</p>
+</details>
 
   <details>
   <summary><h3>E. Pencegahan interferensi latar lingkungan dan kalibrasi waktu</h3></summary>
@@ -2489,53 +2407,30 @@
   </details>
 
   <details>
-  <summary><h3>E. Peta evaluasi mandiri dan keterkaitan ke buku tetangga</h3></summary>
-
-  <p><strong>Catatan:</strong> Menutup buku dengan daftar periksa penguasaan materi serta penunjuk ke Buku 12, 13, dan rumpun astrofisika energi tinggi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan pembaca mampu menurunkan fluks muon, neutrino atmosfer, dan tebal perisai secara mandiri.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>E. Analisis ketidakpastian dan galat sistematis rumus analitik kaskade</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi sumber galat sistematis utama dalam estimasi analitik fluks muon dan neutrino atmosfer dibanding simulasi penuh 3D.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Memperkirakan perambatan ketidakpastian spektrum primer (±5–10%) dan model interaksi hadronik (±15–20%) terhadap prediksi fluks akhir.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Cek pemahaman rumus energi kritis ε_π = 115 GeV dan ε_K = 850 GeV.</li>
-
-    <li>Cek kemampuan memakai rumus Gaisser dan E_min(X).</li>
-
-    <li>Cek penguasaan asal rasio awal (ν_μ/ν_e) = 2:1 dan kenaikannya di energi tinggi.</li>
-
+    <li>Normalisasi spektrum nukleon primer memiliki ketidakpastian sekitar 5% di bawah 100 GeV dan naik di atas TeV.</li>
+    <li>Faktor Z_Nπ dan Z_NK dari data akselerator masih menyumbang galat sistematis ±10–15% pada energi tinggi.</li>
+    <li>Aproksimasi atmosfer datar mulai meleset signifikan di atas sudut zenit θ > 60°.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Target akhir: lulus mengerjakan Studi Kasus 1 dan 2 tanpa melihat penyelesaian.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>σ_tot / Φ = √((σ_prim/Φ_prim)² + (σ_had/σ_had)² + (σ_geom)²).</p>
   <ol>
-
-    <li>Tinjau kembali seluruh contoh perhitungan dari Bab 1 hingga Bab 10.</li>
-
-    <li>Hubungkan fluks neutrino atmosfer Buku 14 dengan bukti osilasi Super-K di Buku 12.</li>
-
-    <li>Lanjutkan eksplorasi ke buku astrofisika energi tinggi atau teknik perisai radiasi.</li>
-
+    <li>Daftar tiap sumber galat independen: fluks primer, Z-factor, dan model kerapatan atmosfer.</li>
+    <li>Jumlahkan secara kuadratur untuk memperoleh pita ketidakpastian total.</li>
+    <li>Bandingkan dengan selisih absolut data eksperimen BESS, AMS-02, atau L3+C.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dari proton supernova di galaksi jauh hingga muon yang menembus ruang kelas dan mengintip isi Piramida Khufu, fisika sinar kosmik dan atmosfer menjadi jembatan hidup antara astrofisika, fisika partikel, dan geofisika! Latihan: sebutkan satu hubungan langsung antara Buku 14 dan Buku 12.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penutup seluruh rangkaian Blueprint Buku 14.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup trilogi Buku 12, 13, dan 14. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016) &amp; PDG.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghafal angka ε_π = 115 GeV tanpa memahami bahwa nilainya bergantung pada cos θ.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Jika galat fluks primer 6%, interaksi hadronik 14%, dan model atmosfer 4%, maka galat sistematis totalnya √(36 + 196 + 16) = √248 ≈ 15,7%. Latihan: hitung galat total bila galat hadronik ditekan menjadi 7%.</p>
+  <p><strong>Batas cakupan:</strong> Bukan penutup keseluruhan buku; peta konsep penutup lintas bab tersedia khusus pada Bab 18E.</p>
+  <p><strong>Keterkaitan:</strong> Mendampingi kedua studi kasus Bab 10A–10B dengan evaluasi keandalan angka.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6 &amp; Ch. 7</p>
+  <p><strong>Kesalahan umum:</strong> Mengira galat statistik kecil otomatis menjamin hasil fluks bebas dari galat sistematis model hadronik.</p>
+</details>
 
 </details>
 
@@ -3245,53 +3140,30 @@
   </details>
 
   <details>
-  <summary><h3>E. Peta evaluasi mandiri akhir dan ringkasan rumus puncak</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghimpun seluruh persamaan inti sinar kosmik dan atmosfer pada satu halaman rujukan praktis.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memastikan kesiapan akhir pembaca untuk beralih ke penulisan naskah penuh atau riset lanjutan.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>E. Validasi simulasi CORSIKA terhadap data observatorium permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan luaran simulasi Monte Carlo 3D CORSIKA dengan model interaksi hadronik (EPOS-LHC, QGSJET-II-04, Sibyll 2.3d) terhadap data observatorium.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Mengidentifikasi selisih sistematis jumlah muon (N_μ) dan kedalaman maksimum (X_max) antara simulasi dan pengamatan Pierre Auger maupun KASCADE.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Spektrum primer E^(−2,7), rigiditas cutoff 14,9 cos⁴λ_m GV, dan panjang atenuasi Λ_N = 120 g/cm².</li>
-
-    <li>Energi kritis ε_π = 115 GeV &amp; ε_K = 850 GeV, rumus Gaisser, dan rasio μ⁺/μ⁻ ≈ 1,27.</li>
-
-    <li>Rugi energi muon −dE/dX = a + bE dan energi minimum bawah tanah E_min(X) = (a/b)(e^(bX)−1).</li>
-
+    <li>Prediksi X_max lintas model interaksi hadronik konsisten dalam rentang ±20 g/cm².</li>
+    <li>Jumlah muon terukur di energi >10¹⁸ eV secara sistematis lebih tinggi ~30–60% dibanding prediksi CORSIKA standar (Muon Puzzle).</li>
+    <li>Tuning model berdasarkan data tumbukan proton-oksigen di LHC terus memperbaiki kesesuaian simulasi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh angka dan satuan terverifikasi terhadap PDG dan Gaisser et al. (2016).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>ΔX_max = X_max,data − X_max,MC; z_μ = (ln N_μ,data − ln N_μ,p) / (ln N_μ,Fe − ln N_μ,p).</p>
   <ol>
-
-    <li>Tinjau ulang seluruh penurunan dari Bab 1 hingga Bab 10.</li>
-
-    <li>Pastikan seluruh contoh numerik dapat dihitung ulang secara mandiri.</li>
-
-    <li>Lanjutkan ke cabang berikutnya sesuai minat (Astrofisika Energi Tinggi atau Deteksi Nuklir).</li>
-
+    <li>Jalankan simulasi pancuran proton dan besi pada energi primer yang sama.</li>
+    <li>Bandingkan rata-rata X_max serta N_μ terhadap hasil rekonstruksi observatorium.</li>
+    <li>Hitung parameter z_μ untuk melihat apakah sinyal muon melampaui batas inti besi (z_μ > 1).</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Trilogi Blueprint Buku 12, 13, dan 14 kini menyajikan gambaran lengkap fisika astropartikel dari osilasi PMNS, fusi matahari, reaktor nuklir, hingga kaskade sinar kosmik dan perisai bawah tanah! Latihan: periksa kembali batas cakupan dosimetri sebelum melanjutkan ke proyek lain.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penutup seluruh rangkaian Blueprint Buku 14.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian 18 bab (91 subbab) Blueprint Buku 14. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016) &amp; PDG.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan perbedaan antara fluks diferensial (cm⁻²s⁻¹sr⁻¹GeV⁻¹) dan fluks terintegrasi (m⁻²s⁻¹).</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Pada 10¹⁹ eV, apabila data menunjukkan z_μ ≈ 1,4 sementara komposisi X_max mengindikasikan z ≈ 0,5, terjadi defisit muon simulasi sebesar ~30–40%. Latihan: interpretasikan arti fisik nilai z_μ = 0 dan z_μ = 1.</p>
+  <p><strong>Batas cakupan:</strong> Penutup serta daftar periksa terpadu seluruh 18 bab tersedia pada Bab 18E.</p>
+  <p><strong>Keterkaitan:</strong> Mengaitkan arsitektur CORSIKA (Bab 13A) dengan Muon Puzzle pada Bab 6E.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 15; Albrecht et al. (2022)</p>
+  <p><strong>Kesalahan umum:</strong> Menganggap satu model interaksi hadronik tunggal berlaku tepat tanpa ralat di atas energi jangkauan LHC.</p>
+</details>
 
   <details>
   <summary><h3>F. Lampiran cepat: konstanta dan massa partikel kunci</h3></summary>
@@ -3350,53 +3222,30 @@
 <p><strong>Catatan:</strong> Membandingkan pancuran atmosfer yang dipicu foton sinar gamma berenergi tinggi terhadap pancuran hadronik dari proton dan inti kosmik.</p>
 
   <details>
-  <summary><h3>A. Perkembangan kaskade elektromagnetik model Heitler</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan model biner Heitler untuk memahami bagaimana satu foton gamma berenergi E₀ membelah menjadi pasangan e⁺e⁻ lalu memancarkan bremsstrahlung secara berulang.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung jumlah partikel maksimum N_max = E₀/E_c dan kedalaman maksimum X_max = X₀ ln(E₀/E_c)/ln(2).</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>A. Profil longitudinal dan jari-jari Molière: pancuran gamma vs proton</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan sebaran lateral (jari-jari Molière R_M) serta bentuk profil longitudinal antara pancuran sinar gamma murni dan pancuran proton.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menghitung ukuran lateral inti pancuran EM menggunakan jari-jari Molière di udara (~76 m di permukaan laut).</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Setiap satu panjang radiasi X₀ ≈ 36,7 g/cm² di udara, jumlah partikel berlipat dua.</li>
-
-    <li>Kaskade berhenti tumbuh saat energi rata-rata partikel turun ke energi kritis E_c ≈ 86 MeV.</li>
-
-    <li>Sebaran lateral pancuran elektromagnetik jauh lebih sempit dibanding pancuran hadronik.</li>
-
+    <li>Hampir 90% energi pancuran EM terkandung di dalam silinder berjari-jari 1 R_M, dan 95% di dalam 2 R_M.</li>
+    <li>Momentum transversal (p_T ~ 300–400 MeV/c) tumbukan hadronik melempar pion jauh lebih lebar dari sumbu inti.</li>
+    <li>Fluktuasi ketinggian interaksi pertama foton gamma relatif kecil dibanding inti kosmik yang membelah acak.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>N_max = E₀ / E_c; X_max = X₀ · ln(E₀ / E_c) / ln(2); X₀ ≈ 36,7 g/cm²; E_c ≈ 86 MeV.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>R_M = X₀ · (E_s / E_c) ≈ 9,3 g/cm² di udara (E_s ≈ 21,2 MeV, E_c ≈ 86 MeV); R_M(m) = R_M / ρ_udara.</p>
   <ol>
-
-    <li>Konversikan energi foton primer E₀ ke satuan MeV.</li>
-
-    <li>Hitung rasio E₀/E_c dan logaritma naturalnya.</li>
-
-    <li>Kalikan dengan X₀/ln(2) ≈ 52,9 g/cm² untuk memperoleh X_max dalam g/cm².</li>
-
+    <li>Hitung jari-jari Molière massa X₀ · (21,2 MeV / E_c) dalam g/cm².</li>
+    <li>Bagi dengan kerapatan udara lokal ρ pada ketinggian observatorium.</li>
+    <li>Bandingkan kepadatan energi inti pancuran terhadap ekor latar belakang proton.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk foton gamma 1 TeV (10⁶ MeV), E₀/E_c = 10⁶/86 ≈ 1,16 × 10⁴ partikel di puncak pancuran. Dengan ln(1,16 × 10⁴) ≈ 9,36, diperoleh X_max ≈ 36,7 × 9,36 / 0,693 ≈ 496 g/cm², setara ketinggian sekitar 5,8 km di atas permukaan laut. Latihan: hitung N_max dan X_max untuk foton 100 GeV.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Model Heitler mengabaikan fluktuasi stokastik dan efek Landau-Pomeranchuk-Migdal (LPM) di energi EeV.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Perbandingan langsung dengan kaskade hadronik pada Bab 6. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan X₀ timbal (6,37 g/cm²) atau air (36,1 g/cm²) alih-alih udara untuk kaskade atmosfer.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Di permukaan laut (ρ = 1,225 × 10⁻³ g/cm³), R_M = 9,3 / 0,001225 ≈ 76 m. Pada ketinggian 4.400 m (ρ = 0,78 × 10⁻³ g/cm³), R_M melebar menjadi ~119 m. Latihan: hitung R_M untuk timbal (X₀ = 6,37 g/cm², E_c = 7,4 MeV).</p>
+  <p><strong>Batas cakupan:</strong> Penurunan model biner Heitler dan contoh foton 1 TeV sudah dibahas lengkap pada Bab 3D.</p>
+  <p><strong>Keterkaitan:</strong> Mendasari parameter lebar/panjang Hillas pada teleskop Cherenkov Bab 14C.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16; PDG (Review of Particle Physics, Passage of Particles)</p>
+  <p><strong>Kesalahan umum:</strong> Mengira sebaran lateral pancuran gamma ditentukan oleh peluruhan muon, padahal akibat hamburan Coulomb berganda elektron.</p>
+</details>
 
   <details>
   <summary><h3>B. Cahaya Cherenkov atmosfer dari partikel ultra-relativistik</h3></summary>
@@ -3497,53 +3346,30 @@
   </details>
 
   <details>
-  <summary><h3>D. Observatorium array permukaan (HAWC dan LHAASO) untuk langit PeV</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan keunggulan detektor tangki air Cherenkov dan sintilator di dataran tinggi (&gt;4.000 m dpl) yang mampu mengamati langit selama 24 jam penuh.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung fraksi partikel sekunder yang mencapai detektor pada kedalaman atmosfer X ≈ 600 g/cm².</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>D. Perbandingan akuisisi HAWC vs LHAASO dan sensitivitas spektrum PeVatron</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan arsitektur tangki air Cherenkov (WCD) pada HAWC dengan hibrida WCD + sintilator/detektor muon bawah tanah pada LHAASO.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menghitung ambang fluks minimum pada waktu paparan 1 tahun serta membandingkan siklus tugas (>95%) terhadap teleskop IACT (~12%).</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Beroperasi dengan siklus tugas &gt;95% tanpa tergantung fase bulan atau cuaca cerah malam hari.</li>
-
-    <li>Kedalaman atmosfer yang tipis di dataran tinggi menempatkan detektor dekat X_max pancuran TeV–PeV.</li>
-
-    <li>LHAASO menggunakan detektor muon bawah tanah khusus untuk mencapai penolakan hadron &gt;10⁴ di atas 100 TeV.</li>
-
+    <li>HAWC menggunakan 300 tangki air baja besar seluas 22.000 m² di ketinggian 4.100 m Meksiko.</li>
+    <li>LHAASO memadukan array KM2A (>1 km²) yang dioptimalkan untuk energi >10 TeV hingga >1 PeV.</li>
+    <li>Penemuan foton >1 PeV dari Kepiting Nebula dan kompleks Cygnus membuktikan keberadaan PeVatron galaksi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>P_mu_cut: perbandingan jumlah muon N_μ terhadap total elektron N_e untuk diskriminasi γ vs p.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>Φ_min ∝ √(Φ_bg) / (A_eff · √(T · ΔΩ)); T_duty(WCD) > 95% vs T_duty(IACT) ≈ 12%.</p>
   <ol>
-
-    <li>Tentukan kedalaman atmosfer vertikal pada ketinggian tapak observatorium.</li>
-
-    <li>Bandingkan dengan X_max untuk energi foton sasaran.</li>
-
-    <li>Gunakan ambang rendah jumlah muon untuk memisahkan foton primer dari proton.</li>
-
+    <li>Bandingkan luas efektif A_eff dan bidang pandang (~2 sr) array permukaan.</li>
+    <li>Hitung kenaikan signifikansi statistik S/√B ketika waktu paparan meningkat 4 kali lipat.</li>
+    <li>Evaluasi kemampuan pemetaan sumber diperluas berdiameter beberapa derajat.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ketinggian 4.410 m dpl (LHAASO), kedalaman atmosfer vertikal sekitar 600 g/cm². Untuk foton 1 PeV (10⁹ MeV), X_max ≈ 36,7 × ln(10⁹/86)/0,693 ≈ 861 g/cm², sehingga partikel sekunder tiba melimpah di permukaan tanpa meredam sebelum terdeteksi. Latihan: hitung X_max untuk foton 100 TeV dan bandingkan dengan 600 g/cm².</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Detail kalibrasi elektronik TDC dan distribusi sinyal serat optik tidak dibahas mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan pancuran udara ekstensif di Bab 6. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16; Perkins (2000), Ch. 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan perbedaan kedalaman atmosfer antara dataran tinggi 4.000 m dan permukaan laut (1.033 g/cm²).</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Dengan siklus tugas 95% dalam setahun (T ≈ 3,0 × 10⁷ s), array permukaan mengumpulkan ~8× lebih banyak jam pengamatan dibanding teleskop Cherenkov malam gelap (T ≈ 3,8 × 10⁶ s), meningkatkan sensitivitas √8 ≈ 2,83×. Latihan: berapa tahun paparan agar sensitivitas membaik 2× lipat?</p>
+  <p><strong>Batas cakupan:</strong> Mekanisme diskriminasi rasio N_μ/N_e antara gamma dan hadron dibahas lengkap pada Bab 6D.</p>
+  <p><strong>Keterkaitan:</strong> Melengkapi pembahasan pencitraan IACT (Bab 14C) dalam spektrum TeV–PeV.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 16; Perkins (2000), Ch. 10</p>
+  <p><strong>Kesalahan umum:</strong> Membandingkan sensitivitas array permukaan hanya dari luas efektif sesaat tanpa siklus tugas.</p>
+</details>
 
   <details>
   <summary><h3>E. Foton latar belakang ekstragalaktik (EBL) dan serapan pasangan</h3></summary>
@@ -4050,53 +3876,30 @@
   </details>
 
   <details>
-  <summary><h3>E. Modulasi Matahari pada partikel bermuatan energi rendah (&lt;10 GeV)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung penurunan fluks sinar kosmik galaksi akibat angin Matahari menggunakan pendekatan potensial medan gaya (force-field approximation).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan pergeseran spektrum kinetik proton dan elektron selama fase maksimum dan minimum siklus 11 tahun Matahari.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>E. Modulasi bergantung tanda muatan pada siklus magnetik 22 tahun Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis perbedaan pola penurunan fluks antara partikel positif (proton, positron) dan negatif (elektron, antiproton) akibat drift lembar arus heliosfer selama siklus Hale 22 tahun.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menjelaskan pergeseran kurva fluks permukaan dan rasio e⁺/e⁻ ketika polaritas A &gt; 0 berubah menjadi A &lt; 0.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Angin Matahari yang membawa medan magnet antarplanet membelokkan partikel energi rendah menjauh dari Bumi.</li>
-
-    <li>Potensial modulasi ϕ berkisar ~400 MV saat minimum Matahari hingga &gt;1.000 MV saat maksimum Matahari.</li>
-
-    <li>Efek modulasi sangat kuat di bawah 1 GeV/n dan nyaris dapat diabaikan di atas 30 GeV/n.</li>
-
+    <li>Selama fase A &gt; 0, partikel bermuatan positif mengalir masuk dari daerah kutub Matahari lalu keluar di sepanjang lembar arus ekuator.</li>
+    <li>Selama fase A &lt; 0, partikel positif harus merambat sepanjang lembar arus bergelombang sehingga lebih mudah teredam.</li>
+    <li>Rasio terukur p̄/p dan e⁺/e⁻ pada energi &lt;5 GeV menunjukkan lompatan jelas saat pembalikan polaritas magnetik Matahari.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>J(T, ϕ) = J_LIS(T + Z e ϕ / A) · [T (T + 2 m_p)] / [(T + Z e ϕ / A)(T + Z e ϕ / A + 2 m_p)].</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>v_d = (p v / 3 q) ∇ × (B / B²).</p>
   <ol>
-
-    <li>Tentukan potensial modulasi ϕ sesuai fase siklus Matahari.</li>
-
-    <li>Tambahkan energi Φ = Z e ϕ / A pada energi kinetik pengamatan T.</li>
-
-    <li>Kalikan fluks ruang antarbintang lokal J_LIS dengan faktor rasio momentum kuadrat.</li>
-
+    <li>Tentukan tanda polaritas siklus Matahari (A &gt; 0 atau A &lt; 0) pada tahun pengamatan satelit.</li>
+    <li>Bandingkan rasio fluks e⁺/e⁻ pada energi 1–3 GeV sebelum dan sesudah pembalikan polaritas (2013–2015 di AMS-02).</li>
+    <li>Pisahkan variasi periodik 22 tahun heliosfer dari sinyal sumber astrofisika stasioner.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk proton (Z = 1, A = 1) dengan energi teramati T = 1,0 GeV selama fase maksimum (ϕ = 1,0 GV ⇒ Φ = 1,0 GeV), rasio kinematiknya adalah [1,0 × (1,0 + 1,876)] / [2,0 × (2,0 + 1,876)] = 2,876 / 7,752 = 0,371! Artinya angin Matahari menekan fluks secara drastis sebelum memperhitungkan penurunan spektrum J_LIS. Latihan: hitung rasio yang sama untuk T = 10 GeV.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Efek penyimpangan tanda muatan (charge-sign dependence) akibat drift kutub Matahari hanya dibahas singkat.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengaitkan variasi temporal di Bab 13 dengan kondisi heliosfer. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan faktor modulasi yang sama pada foton netral atau neutrino yang tidak bermuatan listrik.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Selama pembalikan polaritas 2013–2015, rasio e⁺/e⁻ pada energi 1,5 GeV yang terukur AMS-02 bergeser menjadi lonjakan relatif ~10–15% karena arah drift heliosfer berlawanan. Latihan: prediksi tanda perubahan rasio p̄/p saat A &lt; 0 berpindah ke A &gt; 0.</p>
+  <p><strong>Batas cakupan:</strong> Pendekatan potensial medan gaya simetris (force-field) siklus 11 tahun sudah dijabarkan lengkap pada Bab 1E.</p>
+  <p><strong>Keterkaitan:</strong> Menyempurnakan analisis anomali positron dan antiproton pada Bab 16A dan Bab 16B.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2</p>
+  <p><strong>Kesalahan umum:</strong> Menganggap pendekatan force-field simetris mampu memprediksi rasio e⁺/e⁻ maupun p̄/p di bawah 5 GeV tanpa arah drift.</p>
+</details>
 
 </details>
 
@@ -4106,53 +3909,30 @@
 <p><strong>Catatan:</strong> Menjelaskan dampak interaksi sinar kosmik terhadap penerbangan ketinggian tinggi, perangkat semikonduktor, dan produksi isotop kosmogenik tanpa memasuki ranah dosimetri medis.</p>
 
   <details>
-  <summary><h3>A. Kekakuan potong geomagnetik (geomagnetic cutoff rigidity)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan perkiraan Størmer mengenai batas kekakuan magnetik minimum agar partikel bermuatan sanggup menembus medan dipol Bumi di lintang tertentu.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung R_c di khatulistiwa, lintang menengah, dan kutub geomagnetik untuk kedatangan vertikal.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>A. Variasi medan sekuler dan penurunan cutoff sementara saat badai geomagnetik (indeks Dst)</h3></summary>
+  <p><strong>Catatan:</strong> Mengkaji bagaimana badai magnetik kuat (penurunan indeks Dst) serta pergeseran kutub magnet Bumi mengubah batas kekakuan potong sementara pada ketinggian penerbangan.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Memperkirakan penurunan sementara nilai R_c selama fase utama badai geomagnetik ekstrem terhadap indeks Dst.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Di khatulistiwa geomagnetik (λ = 0°), nilai potong vertikal mencapai sekitar 14,9 GV.</li>
-
-    <li>Di sekitar kutub magnet (λ ≈ 90°), garis medan terbuka sehingga partikel energi rendah bebas memasuki atmosfer.</li>
-
-    <li>Perbedaan arah timur-barat (east-west effect) membuktikan bahwa sinar kosmik primer didominasi muatan positif.</li>
-
+    <li>Arus cincin magnetosfer yang menguat saat badai geomagnetik melemahkan medan dipol di permukaan Bumi.</li>
+    <li>Akibatnya, nilai potong lokal R_c turun sehingga partikel energi rendah sanggup menerobos lebih dekat ke khatulistiwa.</li>
+    <li>Dalam skala abad, penurunan kekuatan momen dipol Bumi (~5% per abad) perlahan menurunkan ambang potong global.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>R_c(λ) ≈ 14,9 · cos⁴(λ) GV (untuk kedatangan vertikal di dipol ideal Bumi).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>ΔR_c / R_c ≈ k · Dst (penurunan ~10–25% saat badai ekstrem Dst ≤ −200 nT).</p>
   <ol>
-
-    <li>Ubah lintang geomagnetik λ ke satuan radian.</li>
-
-    <li>Hitung cos⁴(λ) dan kalikan dengan konstanta dipol 14,9 GV.</li>
-
-    <li>Bandingkan dengan nilai R_c terhitung oleh model medan IGRF bila diperlukan presisi lebih tinggi.</li>
-
+    <li>Ambil nilai dasar R_c tenang dari perhitungan Bab 1C atau peta IGRF.</li>
+    <li>Catat nilai minimum indeks Dst (nT) saat fase utama badai geomagnetik dari data satelit.</li>
+    <li>Evaluasi penurunan ambang kekakuan potong efektif bagi jalur penerbangan lintang menengah.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada lintang geomagnetik λ = 45°, cos(45°) = 0,7071 sehingga cos⁴(45°) = 0,25. Nilai potong vertikal R_c ≈ 14,9 × 0,25 = 3,73 GV. Artinya proton berenergi kinetik di bawah ~2,9 GeV tidak sanggup mencapai atmosfer lintang tersebut dari arah zenit. Latihan: hitung R_c untuk kota di lintang geomagnetik 5° (dekat Aceh/Indonesia).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemetaan klinis atau perhitungan dosis radiasi efektif penerbangan (Bidang 05).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan variasi fluks permukaan di Bab 4. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan nilai R_c = 14,9 GV secara seragam untuk seluruh lintang dan arah datang partikel.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Bila suatu koridor penerbangan memiliki R_c tenang = 4,0 GV dan terjadi badai geomagnetik hebat (Dst = −250 nT) yang menekan R_c sebesar 20%, maka ambang efektif turun menjadi 3,2 GV. Latihan: perkirakan penurunan R_c untuk badai moderat (Dst = −100 nT).</p>
+  <p><strong>Batas cakupan:</strong> Penurunan rumus dipol Størmer R_c(λ) ≈ 14,9 cos⁴(λ) dan efek timur-barat sudah dibahas tuntas pada Bab 1C.</p>
+  <p><strong>Keterkaitan:</strong> Melengkapi analisis lingkungan penerbangan pada Bab 17B–17D tanpa memasuki dosimetri medis.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 2</p>
+  <p><strong>Kesalahan umum:</strong> Menganggap nilai cutoff geomagnetik IGRF di suatu kota bersifat statis sepanjang tahun saat terjadi badai magnetik besar.</p>
+</details>
 
   <details>
   <summary><h3>B. Puncak Regener-Pfotzer pada kedalaman atmosfer 60–100 g/cm²</h3></summary>
@@ -4358,102 +4138,56 @@
 <p><strong>Catatan:</strong> Menyatukan seluruh rumus kaskade, fluks muon, neutrino atmosfer, dan perisai bawah tanah melalui persoalan sintesis terpadu berangka nyata.</p>
 
   <details>
-  <summary><h3>A. Masalah sintesis 1: dari spektrum primer hingga laju muon permukaan laut</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung rantai penuh dari fluks nukleon primer di E = 100 GeV menuju intensitas muon vertikal menggunakan rumus Gaisser termodifikasi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memvalidasi konsistensi faktor pembobot spektrum Z_NN, Z_Nπ, serta energi kritis pion ε_π = 115 GeV.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>A. Masalah sintesis 1: fluks muon sudut sangat miring (θ = 80°) dengan koreksi kelengkungan Bumi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung intensitas muon berenergi 500 GeV di dekat horizon menggunakan parameter cos θ* untuk mengatasi kegagalan pendekatan atmosfer datar pada θ > 60°.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Menunjukkan bagaimana jalur atmosfer yang sangat panjang menaikkan probabilitas peluruhan pion sebelum berinteraksi.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Menggunakan nilai spektrum primer Φ_N(E) = 1,8 (E/GeV)^(−2,7) cm⁻² s⁻¹ sr⁻¹ GeV⁻¹.</li>
-
-    <li>Pada E_μ = 100 GeV, kontribusi pion (E_μ/ε_π ≈ 0,87) masih mendominasi dibandingkan kaon (ε_K = 850 GeV).</li>
-
-    <li>Menyajikan cek kewajaran terhadap hasil pengukuran eksperimen BESS dan AMS.</li>
-
+    <li>Pada θ = 80°, rumus datar cos(80°) = 0,174 terlalu kecil; kelengkungan Bumi memberi cos θ* ≈ 0,24.</li>
+    <li>Panjang lintasan yang lebih tebal mengurangi kerapatan atmosfer di ketinggian produksi sehingga ε_π efektif meningkat ~4× lipat.</li>
+    <li>Efek ini dikenal sebagai penguatan sudut miring (sec θ enhancement) pada muon dan neutrino energi tinggi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>dN_μ/dE_μ ≈ 0,14 E_μ^(−2,7) [1/(1 + 1,1 E_μ cosθ / 115) + 0,054/(1 + 1,1 E_μ cosθ / 850)].</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>cos θ* = √((cos²θ + P₁² + P₂ cos^P₃ θ + P₄ cos^P₅ θ) / (1 + P₁² + P₂ + P₄)).</p>
   <ol>
-
-    <li>Evaluasi E_μ^(−2,7) pada E_μ = 100 GeV.</li>
-
-    <li>Hitung suku pecahan pion dan kaon secara terpisah untuk θ = 0° (cos θ = 1).</li>
-
-    <li>Jumlahkan kedua suku lalu kalikan faktor 0,14 E_μ^(−2,7).</li>
-
+    <li>Evaluasi cos θ* pada θ = 80° (cos θ* ≈ 0,24).</li>
+    <li>Masukkan E_μ = 500 GeV dan cos θ* ke suku pion (ε_π = 115 GeV) dan kaon (ε_K = 850 GeV) rumus Gaisser.</li>
+    <li>Bandingkan nilai fluks dengan prediksi vertikal (cos θ = 1) pada 500 GeV.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada E_μ = 100 GeV dan cos θ = 1: 100^(−2,7) = 3,98 × 10⁻⁶. Suku pion = 1 / (1 + 110/115) = 0,511; suku kaon = 0,054 / (1 + 110/850) = 0,048. Total = 0,14 × 3,98 × 10⁻⁶ × (0,511 + 0,048) = 3,11 × 10⁻⁷ cm⁻² s⁻¹ sr⁻¹ GeV⁻¹. Latihan: hitung ulang rasio kaon/pion pada E_μ = 1.000 GeV.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku akurat untuk E_μ ≫ 100/cos θ GeV dan sudut zenit θ &lt; 60° (abaikan kelengkungan Bumi).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Integrasi akhir materi Bab 1, Bab 3, dan Bab 4. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan perubahan rasio kaon terhadap pion saat memasuki energi TeV.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Pada E_μ = 500 GeV, suku kurung untuk vertikal (cos θ = 1) bernilai 0,173 + 0,033 = 0,206, sedangkan untuk θ = 80° (cos θ* = 0,24) bernilai 0,466 + 0,047 = 0,513 — fluks miring 2,5× lebih tinggi. Latihan: hitung rasio penguatan pada E_μ = 2.000 GeV.</p>
+  <p><strong>Batas cakupan:</strong> Studi kasus vertikal E_μ = 100 GeV sudah dihitung lengkap pada Bab 10A.</p>
+  <p><strong>Keterkaitan:</strong> Integrasi akhir materi Bab 4, Bab 5D, dan koreksi sistematis Bab 10E.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 6</p>
+  <p><strong>Kesalahan umum:</strong> Menggunakan cos(85°) = 0,087 atau cos(90°) = 0 tanpa koreksi kelengkungan Bumi cos θ*.</p>
+</details>
 
   <details>
-  <summary><h3>B. Masalah sintesis 2: perhitungan kedalaman perisai bawah tanah untuk detektor langka</h3></summary>
-
-  <p><strong>Catatan:</strong> Merancang estimasi awal kedalaman batuan ekuivalen air (m w.e.) agar latar belakang muon di sebuah laboratorium bawah tanah turun di bawah target 1 muon/m²/hari.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan energi minimum muon di permukaan yang mampu menembus kedalaman batuan standar.</p>
-
-  <h4>Poin bahasan</h4>
+  <summary><h3>B. Masalah sintesis 2: merancang tebal perisai tangki air aktif penahan neutron spallation</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tebal lapisan air murni (dengan PMT veto) di sekeliling detektor eksperimen langka untuk meredam neutron cepat hasil spallation muon.</p>
+  <h4>Brief</h4>
+  <p><strong>Tujuan:</strong> Mengkombinasikan peredaman eksponensial neutron cepat di dalam air (λ_eff ≈ 15–20 cm) dengan penandaan veto aktif.</p>
+  <p><strong>Poin bahasan:</strong></p>
   <ul>
-
-    <li>Konversi 1 km batuan standar (ρ = 2,65 g/cm³) setara dengan 2.650 m w.e.</li>
-
-    <li>Koefisien rugi energi ionisasi a ≈ 2,1 MeV/(g/cm²) dan radiatif b ≈ 4,0 × 10⁻⁶ (g/cm²)⁻¹.</li>
-
-    <li>Kedalaman &gt;3.000 m w.e. (seperti Gran Sasso dan SNOlab) meredam fluks muon 10⁶–10⁷ kali lipat.</li>
-
+    <li>Muon bawah tanah yang melintasi batuan menghasilkan neutron cepat berenergi hingga ratusan MeV.</li>
+    <li>Air mengandung banyak inti hidrogen bermassa hampir sama dengan neutron sehingga efektif memoderasi energi melalui tumbukan elastis.</li>
+    <li>Tambahan doping Gadolinium (Gd) 0,1% meningkatkan penangkapan neutron termal lewat pancaran sinar gamma 8 MeV.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>E_μ,min(X) = (a / b) · [exp(b X) − 1]; I_μ(X) ≈ I₀ · exp(−X / X_att).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
+  <p><strong>Rumus &amp; prosedur:</strong></p>
+  <p>I_n(x) = I_0 · exp(−x / λ_eff) dengan λ_eff ≈ 15–20 cm.</p>
   <ol>
-
-    <li>Tentukan kedalaman massa X = ρ · L dalam g/cm².</li>
-
-    <li>Hitung E_μ,min yang harus dimiliki muon di permukaan laut.</li>
-
-    <li>Evaluasi estimasi fluks sisa I_μ menggunakan grafik/parameterisasi Mei-Hime.</li>
-
+    <li>Tetapkan faktor reduksi neutron yang dibutuhkan (misal 10⁻⁶ terhadap laju dari dinding batuan).</li>
+    <li>Gunakan x = λ_eff · ln(10⁶) untuk mencari tebal minimum lapisan air aktif.</li>
+    <li>Tambahkan margin geometri untuk penempatan PMT veto guna mendeteksi lintasan muon.</li>
   </ol>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada kedalaman 1.000 m batuan standar (X = 2,65 × 10⁵ g/cm²), nilai bX = 4,0 × 10⁻⁶ × 2,65 × 10⁵ = 1,06. Dengan a/b = 525 GeV, diperoleh E_μ,min = 525 × (e^1,06 − 1) = 525 × 1,886 = 990 GeV (~1 TeV). Artinya hanya ekor spektrum muon berenergi sangat tinggi yang mampu mencapai laboratorium tersebut. Latihan: hitung E_μ,min pada 2.000 m batuan standar.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Struktur topografi permukaan gunung dan celah batuan asli memerlukan simulasi Monte Carlo lokal.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sintesis langsung Bab 7 dan Bab 10. <strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung E_μ,min hanya memakai rugi ionisasi linier a·X tanpa faktor eksponensial radiatif b.</p>
-
-  </details>
+  <p><strong>Contoh &amp; latihan:</strong></p>
+  <p>Untuk menekan fluks neutron cepat sebesar faktor 10⁻⁶ dengan λ_eff = 18 cm di dalam air, tebal minimum perisai adalah x = 18 × ln(10⁶) = 18 × 13,82 ≈ 249 cm (~2,5 meter air). Latihan: hitung faktor reduksi bila tebal tangki ditingkatkan menjadi 4,0 meter.</p>
+  <p><strong>Batas cakupan:</strong> Perhitungan kedalaman batuan ekuivalen air (m w.e.) dan E_μ,min sudah dijabarkan pada Bab 10B.</p>
+  <p><strong>Keterkaitan:</strong> Sintesis langsung materi Bab 7D dan Bab 7E.</p>
+  <p><strong>Sumber:</strong> Gaisser, Engel, &amp; Resconi (2016), Ch. 8; Mei &amp; Hime (2006)</p>
+  <p><strong>Kesalahan umum:</strong> Mengandalkan perisai timbal murni tanpa moderator kaya hidrogen untuk menghentikan neutron cepat.</p>
+</details>
 
   <details>
   <summary><h3>C. Masalah sintesis 3: membandingkan fluks muon terhadap neutrino atmosfer pada 10 GeV</h3></summary>
