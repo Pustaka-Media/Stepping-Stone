@@ -1,5694 +1,2293 @@
 <h1>Keselamatan Nuklir dan Proteksi Radiasi</h1>
 
+<p><strong>Bidang:</strong> 03. FISIKA | <strong>Cabang:</strong> Fisika Nuklir dan Partikel | <strong>Rumpun:</strong> Energi Nuklir: Fisi dan Fusi | <strong>Identitas:</strong> Buku 23 (ID #215)</p>
+<p><strong>Sasaran Pembaca:</strong> Mahasiswa fisika nuklir, teknik nuklir, fisika medis, serta praktisi proteksi radiasi dan keselamatan fasilitas nuklir yang telah menguasai fisika inti dasar dan interaksi radiasi dengan materi.</p>
+<p><strong>Konvensi Satuan:</strong> Seluruh besaran mengikuti Sistem Internasional (SI): aktivitas dalam becquerel (Bq), dosis serap dalam gray (Gy), dosis ekuivalen dan dosis efektif dalam sievert (Sv), serta energi radiasi dalam eV/keV/MeV. Satuan historis (Ci, rad, rem) hanya dicantumkan untuk konversi praktis.</p>
+<p><strong>Batas Cakupan:</strong> Prinsip optimasi ALARA; sistem batas dosis dan faktor bobot ICRP; desain perisai beton, air, timbal, dan polietilena untuk foton dan neutron; perbedaan kontaminasi internal versus eksternal serta dosimetri bioassay; sistem pertahanan berlapis dan protokol keadaan darurat nuklir. Buku ini <strong>TIDAK</strong> membahas kronologi rinci kecelakaan Chernobyl maupun analisis dampak ekologi jangka panjang pasca-kecelakaan (ranah Bidang 09 Ilmu Lingkungan).</p>
+<p><strong>Daftar Pustaka Utama:</strong></p>
+<ul>
+  <li>ICRP (2007). <em>The 2007 Recommendations of the International Commission on Radiological Protection</em>. ICRP Publication 103, Annals of the ICRP 37(2–4).</li>
+  <li>IAEA (2014). <em>Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards</em>. IAEA Safety Standards Series No. GSR Part 3, STI/PUB/1578, ISBN 978-92-0-135310-8.</li>
+  <li>Cember, H., &amp; Johnson, T. E. (2008). <em>Introduction to Health Physics</em> (4th ed.). McGraw-Hill. ISBN 978-0-07-142308-3.</li>
+  <li>Lamarsh, J. R., &amp; Baratta, A. J. (2001). <em>Introduction to Nuclear Engineering</em> (3rd ed.). Prentice Hall. ISBN 0-201-82498-1.</li>
+  <li>Krane, K. S. (1988). <em>Introductory Nuclear Physics</em>. John Wiley &amp; Sons. ISBN 978-0-471-80553-3.</li>
+</ul>
+
 <h2>Daftar Bab Buku 23</h2>
-
-<p><strong>Batas Cakupan:</strong> ALARA; batas dosis (ICRP); perisai beton/air; kontaminasi internal vs external; protokol keadaan darurat nuklir. TIDAK membahas kecelakaan Chernobyl detail (di luar 12 bidang: bidang 09 ILMU LINGKUNGAN)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Besaran dan Satuan Dasar Dosimetri Radiasi Pengion</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan fondasi kuantitatif seluruh proteksi radiasi: dari aktivitas sumber, fluens partikel, hingga dosis serap, dosis ekuivalen, dan dosis efektif.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Aktivitas Radioaktif, Paparan (Exposure), dan Kerma</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan besaran fisika medan radiasi di udara (paparan dan kerma) dari aktivitas sumber pemancarnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi aktivitas A = |dN/dt| dalam Bq (1 Ci = 3.7&times;10<sup>10</sup> Bq).</li>
+    <li>Paparan X = dQ/dm di udara dalam C/kg (1 R = 2.58&times;10<sup>&minus;4</sup> C/kg).</li>
+    <li>Kerma K = dE<sub>tr</sub>/dm dalam Gy dan hubungannya dengan kesetimbangan partikel bermuatan (CPE).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>A [Bq]; X [C/kg]; K = dE<sub>tr</sub>/dm [J/kg = Gy].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan hubungan K<sub>air</sub> = X &middot; (W/e) dengan W/e = 33.97 J/C di udara untuk mengonversi paparan foton ke kerma udara. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 6, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Konversikan aktivitas sumber <sup>60</sup>Co sebesar 250 mCi menjadi GBq (hasil: 9.25 GBq) dan hitung kerma udara untuk paparan X = 1 R (hasil: 8.76 mGy). Latihan: hitung laju konversi 1 R ke mGy jaringan lunak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada foton di udara; dosimetri internal dibahas khusus di Bab 11–12.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: fisika inti dasar. Mengantar ke Subbab 1.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan paparan (R) langsung dengan dosis efektif (rem/Sv) tanpa memperhitungkan medium dan faktor bobot.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Dosis Serap (D) dan Perbedaannya dengan Kerma</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan energi yang benar-benar diendapkan per satuan massa jaringan serta kondisi D = K.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi D = d&epsilon;&#x304;/dm dalam gray (1 Gy = 1 J/kg = 100 rad).</li>
+    <li>Pemisahan kerma menjadi bagian tumbukan (K<sub>c</sub>) dan bagian radiatif (K<sub>r</sub>, bremsstrahlung).</li>
+    <li>Profil kedalaman build-up foton energi tinggi di permukaan kulit.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>D [Gy]; K = K<sub>c</sub> + K<sub>r</sub>; D &asymp; K<sub>c</sub> pada CPE.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Analisis perbedaan K<sub>c</sub> dan D di daerah transien permukaan (0 hingga jangkauan elektron sekunder maksimum) dan tunjukkan mengapa efek skin-sparing muncul pada berkas foton MeV. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 6, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung dosis serap dalam organ bermassa 70 g yang menyerap energi 1.4&times;10<sup>&minus;3</sup> J (hasil: D = 0.02 Gy = 20 mGy). Latihan: jelaskan mengapa pada foton 10 MeV di jaringan, K<sub>r</sub> jauh lebih kecil daripada K<sub>c</sub>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perencanaan radioterapi eksternal klinis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 1.A. Dipakai di Subbab 1.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap D = K tetap berlaku di antarmuka udara–jaringan untuk foton berenergi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Faktor Bobot Radiasi (w<sub>R</sub>) dan Dosis Ekuivalen (H<sub>T</sub>)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengonversi dosis serap fisik menjadi dosis ekuivalen biologis yang memperhitungkan jenis dan energi radiasi pengion.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tabel w<sub>R</sub> resmi ICRP 103: foton/elektron = 1, proton = 2, alfa/fragmen fisi = 20.</li>
+    <li>Fungsi kontinu w<sub>R</sub>(E<sub>n</sub>) untuk neutron (puncak sekitar 20 di 1 MeV).</li>
+    <li>Rumus H<sub>T</sub> = &Sigma;<sub>R</sub> w<sub>R</sub> &middot; D<sub>T,R</sub> dalam sievert (Sv).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>H<sub>T</sub> [Sv]; w<sub>R</sub> tak berdimensi; 1 Sv = 100 rem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Terapkan tabel faktor bobot radiasi ICRP 103 (2007) untuk menggabungkan kontribusi medan campuran gamma dan neutron ke satu organ. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Tabel 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah jaringan menerima D<sub>&gamma;</sub> = 4.0 mGy dan D<sub>&alpha;</sub> = 0.5 mGy. Hitung H<sub>T</sub> = 1(4.0) + 20(0.5) = 14.0 mSv. Latihan: evaluasi nilai w<sub>R</sub> untuk neutron termal (sekitar 2.5) dibandingkan neutron 1 MeV (sekitar 20).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Faktor w<sub>R</sub> dirancang khusus untuk efek stokastik dosis rendah, bukan cedera jaringan deterministik dosis tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 1.B. Berlanjut ke Subbab 1.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai w<sub>R</sub> = 20 untuk menghitung ambang sindrom radiasi akut (ARS), padahal ARS membutuhkan RBE dalam Gy-Eq.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Faktor Bobot Jaringan (w<sub>T</sub>) dan Dosis Efektif (E)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi.</p>
-
+  <p>Menghitung dosis efektif seluruh tubuh untuk membandingkan risiko stokastik dari iradiasi tak seragam maupun parsial.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tabel w<sub>T</sub> ICRP 103: sumsum tulang, kolon, paru, lambung, payudara (0.12); gonad (0.08); tiroid, esofagus, hati, kandung kemih (0.04); kulit, tulang, otak, kelenjar ludah (0.01); jaringan sisa (0.12).</li>
+    <li>Syarat normalisasi &Sigma;<sub>T</sub> w<sub>T</sub> = 1.00.</li>
+    <li>Rumus E = &Sigma;<sub>T</sub> w<sub>T</sub> &middot; H<sub>T</sub>.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>E [Sv]; &Sigma; w<sub>T</sub> = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung dosis efektif dari iradiasi selektif beberapa organ memakai bobot ICRP 103 dan bandingkan dengan nilai lama ICRP 60 (penurunan w<sub>T</sub> gonad dari 0.20 ke 0.08 dan kenaikan payudara dari 0.05 ke 0.12). Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Tabel 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Seseorang menerima H<sub>tiroid</sub> = 50 mSv dan H<sub>paru</sub> = 10 mSv (organ lain nol). Hitung E = 0.04(50) + 0.12(10) = 3.2 mSv. Latihan: cek jumlah seluruh w<sub>T</sub> ICRP 103 tepat sama dengan 1.00.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dosis efektif adalah besaran proteksi untuk populasi referensi, bukan ukuran risiko klinis presisi satu individu tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang ALARA". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: keselamatan Nuklir dan Proteksi Radiasi dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 1.C. Fundamental untuk Bab 3–4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur bobot ICRP 60 (1990) dengan ICRP 103 (2007) dalam satu perhitungan dosis.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Besaran Operasional ICRU: H*(10), H'(0.07), dan H<sub>p</sub>(10)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjembatani besaran proteksi tubuh yang tidak terukur langsung dengan pembacaan instrumen survei dan dosimeter personal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dosis ekuivalen ambien H*(10) untuk pemantauan area radiasi penetrasi kuat.</li>
+    <li>Dosis ekuivalen terarah H'(0.07) untuk kulit dan radiasi penetrasi lemah.</li>
+    <li>Dosis ekuivalen personal H<sub>p</sub>(10), H<sub>p</sub>(3), dan H<sub>p</sub>(0.07) untuk seluruh tubuh, lensa mata, dan kulit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>H<sub>p</sub>(d) pada kedalaman d mm jaringan lunak ICRU 4-unsur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Petakan besaran proteksi E, H<sub>lensa</sub>, dan H<sub>kulit</sub> terhadap besaran operasional kalibrasi instrumen yang sesuai sesuai rekomendasi IAEA GSR Part 3. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan besaran operasional yang tepat untuk memantau pekerja yang menggunakan sumber beta murni <sup>90</sup>Sr/<sup>90</sup>Y (H<sub>p</sub>(0.07)) versus gamma <sup>137</sup>Cs (H<sub>p</sub>(10)). Latihan: jelaskan mengapa H<sub>p</sub>(3) menjadi penting pasca-penurunan batas dosis lensa mata ICRP.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kalibrasi elektronik dosimeter TLD/OSL secara mendalam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 1; mengantar ke efek biologis radiasi di Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dosimeter dada H<sub>p</sub>(10) untuk memperkirakan dosis tangan saat memanipulasi jarum radioisotop.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang ALARA</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian ALARA dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung ALARA; Penerapan ALARA pada kasus nyata; Salah tafsir yang lazim mengenai ALARA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang ALARA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Efek Biologis Radiasi: Deterministik dan Stokastik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme kerusakan DNA oleh radiasi pengion serta membedakan reaksi jaringan berambang (deterministik) dari risiko stokastik (kanker dan efek herediter).</p>
   <details>
-  <summary><h3>A. Pengertian ALARA dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mekanisme Interaksi Langsung dan Tidak Langsung pada DNA</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan jalur kerusakan molekul seluler akibat ionisasi langsung DNA versus radiolisis air.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian ALARA dalam sejarah perkembangan pemahaman tentang ALARA</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Ionisasi langsung pada untai ganda DNA (double-strand break, DSB).</li>
+    <li>Radiolisis air menghasilkan radikal bebas hidroksil (OH&bull;) sebagai pemicu aksi tak langsung.</li>
+    <li>Peran linear energy transfer (LET) dalam menentukan kepadatan jejak ionisasi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>LET = dE/dx [keV/&mu;m]; air + &gamma; &rarr; H<sub>2</sub>O<sup>+</sup> + e<sup>&minus;</sup> &rarr; OH&bull;.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan proporsi kerusakan tak langsung (60–70% untuk radiasi LET rendah seperti foton/beta) dengan dominasi aksi langsung untuk partikel alfa LET tinggi. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 7, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bandingkan nilai LET tipikal foton <sup>60</sup>Co (~0.3 keV/&mu;m) dengan partikel alfa 5 MeV (~100 keV/&mu;m) untuk menjelaskan mengapa kerusakan DSB oleh alfa jauh lebih sulit diperbaiki enzim sel. Latihan: tuliskan reaksi pembentukan radikal H<sub>2</sub>O<sub>2</sub> dalam air teroksigenasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada biofisika radiasi dasar untuk proteksi; mekanisme biologi molekuler lanjut bukan pokok buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ALARA meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang ALARA. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang ALARA dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung ALARA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ALARA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ALARA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang ALARA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ALARA pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ALARA. Ruang subbab sebelumnya ("Pengertian ALARA dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan ALARA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ALARA dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ALARA pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan ALARA pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ALARA pada kasus nyata dalam sejarah perkembangan pemahaman tentang ALARA</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ALARA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ALARA") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 1.C. Berlanjut ke Subbab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ALARA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang ALARA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap seluruh kerusakan sel akibat radiasi gamma berasal dari tumbukan langsung ke DNA.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ALARA</h3></summary>
-
+  <summary><h3>B. Efek Deterministik (Reaksi Jaringan) dan Ambang Dosis</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mendefinisikan efek yang memiliki dosis ambang dan keparahannya meningkat tajam seiring kenaikan dosis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ALARA dalam sejarah perkembangan pemahaman tentang ALARA</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mekanisme kematian sejumlah besar sel melampaui kemampuan regenerasi jaringan.</li>
+    <li>Ambang tipikal: eritema kulit (~2–3 Gy), katarak lensa mata (~0.5 Gy ambang ICRP baru), sterilitas sementara/permanen.</li>
+    <li>Hubungan dosis-respons sigmoid (bukan linear).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>D<sub>ambang</sub> &asymp; 0.5 Gy (lensa mata); LD<sub>50/60</sub> &asymp; 3.5–4.5 Gy (tanpa terapi medis).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi ambang dosis reaksi jaringan sesuai ICRP 103 dan pembaruan katarak lensa mata untuk skenario paparan akut maupun terfraksinasi. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Kelompokkan dosis akut 0.2 Gy, 1.5 Gy, dan 6.0 Gy ke dalam kategori klinis ARS (asimtomatik, sindrom hematopoietik ringan, sindrom hematopoietik berat). Latihan: mengapa paparan 1 Gy yang dibagi dalam 50 tahun tidak menyebabkan eritema kulit?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan ALARA pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memberikan panduan diagnosis atau tata laksana klinis pasien terpapar radiasi akut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ALARA pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 2.A. Diperluas di Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ALARA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengasumsikan efek deterministik dapat dicegah hanya dengan membatasi dosis rata-rata tahunan tanpa memantau puncak dosis tunggal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ALARA</h3></summary>
-
+  <summary><h3>C. Efek Stokastik dan Model Linear Tanpa Ambang (LNT)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan konsep risiko probabilistik (kanker dan efek herediter) yang menjadi dasar sistem proteksi radiasi modern.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ALARA dalam sejarah perkembangan pemahaman tentang ALARA</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sifat stokastik: peluang kejadian naik dengan dosis, tetapi keparahan tidak bergantung pada dosis.</li>
+    <li>Hipotesis Linear Tanpa Ambang (LNT) untuk manajemen risiko regulatori dosis rendah.</li>
+    <li>Faktor efektivitas dosis dan laju dosis (DDREF = 2 pada estimasi ICRP 103).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>R = R<sub>nominal</sub> &middot; E; R<sub>nominal</sub> &asymp; 5.5%/Sv (populasi umum).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan koefisien risiko nominal ICRP 103 untuk memperkirakan tambahan peluang risiko kanker kumulatif akibat paparan dosis efektif terencana. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Tabel 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung estimasi risiko stokastik tambahan nominal dari dosis efektif kolektif 20 mSv untuk satu pekerja (4.1%/Sv &times; 0.02 Sv = 0.082%). Latihan: bandingkan risiko pekerja dewasa (4.1%/Sv) dengan populasi umum termasuk anak-anak (5.5%/Sv).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang ALARA. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model LNT diadopsi sebagai instrumen proteksi kehati-hatian (regulatory prudence), bukan bukti pasti linearitas di bawah 10 mSv.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang ALARA untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar batas dosis (ICRP)". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 1.D dan 2.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan model LNT sebagai kepastian bahwa dosis sangat kecil pasti menyebabkan kanker pada proporsi individu yang sama.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Sindrom Radiasi Akut (ARS) dan Jendela Waktu Biologis</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan tiga sub-sindrom utama paparan seluruh tubuh dosis tinggi untuk kesiapsiagaan darurat nuklir.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sindrom hematopoietik (1–8 Gy): penurunan leukosit dan trombosit.</li>
+    <li>Sindrom gastrointestinal (6–20 Gy): kerusakan epitel usus dalam hitungan hari.</li>
+    <li>Sindrom neurovaskular (di atas 20–30 Gy): edema serebral dan kolaps kardiovaskular.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rentang waktu laten vs fase manifestasi untuk tiap sub-sindrom.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan tabel klasifikasi gejala prodromal (mual, muntah, limfopenia awal) untuk memahami triase awal keadaan darurat radiasi menurut kerangka IAEA. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 7, ISBN 978-0-07-142308-3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan laju penurunan limfosit pada jam ke-24 untuk membedakan paparan seluruh tubuh ~0.5 Gy vs ~4.0 Gy. Latihan: identifikasi alasan mengapa jaringan dengan laju pembelahan sel tinggi (sumsum tulang, mukosa usus) lebih radiosensitif (Hukum Bergonié–Tribondeau).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memuat prinsip fisika proteksi dan ambang dosis; protokol medis transplantasi sumsum tulang di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: Subbab 2.B. Relevan untuk Bab 15 dan 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira paparan lokal tinggi (misalnya 5 Gy pada jari tangan) selalu memicu ARS seluruh tubuh.</p>
+  </details>
+  <details>
+  <summary><h3>E. Efek pada Embrio/Janin dan Pertimbangan Radiosensitivitas Usia</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum risiko spesifik perkembangan janin sebagai dasar aturan proteksi khusus pekerja radiasi hamil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jendela organogenesis (minggu ke-3 hingga ke-8) dan perkembangan otak (minggu ke-8 hingga ke-15).</li>
+    <li>Ambang efek malformasi dan retardasi mental (~100 mGy ke atas).</li>
+    <li>Dasar batas dosis tambahan sekitar 1 mSv bagi janin setelah deklarasi kehamilan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>D<sub>janin</sub> &le; 1 mSv sisa kehamilan (ICRP 103).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinjau alasan biologis dan etika ICRP 103 yang memisahkan perlindungan embrio/janin dari pekerja dewasa umum. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 5).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan batas laju dosis bulanan maksimum agar sisa 7 bulan kehamilan tidak melampaui 1 mSv (~0.14 mSv/bulan rata-rata). Latihan: bandingkan risiko stokastik kanker anak akibat iradiasi in utero dengan iradiasi orang dewasa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konseling kebidanan klinis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 2; landasan langsung bagi sistem proteksi Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan batas dosis janin dengan batas dosis pekerja 20 mSv/tahun.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertanyaan terbuka seputar batas dosis (ICRP)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar batas dosis (ICRP); Mekanisme batas dosis (ICRP) langkah demi langkah; Bukti, data, dan contoh pendukung batas dosis (ICRP). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar batas dosis (ICRP) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Kerangka Proteksi ICRP 103 dan Prinsip ALARA</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan tiga prinsip fundamental proteksi radiasi (justifikasi, optimasi/ALARA, pembatasan dosis) dan tiga situasi paparan ICRP 103.</p>
   <details>
-  <summary><h3>A. Pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tiga Situasi Paparan: Terencana, Darurat, dan Eksisting</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengklasifikasikan kondisi paparan radiasi menurut kerangka ICRP 103 dan IAEA GSR Part 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian batas dosis (ICRP) dalam pertanyaan terbuka seputar batas dosis (ICRP)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Situasi paparan terencana (planned exposure): operasi normal PLTN, fasilitas medis, industri.</li>
+    <li>Situasi paparan darurat (emergency exposure): respons insiden nuklir tak terduga.</li>
+    <li>Situasi paparan eksisting (existing exposure): radon alami, area pasca-remediasi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas dosis (ICRP) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>3 situasi paparan &times; 3 kategori individu (pekerja, publik, medis).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas dosis (ICRP) bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas dosis (ICRP) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan instrumen kendali dosis untuk tiap situasi (batas dosis dan kendala dosis untuk terencana; tingkat acuan/reference level untuk darurat dan eksisting). Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar batas dosis (ICRP) diambil kasus yang memuat batas dosis (ICRP), lalu batas dosis (ICRP) dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas dosis (ICRP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas dosis (ICRP) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kelompokkan lima skenario nyata (radiografi industri rutin, kebocoran katup reaktor, paparan radon rumah tinggal, CT scan pasien, transportasi bahan bakar bekas) ke dalam matriks situasi dan kategori paparan. Latihan: mengapa batas dosis individu tidak diberlakukan pada paparan medis pasien?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar batas dosis (ICRP). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur perizinan nasional spesifik per negara secara administratif.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas dosis (ICRP) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar batas dosis (ICRP) dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar batas dosis (ICRP)</li>
-    <li>Pokok hubungan dasar batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar batas dosis (ICRP), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme batas dosis (ICRP) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme batas dosis (ICRP) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Bab 1 dan 2. Berlanjut ke Subbab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas dosis (ICRP) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan batas dosis tahunan publik 1 mSv untuk menolak tindakan penyelamatan darurat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme batas dosis (ICRP) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Prinsip Justifikasi dan Manfaat Bersih</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan syarat bahwa setiap keputusan yang menimbulkan atau mengubah paparan radiasi harus memberikan manfaat lebih besar daripada bahayanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme batas dosis (ICRP) langkah demi langkah dalam pertanyaan terbuka seputar batas dosis (ICRP)</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pertimbangan manfaat ekonomi, sosial, dan kesehatan dibandingkan risiko radiologis.</li>
+    <li>Peran regulator pemerintah dalam memutuskan justifikasi praktik baru.</li>
+    <li>Contoh praktik yang tidak terjustifikasi (penggunaan sinar-X untuk mencocokkan ukuran sepatu masa lalu).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar batas dosis (ICRP), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Manfaat bersih = Manfaat<sub>total</sub> &minus; (Biaya + Risiko<sub>radiasi</sub>) lebih dari 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rumuskan langkah uji justifikasi menurut ICRP 103 untuk membandingkan penggunaan sumber radioaktif terbungkus versus alternatif non-nuklir. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan penggunaan <sup>60</sup>Co gamma untuk sterilisasi alat medis versus metode gas etilen oksida dari sisi keselamatan kerja, residu kimia, dan jejak limbah. Latihan: identifikasi alasan mengapa prinsip justifikasi mendahului optimasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar batas dosis (ICRP)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada metodologi evaluasi fisika-keselamatan; analisis makroekonomi nasional di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 3.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas dosis (ICRP) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap kepatuhan terhadap batas dosis sudah otomatis membenarkan suatu aktivitas yang sebenarnya tidak memberi manfaat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>C. Prinsip Optimasi dan Filosofi ALARA</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengoperasionalkan prinsip As Low As Reasonably Achievable (ALARA) menggunakan kendala dosis dan analisis biaya–manfaat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar batas dosis (ICRP)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Definisi ALARA: mempertimbangkan faktor ekonomi dan sosial.</li>
+    <li>Penggunaan fungsi biaya total X(D) + Y(D) di mana X adalah biaya proteksi dan Y = &alpha; &middot; S adalah biaya detriment kesehatan.</li>
+    <li>Nilai moneter dosis kolektif &alpha; (USD/man-Sv) untuk optimasi rekayasa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Minimumkan X(S) + &alpha;&middot;S &rArr; dX/dS = &minus;&alpha;.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Turunkan syarat optimasi biaya–manfaat dengan membedakan fungsi biaya perisai terhadap dosis kolektif S = N &middot; D&#x304;. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Misalnya penambahan ketebalan timbal seharga USD 50.000 menurunkan dosis kolektif sebesar 0.25 man-Sv/tahun selama 10 tahun. Dengan nilai &alpha; = USD 100.000/man-Sv, evaluasi apakah investasi layak (nilai manfaat = USD 250.000 lebih besar dari biaya). Latihan: hitung ketebalan timbal optimum bila biaya tumbuh eksponensial terhadap ketebalan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar batas dosis (ICRP). Ruang subbab sebelumnya ("Mekanisme batas dosis (ICRP) langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai &alpha; bervariasi antar-yurisdiksi dan bergantung pada kebijakan regulator setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme batas dosis (ICRP) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 3.B. Diterapkan di Bab 7–10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan ALARA sebagai dosis serendah mungkin secara teknis tanpa batas biaya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>D. Batas Dosis Pekerja Radiasi dan Masyarakat Umum (ICRP 103)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyajikan secara akurat seluruh nilai batas dosis efektif dan ekuivalen resmi untuk situasi paparan terencana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam batas dosis (ICRP) dalam pertanyaan terbuka seputar batas dosis (ICRP)</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pekerja radiasi: E = 20 mSv/tahun dirata-ratakan 5 tahun (maks. 50 mSv dalam 1 tahun tunggal).</li>
+    <li>Lensa mata pekerja: 20 mSv/tahun dirata-ratakan 5 tahun (maks. 50 mSv dalam 1 tahun tunggal).</li>
+    <li>Kulit dan ekstremitas pekerja: 500 mSv/tahun (rata-rata di atas 1 cm² kulit).</li>
+    <li>Masyarakat umum: E = 1 mSv/tahun; lensa mata 15 mSv/tahun; kulit 50 mSv/tahun.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar batas dosis (ICRP), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tabel batas dosis ICRP 103 &amp; IAEA GSR Part 3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan batas dosis pekerja, peserta magang/pelajar usia 16–18 tahun (6 mSv/tahun), dan masyarakat umum sesuai IAEA GSR Part 3 (2014). Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Seorang pekerja menerima 32 mSv pada tahun ke-1 dan 28 mSv pada tahun ke-2 dalam blok 5 tahun. Hitung sisa dosis maksimum rata-rata yang diizinkan pada 3 tahun berikutnya agar rata-rata 5 tahun tetap di bawah 20 mSv/tahun ((100 &minus; 60)/3 = 13.3 mSv/tahun). Latihan: periksa apakah tahun ke-1 melanggar batas tahunan tunggal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung batas dosis (ICRP)") dan subbab berikutnya ("Sintesis sementara mengenai batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas dosis berlaku untuk seluruh sumber terencana di luar radiasi latar alami dan paparan medis pasien.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 1.D dan 3.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pekerja boleh menerima 50 mSv setiap tahun berturut-turut; batas 5 tahun adalah 100 mSv total.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>E. Kendala Dosis (Dose Constraint) dan Tingkat Acuan (Reference Level)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian pertanyaan terbuka seputar batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan instrumen batas keras regulatori (dose limit) dari batas perencanaan berorientasi sumber (dose constraint).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai batas dosis (ICRP) dalam pertanyaan terbuka seputar batas dosis (ICRP)</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kendala dosis (mis. 0.1–0.3 mSv/tahun untuk satu fasilitas publik tertentu) sebagai batas atas optimasi.</li>
+    <li>Tingkat acuan darurat (biasanya 20–100 mSv akut atau tahun pertama pasca-insiden).</li>
+    <li>Penerapan prinsip bertingkat (graded approach) sesuai besar bahaya sumber.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — batas dosis (ICRP) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar batas dosis (ICRP). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dose Constraint lebih ketat daripada Dose Limit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uraikan bagaimana satu individu publik dapat menerima paparan dari banyak fasilitas, sehingga tiap fasilitas diberi kendala dosis pecahan dari 1 mSv/tahun. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Susun alokasi kendala dosis untuk tiga fasilitas radiasi berdekatan (RS, instalasi iradiasi industri, laboratorium riset) agar total kontribusi publik di batas tapak tidak melampaui 1 mSv/tahun. Latihan: bedakan fungsi reference level pada fase darurat versus fase pemulihan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas regulasi khusus badan pengawas negara tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar batas dosis (ICRP) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan ALARA". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 3.C dan 3.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan pelanggaran kendala dosis sebagai pelanggaran hukum identik dengan melampaui batas dosis legal.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Tiga Pilar Praktis Proteksi Eksternal: Waktu, Jarak, dan Perisai</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan prinsip operasional harian lapangan dengan hukum kuadrat terbalik dan atenuasi eksponensial.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Waktu (Time): D = D&#x307; &middot; t (mengurangi durasi kerja di zona radiasi).</li>
+    <li>Jarak (Distance): hukum kuadrat terbalik I<sub>2</sub>/I<sub>1</sub> = (r<sub>1</sub>/r<sub>2</sub>)² untuk sumber titik.</li>
+    <li>Perisai (Shielding): atenuasi eksponensial I = I<sub>0</sub>e<sup>&minus;&mu;x</sup>.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>D = (D&#x307;<sub>0</sub> / r²) &middot; t &middot; e<sup>&minus;&mu;x</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumuskan urutan prioritas rekayasa (eliminasi/perisai pasif sebelum pembatasan waktu administratif) sesuai kaidah keselamatan kerja IAEA. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laju dosis pada jarak 0.5 m dari sumber gamma titik adalah 8.0 mSv/jam. Hitung jarak minimum agar laju dosis turun menjadi 0.05 mSv/jam (r = 0.5 &middot; &radic;(8/0.05) = 6.32 m). Latihan: hitung waktu kerja maksimum pada jarak 2.0 m jika batas tugas harian ditetapkan 0.25 mSv.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hukum kuadrat terbalik hanya akurat bila jarak lebih besar daripada lima kali dimensi terbesar sumber.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 3; menjadi gerbang ke analisis sumber dan perisai Bab 4–8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan hukum kuadrat terbalik di dekat permukaan pipa panjang atau tangki limbah besar.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Contoh penerapan gagasan ALARA</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian ALARA dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ALARA; Bukti, data, dan contoh pendukung ALARA; Penerapan ALARA pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan ALARA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Interaksi Radiasi Foton (X dan &gamma;) dengan Materi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas tiga mekanisme utama atenuasi foton serta koefisien atenuasi linear, koefisien massa, dan ketebalan nilai paruh (HVL/TVL).</p>
   <details>
-  <summary><h3>A. Pengertian ALARA dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Efek Fotolistrik, Hamburan Compton, dan Produksi Pasangan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memetakan dominasi ketiga mekanisme interaksi foton sebagai fungsi energi foton E dan nomor atom Z material perisai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian ALARA dalam contoh penerapan gagasan ALARA</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Efek fotolistrik (&tau; &prop; Z<sup>4..5</sup> / E<sup>3.5</sup>): dominan di energi rendah dan material Z tinggi.</li>
+    <li>Hamburan Compton (&sigma;<sub>C</sub> &prop; Z / E): dominan di rentang menengah 0.2–5 MeV.</li>
+    <li>Produksi pasangan (&kappa; &prop; Z² ln E, ambang 1.022 MeV): dominan di energi tinggi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (ALARA) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ALARA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>&mu; = &tau; + &sigma;<sub>C</sub> + &kappa; [cm<sup>&minus;1</sup>].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan kurva dominasi Z vs E antara air (Z<sub>eff</sub> &asymp; 7.4), beton (~11), besi (26), dan timbal (82). Sumber: Krane, K. S. (1988, Introductory Nuclear Physics, Wiley, Bab 7, ISBN 978-0-471-80553-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tentukan mekanisme interaksi dominan untuk foton <sup>137</sup>Cs (0.662 MeV) pada air dan pada timbal, lalu untuk foton 10 MeV pada timbal. Latihan: hitung energi foton maksimum yang dihamburkan balik (180&deg;) dari foton 1.33 MeV (rumus Compton).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ALARA. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hamburan Rayleigh (koheren) diabaikan pada energi menengah-tinggi karena kontribusinya kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ALARA meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan ALARA. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ALARA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan ALARA</li>
-    <li>Pokok hubungan dasar ALARA pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ALARA. Ruang subbab sebelumnya ("Pengertian ALARA dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ALARA dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: fisika modern dasar. Dipakai di Bab 5–7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ALARA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira produksi pasangan bisa terjadi pada foton di bawah 1.022 MeV.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ALARA</h3></summary>
-
+  <summary><h3>B. Koefisien Atenuasi Linear (&mu;) dan Koefisien Atenuasi Massa (&mu;/&rho;)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ALARA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung pengurangan intensitas berkas foton sempit (narrow-beam) melalui hukum Beer–Lambert.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan ALARA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ALARA pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hukum Beer–Lambert I(x) = I<sub>0</sub> e<sup>&minus;&mu;x</sup>.</li>
+    <li>Keunggulan &mu;/&rho; [cm²/g] karena tidak bergantung pada fasa atau densitas lokal.</li>
+    <li>Aturan campuran Bragg untuk material komposit seperti beton.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (ALARA) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ALARA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>(&mu;/&rho;)<sub>campuran</sub> = &Sigma;<sub>i</sub> w<sub>i</sub> (&mu;/&rho;)<sub>i</sub>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan tabel koefisien atenuasi massa untuk menghitung &mu; efektif beton biasa (&rho; &asymp; 2.35 g/cm³) dari fraksi massa penyusunnya (O, Si, Ca, H, Al, Fe). Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk foton 1 MeV pada timbal (&rho; = 11.35 g/cm³, &mu;/&rho; = 0.071 cm²/g), hitung &mu; = 0.806 cm<sup>&minus;1</sup> dan fraksi berkas tak tertumbuk menembus pelat 3 cm (e<sup>&minus;2.42</sup> = 0.089). Latihan: hitung panjang jalan bebas rata-rata foton &lambda; = 1/&mu;.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ALARA. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ALARA") dan subbab berikutnya ("Penerapan ALARA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hukum eksponensial murni tanpa faktor build-up hanya sah pada geometri berkas sempit (narrow beam).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ALARA pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan ALARA pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ALARA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ALARA pada kasus nyata dalam contoh penerapan gagasan ALARA</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ALARA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ALARA") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan ALARA dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 4.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ALARA, kekeliruan khas pembaca adalah tertukar antara ALARA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampurkan satuan cm dan g/cm³ tanpa menyamakan dimensi pada eksponen (&mu;/&rho;)&middot;&rho;x.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model ALARA</h3></summary>
-
+  <summary><h3>C. Ketebalan Paruh (HVL), Ketebalan Sepersepuluh (TVL), dan MFP</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ALARA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyediakan parameter desain cepat bagi insinyur perisai untuk memperkirakan ketebalan material.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan ALARA</li>
-    <li>Pokok kegagalan model ALARA pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Half-Value Layer: HVL = ln(2)/&mu; &asymp; 0.693/&mu;.</li>
+    <li>Tenth-Value Layer: TVL = ln(10)/&mu; &asymp; 2.303/&mu; = 3.322 HVL.</li>
+    <li>Mean Free Path: MFP = 1/&mu;.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>I/I<sub>0</sub> = (1/2)<sup>x/HVL</sup> = (1/10)<sup>x/TVL</sup>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi penurunan laju dosis melalui deretan beberapa TVL untuk sumber gamma <sup>60</sup>Co (TVL<sub>Pb</sub> &asymp; 4.1 cm, TVL<sub>beton</sub> &asymp; 21.8 cm). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah sumber <sup>60</sup>Co menghasilkan 10 mSv/jam dan target desain di balik dinding adalah 0.01 mSv/jam (faktor atenuasi 1000 = 3 TVL). Hitung ketebalan dinding beton (65.4 cm) versus timbal (12.3 cm) tanpa build-up. Latihan: berapa banyak HVL yang setara dengan 3 TVL?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ALARA. Ruang subbab sebelumnya ("Penerapan ALARA pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk berkas lebar (broad beam), nilai TVL<sub>eq</sub> kesetimbangan menjadi lebih besar akibat foton hambur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ALARA pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai ALARA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Pada akhir subbab, pembaca sanggup membedakan ALARA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan ALARA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ALARA dalam contoh penerapan gagasan ALARA</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ALARA. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ALARA") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan ALARA dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 4.B. Dipakai langsung di Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ALARA, kekeliruan khas pembaca adalah tertukar antara ALARA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap 1 TVL = 3 HVL secara eksak; nilai akuratnya adalah 3.322 HVL.</p>
   </details>
-
   <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan ALARA</h3></summary>
-
+  <summary><h3>D. Konstanta Laju Dosis Gamma Spesifik (&Gamma;)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian contoh penerapan gagasan ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung laju dosis gamma di jarak r dari sumber titik dengan cepat menggunakan konstanta isotop &Gamma;.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ALARA dalam contoh penerapan gagasan ALARA</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Definisi D&#x307; = &Gamma; &middot; A / r².</li>
+    <li>Konstanta tipikal: <sup>60</sup>Co (~0.305 mSv&middot;m²/(GBq&middot;jam)), <sup>137</sup>Cs (~0.079 mSv&middot;m²/(GBq&middot;jam)), <sup>192</sup>Ir (~0.113 mSv&middot;m²/(GBq&middot;jam)).</li>
+    <li>Kaitan &Gamma; dengan energi foton dan rasio percabangan (yield) peluruhan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (ALARA) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ALARA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>D&#x307; [mSv/jam] = &Gamma; &middot; A [GBq] / r² [m²].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan konstanta gamma <sup>60</sup>Co (dua foton 1.17 dan 1.33 MeV per peluruhan) dengan <sup>137</sup>Cs (satu foton 0.662 MeV dengan yield 85%). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 6, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung laju dosis tanpa perisai pada jarak 2 m dari sumber <sup>137</sup>Cs beraktivitas 50 GBq: D&#x307; = 0.079 &times; 50 / 4 = 0.988 mSv/jam. Latihan: hitung aktivitas maksimum sumber <sup>60</sup>Co agar laju dosis pada 1 m tidak melebihi 10 &mu;Sv/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ALARA. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus mengabaikan swa-serapan (self-absorption) di dalam kapsul sumber.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan ALARA untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang perisai beton/air". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 1.A dan 3.F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ALARA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan konstanta &Gamma; satuan lama (R&middot;m²/Ci&middot;jam) dengan aktivitas GBq tanpa faktor konversi.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Geometri Berkas Lebar (Broad Beam) dan Faktor Build-Up (B)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperbaiki hukum Beer–Lambert agar memperhitungkan foton terhambur yang tetap mencapai detektor/pekerja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi B(E, &mu;x) = (Dosis total) / (Dosis tak tertumbuk).</li>
+    <li>Bentuk parametrik Taylor dan Berger.</li>
+    <li>Ketergantungan B terhadap ketebalan optik &mu;x, energi foton, dan nomor atom Z.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I(x) = B(&mu;x) &middot; I<sub>0</sub> &middot; e<sup>&minus;&mu;x</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis mengapa faktor B pada air (Z rendah, hamburan Compton dominan) jauh lebih besar daripada pada timbal (Z tinggi, fotolistrik menyerap foton energi rendah). Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk foton 1 MeV menembus 4 MFP air, B &asymp; 4.5 sedangkan pada timbal B &asymp; 2.1. Hitung rasio kesalahan bila perancang perisai air lupa memasukkan B (underestimate sebesar 4.5 kali!). Latihan: jelaskan efek urutan lapisan pada perisai multi-lapis air + timbal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan simulasi transport Monte Carlo (MCNP/Geant4) untuk geometri ruang kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 4; langsung dipakai untuk desain perisai Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor build-up pada perisai beton atau air tebal sehingga desain perisai tidak aman.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang perisai beton/air</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian perisai beton/air dan kedudukannya dalam bab ini; Penerapan perisai beton/air pada kasus nyata; Batas keabsahan dan kegagalan model perisai beton/air; Pertanyaan terbuka terkait perisai beton/air. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang perisai beton/air sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Interaksi Radiasi Bermuatan (&alpha;, &beta;) dan Bremsstrahlung</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menganalisis jangkauan terbatas partikel bermuatan, rumus Bethe–Bloch, serta bahaya sekunder sinar-X bremsstrahlung dari sumber beta pada perisai Z tinggi.</p>
   <details>
-  <summary><h3>A. Pengertian perisai beton/air dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Stopping Power, Jangkauan Alfa, dan Puncak Bragg</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian salah tafsir yang lazim tentang perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang perisai beton/air.</p>
-
+  <p>Menghitung kehilangan energi per satuan panjang dan jangkauan maksimum partikel alfa dalam jaringan serta udara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian perisai beton/air dalam salah tafsir yang lazim tentang perisai beton/air</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Rumus Bethe–Bloch (ketergantungan &prop; z² / v²).</li>
+    <li>Jangkauan partikel alfa 5.5 MeV: ~4 cm di udara, ~40 &mu;m di jaringan/air.</li>
+    <li>Implikasi proteksi: kulit mati luar menahan alfa eksternal, bahaya utama adalah internal.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>S = &minus;dE/dx [MeV/cm]; R<sub>&alpha;,udara</sub> &asymp; 0.318 &middot; E<sup>3/2</sup> [cm] (untuk 4–7 MeV).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan aturan Bragg–Kleeman untuk memperkirakan jangkauan alfa pada material padat dari jangkauan di udara. Sumber: Krane, K. S. (1988, Introductory Nuclear Physics, Wiley, Bab 7, ISBN 978-0-471-80553-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung jangkauan partikel alfa <sup>241</sup>Am (5.49 MeV) di udara (R &asymp; 0.318 &times; 5.49<sup>1.5</sup> &asymp; 4.09 cm) dan estimasikan ketebalan lapisan kulit mati epidermis (~70 &mu;m). Latihan: bandingkan stopping power partikel alfa 5 MeV dengan proton 5 MeV pada kecepatan sama (rasio z² = 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang perisai beton/air. Ruang subbab berikutnya ("Penerapan perisai beton/air pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada energi radioisotop alami/buatan (4–9 MeV); terapi ion berat karbon di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perisai beton/air meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang perisai beton/air. Ke depan, hasilnya diteruskan ke "Penerapan perisai beton/air pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan perisai beton/air pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian salah tafsir yang lazim tentang perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perisai beton/air pada kasus nyata dalam salah tafsir yang lazim tentang perisai beton/air</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian perisai beton/air dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perisai beton/air dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang perisai beton/air dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: fisika inti dasar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perisai beton/air, kekeliruan khas pembaca adalah tertukar antara perisai beton/air dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap sarung tangan karet atau kulit melindungi terhadap pemancar alfa yang terhirup/tertelan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model perisai beton/air</h3></summary>
-
+  <summary><h3>B. Spektrum Beta Kontinu dan Jangkauan Maksimum Elektron</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian salah tafsir yang lazim tentang perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang perisai beton/air.</p>
-
+  <p>Menghitung ketebalan material ringan yang dibutuhkan untuk menghentikan elektron beta hingga energi maksimum E<sub>max</sub>.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang perisai beton/air</li>
-    <li>Pokok kegagalan model perisai beton/air pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sifat spektrum kontinu beta (energi rata-rata ~ (1/3) E<sub>max</sub>).</li>
+    <li>Jangkauan massa R<sub>m</sub> [g/cm²] empiris Katz–Penfold.</li>
+    <li>Penggunaan akrilik (PMMA), aluminium, atau kaca sebagai perisai beta.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>R<sub>m</sub> [g/cm²] = 0.542 E<sub>max</sub> &minus; 0.133 (untuk E<sub>max</sub> lebih besar dari 0.8 MeV).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan persamaan empiris Katz–Penfold untuk memilih ketebalan perisai akrilik (&rho; = 1.19 g/cm³) bagi isotop beta murni. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung ketebalan minimum akrilik untuk menghentikan seluruh beta dari <sup>32</sup>P (E<sub>max</sub> = 1.71 MeV): R<sub>m</sub> = 0.794 g/cm², x = 0.794/1.19 = 0.67 cm. Latihan: lakukan perhitungan serupa untuk <sup>90</sup>Y (E<sub>max</sub> = 2.28 MeV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan perisai beton/air pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangkauan ini hanya menghentikan partikel beta primer, belum termasuk foton bremsstrahlung sekunder.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perisai beton/air pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 5.A. Mengantar ke Subbab 5.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai energi rata-rata beta alih-alih E<sub>max</sub> untuk menentukan ketebalan perisai sehingga beta energi puncak lolos.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait perisai beton/air</h3></summary>
-
+  <summary><h3>C. Produksi Bremsstrahlung dan Aturan Perisai Dua Lapis Beta</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian salah tafsir yang lazim tentang perisai beton/air. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perisai beton/air dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan mengapa timbal buruk sebagai lapisan pertama perisai beta berenergi tinggi dan cara menghitung fraksi energi bremsstrahlung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait perisai beton/air dalam salah tafsir yang lazim tentang perisai beton/air</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Fraksi radiasi bremsstrahlung f &asymp; 3.5&times;10<sup>&minus;4</sup> &middot; Z &middot; E<sub>max</sub> [MeV].</li>
+    <li>Mengapa perisai optimal beta adalah Z rendah di dalam (akrilik/Al) diikuti Z tinggi di luar (timbal/baja).</li>
+    <li>Spektrum sinar-X kontinu yang dihasilkan hingga energi E<sub>max</sub>.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>f<sub>brem</sub> &asymp; 3.5&times;10<sup>&minus;4</sup> Z E<sub>max</sub>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan fraksi konversi energi beta menjadi sinar-X bremsstrahlung antara akrilik (Z<sub>eff</sub> &asymp; 6.5) dan timbal (Z = 82). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk sumber <sup>90</sup>Sr/<sup>90</sup>Y (E<sub>max</sub> = 2.28 MeV), hitung f<sub>brem</sub> dalam timbal (6.5%) versus akrilik (0.52%) — pengurangan lebih dari 12 kali! Latihan: gambarkan sketsa susunan wadah penyimpanan dua lapis untuk 1 GBq <sup>32</sup>P.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang perisai beton/air. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perisai beton/air") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Formula f bersifat pendekatan orde pertama untuk elektron energi beberapa MeV.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang perisai beton/air dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan sumber beta kuat seperti <sup>32</sup>P atau <sup>90</sup>Sr langsung di dalam wadah timbal tanpa pelapis plastik/aluminium bagian dalam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam perisai beton/air</h3></summary>
-
+  <summary><h3>D. Energi Deposito Lokal dari Positron dan Foton Anihilasi 511 keV</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian salah tafsir yang lazim tentang perisai beton/air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perisai beton/air — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengingatkan bahwa perisai positron (misalnya <sup>18</sup>F, <sup>22</sup>Na) selalu membutuhkan perisai foton ganda 511 keV.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perisai beton/air dalam salah tafsir yang lazim tentang perisai beton/air</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perlambatan positron seperti beta lalu anihilasi menjadi dua foton 0.511 MeV berlawanan arah.</li>
+    <li>Konstanta laju dosis gamma <sup>18</sup>F (~0.143 mSv&middot;m²/(GBq&middot;jam)).</li>
+    <li>Pemilihan perisai timbal atau tungsten untuk fasilitas PET/isotop positron.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>e<sup>+</sup> + e<sup>&minus;</sup> &rarr; 2&gamma; (masing-masing 511 keV).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung TVL timbal untuk foton 511 keV (sekitar 1.3 cm) dan bandingkan dengan ketebalan tipis yang hanya menghentikan positron. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah vial berisi 10 GBq <sup>18</sup>F diletakkan di belakang pelat akrilik 1 cm. Jelaskan mengapa laju dosis hampir tidak turun sama sekali dan hitung ketebalan timbal untuk menurunkannya 100 kali (~2.6 cm). Latihan: bandingkan laju dosis <sup>18</sup>F dengan <sup>99m</sup>Tc (140 keV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang perisai beton/air. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perisai beton/air") dan subbab berikutnya ("Sintesis sementara mengenai perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain bunker rumah sakit PET secara arsitektural.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang perisai beton/air dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 4.C dan 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pemancar positron cukup dilindungi kaca/akrilik seperti pemancar beta negatif murni.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai perisai beton/air</h3></summary>
-
+  <summary><h3>E. Efek Radiasi Sekunder Berkas Elektron Akselerator</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian salah tafsir yang lazim tentang perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang perisai beton/air.</p>
-
+  <p>Menyajikan catatan batas mengenai foton bremsstrahlung dan fotoneutron bila energi elektron melampaui ~10 MeV.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai perisai beton/air dalam salah tafsir yang lazim tentang perisai beton/air</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ambang produksi fotoneutron (&gamma;, n) pada baja (~11 MeV) dan timbal (~7 MeV).</li>
+    <li>Kebutuhan perisai beton ber-hidrogen selain timbal pada fasilitas energi tinggi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>E<sub>ambang</sub>(&gamma;, n) &asymp; 7–11 MeV pada logam berat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Identifikasi batas energi di mana proteksi tidak lagi cukup hanya memperhitungkan foton melainkan juga aktivasi neutron. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Cek apakah sumber <sup>90</sup>Y (2.28 MeV) mampu memicu fotoneutron pada timbal (tidak mampu, di bawah ambang 7 MeV). Latihan: sebutkan dua isotop target ringan (D dan Be) yang memiliki ambang fotoneutron sangat rendah (2.22 MeV dan 1.67 MeV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Akselerator energi tinggi dibahas khusus di rumpun lain; di sini hanya sebatas peringatan perisai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang perisai beton/air untuk dipakai pada bab berikutnya, "Kontaminasi internal vs external". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penutup Bab 5; mengantar ke interaksi neutron Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap energi ambang fotoneutron sama untuk seluruh unsur.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Kontaminasi internal vs external</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian kontaminasi internal vs external dan kedudukannya dalam bab ini; Penerapan kontaminasi internal vs external pada kasus nyata; Pertanyaan terbuka terkait kontaminasi internal vs external; Sejarah singkat pemahaman tentang kontaminasi internal vs external. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kontaminasi internal vs external sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Interaksi Neutron, Moderasi, dan Penangkapan Radiatif</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas karakteristik neutron bebas yang tidak bermuatan, mekanisme moderasi elastik, penampang lintang makroskopik, dan gamma penangkapan sekunder.</p>
   <details>
-  <summary><h3>A. Pengertian kontaminasi internal vs external dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Klasifikasi Energi Neutron dan Penampang Lintang Makroskopik (&Sigma;)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian kontaminasi internal vs external. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontaminasi internal vs external dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memetakan klasifikasi neutron (termal, epitermal, cepat) dan mendefinisikan penampang lintang makroskopik untuk atenuasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian kontaminasi internal vs external dalam kontaminasi internal vs external</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Termal (~0.025 eV), epitermal (1 eV – 10 keV), cepat (di atas 10 keV hingga ~14 MeV).</li>
+    <li>&Sigma; = N &middot; &sigma; [cm<sup>&minus;1</sup>] dengan N = &rho;N<sub>A</sub>/M.</li>
+    <li>Konsep penampang lintang penghilangan (removal cross-section &Sigma;<sub>R</sub>) untuk neutron cepat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontaminasi internal vs external, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (kontaminasi internal vs external) diurai lebih dulu, sebab kekeliruan pada kontaminasi internal vs external umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>I(x) = I<sub>0</sub> e<sup>&minus;&Sigma;<sub>R</sub> x</sup>; 1 barn = 10<sup>&minus;24</sup> cm².</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontaminasi internal vs external.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontaminasi internal vs external, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung rapat atom N dan &Sigma; dari data densitas dan penampang lintang mikroskopik &sigma; sesuai metode Lamarsh–Baratta. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 3, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kontaminasi internal vs external yang memuat kontaminasi internal vs external: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada kontaminasi internal vs external baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontaminasi internal vs external diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontaminasi internal vs external, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung rapat atom air H<sub>2</sub>O (&rho; = 1.0 g/cm³, M = 18 g/mol) yaitu N<sub>H</sub> = 6.69&times;10<sup>22</sup> cm<sup>&minus;3</sup> dan N<sub>O</sub> = 3.34&times;10<sup>22</sup> cm<sup>&minus;3</sup>. Latihan: bila &sigma;<sub>s,H</sub> = 20 barn untuk neutron termal, hitung &Sigma;<sub>s,H</sub>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kontaminasi internal vs external. Ruang subbab berikutnya ("Penerapan kontaminasi internal vs external pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada proteksi dan atenuasi; teori difusi teras reaktor daya berada di luar bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kontaminasi internal vs external meletakkan bekal bagi seluruh rangkaian kontaminasi internal vs external. Ke depan, hasilnya diteruskan ke "Penerapan kontaminasi internal vs external pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan kontaminasi internal vs external pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian kontaminasi internal vs external. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontaminasi internal vs external tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kontaminasi internal vs external pada kasus nyata dalam kontaminasi internal vs external</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontaminasi internal vs external dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (kontaminasi internal vs external) diurai lebih dulu, sebab kekeliruan pada kontaminasi internal vs external umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontaminasi internal vs external bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontaminasi internal vs external dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kontaminasi internal vs external diambil kasus yang memuat kontaminasi internal vs external, lalu kontaminasi internal vs external dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontaminasi internal vs external dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontaminasi internal vs external harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kontaminasi internal vs external dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kontaminasi internal vs external dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kontaminasi internal vs external dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan kontaminasi internal vs external dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 4.B. Berlanjut ke Subbab 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kontaminasi internal vs external, kekeliruan khas pembaca adalah tertukar antara kontaminasi internal vs external dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan &sigma; neutron termal untuk menghitung perisai neutron fisi cepat (2 MeV).</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>B. Moderasi Elastik dan Efektivitas Inti Ringan (Hidrogen)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan mengapa bahan kaya hidrogen (air, polietilena, beton) sangat efektif memperlambat neutron cepat dibandingkan timbal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait kontaminasi internal vs external dalam kontaminasi internal vs external</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Fraksi energi tersisa &alpha; = ((A &minus; 1)/(A + 1))².</li>
+    <li>Penurunan logaritmik energi rata-rata &xi; = 1 + [&alpha;/(1&minus;&alpha;)] ln &alpha;.</li>
+    <li>Jumlah tumbukan rata-rata dari 2 MeV ke 0.025 eV: ~18 tumbukan di H vs ~2.100 di Pb.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontaminasi internal vs external dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Unsur istilah yang menyusunnya (kontaminasi internal vs external) diurai lebih dulu, sebab kekeliruan pada kontaminasi internal vs external umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>n<sub>tumbukan</sub> = ln(E<sub>0</sub>/E<sub>f</sub>) / &xi;.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontaminasi internal vs external bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontaminasi internal vs external dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan nilai &alpha; dan &xi; untuk hidrogen (A = 1), deuterium (A = 2), karbon (A = 12), dan timbal (A = 208). Sumber: Krane, K. S. (1988, Introductory Nuclear Physics, Wiley, Bab 12, ISBN 978-0-471-80553-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kontaminasi internal vs external diambil kasus yang memuat kontaminasi internal vs external, lalu kontaminasi internal vs external dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontaminasi internal vs external dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontaminasi internal vs external harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung jumlah tumbukan rata-rata yang diperlukan untuk memoderasi neutron fisi dari 2 MeV ke 0.025 eV dalam karbon (&xi; = 0.158, n &asymp; 115 tumbukan) dibandingkan hidrogen (&xi; = 1.0, n &asymp; 18 tumbukan). Latihan: mengapa timbal hampir tidak memoderasi neutron?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kontaminasi internal vs external. Ruang subbab sebelumnya ("Penerapan kontaminasi internal vs external pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan hamburan tak-elastik (n, n&prime;&gamma;) yang membantu menurunkan energi neutron di atas 1 MeV pada inti berat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kontaminasi internal vs external pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan kontaminasi internal vs external dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 6.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan dinding timbal saja untuk menahan berkas neutron cepat dari sumber Am-Be atau <sup>252</sup>Cf.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>C. Penyerapan Neutron Termal dan Penambahan Boron/Kadmium</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan prinsip penangkapan neutron termal menggunakan isotop ber-penampang lintang tinggi untuk meminimalkan gamma energi tinggi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kontaminasi internal vs external dalam kontaminasi internal vs external</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Reaksi <sup>1</sup>H(n, &gamma;)<sup>2</sup>H memancarkan gamma 2.22 MeV yang sulit ditahan.</li>
+    <li>Reaksi <sup>10</sup>B(n, &alpha;)<sup>7</sup>Li (&sigma;<sub>a</sub> = 3840 barn) hanya memancarkan gamma 0.478 MeV (94%).</li>
+    <li>Kadmium alami (&sigma;<sub>a</sub> = 2450 barn) namun memancarkan gamma penangkapan hingga ~9 MeV.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontaminasi internal vs external dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — kontaminasi internal vs external — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kontaminasi internal vs external, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><sup>10</sup>B + n &rarr; <sup>7</sup>Li + &alpha; + 2.79 MeV (478 keV &gamma; pada 94%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontaminasi internal vs external bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontaminasi internal vs external dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan spektrum gamma sekunder dari penyerap air murni, boron-10 (borated polyethylene), dan kadmium. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kontaminasi internal vs external diambil kasus yang memuat kontaminasi internal vs external, lalu kontaminasi internal vs external dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontaminasi internal vs external dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontaminasi internal vs external harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung &Sigma;<sub>a</sub> termal pada polietilena berboron 5% massa B alami (19.9% <sup>10</sup>B, &rho; = 0.95 g/cm³) dan cek ketebalan untuk menyerap 99% neutron termal. Latihan: mengapa <sup>10</sup>B lebih disukai daripada kadmium pada perisai ruang kompak?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kontaminasi internal vs external. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kontaminasi internal vs external") dan subbab berikutnya ("Sintesis sementara mengenai kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain batang kendali reaktor daya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kontaminasi internal vs external" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan kontaminasi internal vs external dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 6.B. Diterapkan di Bab 7.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaruh lapisan timbal di sebelah dalam sebelum moderator hidrogen tanpa mempertimbangkan gamma sekunder dari penyerapan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>D. Fluens Neutron ke Dosis Efektif dan Energi Fusi 14.1 MeV</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengonversi laju fluens neutron [n/(cm²&middot;s)] menjadi laju dosis efektif [&mu;Sv/jam] untuk rentang energi fisi dan fusi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai kontaminasi internal vs external dalam kontaminasi internal vs external</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perbedaan faktor konversi ICRP/NCRP antara neutron termal (~10 pSv&middot;cm²) dan neutron 1–14 MeV (~400–500 pSv&middot;cm²).</li>
+    <li>Implikasi tingginya energi neutron fusi D-T (14.1 MeV) pada ketebalan perisai.</li>
+    <li>Peran baja/besi untuk hamburan tak-elastik awal neutron di atas 5 MeV.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontaminasi internal vs external dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (kontaminasi internal vs external) diurai lebih dulu, sebab kekeliruan pada kontaminasi internal vs external umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>H&#x307; = &phi;<sub>n</sub> &middot; h<sub>&Phi;</sub>(E<sub>n</sub>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontaminasi internal vs external bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontaminasi internal vs external dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan kurva konversi fluens-ke-dosis ICRP 74/103 untuk memperkirakan batas fluens maksimum bagi pekerja pada laju 10 &mu;Sv/jam. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kontaminasi internal vs external diambil kasus yang memuat kontaminasi internal vs external, lalu kontaminasi internal vs external dikerjakan mengikuti pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontaminasi internal vs external dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontaminasi internal vs external harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk neutron 2 MeV (h<sub>&Phi;</sub> &asymp; 420 pSv&middot;cm²), hitung laju dosis bila fluens &phi; = 100 n/(cm²&middot;s) (hasil: 151 &mu;Sv/jam). Latihan: bandingkan dengan neutron termal pada fluens yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kontaminasi internal vs external dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurva konversi bergantung pada geometri iradiasi tubuh (AP, PA, ROT, ISO).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kontaminasi internal vs external" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kontaminasi internal vs external untuk dipakai pada bab berikutnya, "Keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan kontaminasi internal vs external dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 1.C dan 6.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu angka konversi neutron-ke-dosis yang sama untuk semua energi neutron.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Aktivasi Neutron pada Material Perisai dan Struktur</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan timbulnya radioaktivitas induksi pada beton, baja, dan air akibat paparan neutron berkepanjangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Reaksi aktivasi <sup>59</sup>Co(n, &gamma;)<sup>60</sup>Co dalam baja (T<sub>1/2</sub> = 5.27 tahun).</li>
+    <li>Reaksi <sup>23</sup>Na(n, &gamma;)<sup>24</sup>Na dalam beton (T<sub>1/2</sub> = 15 jam) dan <sup>16</sup>O(n, p)<sup>16</sup>N dalam air (T<sub>1/2</sub> = 7.13 detik).</li>
+    <li>Penggunaan beton rendah kobalt/pengotor pada reaktor modern.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>A(t) = N&sigma;&phi;(1 &minus; e<sup>&minus;&lambda;t</sup>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung aktivitas saturasi A<sub>sat</sub> = N&sigma;&phi; pada sampel struktur yang teriradiasi fluks neutron konstan selama beberapa waktu paruh. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah kawat besi bermassa 1 g mengandung 100 ppm pengotor kobalt (<sup>59</sup>Co, &sigma; = 37 barn) terpapar fluks termal 10<sup>12</sup> n/(cm²&middot;s) selama 1 tahun. Hitung aktivitas <sup>60</sup>Co yang terbentuk. Latihan: mengapa air pendingin primer teras reaktor memancarkan gamma 6.13 MeV saat beroperasi tetapi cepat aman beberapa menit setelah shutdown?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada prinsip proteksi; dekomisioning fasilitas skala besar bukan pokok buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 6; mengantar ke rekayasa perisai beton dan air Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan aktivasi pengotor jejak (trace cobalt) dalam baja saat merencanakan pemeliharaan reaktor.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui bukti, data, dan contoh pendukung batas dosis (ICRP); Penerapan batas dosis (ICRP) pada kasus nyata; Batas keabsahan dan kegagalan model batas dosis (ICRP); Pertanyaan terbuka terkait batas dosis (ICRP). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Desain Perisai Beton, Air, dan Material Komposit</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan teori atenuasi foton dan neutron pada perancangan perisai beton biasa/berat, kolam air pendingin bahan bakar, dan perisai berlapis.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>A. Beton Biasa vs Beton Densitas Tinggi (Barit dan Magnetit)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan sifat atenuasi, kandungan air terikat, dan biaya konstruksi antara beton normal dan beton berat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Beton biasa (&rho; &asymp; 2.35 g/cm³) sebagai standar struktural dan perisai biologis.</li>
+    <li>Beton barit (BaSO<sub>4</sub>, &rho; &asymp; 3.5 g/cm³) dan beton magnetit/baja (&rho; &asymp; 3.8–4.8 g/cm³).</li>
+    <li>Peran penting air terikat kimiawi (sekitar 5–10% massa) untuk moderasi neutron.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>x<sub>efektif</sub> &prop; 1 / &rho; untuk foton energi Compton.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan ketebalan perisai yang dibutuhkan antara beton biasa dan beton barit untuk menurunkan laju dosis gamma <sup>60</sup>Co sebesar faktor 10<sup>4</sup>. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika beton biasa memerlukan 87 cm (4 TVL) untuk gamma <sup>60</sup>Co, hitung perkiraan ketebalan beton barit (&rho; = 3.5 g/cm³): 87 &times; (2.35/3.5) &asymp; 58.4 cm. Latihan: mengapa pemanasan beton melampaui 100&deg;C merusak efektivitas perisai neutronnya?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan batas dosis (ICRP) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan beban seismik struktur bangunan beton.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas dosis (ICRP) meletakkan bekal bagi seluruh rangkaian keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan batas dosis (ICRP) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan batas dosis (ICRP) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan batas dosis (ICRP) pada kasus nyata dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung batas dosis (ICRP)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Bab 4 dan 6. Berlanjut ke Subbab 7.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas dosis (ICRP) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan retak termal dan kehilangan air hidrasi pada desain perisai biologis dekat teras reaktor.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>B. Perisai Air: Kolam Penyimpanan Bahan Bakar Bekas dan Reaktor Kolam</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menganalisis fungsi ganda air sebagai perisai radiasi transparan sekaligus pendingin panas peluruhan bahan bakar nuklir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Keuntungan air: murah, transparan untuk manipulasi jarak jauh, pendinginan konveksi alami.</li>
+    <li>Atenuasi gamma fisi (~0.8 MeV, HVL<sub>air</sub> &asymp; 9 cm) dan neutron cepat (&Sigma;<sub>R</sub> &asymp; 0.103 cm<sup>&minus;1</sup>).</li>
+    <li>Kedalaman tipikal kolam bahan bakar bekas (~3–4 m air di atas rak bahan bakar untuk menurunkan dosis ke &mu;Sv/jam).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas dosis (ICRP) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>I(x) = B(&mu;x) I<sub>0</sub> e<sup>&minus;&mu;x</sup> dalam air murni.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas dosis (ICRP) bertumpu pada pakem cabang ini: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas dosis (ICRP) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan nilai &mu;<sub>air</sub> dan faktor build-up untuk menghitung ketebalan air di atas rak bahan bakar bekas agar laju dosis di permukaan kolam memenuhi batas kerja. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini diambil kasus yang memuat batas dosis (ICRP), lalu batas dosis (ICRP) dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas dosis (ICRP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas dosis (ICRP) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk foton 1.0 MeV (&mu;<sub>air</sub> = 0.0707 cm<sup>&minus;1</sup>), hitung faktor atenuasi tak tertumbuk untuk lapisan air sedalam 2.5 m (e<sup>&minus;17.68</sup> &asymp; 2.1&times;10<sup>&minus;8</sup>), lalu koreksi dengan B &asymp; 20 sehingga atenuasi total sekitar 4&times;10<sup>&minus;7</sup>. Latihan: sebutkan sumber cahaya biru Cherenkov di dalam kolam reaktor riset.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan batas dosis (ICRP) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kimia korosi kelongsong Zircaloy maupun manajemen limbah jangka panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan batas dosis (ICRP) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini dengan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait batas dosis (ICRP) dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model batas dosis (ICRP)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan batas dosis (ICRP) dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Istilah penyusunnya — batas dosis (ICRP) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Mekanisme di balik protokol keadaan darurat nuklir". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 4.E dan 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas dosis (ICRP) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan batas dosis (ICRP) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai air saja untuk menahan gamma dosis tinggi tanpa memperhitungkan besarnya faktor build-up Compton pada air.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Desain Perisai Berlapis (Baja–Polietilena Berboron–Timbal)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merancang urutan optimal lapisan perisai untuk sumber campuran gamma dan neutron cepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan dari dalam ke luar: baja/besi (menurunkan neutron sangat cepat lewat hamburan tak-elastik + menahan gamma primer).</li>
+    <li>Lapisan tengah: polietilena berboron (moderasi ke termal dan serap oleh <sup>10</sup>B).</li>
+    <li>Lapisan luar: timbal (menyerap gamma penangkapan 0.478 MeV dan 2.22 MeV).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Baja &rarr; Polietilena-B &rarr; Timbal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan laju dosis total (neutron + gamma sekunder) untuk konfigurasi urutan terbalik (timbal di luar vs di dalam) sesuai panduan rekayasa Cember &amp; Johnson. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah wadah pengangkutan sumber <sup>252</sup>Cf (emitor fisi spontan) menggunakan 15 cm polietilena berboron diikuti 2 cm timbal. Jelaskan mengapa lapisan timbal tipis 2 cm mampu meredam gamma 0.478 MeV dari <sup>10</sup>B secara drastis (TVL<sub>Pb</sub> ~1.2 cm). Latihan: mengapa polietilena tanpa boron membutuhkan lapisan timbal luar lebih tebal?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Optimasi ketebalan tepat untuk lisensi wadah transportasi IAEA Type B memerlukan kode Monte Carlo.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: Subbab 6.C dan 7.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan lapisan serap foton di sisi terluar perisai neutron.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kebocoran Radiasi (Streaming) melalui Saluran, Celah, dan Labirin</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi kelemahan struktural perisai akibat pipa ventilasi, kabel, serta merancang pintu labirin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mekanisme line-of-sight streaming dan pantulan albedo pada dinding beton.</li>
+    <li>Aturan praktis desain labirin dua-siku untuk ruangan iradiasi/bunker.</li>
+    <li>Penggunaan selongsong offset (stepped plug) pada penetrasi pipa dan kabel.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>D<sub>hambur</sub> &prop; &alpha;<sub>albedo</sub>(&theta;<sub>0</sub>, &theta;) &middot; A<sub>dinding</sub> / (r<sub>1</sub>² r<sub>2</sub>²).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan formula albedo foton sederhana untuk memperkirakan laju dosis pada ujung lorong labirin setelah satu kali pantulan Compton di dinding beton. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Suatu sumber gamma 1 MeV menyorot dinding beton berjarak r<sub>1</sub> = 2 m dengan luas sorot 1 m² (koefisien albedo &alpha; &asymp; 0.02). Hitung fraksi intensitas yang tiba di pintu labirin berjarak r<sub>2</sub> = 3 m dari titik pantul. Latihan: mengapa pintu masuk bunker gamma tidak pernah diletakkan berhadapan langsung dengan sumbu sumber?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis hamburan ganda kompleks menggunakan metode point-kernel atau Monte Carlo.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: Subbab 4.E dan 7.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melubangi dinding beton perisai lurus untuk saluran kabel sehingga meniadakan efektivitas dinding tebal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Efek Geometri Sumber: Sumber Garis, Pelat, dan Volume</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperluas rumus perisai sumber titik untuk sumber diperpanjang (pipa aktif, pelat dinding, tangki limbah).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumber garis (pipa): penurunan mendekati 1/r dekat pipa, berubah ke 1/r² di kejauhan.</li>
+    <li>Sumber bidang/pelat tak hingga: laju dosis tidak menurun terhadap jarak tanpa atenuasi udara.</li>
+    <li>Aproksimasi titik-tengah dan penggunaan integral garis/permukaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>D&#x307;<sub>garis</sub> = (&Gamma; &middot; A<sub>L</sub> / h) &middot; arctan(L / 2h) (tanpa perisai).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Integrasikan kontribusi elemen garis d&ell; sepanjang pipa lurus beraktivitas linier A<sub>L</sub> [GBq/m] pada jarak tegak lurus h. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 9, ISBN 978-0-07-142308-3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pipa sepanjang L = 4 m mengandung <sup>60</sup>Co dengan A<sub>L</sub> = 5 GBq/m (&Gamma; = 0.305). Hitung laju dosis di tengah pipa pada jarak h = 0.5 m (hasil: 4.04 mSv/jam) dibandingkan aproksimasi sumber titik total 20 GBq di h = 0.5 m (24.4 mSv/jam). Latihan: uji konvergensi kedua rumus pada h = 20 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Swa-serapan internal cairan dalam tangki diabaikan pada rumus garis ideal tanpa perisai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 7; mengantar ke instrumen deteksi dan pemantauan Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sumber titik selalu meremehkan dosis; pada jarak sangat dekat ia justru terlalu konservatif, sedangkan pada pipa tak terbatas hukum 1/r² keliru.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik protokol keadaan darurat nuklir</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar protokol keadaan darurat nuklir; Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir; Penerapan protokol keadaan darurat nuklir pada kasus nyata; Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik protokol keadaan darurat nuklir sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Instrumentasi Deteksi, Surveimeter, dan Dosimetri Personal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas prinsip kerja instrumen pemantauan area dan dosimeter perorangan beserta kalibrasi dan batas pengukurannya.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>A. Detektor Berisi Gas: Bilik Ionisasi, Proporsional, dan Geiger–Müller</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil protokol keadaan darurat nuklir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan ketiga rezim operasi kurva tegangan detektor gas untuk memilih alat survei sesuai jenis radiasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Pokok hubungan dasar protokol keadaan darurat nuklir pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Bilik ionisasi (dataran arus): cocok untuk laju dosis gamma tinggi dan stabilitas energi.</li>
+    <li>Pencacah proporsional: mampu membedakan partikel alfa dan beta lewat tinggi pulsa.</li>
+    <li>Tabung Geiger–Müller (GM): sensitivitas tinggi untuk survei kontaminasi, namun tidak membedakan energi dan memiliki dead time.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol keadaan darurat nuklir, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — protokol keadaan darurat nuklir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik protokol keadaan darurat nuklir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>R<sub>benar</sub> = R<sub>terukur</sub> / (1 &minus; R<sub>terukur</sub> &middot; &tau;<sub>dead</sub>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol keadaan darurat nuklir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol keadaan darurat nuklir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Analisis batas kejenuhan (pulse pile-up/paralyzable vs non-paralyzable) tabung GM dalam medan radiasi darurat tinggi. Sumber: Krane, K. S. (1988, Introductory Nuclear Physics, Wiley, Bab 7, ISBN 978-0-471-80553-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik protokol keadaan darurat nuklir yang memuat protokol keadaan darurat nuklir: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada protokol keadaan darurat nuklir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol keadaan darurat nuklir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol keadaan darurat nuklir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah surveimeter GM memiliki dead time non-paralyzable &tau; = 100 &mu;s dan membaca laju cacah 2.000 cps. Hitung laju cacah sejati (2.000 / (1 &minus; 0.2) = 2.500 cps, koreksi +25%). Latihan: mengapa tabung GM standar tidak boleh dipakai sebagai satu-satunya alat di dalam zona darurat dosis tinggi?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik protokol keadaan darurat nuklir. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada aplikasi proteksi radiasi; fisika plasma detektor tingkat lanjut di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, protokol keadaan darurat nuklir meletakkan bekal bagi seluruh rangkaian mekanisme di balik protokol keadaan darurat nuklir. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Bab 4 dan 5. Berlanjut ke Subbab 8.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada protokol keadaan darurat nuklir ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan tabung GM tanpa koreksi energi untuk mengukur dosis sinar-X energi rendah (sering over-response).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>B. Detektor Sintilasi dan Spektrometri Gamma Lapangan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol keadaan darurat nuklir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan keunggulan sintilator NaI(Tl) dan semikonduktor HPGe untuk mengidentifikasi radionuklida secara cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung protokol keadaan darurat nuklir pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>NaI(Tl): efisiensi tinggi, resolusi energi sedang (~7% di 662 keV), cocok untuk survei pencarian sumber.</li>
+    <li>HPGe (High-Purity Germanium): resolusi sangat tinggi (~0.2% di 662 keV), perlu pendinginan kriogenik.</li>
+    <li>Detektor plastik/LiI untuk survei neutron.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol keadaan darurat nuklir dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — protokol keadaan darurat nuklir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik protokol keadaan darurat nuklir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>FWHM / E<sub>0</sub> (resolusi energi relatif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol keadaan darurat nuklir bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol keadaan darurat nuklir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan kemampuan NaI(Tl) dan HPGe dalam memisahkan puncak gamma berdekatan seperti <sup>60</sup>Co (1.17 dan 1.33 MeV) atau <sup>235</sup>U vs <sup>226</sup>Ra. Sumber: Krane, K. S. (1988, Introductory Nuclear Physics, Wiley, Bab 7, ISBN 978-0-471-80553-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik protokol keadaan darurat nuklir diambil kasus yang memuat protokol keadaan darurat nuklir, lalu protokol keadaan darurat nuklir dikerjakan mengikuti pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol keadaan darurat nuklir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol keadaan darurat nuklir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung FWHM dalam keV untuk detektor NaI(Tl) dengan resolusi 7.5% pada puncak <sup>137</sup>Cs (662 keV): FWHM = 49.7 keV, dibandingkan HPGe 0.3% (1.99 keV). Latihan: tentukan radionuklida pencemar dari spektrum puncak tunggal 662 keV versus pasangan puncak 1173/1332 keV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir") dan subbab berikutnya ("Penerapan protokol keadaan darurat nuklir pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik analisis aktivasi neutron (NAA) laboratorium.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan protokol keadaan darurat nuklir pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik protokol keadaan darurat nuklir dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan protokol keadaan darurat nuklir pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol keadaan darurat nuklir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan protokol keadaan darurat nuklir pada kasus nyata dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol keadaan darurat nuklir dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — protokol keadaan darurat nuklir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik protokol keadaan darurat nuklir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol keadaan darurat nuklir bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol keadaan darurat nuklir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik protokol keadaan darurat nuklir diambil kasus yang memuat protokol keadaan darurat nuklir, lalu protokol keadaan darurat nuklir dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol keadaan darurat nuklir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol keadaan darurat nuklir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir") dan subbab berikutnya ("Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik protokol keadaan darurat nuklir dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 8.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada protokol keadaan darurat nuklir, kekeliruan khas pembaca adalah tertukar antara protokol keadaan darurat nuklir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengandalkan pembacaan laju cacah total (cps) dari detektor NaI(Tl) sebagai pengganti langsung laju dosis (&mu;Sv/jam) tanpa kalibrasi energi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>C. Dosimeter Personal Pasif (TLD, OSL) dan Aktif (EPD)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Pada akhir subbab, pembaca sanggup membedakan protokol keadaan darurat nuklir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik protokol keadaan darurat nuklir.</p>
-
+  <p>Membandingkan teknologi dosimeter legal pencatatan dosis pekerja dengan dosimeter elektronik alarm waktu nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai protokol keadaan darurat nuklir dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>TLD (LiF:Mg,Ti): ekivalen jaringan, dapat dipakai ulang lewat pemanasan.</li>
+    <li>OSL (Al<sub>2</sub>O<sub>3</sub>:C): pembacaan optik laser, dapat dibaca ulang tanpa menghapus sinyal sepenuhnya.</li>
+    <li>EPD (Electronic Personal Dosimeter): tampilan waktu nyata dan alarm ambang laju dosis/dosis akumulasi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol keadaan darurat nuklir sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — protokol keadaan darurat nuklir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik protokol keadaan darurat nuklir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dosis legal tahunan vs kontrol operasional harian (ALARA).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol keadaan darurat nuklir diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol keadaan darurat nuklir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun protokol penggunaan ganda (dosimeter pasif resmi di dada + EPD aktif saat masuk area radiasi tinggi) sesuai IAEA GSR Part 3. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol keadaan darurat nuklir dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada protokol keadaan darurat nuklir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol keadaan darurat nuklir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol keadaan darurat nuklir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tentukan penempatan dosimeter yang benar bila pekerja memakai celemek timbal 0.5 mm (dosimeter resmi sesuai regulasi: di bawah celemek untuk tubuh, atau tambahan di kerah untuk lensa mata/tiroid). Latihan: bandingkan ambang deteksi minimum (MDL) tipikal OSL (~0.01 mSv) dengan batas dosis bulanan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik protokol keadaan darurat nuklir dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan protokol keadaan darurat nuklir pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur akreditasi laboratorium dosimetri ISO/IEC 17025 secara administratif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan protokol keadaan darurat nuklir pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol keadaan darurat nuklir sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 1.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada protokol keadaan darurat nuklir rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik protokol keadaan darurat nuklir. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Meninggalkan TLD/OSL di dekat sumber radiasi saat tidak dipakai sehingga mencemari catatan dosis legal pekerja.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>D. Detektor Neutron (BF<sub>3</sub>, <sup>3</sup>He) dan Rem Counter</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Pada akhir subbab, pembaca sanggup membedakan protokol keadaan darurat nuklir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik protokol keadaan darurat nuklir.</p>
-
+  <p>Menjelaskan prinsip moderator bola polietilena untuk mengubah laju cacah neutron termal menjadi bacaan dosis ekuivalen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan protokol keadaan darurat nuklir dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Reaksi deteksi <sup>3</sup>He(n, p)<sup>3</sup>H dan <sup>10</sup>B(n, &alpha;)<sup>7</sup>Li.</li>
+    <li>Penggunaan bola moderator (Bonner sphere / rem counter Anderson–Braun) agar respons mengikuti kurva ICRP w<sub>R</sub>.</li>
+    <li>Penolakan pulsa gamma menggunakan diskriminator tinggi pulsa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol keadaan darurat nuklir dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (protokol keadaan darurat nuklir) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik protokol keadaan darurat nuklir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Respons instrumen &prop; h<sub>&Phi;</sub>(E<sub>n</sub>) pada rentang termal–10 MeV.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol keadaan darurat nuklir bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol keadaan darurat nuklir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi alasan mengapa rem counter neutron selalu berat (beberapa kg polietilena) dan keterbatasannya pada energi di atas 20 MeV. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 8, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik protokol keadaan darurat nuklir diambil kasus yang memuat protokol keadaan darurat nuklir, lalu protokol keadaan darurat nuklir dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol keadaan darurat nuklir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol keadaan darurat nuklir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Perkirakan sensitivitas detektor <sup>3</sup>He telanjang terhadap neutron cepat 2 MeV dibandingkan neutron termal (jauh lebih rendah karena &sigma; &prop; 1/v). Latihan: jelaskan fungsi perisai kadmium internal pada rem counter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengukuran neutron pulsa ultrasingkat pada akselerator medis membutuhkan teknik khusus di luar buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik protokol keadaan darurat nuklir dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 6.C dan 6.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada protokol keadaan darurat nuklir, kekeliruan khas pembaca adalah tertukar antara protokol keadaan darurat nuklir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap surveimeter gamma (GM atau bilik ionisasi standar) dapat mendeteksi kebocoran neutron dari sumber Am-Be.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>E. Kalibrasi, Faktor Koreksi, dan Ketidakpastian Pengukuran</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil protokol keadaan darurat nuklir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan keabsahan data pemantauan radiasi melalui ketertelusuran kalibrasi dan evaluasi MDA (Minimum Detectable Activity).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam protokol keadaan darurat nuklir dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ketertelusuran ke standar primer/sekunder (SSDL/PSDL).</li>
+    <li>Rumus Currie untuk MDA pada tingkat kepercayaan 95%.</li>
+    <li>Faktor koreksi suhu-tekanan untuk bilik ionisasi berventilasi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol keadaan darurat nuklir dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — protokol keadaan darurat nuklir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik protokol keadaan darurat nuklir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>MDA = [2.71 + 4.65&radic;(B)] / (&epsilon; &middot; t &middot; Y).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol keadaan darurat nuklir bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol keadaan darurat nuklir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung MDA sampel uji usap permukaan (wipe test) dari cacah latar B, efisiensi detektor &epsilon;, waktu cacah t, dan yield radiasi Y. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 8, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik protokol keadaan darurat nuklir diambil kasus yang memuat protokol keadaan darurat nuklir, lalu protokol keadaan darurat nuklir dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol keadaan darurat nuklir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol keadaan darurat nuklir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah detektor memiliki latar B = 100 cacahan dalam t = 60 s, efisiensi &epsilon; = 0.25, Y = 1. Hitung MDA = (2.71 + 46.5)/(0.25 &times; 60) = 3.28 Bq. Latihan: hitung berapa lama waktu cacah minimum agar MDA turun menjadi 1.5 Bq.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan protokol keadaan darurat nuklir") dan subbab berikutnya ("Sintesis sementara mengenai protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas audit metrologi hukum perizinan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik protokol keadaan darurat nuklir dengan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penutup Bab 8; mengantar ke klasifikasi area dan kontaminasi di Bab 9–10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan cacah di bawah MDA sebagai nol eksak alih-alih sebagai 'kurang dari MDA'.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai protokol keadaan darurat nuklir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian mekanisme di balik protokol keadaan darurat nuklir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol keadaan darurat nuklir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai protokol keadaan darurat nuklir dalam mekanisme di balik protokol keadaan darurat nuklir</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol keadaan darurat nuklir, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — protokol keadaan darurat nuklir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik protokol keadaan darurat nuklir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol keadaan darurat nuklir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol keadaan darurat nuklir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik protokol keadaan darurat nuklir yang memuat protokol keadaan darurat nuklir: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada protokol keadaan darurat nuklir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol keadaan darurat nuklir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol keadaan darurat nuklir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik protokol keadaan darurat nuklir dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik protokol keadaan darurat nuklir untuk dipakai pada bab berikutnya, "Mekanisme di balik kontaminasi internal vs external". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Mekanisme di balik kontaminasi internal vs external</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui mekanisme kontaminasi internal vs external langkah demi langkah; Bukti, data, dan contoh pendukung kontaminasi internal vs external; Penerapan kontaminasi internal vs external pada kasus nyata; Salah tafsir yang lazim mengenai kontaminasi internal vs external. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik kontaminasi internal vs external sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Zonasi Area Kerja dan Kontrol Akses Fasilitas Nuklir</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan sistem pengelompokan ruang kerja (area terkendali dan diawasi), simbol peringatan standar ISO, serta prosedur kerja aman.</p>
   <details>
-  <summary><h3>A. Mekanisme kontaminasi internal vs external langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Area Terkendali (Controlled) dan Area Diawasi (Supervised)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontaminasi internal vs external dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mendefinisikan kriteria penetapan batas zona kerja radiasi menurut IAEA GSR Part 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme kontaminasi internal vs external langkah demi langkah dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Controlled Area: memerlukan langkah proteksi spesifik dan kepatuhan prosedur (potensi dosis melebihi 3/10 batas pekerja, yakni 6 mSv/tahun).</li>
+    <li>Supervised Area: dipantau rutin tetapi prosedur khusus tidak seketat area terkendali (potensi 1–6 mSv/tahun).</li>
+    <li>Area publik: kurang dari 1 mSv/tahun (biasanya laju dosis di bawah 0.5 &mu;Sv/jam).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontaminasi internal vs external, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (kontaminasi internal vs external) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kontaminasi internal vs external umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batas operasional tipikal: 3/10 batas dosis pekerja = 6 mSv/tahun (3 &mu;Sv/jam pada 2000 jam kerja).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontaminasi internal vs external.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontaminasi internal vs external, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tetapkan klasifikasi ruangan berdasarkan hasil pemetaan laju dosis dan potensi kontaminasi udara/permukaan sesuai standar IAEA. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kontaminasi internal vs external yang memuat kontaminasi internal vs external: diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada kontaminasi internal vs external baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontaminasi internal vs external diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontaminasi internal vs external, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah ruang penyimpanan sumber terbungkus memiliki laju dosis terukur 12 &mu;Sv/jam di dekat pintu dalam dan 0.3 &mu;Sv/jam di koridor luar. Tentukan klasifikasi kedua area tersebut (Controlled di dalam, Publik/Non-radiasi di luar). Latihan: hitung batas laju dosis per jam untuk 20 mSv/tahun (2000 jam kerja = 10 &mu;Sv/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kontaminasi internal vs external. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai ambang batas laju dosis area dapat diperketat oleh regulator nasional setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kontaminasi internal vs external meletakkan bekal bagi seluruh rangkaian mekanisme di balik kontaminasi internal vs external. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Bab 3.D dan 8.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontaminasi internal vs external ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menetapkan area terkendali hanya berdasarkan laju dosis eksternal sambil mengabaikan potensi kontaminasi udara.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>B. Sistem Tanda Peringatan (Trefoil ISO 361) dan Simbol Tambahan IAEA</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menstandarkan komunikasi bahaya visual untuk mencegah paparan tidak sengaja oleh pekerja maupun publik.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kontaminasi internal vs external pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Simbol trefoil radiasi pengion standar ISO 361 (hitam/magenta pada latar kuning).</li>
+    <li>Simbol tambahan IAEA/ISO 21482 untuk sumber beraktivitas tinggi Kategori 1–3 (peringatan 'Stay away / Run').</li>
+    <li>Label identitas sumber: isotop, aktivitas, tanggal kalibrasi.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontaminasi internal vs external dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — kontaminasi internal vs external — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kontaminasi internal vs external. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kode warna dan simbol peringatan radiasi internasional.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontaminasi internal vs external bertumpu pada pakem cabang ini: hukum peluruhan eksponensial; aktivitas dalam becquerel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontaminasi internal vs external dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi efektivitas simbol peringatan baru IAEA/ISO 21482 dalam mencegah insiden penemuan sumber yatim (orphan source) oleh masyarakat awam. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik kontaminasi internal vs external diambil kasus yang memuat kontaminasi internal vs external, lalu kontaminasi internal vs external dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontaminasi internal vs external dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontaminasi internal vs external harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Identifikasi informasi wajib pada label kontainer transportasi dan pintu area terkendali. Latihan: bedakan penggunaan trefoil standar versus simbol peringatan bahaya tinggi internal pada unit iradiasi <sup>60</sup>Co.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kontaminasi internal vs external. Ruang subbab sebelumnya ("Mekanisme kontaminasi internal vs external langkah demi langkah") dan subbab berikutnya ("Penerapan kontaminasi internal vs external pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kode regulasi transportasi bahan radioaktif SSR-6 secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kontaminasi internal vs external langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kontaminasi internal vs external pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik kontaminasi internal vs external dengan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan kontaminasi internal vs external pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Pada akhir subbab, pembaca sanggup membedakan kontaminasi internal vs external dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik kontaminasi internal vs external.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kontaminasi internal vs external pada kasus nyata dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontaminasi internal vs external, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — kontaminasi internal vs external — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kontaminasi internal vs external. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontaminasi internal vs external.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontaminasi internal vs external, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kontaminasi internal vs external yang memuat kontaminasi internal vs external: diketahui dan ditanyakan ditulis lebih dulu, pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T diterapkan pada kontaminasi internal vs external baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontaminasi internal vs external diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontaminasi internal vs external, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kontaminasi internal vs external. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kontaminasi internal vs external") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kontaminasi internal vs external" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 9.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontaminasi internal vs external ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum peluruhan eksponensial; aktivitas dalam becquerel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menaruh trefoil pada area yang sudah bebas sumber sehingga menimbulkan kejenuhan peringatan (alarm fatigue).</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>C. Izin Kerja Radiasi (Radiation Work Permit / RWP)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyusun prosedur administratif terstruktur untuk pekerjaan berisiko tinggi seperti perawatan teras dan pembersihan kontaminasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kontaminasi internal vs external dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Elemen RWP: lingkup tugas, peta laju dosis &amp; kontaminasi, APD wajib, estimasi dosis kolektif, syarat hold point.</li>
+    <li>Briefing pra-kerja (pre-job briefing) dan peninjauan pasca-kerja (post-job debrief).</li>
+    <li>Penerapan batas dosis tugas (stop-work authority).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontaminasi internal vs external, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — kontaminasi internal vs external — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik kontaminasi internal vs external. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Estimasi man-Sv = jumlah pekerja &times; laju dosis &times; durasi tugas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontaminasi internal vs external.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontaminasi internal vs external, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rancang alur pengisian RWP untuk tugas penggantian segel pompa di area 1.5 mSv/jam selama 30 menit oleh 2 teknisi. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kontaminasi internal vs external yang memuat kontaminasi internal vs external: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada kontaminasi internal vs external baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontaminasi internal vs external diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontaminasi internal vs external, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung estimasi dosis individu (0.75 mSv) dan dosis kolektif (1.5 man-mSv) untuk tugas di atas; tetapkan alarm EPD pada 0.6 mSv. Latihan: sebutkan 3 kondisi yang memaksa penghentian kerja seketika (stop-work).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kontaminasi internal vs external. Ruang subbab sebelumnya ("Penerapan kontaminasi internal vs external pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada struktur keselamatan; templat administratif spesifik fasilitas dapat berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kontaminasi internal vs external pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 3.C dan 9.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontaminasi internal vs external ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks PMNS: sudut surya, atmosfer, dan fase CP delta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melaksanakan pekerjaan non-rutin di area dosis tinggi tanpa RWP tertulis dan briefing ALARA.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>D. Alat Pelindung Diri (APD) untuk Radiasi vs Kontaminasi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontaminasi internal vs external dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan secara tegas APD penahan kontaminasi (baju kerja, sarung tangan, respirator) dari perisai radiasi gamma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kontaminasi internal vs external dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Keterbatasan celemek timbal 0.5 mm (efektif untuk sinar-X 70–100 kVp, hampir tidak efektif untuk <sup>60</sup>Co 1.25 MeV).</li>
+    <li>APD kontaminasi: coverall Tyvek, sarung tangan ganda, shoe cover, respirator setengah/penuh (PF 10–50).</li>
+    <li>Prosedur doffing (pelepasan APD) untuk mencegah perpindahan kontaminasi ke kulit.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontaminasi internal vs external sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — kontaminasi internal vs external — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kontaminasi internal vs external, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor Proteksi Respirator (APF) = C<sub>luar</sub> / C<sub>dalam</sub>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontaminasi internal vs external diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontaminasi internal vs external pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi efektivitas celemek timbal 0.5 mm terhadap foton 100 keV (atenuasi lebih dari 90%) versus foton 1.25 MeV (atenuasi kurang dari 5%). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontaminasi internal vs external dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada kontaminasi internal vs external, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontaminasi internal vs external yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontaminasi internal vs external dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah area memiliki konsentrasi udara 50 DAC (Derived Air Concentration). Tentukan APF respirator minimum agar paparan terhirup pekerja berada di bawah 1 DAC (APF &ge; 50, respirator wajah penuh atau SCBA). Latihan: mengapa mengenakan celemek timbal di dekat <sup>60</sup>Co justru bisa memperlambat kerja dan menaikkan dosis total?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik kontaminasi internal vs external. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kontaminasi internal vs external") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengendalian rekayasa (ventilasi, glovebox) selalu diprioritaskan di atas APD.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kontaminasi internal vs external" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontaminasi internal vs external sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 4.C dan 9.A. Jembatan ke Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pakaian anti-kontaminasi (Tyvek) mampu menahan radiasi gamma atau neutron.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kontaminasi internal vs external</h3></summary>
-
+  <summary><h3>E. Sistem Interlock, Kunci Akses, dan Pencegah Paparan Tak Sengaja</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merancang lapisan pertahanan fisik rekayasa agar sumber beraktivitas tinggi tidak dapat terbuka saat personel berada di dalam ruangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kontaminasi internal vs external dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Sistem kunci-tarik (key-interlock) yang memaksa pencarian ruang (sweep) sebelum iradiasi dimulai.</li>
+    <li>Tombol darurat (scram/abort) dan indikator lampu status sumber yang fail-safe.</li>
+    <li>Monitor radiasi tetap area (Area Radiation Monitor / ARM) dengan alarm audio-visual.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontaminasi internal vs external, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Unsur istilah yang menyusunnya (kontaminasi internal vs external) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik kontaminasi internal vs external umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prinsip fail-safe dan redundansi sakelar interlock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontaminasi internal vs external.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontaminasi internal vs external, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Analisis mengapa sistem interlock dua-saluran (dual-channel redundant) diperlukan pada ruang iradiasi Kategori 1 sesuai standar keselamatan IAEA. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kontaminasi internal vs external yang memuat kontaminasi internal vs external: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada kontaminasi internal vs external baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontaminasi internal vs external diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontaminasi internal vs external, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Susun diagram logika keselamatan sederhana (jika pintu terbuka OR tombol scram ditekan &rArr; sumber turun ke posisi aman dalam kolam air). Latihan: identifikasi bahaya mematikan interlock (bypass) saat pemeliharaan rutin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik kontaminasi internal vs external dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kontaminasi internal vs external") dan subbab berikutnya ("Sintesis sementara mengenai kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas standar pemrograman PLC keselamatan IEC 61508.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kontaminasi internal vs external" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kontaminasi internal vs external", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem peluruhan alfa menembus penghalang Coulomb (Gamow) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penutup Bab 9; mengantar ke kontaminasi internal vs eksternal Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan peringatan lisan atau tanda tempel pintu tanpa interlock fisik pada fasilitas sumber kuat.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kontaminasi internal vs external</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontaminasi internal vs external secara tepat dalam rangkaian mekanisme di balik kontaminasi internal vs external. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontaminasi internal vs external — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kontaminasi internal vs external dalam mekanisme di balik kontaminasi internal vs external</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontaminasi internal vs external, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Pembaca dikenalkan pada kosakata pokoknya — kontaminasi internal vs external — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik kontaminasi internal vs external, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontaminasi internal vs external.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontaminasi internal vs external, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik kontaminasi internal vs external yang memuat kontaminasi internal vs external: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada kontaminasi internal vs external baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontaminasi internal vs external diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontaminasi internal vs external, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik kontaminasi internal vs external. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kontaminasi internal vs external") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kontaminasi internal vs external" sebagai bekal masuk; tanpa bekal itu, kontaminasi internal vs external kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik kontaminasi internal vs external untuk dipakai pada bab berikutnya, "Teknik analisis terkait perisai beton/air". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Teknik analisis terkait perisai beton/air</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui penerapan perisai beton/air pada kasus nyata; Batas keabsahan dan kegagalan model perisai beton/air; Pertanyaan terbuka terkait perisai beton/air; Teknik pengukuran yang terkait dengan perisai beton/air. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait perisai beton/air sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Kontaminasi Eksternal versus Kontaminasi Internal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan perbedaan mendasar antara paparan eksternal, kontaminasi permukaan/kulit, dan masuknya radionuklida ke dalam tubuh (internal).</p>
   <details>
-  <summary><h3>A. Penerapan perisai beton/air pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Distingsi Konseptual: Paparan Eksternal, Kontaminasi, dan Inkorporasi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian teknik analisis terkait perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait perisai beton/air.</p>
-
+  <p>Menghilangkan kekeliruan umum di masyarakat maupun pekerja dengan memisahkan secara tegas ketiga istilah bahaya radiologi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan perisai beton/air pada kasus nyata dalam teknik analisis terkait perisai beton/air</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Iradiasi eksternal: medan radiasi mengenai tubuh dari sumber di luar tubuh (berhenti saat menjauh/diberi perisai).</li>
+    <li>Kontaminasi eksternal: material radioaktif menempel pada kulit, rambut, atau pakaian (dapat dihilangkan dengan dekontaminasi).</li>
+    <li>Kontaminasi internal: radionuklida masuk ke dalam tubuh melalui inhalasi, ingesti, luka, atau absorpsi kulit.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>3 kondisi berbeda &rArr; strategi proteksi dan medis berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Susun diagram keputusan triase awal untuk membedakan korban teriradiasi murni (tidak menular/tidak berbahaya bagi penolong) versus korban terkontaminasi berat. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Klasifikasikan tiga kasus (operator dekat sumber <sup>60</sup>Co terbungkus, teknisi tumpahan serbuk <sup>137</sup>Cs pada lengan, peneliti menghirup uap <sup>131</sup>I) beserta langkah pertama yang tepat untuk tiap kasus. Latihan: mengapa pasien teriradiasi murni dari akselerator tidak boleh ditunda pertolongan trauma medisnya?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perisai beton/air. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada prinsip fisika proteksi dan triase radiologi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perisai beton/air meletakkan bekal bagi seluruh rangkaian teknik analisis terkait perisai beton/air. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait perisai beton/air dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Bab 5 dan 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perisai beton/air, kekeliruan khas pembaca adalah tertukar antara perisai beton/air dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap orang yang terkena sinar-X atau gamma eksternal menjadi radioaktif dan dapat memancarkan radiasi ke orang lain.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model perisai beton/air</h3></summary>
-
+  <summary><h3>B. Jalur Masuk Kontaminasi Internal: Inhalasi, Ingesti, dan Luka</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian teknik analisis terkait perisai beton/air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perisai beton/air — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memetakan empat jalur utama masuknya zat radioaktif ke dalam tubuh dan peran model saluran pernapasan/pencernaan ICRP.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait perisai beton/air</li>
-    <li>Pokok kegagalan model perisai beton/air pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dimensi hitung terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inhalasi (paling umum di fasilitas nuklir): bergantung pada ukuran partikel AMAD (Activity Median Aerodynamic Diameter).</li>
+    <li>Ingesti: melalui tangan terkontaminasi, makanan, atau pembersihan mukosiliar paru ke tenggorokan.</li>
+    <li>Luka terbuka/tusuk dan absorpsi kulit utuh (misalnya tritium HTO).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>AMAD tipikal pekerja: 5 &mu;m; fraksi deposisi extrathoracic vs alveolar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan nasib partikel berdiameter 0.5 &mu;m (mencapai alveolus paru) versus 10 &mu;m (tertahan di rongga hidung/tenggorokan) menurut model ICRP 66/103. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum peluruhan eksponensial; aktivitas dalam becquerel diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Identifikasi jalur masuk dominan untuk tritium dalam bentuk uap air HTO (inhalasi dan absorpsi kulit utuh) dibandingkan oksida plutonium PuO<sub>2</sub> tidak larut (inhalasi). Latihan: sebutkan 3 aturan higienis dasar laboratorium terbuka untuk memutus jalur ingesti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait perisai beton/air. Ruang subbab sebelumnya ("Penerapan perisai beton/air pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian parameter kompartemen biologis ICRP 130/134 disajikan ringkas di Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perisai beton/air pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian teknik analisis terkait perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait perisai beton/air.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perisai beton/air dalam teknik analisis terkait perisai beton/air</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perisai beton/air. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perisai beton/air") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian teknik analisis terkait perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perisai beton/air dalam teknik analisis terkait perisai beton/air</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait perisai beton/air. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perisai beton/air") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 10.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perisai beton/air rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait perisai beton/air. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap masker bedah biasa efektif menyaring uap radioaktif gas seperti <sup>131</sup>I atau HTO.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam perisai beton/air</h3></summary>
-
+  <summary><h3>C. Waktu Paruh Fisik (T<sub>p</sub>), Biologis (T<sub>b</sub>), dan Efektif (T<sub>eff</sub>)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian teknik analisis terkait perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung kecepatan penurunan aktivitas radionuklida di dalam organ tubuh dengan menggabungkan peluruhan inti dan ekskresi biologis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perisai beton/air dalam teknik analisis terkait perisai beton/air</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konstanta peluruhan total &lambda;<sub>eff</sub> = &lambda;<sub>p</sub> + &lambda;<sub>b</sub>.</li>
+    <li>Rumus 1/T<sub>eff</sub> = 1/T<sub>p</sub> + 1/T<sub>b</sub> &rArr; T<sub>eff</sub> = (T<sub>p</sub> &middot; T<sub>b</sub>) / (T<sub>p</sub> + T<sub>b</sub>).</li>
+    <li>Implikasi: T<sub>eff</sub> selalu lebih pendek daripada T<sub>p</sub> maupun T<sub>b</sub>.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>A(t) = A<sub>0</sub> &middot; exp(&minus;&lambda;<sub>eff</sub> t).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: peluruhan alfa menembus penghalang Coulomb (Gamow). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan T<sub>eff</sub> pada dua kasus ekstrem: <sup>131</sup>I (T<sub>p</sub> = 8.02 hari, T<sub>b</sub> tiroid &asymp; 80–120 hari) versus <sup>3</sup>H sebagai HTO (T<sub>p</sub> = 12.3 tahun, T<sub>b</sub> &asymp; 10 hari). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung T<sub>eff</sub> untuk <sup>131</sup>I di tiroid (T<sub>p</sub> = 8.02 d, T<sub>b</sub> = 80 d &rArr; T<sub>eff</sub> = 7.29 d) dan <sup>3</sup>H sebagai HTO (T<sub>eff</sub> &asymp; 10.0 d). Latihan: hitung fraksi aktivitas <sup>131</sup>I yang tersisa di tiroid setelah 21.9 hari (3 T<sub>eff</sub> &rArr; 12.5%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait perisai beton/air. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model eksponensial tunggal ini berlaku sebagai pendekatan; beberapa elemen (mis. Pu, Sr) memiliki beberapa fase retensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait perisai beton/air untuk dipakai pada bab berikutnya, "Studi kasus: perisai beton/air pada sistem nyata". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan teknik analisis terkait perisai beton/air dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: hukum peluruhan radioaktif dasar. Vital untuk Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan T<sub>p</sub> + T<sub>b</sub> alih-alih menjumlahkan laju peluruhan &lambda;<sub>p</sub> + &lambda;<sub>b</sub>.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Kontaminasi Permukaan: Tetap (Fixed) vs Lepas (Removable)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan teknik pengukuran dan batas kontaminasi permukaan yang boleh dilepas dari area kerja.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Frisking langsung mengukur total kontaminasi (fixed + removable).</li>
+    <li>Uji usap (wipe/smear test) atas luas standar 100 cm² dengan efisiensi angkat tipikal 10% untuk mengukur kontaminasi lepas.</li>
+    <li>Batas kontaminasi lepas tipikal: lebih ketat untuk pemancar alfa (mis. 0.04–0.4 Bq/cm²) dibanding beta/gamma (mis. 0.4–4 Bq/cm²).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>A<sub>permukaan</sub> [Bq/cm²] = (cps &minus; bkg) / (&epsilon;<sub>det</sub> &middot; F<sub>usap</sub> &middot; 100 cm²).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung aktivitas permukaan lepas dari hasil uji usap menggunakan faktor pengambilan F<sub>usap</sub> = 0.10. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji usap seluas 100 cm² untuk <sup>137</sup>Cs menghasilkan 50 cps bersih pada detektor ber-efisiensi 0.25 (F<sub>usap</sub> = 0.10). Hitung A<sub>permukaan</sub> = 50 / (0.25 &times; 0.10 &times; 100) = 20 Bq/cm². Latihan: bandingkan dengan batas 4 Bq/cm² dan tentukan tindakan yang diperlukan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai batas kontaminasi permukaan spesifik ditetapkan oleh badan pengawas nasional masing-masing.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: Subbab 8.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kontaminasi tetap (fixed) sepenuhnya tidak berbahaya tanpa memeriksa laju dosis kontaknya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Prinsip Dekontaminasi Kulit dan Permukaan Kerja</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan protokol pembersihan yang efektif tanpa merusak sawar kulit atau menyebarkan kontaminasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prioritas medis: penyelamatan nyawa selalu mendahului dekontaminasi radiologis.</li>
+    <li>Dekontaminasi kulit: air hangat + sabun lembut, hindari menyikat keras atau pelarut organik yang meningkatkan absorpsi.</li>
+    <li>Dekontaminasi permukaan: dari aktivitas terendah ke tertinggi atau sebaliknya tergantung containment (hindari aerosolisasi).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan penghentian dekontaminasi kulit: sebelum timbul eritema/abrasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jelaskan urutan pelepasan pakaian terkontaminasi (menurunkan 80–90% kontaminasi tubuh seketika) diikuti pencucian lokal hati-hati. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rancang langkah dekontaminasi untuk tumpahan cairan <sup>131</sup>I di meja laboratorium (isolasi area, serap cairan dengan tisu dari tepi ke tengah, cuci dengan detergen, verifikasi uji usap, kelola limbah padat). Latihan: mengapa dekontaminasi wajah/mata memerlukan perhatian segera dan irigasi lembut?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengelolaan limbah cair radiokimia skala besar bukan pokok buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 10; mengantar ke perhitungan dosis internal Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan air sangat panas atau alkohol untuk mencuci kulit terkontaminasi karena membuka pori dan mempercepat absorpsi internal.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Studi kasus: perisai beton/air pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui batas keabsahan dan kegagalan model perisai beton/air; Pertanyaan terbuka terkait perisai beton/air; Sejarah singkat pemahaman tentang perisai beton/air; Perbandingan dengan pendekatan lain dalam perisai beton/air. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: perisai beton/air pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Dosimetri Internal: Komitmen Dosis, ALI, dan DAC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan konsep dosis efektif terkomitmen E(50), skema MIRD dasar, serta batas turunan operasional ALI dan DAC untuk pemantauan pekerja.</p>
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model perisai beton/air</h3></summary>
-
+  <summary><h3>A. Dosis Efektif Terkomitmen E(50) dan Koefisien Dosis e(g)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian studi kasus: perisai beton/air pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perisai beton/air pada sistem nyata.</p>
-
+  <p>Menjelaskan pengintegralan dosis selama 50 tahun (pekerja dewasa) atau 70 tahun (anak) setelah masuknya radionuklida ke tubuh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: perisai beton/air pada sistem nyata</li>
-    <li>Pokok kegagalan model perisai beton/air pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Definisi E(50) = &int;<sub>t0</sub><sup>t0+50 th</sup> E&#x307;(t) dt.</li>
+    <li>Koefisien dosis e(50) [Sv/Bq] dari basis data ICRP untuk inhalasi dan ingesti.</li>
+    <li>Perbandingan e(50) untuk isotop berwaktu paruh pendek (<sup>99m</sup>Tc) versus aktinida berat (<sup>239</sup>Pu).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perisai beton/air pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>E(50) [Sv] = I [Bq] &middot; e(50) [Sv/Bq].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan nilai koefisien dosis inhalasi ICRP untuk membandingkan bahaya internal per Bq antara <sup>131</sup>I, <sup>137</sup>Cs, dan <sup>239</sup>Pu. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: perisai beton/air pada sistem nyata yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Asumsikan pekerja menghirup 1.0&times;10<sup>4</sup> Bq <sup>137</sup>Cs (e<sub>inh</sub>(50) &asymp; 6.7&times;10<sup>&minus;9</sup> Sv/Bq, kelas F). Hitung E(50) = 67 &mu;Sv. Latihan: bandingkan dengan menghirup 1.0&times;10<sup>4</sup> Bq <sup>239</sup>Pu tipe M (e<sub>inh</sub> &asymp; 3.2&times;10<sup>&minus;5</sup> Sv/Bq &rArr; 320 mSv!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: perisai beton/air pada sistem nyata. Ruang subbab berikutnya ("Pertanyaan terbuka terkait perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Seluruh dosis terkomitmen E(50) dibukukan ke tahun terjadinya inkorporasi menurut aturan ICRP.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perisai beton/air meletakkan bekal bagi seluruh rangkaian studi kasus: perisai beton/air pada sistem nyata. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 1.D dan 10.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi E(50) merata ke 50 tahun kalender pada catatan dosis pekerja.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait perisai beton/air</h3></summary>
-
+  <summary><h3>B. Annual Limit on Intake (ALI) dan Derived Air Concentration (DAC)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian studi kasus: perisai beton/air pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan batas asupan tahunan dan konsentrasi udara kerja maksimum langsung dari batas dosis 20 mSv/tahun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait perisai beton/air dalam studi kasus: perisai beton/air pada sistem nyata</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>ALI = 0.02 Sv / e(50) [Bq].</li>
+    <li>Volume napas pekerja referensi: 2.400 m³/tahun (1.2 m³/jam &times; 2.000 jam).</li>
+    <li>DAC = ALI / 2.400 m³ [Bq/m³].</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perisai beton/air pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>E(50) = 20 mSv &times; (I / ALI) = 20 mSv &times; (jam kerja &middot; C / (2000 &middot; DAC)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Turunkan nilai ALI dan DAC untuk satu radionuklida spesifik dari koefisien dosis ICRP 103. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: perisai beton/air pada sistem nyata diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan e<sub>inh</sub>(50) untuk <sup>137</sup>Cs = 6.7&times;10<sup>&minus;9</sup> Sv/Bq, hitung ALI = 0.02 / 6.7&times;10<sup>&minus;9</sup> &asymp; 3.0 MBq dan DAC = 3.0&times;10<sup>6</sup> / 2400 = 1.25 kBq/m³. Latihan: hitung berapa DAC-jam paparan yang setara dengan dosis 1 mSv (100 DAC-jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perisai beton/air pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perisai beton/air") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas ALI tidak berlaku untuk wanita hamil tanpa penyesuaian faktor keamanan janin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: perisai beton/air pada sistem nyata dengan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 11.A dan 3.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai ALI ingesti untuk mengevaluasi paparan udara inhalasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang perisai beton/air</h3></summary>
-
+  <summary><h3>C. Formalisme Dosimetri Internal MIRD (S-Value dan SAF)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian studi kasus: perisai beton/air pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memperkenalkan persamaan dasar penjumlahan dosis dari organ sumber ke organ target.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perisai beton/air dalam studi kasus: perisai beton/air pada sistem nyata</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Konsep organ sumber (S) dan organ target (T).</li>
+    <li>Dosis terkomitmen H<sub>T</sub> = Ã<sub>S</sub> &middot; S(T &larr; S).</li>
+    <li>Perbedaan partikel tak-penetrasi (&alpha;, &beta; diserap di organ sumber) vs penetrasi (&gamma; mengenai organ jauh).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada studi kasus: perisai beton/air pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>D&#x304;<sub>T</sub> = &Sigma;<sub>S</sub> Ã<sub>S</sub> &middot; S(T &larr; S); Ã<sub>S</sub> = &int; A<sub>S</sub>(t) dt [Bq&middot;s].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi struktur S-value = (1/M<sub>T</sub>) &Sigma;<sub>i</sub> &Delta;<sub>i</sub> &phi;<sub>i</sub>(T &larr; S) untuk menghitung dosis sendiri (self-dose) organ. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk pemancar alfa murni dalam hati bermassa 1.8 kg (E<sub>&alpha;</sub> = 5.15 MeV, &phi; = 1), hitung energi per peluruhan dalam J (8.25&times;10<sup>&minus;13</sup> J) dan S(hati &larr; hati) dalam Gy/(Bq&middot;s). Latihan: mengapa untuk foton 500 keV, fraksi serap &phi;(target &larr; hati) tidak nol untuk paru dan lambung?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: perisai beton/air pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perisai beton/air") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fantome antropomorfik voxel MIRD lengkap tidak disajikan; hanya konsep dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 1.B dan 10.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kontribusi cross-fire gamma dari organ tetangga saat menghitung dosis pada pemancar gamma energi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam perisai beton/air</h3></summary>
-
+  <summary><h3>D. Total Effective Dose Equivalent (TEDE) dan Kombinasi Internal–Eksternal</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian studi kasus: perisai beton/air pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggabungkan dosis eksternal yang terukur dosimeter dengan dosis efektif terkomitmen internal untuk kepatuhan batas tahunan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perisai beton/air dalam studi kasus: perisai beton/air pada sistem nyata</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rumus E<sub>total</sub> = H<sub>p</sub>(10) + &Sigma;<sub>j</sub> e<sub>inh,j</sub>(50) I<sub>inh,j</sub> + &Sigma;<sub>k</sub> e<sub>ing,k</sub>(50) I<sub>ing,k</sub>.</li>
+    <li>Syarat kepatuhan: E<sub>total</sub> &le; 20 mSv/tahun (rata-rata 5 tahun).</li>
+    <li>Penyesuaian batas campuran bila ada beberapa radionuklida sekaligus (aturan fraksi jumlah &le; 1).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: perisai beton/air pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>(H<sub>p</sub>(10)/20 mSv) + &Sigma;<sub>j</sub> (I<sub>j</sub>/ALI<sub>j</sub>) &le; 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji kepatuhan seorang pekerja yang menerima paparan gamma eksternal sekaligus menghirup uap radioaktif dalam tahun yang sama. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: perisai beton/air pada sistem nyata diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pekerja menerima H<sub>p</sub>(10) = 12 mSv eksternal dan menghirup 0.5 ALI <sup>131</sup>I. Hitung E<sub>total</sub> = 12 + 0.5(20) = 22 mSv (melampaui rata-rata tahunan 20 mSv!). Latihan: hitung sisa anggaran dosis eksternal bila pekerja telah menghirup 0.35 ALI.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: perisai beton/air pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perisai beton/air") dan subbab berikutnya ("Sintesis sementara mengenai perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas lensa mata dan kulit lokal tetap harus diperiksa terpisah di luar E<sub>total</sub>.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan studi kasus: perisai beton/air pada sistem nyata dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 3.D dan 11.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa batas eksternal dan batas internal secara terpisah (masing-masing 20 mSv) alih-alih menjumlahkannya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai perisai beton/air</h3></summary>
-
+  <summary><h3>E. Efek Spesifik Unsur: Tiroid (<sup>131</sup>I), Tulang (<sup>90</sup>Sr/<sup>226</sup>Ra), dan Paru (<sup>222</sup>Rn)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian studi kasus: perisai beton/air pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perisai beton/air dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan mengapa organ kritis tiap radionuklida ditentukan oleh sifat kimianya (biokinetika), bukan hanya waktu paruhnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai perisai beton/air dalam studi kasus: perisai beton/air pada sistem nyata</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Iodin-131 terakumulasi selektif di kelenjar tiroid (~30% fraksi serap).</li>
+    <li>Stronsium-90 dan Radium-226 meniru kalsium dan mengendap di matriks mineral tulang.</li>
+    <li>Anak luruh Radon-222 menempel pada aerosol dan mengiradiasi epitel bronkus.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: perisai beton/air pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Prinsip organ target / biokinetika kimia.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan mekanisme proteksi kimia: blokade tiroid menggunakan tablet kalium iodida (KI stabil) sebelum/segera setelah paparan <sup>131</sup>I versus terapi kelasi DTPA untuk aktinida. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: perisai beton/air pada sistem nyata yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jelaskan secara kuantitatif mengapa pemberian KI stabil harus dilakukan beberapa jam sebelum atau paling lambat dalam 2–4 jam pasca-paparan uap <sup>131</sup>I (penurunan serapan tiroid lebih dari 90%). Latihan: mengapa KI sama sekali tidak melindungi dari paparan <sup>137</sup>Cs atau radiasi eksternal?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perisai beton/air pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dosis klinis tablet KI per kelompok usia harus mengikuti pedoman kesehatan resmi otoritas setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: perisai beton/air pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: perisai beton/air". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penutup Bab 11; terhubung ke pemantauan bioassay Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagikan KI kepada masyarakat sebagai 'pil anti-radiasi' umum untuk semua jenis isotop.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Pendalaman: perisai beton/air</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar perisai beton/air; Mekanisme perisai beton/air langkah demi langkah; Penerapan perisai beton/air pada kasus nyata; Batas keabsahan dan kegagalan model perisai beton/air. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: perisai beton/air sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pemantauan Kontaminasi Internal: In Vivo dan Bioassay</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode verifikasi kuantitatif inkorporasi radionuklida melalui pencacahan seluruh tubuh (in vivo) serta analisis ekskreta urine/feses (in vitro).</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perisai beton/air</h3></summary>
-
+  <summary><h3>A. Whole-Body Counter (WBC) dan Pencacahan Organ Spesifik (Tiroid)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: perisai beton/air.</p>
-
+  <p>Menjelaskan prinsip kerja pencacahan gamma in vivo untuk mengukur radionuklida di dalam tubuh secara langsung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: perisai beton/air</li>
-    <li>Pokok hubungan dasar perisai beton/air pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Penggunaan perisai baja berlatar sangat rendah (low-background steel room).</li>
+    <li>Detektor NaI(Tl) atau HPGe terkalibrasi dengan fantom antropomorfik.</li>
+    <li>Pencacahan tiroid untuk <sup>131</sup>I menggunakan detektor dekat leher.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: peluruhan alfa menembus penghalang Coulomb (Gamow). Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada pendalaman: perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>A<sub>tubuh</sub> = (R &minus; B) / &epsilon;(E, geometri).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi radionuklida mana yang dapat diukur dengan WBC (pemancar gamma seperti <sup>137</sup>Cs, <sup>60</sup>Co, <sup>131</sup>I) versus yang tidak terdeteksi langsung (pemancar alfa/beta murni seperti <sup>3</sup>H, <sup>90</sup>Sr, <sup>239</sup>Pu). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pencacahan tiroid menghasilkan 1.200 cps bersih pada efisiensi 0.04 untuk foton 364 keV (yield 81.7%). Hitung aktivitas <sup>131</sup>I di tiroid: A = 1200 / (0.04 &times; 0.817) = 36.7 kBq. Latihan: bila waktu berlalu t = 7.3 hari sejak inkorporasi tunggal, hitung aktivitas awal tiroid.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme perisai beton/air langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kontaminasi kulit eksternal wajib dibersihkan sebelum WBC agar tidak terbaca palsu sebagai kontaminasi internal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perisai beton/air meletakkan bekal bagi seluruh rangkaian pendalaman: perisai beton/air. Ke depan, hasilnya diteruskan ke "Mekanisme perisai beton/air langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 8.B dan 11.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perisai beton/air rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: perisai beton/air. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencoba mendeteksi keracunan tritium HTO menggunakan whole-body counter NaI(Tl).</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme perisai beton/air langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Bioassay In Vitro: Analisis Urine dan Feses</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguraikan prosedur pengukuran ekskreta untuk pemancar alfa dan beta murni yang tidak memancarkan gamma kuat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme perisai beton/air langkah demi langkah dalam pendalaman: perisai beton/air</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Urine bioassay untuk radionuklida larut (tritium HTO, uranium, <sup>90</sup>Sr, <sup>131</sup>I).</li>
+    <li>Analisis feses untuk partikel tidak larut yang keluar melalui jalur pencernaan/mukosiliar.</li>
+    <li>Penggunaan fungsi retensi dan ekskresi harian m(t) dari ICRP.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Intake I = M(t) / m(t) [Bq].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tunjukkan cara mengonversi konsentrasi HTO di urine [Bq/L] menjadi estimasi dosis efektif (karena HTO tersebar merata di cairan tubuh ~42 L). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sampel urine pekerja mengandung 20 kBq/L <sup>3</sup>H dengan volume air tubuh 42 L (total A<sub>0</sub> = 840 kBq). Jika e<sub>HTO</sub> &asymp; 1.8&times;10<sup>&minus;11</sup> Sv/Bq, hitung dosis efektif terkomitmen: E(50) &asymp; 15.1 &mu;Sv. Latihan: mengapa analisis feses penting pasca-inhalasi debu oksida plutonium?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perisai beton/air") dan subbab berikutnya ("Penerapan perisai beton/air pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fluktuasi asupan air minum pekerja memengaruhi ketidakpastian pengukuran sampel spot urine.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perisai beton/air pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan pendalaman: perisai beton/air dengan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 10.C dan 11.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perisai beton/air, kekeliruan khas pembaca adalah tertukar antara perisai beton/air dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap satu sampel urine nol segera setelah inhalasi berarti tidak ada paparan internal aktinida tak larut.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan perisai beton/air pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pemantauan Udara Personal (PAS) dan Udara Area (CAM)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan sampler udara statis ruangan, monitor udara kontinu beralarm (CAM), dan sampler pribadi di zona napas pekerja.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan perisai beton/air pada kasus nyata dalam pendalaman: perisai beton/air</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Laju alir tipikal PAS: 2 L/menit pada zona napas (kerah baju).</li>
+    <li>Continuous Air Monitor (CAM) dilengkapi alarm waktu nyata dan koreksi latar radon alami.</li>
+    <li>Evaluasi filter menggunakan pencacahan alfa/beta tertunda (setelah anak luruh radon meluruh).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada pendalaman: perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>C<sub>udara</sub> [Bq/m³] = A<sub>filter</sub> / (Laju alir &times; durasi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung konsentrasi aktivitas udara rata-rata selama shift kerja dari data filter dan laju alir pompa. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pompa PAS menarik udara 2 L/menit selama 8 jam (total volume = 0.96 m³). Filter menunjukkan aktivitas bersih 120 Bq <sup>137</sup>Cs. Hitung C<sub>udara</sub> = 125 Bq/m³ (bandingkan dengan DAC 1.25 kBq/m³ &rArr; 0.1 DAC). Latihan: hitung total intake pernapasan pada 1.2 m³/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: perisai beton/air. Ruang subbab sebelumnya ("Mekanisme perisai beton/air langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan bioassay konfirmasi setelah kejadian alarm CAM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perisai beton/air langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 11.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perisai beton/air ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peluruhan alfa menembus penghalang Coulomb (Gamow)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Meletakkan sampler udara area tinggi di dekat ventilasi keluar sehingga gagal mencerminkan konsentrasi di zona napas pekerja.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model perisai beton/air</h3></summary>
-
+  <summary><h3>D. Interpretasi Data Bioassay Multi-Sampel dan Ketidakpastian Waktu Masuk</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: perisai beton/air.</p>
-
+  <p>Menjelaskan prinsip pencocokan kuadrat terkecil (least-squares) antara beberapa pengukuran bioassay dengan kurva model biokinetika.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: perisai beton/air</li>
-    <li>Pokok kegagalan model perisai beton/air pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ketidakpastian terbesar: tidak diketahuinya tanggal pasti inkorporasi rutin (asumsi titik tengah interval pemantauan).</li>
+    <li>Pemisahan skenario paparan akut tunggal versus kronis kontinu.</li>
+    <li>Tindak lanjut investigasi bila melewati tingkat pencatatan/investigasi (mis. 1 mSv).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Asumsi waktu tengah: t = T<sub>interval</sub> / 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uraikan bagaimana pemilihan interval pemantauan rutin (mis. 30 hari vs 90 hari) mengendalikan ketidakpastian estimasi intake maksimum menurut panduan ICRP. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk isotop bertime-paruh efektif T<sub>eff</sub> = 10 hari, hitung rasio kesalahan antara asumsi inkorporasi di tengah interval 30 hari (t = 15 d) versus awal interval (t = 30 d): faktor e<sup>&lambda;&middot;15</sup> = 2.83 kali. Latihan: mengapa interval pemantauan harus lebih pendek untuk isotop berwaktu paruh pendek?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: perisai beton/air. Ruang subbab sebelumnya ("Penerapan perisai beton/air pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan perangkat lunak profesional seperti IMBA digunakan pada fasilitas nuklir besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perisai beton/air pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 12.A dan 12.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan inkorporasi selalu terjadi tepat sehari sebelum pengambilan sampel urine rutin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait perisai beton/air</h3></summary>
-
+  <summary><h3>E. Ringkasan Perbedaan Strategi Proteksi Internal vs Eksternal</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: perisai beton/air.</p>
-
+  <p>Menyatukan Bab 10–12 dalam matriks komparatif operasional bagi manajer keselamatan radiasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait perisai beton/air dalam pendalaman: perisai beton/air</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mekanisme pengendalian utama: perisai/waktu/jarak (eksternal) vs penahanan/ventilasi/APD/higienitas (internal).</li>
+    <li>Cara pengukuran: dosimeter personal &amp; surveimeter vs WBC, bioassay, &amp; air sampler.</li>
+    <li>Kemampuan penghentian paparan: langsung saat menjauh vs terus berlangsung selama T<sub>eff</sub>.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Matriks proteksi internal vs eksternal (6 parameter).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Susun daftar periksa komparatif untuk inspeksi laboratorium radioisotop terbuka versus fasilitas sumber terbungkus. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Evaluasi dua ruangan: (1) sel panas berisi 100 TBq <sup>60</sup>Co terbungkus rapat, (2) kotak sarung tangan (glovebox) berisi 10 MBq bubuk <sup>239</sup>Pu. Identifikasi bahaya dominan dan instrumen pemantau wajib masing-masing. Latihan: jelaskan mengapa kedua ruangan memiliki arsitektur ventilasi berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perisai beton/air") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup bagian dosimetri internal; membuka topik keselamatan reaktor Bab 13–14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Bab 10–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalihkan anggaran ventilasi ke perisai beton untuk laboratorium bubuk alfa tanpa sumber gamma.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perisai beton/air dalam pendalaman: perisai beton/air</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: perisai beton/air. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perisai beton/air") dan subbab berikutnya ("Sintesis sementara mengenai perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian pendalaman: perisai beton/air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perisai beton/air — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perisai beton/air dalam pendalaman: perisai beton/air</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada pendalaman: perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: perisai beton/air. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: perisai beton/air untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada perisai beton/air". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Parameter penentu dan sensitivitasnya pada perisai beton/air</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian perisai beton/air dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar perisai beton/air; Penerapan perisai beton/air pada kasus nyata; Batas keabsahan dan kegagalan model perisai beton/air. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada perisai beton/air sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Prinsip Pertahanan Berlapis (Defense-in-Depth) Reaktor Nuklir</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan filosofi keselamatan nuklir utama IAEA: penghalang fisik ganda, lima tingkat pertahanan berlapis, dan tiga fungsi keselamatan fundamental.</p>
   <details>
-  <summary><h3>A. Pengertian perisai beton/air dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tiga Fungsi Keselamatan Fundamental (3C: Control, Cool, Contain)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan tiga sasaran mutlak keselamatan reaktor dalam setiap kondisi operasi maupun kecelakaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian perisai beton/air dalam parameter penentu dan sensitivitasnya pada perisai beton/air</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Control reactivity: kemampuan memadamkan reaksi berantai (scram) kapan pun.</li>
+    <li>Cool the fuel: membuang panas peluruhan (decay heat) secara berkelanjutan setelah shutdown.</li>
+    <li>Contain radioactive materials: menahan produk fisi agar tidak lepas ke lingkungan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>3C: Control, Cool, Contain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Analisis bagaimana kegagalan salah satu fungsi 3C (misalnya hilangnya pendinginan panas peluruhan meski reaktor sudah shutdown) dapat mengancam integritas penghalang fisik. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 11, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung daya panas peluruhan menggunakan aproksimasi Way–Wigner P(t)/P<sub>0</sub> &asymp; 0.066 &middot; t<sup>&minus;0.2</sup> [detik] pada t = 10 s dan t = 3.600 s (1 jam) untuk reaktor 3.000 MW<sub>th</sub> (~124 MW setelah 10 s, ~38 MW setelah 1 jam). Latihan: mengapa panas peluruhan tidak bisa langsung dimatikan dengan menjatuhkan batang kendali?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada prinsip fisika keselamatan; tidak membahas kronologi rinci kecelakaan Chernobyl (Bidang 09).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perisai beton/air meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada perisai beton/air.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada perisai beton/air</li>
-    <li>Pokok hubungan dasar perisai beton/air pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Ruang subbab sebelumnya ("Pengertian perisai beton/air dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan perisai beton/air pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perisai beton/air dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perisai beton/air pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada perisai beton/air dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: fisika reaktor dasar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perisai beton/air, kekeliruan khas pembaca adalah tertukar antara perisai beton/air dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap reaktor yang sudah scram tidak lagi memerlukan daya listrik atau pendinginan aktif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan perisai beton/air pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Empat Penghalang Fisik Penahan Produk Fisi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perisai beton/air — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memetakan lapisan material padat berurutan yang mengurung produk fisi dari pelet bahan bakar hingga gedung pengungkung.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan perisai beton/air pada kasus nyata dalam parameter penentu dan sensitivitasnya pada perisai beton/air</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>1. Matriks pelet keramik UO<sub>2</sub> (menahan sebagian besar produk fisi padat).</li>
+    <li>2. Kelongsong Zircaloy (tabung logam kedap gas).</li>
+    <li>3. Bejana tekan reaktor (RPV) dan sistem pendingin primer baja tebal (~15–20 cm).</li>
+    <li>4. Gedung pengungkung (containment building) beton prategang kedap gas.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>4 penghalang independen: Pelet &rarr; Kelongsong &rarr; RPV &rarr; Containment.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi sifat mekanis dan batas suhu kegagalan tiap penghalang (misalnya oksidasi eksotermik Zircaloy–uap air menghasilkan hidrogen di atas ~1.200&deg;C). Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 11, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jelaskan peran tiap penghalang terhadap isotop volatil (<sup>131</sup>I, <sup>137</sup>Cs, <sup>133</sup>Xe) bila terjadi kebocoran lubang kecil pada satu batang bahan bakar. Latihan: sebutkan mengapa desain gedung pengungkung PWR memiliki volume bebas besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perisai beton/air") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain spesifik reaktor non-air (HTGR/MSR) secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada perisai beton/air dengan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 13.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perisai beton/air, kekeliruan khas pembaca adalah tertukar antara perisai beton/air dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyangka retaknya satu pelet bahan bakar otomatis menyebabkan pelepasan radioaktivitas ke luar tapak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model perisai beton/air</h3></summary>
-
+  <summary><h3>C. Lima Tingkat Pertahanan Berlapis IAEA (INSAG-10)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada perisai beton/air.</p>
-
+  <p>Menjabarkan lima lapis strategi keselamatan independen dari pencegahan penyimpangan hingga mitigasi di luar tapak.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada perisai beton/air</li>
-    <li>Pokok kegagalan model perisai beton/air pada subbab ini</li>
-    <li>Kerangka: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tingkat 1: Pencegahan operasi abnormal dan kegagalan (desain konservatif, kualitas tinggi).</li>
+    <li>Tingkat 2: Pengendalian operasi abnormal dan deteksi dini kegagalan.</li>
+    <li>Tingkat 3: Pengendalian kecelakaan dalam desain (ECCs, sistem pengaman otomatis).</li>
+    <li>Tingkat 4: Pengendalian kondisi parah (severe accident management, penahan inti, rekombiner H<sub>2</sub>).</li>
+    <li>Tingkat 5: Mitigasi dampak radiologis pelepasan di luar tapak (rencana darurat).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perisai beton/air dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>5 tingkat independen Defense-in-Depth.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perisai beton/air bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perisai beton/air dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Petakan sistem aktual PLTN (misalnya inspeksi ultrasonik pipa, alarm suhu, pompa ECCS, passive autocatalytic recombiner, sirine evakuasi) ke dalam masing-masing tingkat 1–5. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada perisai beton/air diambil kasus yang memuat perisai beton/air, lalu perisai beton/air dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perisai beton/air dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perisai beton/air harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Identifikasi alasan mengapa kegagalan akibat penyebab bersama (common-cause failure, seperti banjir atau gempa) dapat menembus banyak tingkat sekaligus bila tidak dipisahkan secara fisik. Latihan: berikan contoh penerapan diversitas dan redundansi pada pompa pendingin darurat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan perisai beton/air pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sejarah khusus bencana industri masa lalu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perisai beton/air pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada perisai beton/air dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 13.B. Mengantar ke Bab 14–16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap rencana darurat Tingkat 5 dapat menggantikan kelemahan desain Tingkat 1–3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait perisai beton/air</h3></summary>
-
+  <summary><h3>D. Koefisien Reaktivitas Negatif dan Keselamatan Inheren/Pasif</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada perisai beton/air.</p>
-
+  <p>Menjelaskan mekanisme umpan balik fisika yang secara otomatis menahan lonjakan daya reaktor tanpa campur tangan operator.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait perisai beton/air dalam parameter penentu dan sensitivitasnya pada perisai beton/air</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Koefisien suhu bahan bakar negatif (efek pelebaran Doppler pada <sup>238</sup>U).</li>
+    <li>Koefisien void/suhu moderator negatif pada reaktor air ringan (LWR).</li>
+    <li>Sistem pendingin pasif berbasis gravitasi, konveksi alami, dan penguapan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>&alpha;<sub>T</sub> = d&rho;/dT kurang dari 0 (syarat kestabilan inheren).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Analisis mengapa kenaikan suhu bahan bakar memperlebar puncak resonansi tangkapan neutron <sup>238</sup>U sehingga otomatis menurunkan reaktivitas. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 7, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika sebuah reaktor memiliki &alpha;<sub>T</sub> = &minus;3.0&times;10<sup>&minus;5</sup> &Delta;k/k per &deg;C, hitung perubahan reaktivitas negatif saat suhu rata-rata naik 100&deg;C (&Delta;&rho; = &minus;3.0&times;10<sup>&minus;3</sup> = &minus;300 pcm). Latihan: bandingkan keunggulan katup relief pasif dengan pompa listrik aktif saat terjadi blackout total.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perisai beton/air") dan subbab berikutnya ("Sintesis sementara mengenai perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membahas konsep dasar umpan balik reaktivitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 13.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sistem keselamatan otomatis elektronik selalu lebih andal dibandingkan hukum fisika pasif.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai perisai beton/air</h3></summary>
-
+  <summary><h3>E. Probabilistic Safety Assessment (PSA) Level 1–3</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada perisai beton/air. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perisai beton/air dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memperkenalkan kerangka kuantifikasi risiko kecelakaan menggunakan pohon kejadian (event tree) dan pohon kesalahan (fault tree).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai perisai beton/air dalam parameter penentu dan sensitivitasnya pada perisai beton/air</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>PSA Level 1: menghitung frekuensi kerusakan teras (Core Damage Frequency / CDF [per reaktor-tahun]).</li>
+    <li>PSA Level 2: frekuensi pelepasan besar dini (LERF) dan respons pengungkung.</li>
+    <li>PSA Level 3: konsekuensi dosis publik dan risiko kesehatan di luar tapak.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>R = P<sub>kejadian</sub> &times; Konsekuensi; target modern CDF kurang dari 10<sup>&minus;5</sup> /tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan analisis keandalan seri/paralel sederhana pada fault tree dua pompa redundan (kegagalan masing-masing q = 10<sup>&minus;2</sup>) dengan faktor kegagalan bersama (common-cause). Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 11, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung peluang kegagalan dua pompa paralel independen (q² = 10<sup>&minus;4</sup>) dibandingkan bila ada peluang common-cause 10<sup>&minus;3</sup> (didominasi 10<sup>&minus;3</sup>!). Latihan: bedakan ruang lingkup deterministik (DBA) vs probabilistik (PSA).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada perisai beton/air. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan perhitungan kode keandalan penuh seperti SAPHIRE.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada perisai beton/air untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada batas dosis (ICRP)". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
+  <p>Penutup Bab 13; mengantar ke keselamatan kritikalitas Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan peluang kegagalan dua komponen identik tanpa memasukkan common-cause failure.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada batas dosis (ICRP)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar batas dosis (ICRP); Penerapan batas dosis (ICRP) pada kasus nyata; Pertanyaan terbuka terkait batas dosis (ICRP). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada batas dosis (ICRP) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Keselamatan Kritikalitas Nuklir dan Penanganan Bahan Fisil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas pencegahan kecelakaan kritikalitas tak disengaja di luar teras reaktor saat pengolahan, penyimpanan, dan transportasi uranium atau plutonium.</p>
   <details>
-  <summary><h3>A. Pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Faktor Multiplikasi Efektif (k<sub>eff</sub>) dan Margin Subkritikalitas</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan kondisi batas subkritis, kritis, dan superkritis pada sistem bahan fisil.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian batas dosis (ICRP) dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi k<sub>eff</sub> = neutron generasi (i+1) / neutron generasi i.</li>
+    <li>Aturan desain standar: k<sub>eff</sub> + &Delta;k<sub>ketidakpastian</sub> &le; 0.95 (margin subkritis minimal 5%).</li>
+    <li>Peran neutron kasip (delayed neutrons, &beta; &asymp; 0.0065 untuk <sup>235</sup>U) dalam pengendalian.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Istilah penyusunnya — batas dosis (ICRP) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>&rho; = (k<sub>eff</sub> &minus; 1) / k<sub>eff</sub>; batas subkritis k<sub>eff</sub> &le; 0.95.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan batas margin subkritikalitas keselamatan fasilitas pengolahan bahan bakar versus operasi teras daya terkendali. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 6, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika sebuah rak penyimpanan bahan bakar memiliki nilai hitung Monte Carlo k<sub>eff</sub> = 0.92 dengan ketidakpastian 3&sigma; = 0.015, periksa apakah memenuhi kriteria keselamatan (0.935 &le; 0.95, aman). Latihan: mengapa margin &beta; pada <sup>239</sup>Pu (~0.0021) lebih kecil daripada <sup>235</sup>U (~0.0065)?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas simulasi neutronik MCNP secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas dosis (ICRP) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Pada akhir subbab, pembaca sanggup membedakan batas dosis (ICRP) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada batas dosis (ICRP).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Pokok hubungan dasar batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada batas dosis (ICRP). Ruang subbab sebelumnya ("Pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan batas dosis (ICRP) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian batas dosis (ICRP) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan batas dosis (ICRP) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 6.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas dosis (ICRP) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap sistem dengan k<sub>eff</sub> = 0.99 sudah cukup aman untuk penyimpanan bahan fisil tanpa mempertimbangkan refleksi air tak sengaja.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan batas dosis (ICRP) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Empat Parameter Kontrol Kritikalitas: Massa, Geometri, Moderasi, dan Penyerap</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merumuskan pendekatan rekayasa untuk menjaga sistem fisil tetap subkritis dalam semua skenario abnormal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan batas dosis (ICRP) pada kasus nyata dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kontrol massa: membatasi massa di bawah massa kritis minimum.</li>
+    <li>Kontrol geometri: tangki silinder ramping atau pelat tipis (selalu aman meski terendam air).</li>
+    <li>Kontrol moderasi &amp; pengenceran: membatasi kadar air atau menambahkan racun neutron (boron/gadolinium).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — batas dosis (ICRP) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Geometri aman (ever-safe geometry) sebagai prioritas utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan massa kritis minimum bola terrefleksi air untuk <sup>235</sup>U logam diperkaya tinggi vs larutan uranil nitrat (peran moderasi air). Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 6, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Identifikasi parameter kontrol paling kuat (geometri pasif) dibandingkan kontrol administratif (label batas massa). Latihan: jelaskan bahaya memindahkan larutan bahan fisil dari tangki silinder sempit ke drum lebar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar batas dosis (ICRP)") dan subbab berikutnya ("Pertanyaan terbuka terkait batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai eksak massa kritis spesifik harus dirujuk pada standar ANSI/ANS-8.1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 14.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas dosis (ICRP) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyemprotkan air pemadam kebakaran ke ruang penyimpanan serbuk uranium/plutonium tanpa evaluasi efek moderasi dan refleksi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>C. Prinsip Kontingensi Ganda (Double Contingency Principle)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menetapkan aturan desain bahwa tidak ada kecelakaan kritikalitas yang boleh terjadi akibat satu kegagalan tunggal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait batas dosis (ICRP) dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Minimal dua perubahan kondisi proses yang tidak mungkin, independen, dan serentak harus terjadi sebelum kritikalitas tercapai.</li>
+    <li>Contoh: kelebihan muatan massa DAN masuknya moderator air secara bersamaan.</li>
+    <li>Pencegahan interaksi neutronik antar-wadah (aturan jarak penyimpanan).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>P(kegagalan ganda) = P<sub>1</sub> &times; P<sub>2</sub> (independen).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji apakah satu prosedur penanganan laboratorium memenuhi prinsip kontingensi ganda sesuai kaidah ANSI/ANS-8.1 dan IAEA. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Evaluasi skenario pemindahan botol larutan fisil ke wadah penyimpanan: jika hanya mengandalkan penimbangan operator tanpa pembatasan geometri wadah, apakah double contingency terpenuhi? (Tidak). Latihan: usulkan modifikasi pasif sederhana.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Ruang subbab sebelumnya ("Penerapan batas dosis (ICRP) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada prinsip fisika-keselamatan umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan batas dosis (ICRP) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang batas dosis (ICRP) dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait batas dosis (ICRP)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan batas dosis (ICRP) dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada batas dosis (ICRP), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang batas dosis (ICRP)") dan subbab berikutnya ("Sintesis sementara mengenai batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 14.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas dosis (ICRP) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengandalkan dua pengecekan administratif dari operator yang sama sebagai pengganti dua kendala independen.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>D. Deteksi Kecelakaan Kritikalitas (CAAS) dan Evakuasi Segera</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian besaran dan hubungan kunci pada batas dosis (ICRP). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas dosis (ICRP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan sistem alarm kritikalitas otomatis untuk melindungi pekerja dari lonjakan prompt gamma dan neutron.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai batas dosis (ICRP) dalam besaran dan hubungan kunci pada batas dosis (ICRP)</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ambang deteksi tipikal CAAS (Criticality Accident Alarm System): dosis ~0.2 Gy pada jarak 2 m dalam 1 menit.</li>
+    <li>Cakupan alarm audio-visual khas evakuasi seketika (tidak boleh menunggu konfirmasi).</li>
+    <li>Penggunaan dosimeter kecelakaan khusus (film badge + indikasi aktivasi indium/belerang untuk neutron).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Istilah penyusunnya — batas dosis (ICRP) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tindakan pertama saat alarm CAAS berbunyi: evakuasi langsung ke titik kumpul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jelaskan mengapa jeda 1 detik saja pada jarak dekat dari sumber kritikalitas tak berperisai dapat berakibat fatal (hukum 1/r² dan kilatan neutron-gamma). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bandingkan estimasi dosis sesaat pada jarak 1 m versus 10 m dari ledakan kritikalitas 10<sup>17</sup> fisi (faktor penurunan 100 kali). Latihan: sebutkan mengapa alarm CAAS harus selalu menggunakan logika voting 2-dari-3 detektor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada batas dosis (ICRP). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perawatan elektronik perangkat lunak CAAS.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada batas dosis (ICRP) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang ALARA". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 8.A dan 14.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunda evakuasi saat alarm CAAS berbunyi untuk mengambil barang pribadi atau memeriksa surveimeter.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Peran Racun Neutron (Boron) dalam Kolam Penyimpanan Bahan Bakar Bekas</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaitkan keselamatan kritikalitas dengan desain rak penyimpanan basah menggunakan pelat berboron.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan pelat Boral (B<sub>4</sub>C dalam aluminium) atau baja tahan karat berboron di dinding rak.</li>
+    <li>Pemantauan penipisan boron dan inspeksi berkala terhadap korosi rak.</li>
+    <li>Batas jarak minimum antar-rak (pitch) agar tetap subkritis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>k<sub>eff</sub> kolam bahan bakar bekas &le; 0.95 (dengan margin ketidakpastian).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis mengapa densitas penyimpanan tinggi di kolam bahan bakar bekas modern wajib mengandalkan penyerap neutron tetap, bukan hanya jarak air. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung penurunan fluks neutron termal melintasi pelat Boral tipis 2 mm dengan asumsi &Sigma;<sub>a</sub> = 12 cm<sup>&minus;1</sup> (e<sup>&minus;2.4</sup> &asymp; 0.091, menyerap &gt;90%). Latihan: sebutkan fungsi ganda air kolam (moderator, pendingin, dan perisai gamma).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup Bab 14; mengantar ke kesiapsiagaan keadaan darurat nuklir Bab 15–16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: Subbab 6.C dan 7.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan degradasi kimiawi pelat penyerap neutron selama puluhan tahun perendaman.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Salah tafsir yang lazim tentang ALARA</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian ALARA dan kedudukannya dalam bab ini; Mekanisme ALARA langkah demi langkah; Batas keabsahan dan kegagalan model ALARA; Pertanyaan terbuka terkait ALARA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang ALARA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Protokol Keadaan Darurat Nuklir dan Klasifikasi Kejadian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan kerangka tanggap darurat radiologis IAEA: tingkat klasifikasi kecelakaan, zona perencanaan darurat (EPZ), dan tindakan perlindungan publik.</p>
   <details>
-  <summary><h3>A. Pengertian ALARA dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Klasifikasi Darurat Fasilitas dan Skala Kejadian Internasional (INES)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian salah tafsir yang lazim tentang ALARA. Pada akhir subbab, pembaca sanggup membedakan ALARA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang ALARA.</p>
-
+  <p>Membedakan kode klasifikasi respons cepat fasilitas dari skala komunikasi publik INES.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian ALARA dalam salah tafsir yang lazim tentang ALARA</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>4 tingkat klasifikasi respons fasilitas: Unusual Event, Alert, Site Area Emergency, General Emergency.</li>
+    <li>Skala INES Level 0–7 (Level 1–3 insiden, Level 4–7 kecelakaan).</li>
+    <li>Perbedaan tujuan: INES untuk komunikasi risiko pasca-kejadian, bukan pemicu tindakan darurat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>4 kelas darurat operasional vs 7 level INES.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Petakan pemicu kondisi teknis (Emergency Action Level / EAL) seperti hilangnya satu vs tiga penghalang fisik terhadap keempat kelas darurat. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tentukan kelas darurat operasional yang sesuai untuk (a) gangguan kecil turbin tanpa kebocoran, (b) kehilangan daya listrik luar tapak tanpa kerusakan bahan bakar, (c) pelelehan inti dengan potensi pelepasan ke luar tapak. Latihan: mengapa skala INES tidak dipakai untuk memutuskan evakuasi?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme ALARA langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas evaluasi detail insiden sejarah Level 7 (ranah Bidang 09).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ALARA meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang ALARA. Ke depan, hasilnya diteruskan ke "Mekanisme ALARA langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang ALARA dengan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme ALARA langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian salah tafsir yang lazim tentang ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ALARA langkah demi langkah dalam salah tafsir yang lazim tentang ALARA</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ALARA dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ALARA dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 13.B dan 13.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ALARA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang ALARA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menunggu penetapan angka INES dari regulator sebelum mengaktifkan protokol darurat tapak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ALARA</h3></summary>
-
+  <summary><h3>B. Zona Perencanaan Darurat: PAZ, UPZ, dan ICPD</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian salah tafsir yang lazim tentang ALARA. Pada akhir subbab, pembaca sanggup membedakan ALARA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang ALARA.</p>
-
+  <p>Mendefinisikan radius perencanaan geografis perlindungan masyarakat di sekitar instalasi nuklir besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang ALARA</li>
-    <li>Pokok kegagalan model ALARA pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>PAZ (Precautionary Action Zone, tipikal 3–5 km): tindakan pencegahan segera (evakuasi/KI) sebelum pelepasan.</li>
+    <li>UPZ (Urgent Protective Action Planning Zone, tipikal 15–30 km): tindakan perlindungan berbasis pemantauan cepat.</li>
+    <li>ICPD (Ingestion and Commodities Planning Distance, hingga ratusan km): kontrol pangan dan air minum.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Radius perencanaan proporsional terhadap inventaris radionuklida dan daya termal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uraikan perbedaan pemicu tindakan di dalam PAZ (kondisi pabrik/EAL) dibandingkan di dalam UPZ (pengukuran laju dosis lapangan). Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jelaskan urutan prioritas tindakan ketika alarm General Emergency berbunyi untuk penduduk di radius 2 km (PAZ) versus radius 20 km (UPZ). Latihan: mengapa zona ICPD jauh lebih luas daripada PAZ?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ALARA. Ruang subbab sebelumnya ("Mekanisme ALARA langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radius aktual disesuaikan oleh pemerintah setempat berdasarkan kondisi topografi dan kepadatan penduduk.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ALARA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 15.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengevakuasi serentak seluruh penduduk hingga radius 30 km tanpa prioritas sehingga memicu kemacetan dan menaikkan risiko kecelakaan lalu lintas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ALARA</h3></summary>
-
+  <summary><h3>C. Tindakan Perlindungan Cepat: Berlindung (Sheltering), Evakuasi, dan KI</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian salah tafsir yang lazim tentang ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan efektivitas, waktu pelaksanaan, dan risiko non-radiologis dari ketiga intervensi utama fase darurat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait ALARA dalam salah tafsir yang lazim tentang ALARA</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; kerangka kerja terkait: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Sheltering (berlindung di dalam gedung beton/batu): menutup jendela/AC, menurunkan paparan awan radioaktif hingga 50–90%.</li>
+    <li>Evakuasi: efektif jika dilakukan sebelum awan tiba atau dari area deposisi tinggi.</li>
+    <li>Pemberian Kalium Iodida (KI) stabil untuk memblokir serapan <sup>131</sup>I di tiroid.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Unsur istilah yang menyusunnya (ALARA) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ALARA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Faktor reduksi dosis sheltering: beton bertingkat (~0.05–0.2) vs rumah kayu (~0.5–0.8).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan dosis efektif terhindarkan (averted dose) antara evakuasi terburu-buru di tengah awan radioaktif versus sheltering sementara selama awan melintas. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 6).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika laju dosis luar selama awan melintas 4 jam adalah 2.0 mSv/jam, hitung dosis yang terhindarkan bagi warga yang berlindung di gedung beton (faktor transmisi 0.15): dosis luar 8.0 mSv vs dalam 1.2 mSv (terhindarkan 6.8 mSv). Latihan: sebutkan dua syarat kapan sheltering jauh lebih aman daripada evakuasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ALARA. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ALARA") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keputusan resmi evakuasi selalu berada di tangan otoritas tanggap darurat nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang ALARA dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 11.E dan 15.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyuruh warga keluar berkendara melewati plume (awan) radioaktif saat laju dosis luar sedang memuncak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ALARA</h3></summary>
-
+  <summary><h3>D. Tingkat Acuan (Reference Level) Darurat dan Paparan Pekerja Penyelamat</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian salah tafsir yang lazim tentang ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan kriteria batas dosis khusus bagi petugas penyelamat dan publik dalam situasi darurat nuklir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ALARA dalam salah tafsir yang lazim tentang ALARA</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Reference level publik fase darurat: biasanya 20–100 mSv (akut atau tahun pertama).</li>
+    <li>Pekerja penyelamat nyawa: dapat melampaui batas normal dengan syarat sukarela, terinformasi risiko, dan mencegah cedera deterministik serius (maks. ~500 mSv kecuali penyelamatan nyawa).</li>
+    <li>Pemisahan tegas antara batas operasi normal (20 mSv) dan level acuan darurat.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Reference Level darurat &ne; Batas Dosis normal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uraikan tiga kondisi etika ICRP 103 untuk melibatkan pekerja darurat di atas batas 100 mSv (informasi risiko jelas, peralatan pemantau, tindakan pencegahan efek deterministik). Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Tabel 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan tingkat intervensi pekerja untuk (1) tugas pemulihan peralatan non-kritis (&le; 50 mSv), (2) mencegah pelepasan besar (&le; 100 mSv), dan (3) penyelamatan jiwa langsung (&le; 500 mSv). Latihan: mengapa pemantauan EPD waktu nyata mutlak wajib bagi tim penyelamat?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ALARA. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian komando dan logistik darurat nasional di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang ALARA untuk dipakai pada bab berikutnya, "Protokol keadaan darurat nuklir". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 3.E dan 15.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa petugas darurat bekerja di atas 100 mSv tanpa persetujuan terinformasi dan tanpa alat ukur dosis aktif.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pemantauan Lingkungan Cepat dan Kontrol Rantai Pangan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan strategi pemetaan laju dosis udara, sampling susu/sayuran, dan pembatasan konsumsi pangan pasca-deposisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemetaan gamma bergerak (mobil/helikopter) untuk menetapkan garis kontur laju dosis.</li>
+    <li>Jalur utama ingestif awal: susu sapi dan sayuran daun akibat deposisi <sup>131</sup>I dan <sup>137</sup>Cs.</li>
+    <li>Pembatasan konsumsi berdasarkan tingkat panduan operasional (OIL / Generic Criteria) Bq/kg.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan deposisi permukaan: kBq/m² atau MBq/km².</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi dua radionuklida paling kritis pada rantai pangan minggu pertama (<sup>131</sup>I) versus tahun-tahun berikutnya (<sup>137</sup>Cs, <sup>90</sup>Sr). Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perkirakan waktu yang diperlukan agar aktivitas <sup>131</sup>I pada sayuran daun turun 1.000 kali melalui peluruhan fisik saja (10 waktu paruh &times; 8.02 hari &asymp; 80 hari). Latihan: bandingkan dengan <sup>137</sup>Cs (T<sub>1/2</sub> = 30.2 tahun) untuk menjelaskan mengapa tindakan pembersihan tanah diperlukan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis ekologi jangka panjang ekosistem hutan/sungai berada di Bidang 09 Ilmu Lingkungan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 15; mengantar ke pengelolaan limbah radioaktif dan pemulihan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh jenis hasil pertanian harus dimusnahkan permanen tanpa pengujian spektrometri gamma.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Protokol keadaan darurat nuklir</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian protokol keadaan darurat nuklir dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir; Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir; Batas keabsahan dan kegagalan model protokol keadaan darurat nuklir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan protokol keadaan darurat nuklir sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Dispersi Atmosfer Sederhana dan Evaluasi Dosis Publik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan model Gaussian plume dasar untuk memperkirakan konsentrasi udara dan dosis awan radioaktif di hilir angin pada kondisi darurat maupun operasi rutin.</p>
   <details>
-  <summary><h3>A. Pengertian protokol keadaan darurat nuklir dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Persamaan Gaussian Plume dan Kelas Stabilitas Pasquill–Gifford</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian protokol keadaan darurat nuklir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol keadaan darurat nuklir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung konsentrasi udara &chi;(x, y, z) dari pelepasan cerobong kontinu menggunakan parameter dispersi &sigma;<sub>y</sub> dan &sigma;<sub>z</sub>.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian protokol keadaan darurat nuklir dalam protokol keadaan darurat nuklir</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bentuk dasar Gaussian plume dengan tinggi efektif cerobong H.</li>
+    <li>Enam kelas stabilitas atmosfer Pasquill–Gifford (A sangat labil hingga F sangat stabil).</li>
+    <li>Peran kecepatan angin u pada pengenceran konsentrasi (&prop; 1/u).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol keadaan darurat nuklir sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — protokol keadaan darurat nuklir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di protokol keadaan darurat nuklir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>&chi;(x,y,0) = [Q / (&pi; u &sigma;<sub>y</sub> &sigma;<sub>z</sub>)] exp(&minus;y²/2&sigma;<sub>y</sub>²) exp(&minus;H²/2&sigma;<sub>z</sub>²).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol keadaan darurat nuklir diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol keadaan darurat nuklir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan persamaan Gaussian plume untuk membandingkan posisi dan tinggi konsentrasi puncak permukaan tanah antara hari cerah berangin kencang (kelas A/B) versus malam tenang berkabut (kelas F). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 13, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol keadaan darurat nuklir dari awal sampai akhir: rumusan soal, penerapan pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta pada protokol keadaan darurat nuklir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol keadaan darurat nuklir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol keadaan darurat nuklir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Suatu cerobong dengan H = 50 m melepas Q = 10<sup>6</sup> Bq/s <sup>131</sup>I saat kecepatan angin u = 4 m/s. Pada jarak x = 1 km (&sigma;<sub>y</sub> = 70 m, &sigma;<sub>z</sub> = 35 m), hitung konsentrasi pusat tanah &chi;(1000, 0, 0). Latihan: cek bagaimana perubahan kecepatan angin dari 4 m/s menjadi 2 m/s menggandakan konsentrasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam protokol keadaan darurat nuklir. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model Gaussian hanya akurat di medan datar homogen hingga jarak ~10–20 km.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, protokol keadaan darurat nuklir meletakkan bekal bagi seluruh rangkaian protokol keadaan darurat nuklir. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol keadaan darurat nuklir sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian protokol keadaan darurat nuklir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai protokol keadaan darurat nuklir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam protokol keadaan darurat nuklir</li>
-    <li>Pokok hubungan dasar protokol keadaan darurat nuklir pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; kerangka kerja terkait: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol keadaan darurat nuklir sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — protokol keadaan darurat nuklir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam protokol keadaan darurat nuklir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol keadaan darurat nuklir diringkas oleh pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol keadaan darurat nuklir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol keadaan darurat nuklir dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada protokol keadaan darurat nuklir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol keadaan darurat nuklir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol keadaan darurat nuklir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Pengertian protokol keadaan darurat nuklir dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian protokol keadaan darurat nuklir dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol keadaan darurat nuklir sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada protokol keadaan darurat nuklir rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam protokol keadaan darurat nuklir. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai model Gaussian sederhana untuk memprediksi penyebaran melewati pegunungan curam atau gedung tinggi kompleks.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>B. Empat Jalur Paparan Utama dari Awan Radioaktif</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian protokol keadaan darurat nuklir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai protokol keadaan darurat nuklir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memisahkan kontribusi dosis publik menjadi cloudshine, groundshine, inhalasi, dan ingesti.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam protokol keadaan darurat nuklir</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung protokol keadaan darurat nuklir pada subbab ini</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Cloudshine: radiasi gamma/beta eksternal langsung dari awan melintas.</li>
+    <li>Groundshine: radiasi gamma dari partikel yang terdeposisi ke tanah.</li>
+    <li>Inhalasi langsung dari awan dan ingesti sekunder dari pangan/air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti protokol keadaan darurat nuklir sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (protokol keadaan darurat nuklir) diurai lebih dulu, sebab kekeliruan pada protokol keadaan darurat nuklir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>E<sub>total</sub> = E<sub>cloud</sub> + E<sub>ground</sub> + E<sub>inh</sub> + E<sub>ing</sub>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur protokol keadaan darurat nuklir diringkas oleh pakem cabang berikut: peluruhan alfa menembus penghalang Coulomb (Gamow). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi protokol keadaan darurat nuklir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun formula perhitungan dosis inhalasi terkomitmen dari konsentrasi udara terintegrasi waktu TIC = &int;&chi;(t)dt [Bq&middot;s/m³]. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 13, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus protokol keadaan darurat nuklir dari awal sampai akhir: rumusan soal, penerapan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel pada protokol keadaan darurat nuklir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data protokol keadaan darurat nuklir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang protokol keadaan darurat nuklir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika TIC di lokasi pemukiman adalah 1.0&times;10<sup>6</sup> Bq&middot;s/m³ <sup>131</sup>I, laju napas publik 2.2&times;10<sup>&minus;4</sup> m³/s, dan e<sub>inh</sub> = 7.4&times;10<sup>&minus;9</sup> Sv/Bq, hitung dosis efektif inhalasi (1.63 mSv). Latihan: hitung perbandingan dosis tiroid lokal (w<sub>T</sub> = 0.04) bila sebagian besar energi diserap tiroid.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini protokol keadaan darurat nuklir dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir") dan subbab berikutnya ("Batas keabsahan dan kegagalan model protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis transpor hidrologi sungai dan laut berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil protokol keadaan darurat nuklir sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model protokol keadaan darurat nuklir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian protokol keadaan darurat nuklir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai protokol keadaan darurat nuklir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam protokol keadaan darurat nuklir</li>
-    <li>Pokok kegagalan model protokol keadaan darurat nuklir pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol keadaan darurat nuklir dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — protokol keadaan darurat nuklir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di protokol keadaan darurat nuklir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol keadaan darurat nuklir bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol keadaan darurat nuklir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi protokol keadaan darurat nuklir diambil kasus yang memuat protokol keadaan darurat nuklir, lalu protokol keadaan darurat nuklir dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol keadaan darurat nuklir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol keadaan darurat nuklir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir") dan subbab berikutnya ("Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan protokol keadaan darurat nuklir dengan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian protokol keadaan darurat nuklir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai protokol keadaan darurat nuklir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai protokol keadaan darurat nuklir dalam protokol keadaan darurat nuklir</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah protokol keadaan darurat nuklir, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — protokol keadaan darurat nuklir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam protokol keadaan darurat nuklir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks protokol keadaan darurat nuklir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada protokol keadaan darurat nuklir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang protokol keadaan darurat nuklir yang memuat protokol keadaan darurat nuklir: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta diterapkan pada protokol keadaan darurat nuklir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada protokol keadaan darurat nuklir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada protokol keadaan darurat nuklir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam protokol keadaan darurat nuklir. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model protokol keadaan darurat nuklir") dan subbab berikutnya ("Pertanyaan terbuka terkait protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait protokol keadaan darurat nuklir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 11.A dan 16.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada protokol keadaan darurat nuklir ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan kontribusi deposisi kering/basah (groundshine) yang mendominasi paparan jangka panjang setelah awan berlalu.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait protokol keadaan darurat nuklir</h3></summary>
-
+  <summary><h3>C. Deposisi Kering, Washout Hujan, dan Deplesi Plume</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan protokol keadaan darurat nuklir secara tepat dalam rangkaian protokol keadaan darurat nuklir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok protokol keadaan darurat nuklir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan mengapa hujan saat pelepasan dapat menciptakan titik panas (hotspot) radiasi jauh dari fasilitas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait protokol keadaan darurat nuklir dalam protokol keadaan darurat nuklir</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dimensi hitung terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kecepatan deposisi kering v<sub>d</sub> (tipikal 0.001–0.01 m/s untuk aerosol/uap iodin).</li>
+    <li>Koefisien pencucian basah (washout/scavenging) &Lambda; saat terjadi presipitasi.</li>
+    <li>Pembentukan pola hotspot tidak merata pada peta kontaminasi tanah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: protokol keadaan darurat nuklir dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — protokol keadaan darurat nuklir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam protokol keadaan darurat nuklir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>D<sub>deposisi</sub> [Bq/m²] = v<sub>d</sub> &middot; &int;&chi;(t) dt.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada protokol keadaan darurat nuklir bertumpu pada pakem cabang ini: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal protokol keadaan darurat nuklir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan laju deposisi permukaan untuk gas mulia (<sup>133</sup>Xe, v<sub>d</sub> = 0) versus uap reaktif <sup>131</sup>I dan aerosol <sup>137</sup>Cs. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 13, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi protokol keadaan darurat nuklir diambil kasus yang memuat protokol keadaan darurat nuklir, lalu protokol keadaan darurat nuklir dikerjakan mengikuti pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data protokol keadaan darurat nuklir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga protokol keadaan darurat nuklir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan v<sub>d</sub> = 0.005 m/s dan TIC = 2&times;10<sup>6</sup> Bq&middot;s/m³, hitung deposisi permukaan tanah (10 kBq/m²). Latihan: jelaskan mengapa pelepasan gas mulia xenon/kripton hanya menyumbang cloudshine dan tidak menimbulkan kontaminasi tanah permanen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini protokol keadaan darurat nuklir dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada prinsip fisika; pemetaan meteorologi numerik 3D di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai protokol keadaan darurat nuklir" sebagai bekal masuk; tanpa bekal itu, protokol keadaan darurat nuklir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal protokol keadaan darurat nuklir untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang batas dosis (ICRP)". Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan protokol keadaan darurat nuklir dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 16.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap konsentrasi di permukaan tanah selalu menurun monoton terhadap jarak dari cerobong saat hujan turun.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Konsep Dosis Kolektif (man-Sv) dan Batas Penerapannya</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jumlah dosis individu dalam satu populasi dan mengenali batas etika/statistik penerapannya pada dosis sangat kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi S = &Sigma;<sub>i</sub> E<sub>i</sub> [man-Sv].</li>
+    <li>Kegunaan untuk optimasi ALARA pekerja dan pembandingan opsi desain fasilitas.</li>
+    <li>Peringatan ICRP 103: jangan menghitung angka kematian hipotetis dari dosis mikro-sievert dikalikan jutaan penduduk.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>S = N &middot; E&#x304; [man-Sv].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi rekomendasi resmi ICRP 103 mengenai pemisahan matriks dosis berdasarkan rentang dosis individu dan periode waktu saat menghitung dosis kolektif. Sumber: ICRP (2007, Publication 103, Annals of the ICRP 37(2–4), Bab 5).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung dosis kolektif dari 50 pekerja yang masing-masing menerima 2.5 mSv dalam satu proyek pemeliharaan (0.125 man-Sv). Latihan: jelaskan mengapa 10.000 orang &times; 0.01 mSv secara biologis/statistik tidak boleh diperlakukan identik dengan 1 orang &times; 100 mSv.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan alat prediksi klinis kematian kanker populasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: Subbab 2.C dan 3.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan dosis latar sangat kecil dengan populasi global untuk mengklaim angka korban jiwa pasti.</p>
+  </details>
+  <details>
+  <summary><h3>E. Komunikasi Risiko Radiasi kepada Publik dalam Situasi Darurat</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum kaidah komunikasi sains yang jujur, transparan, dan terukur untuk mencegah kepanikan dan salah informasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan dosis dengan acuan akrab (latar alami ~2.4 mSv/tahun, foto toraks ~0.1 mSv, CT scan ~7 mSv).</li>
+    <li>Menyampaikan ketidakpastian data secara terbuka tanpa meremehkan risiko.</li>
+    <li>Menghindari jargon membingungkan antara Bq, Gy, dan Sv dalam siaran pers darurat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Referensi latar alami global UNSCEAR &asymp; 2.4 mSv/tahun.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun kerangka pesan peringatan darurat satu menit yang berisi tiga informasi inti: apa yang terjadi, di mana lokasinya, dan tindakan apa yang harus segera dilakukan warga. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ubah pernyataan teknis 'terdeteksi 15 &mu;Sv/jam sesaat di titik 5 km' menjadi kalimat komunikasi publik yang akurat dan memberi konteks laju dosis versus dosis tahunan. Latihan: mengapa perbandingan dosis harus tetap disertai peringatan ketidakpastian?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada keterbacaan angka fisika radiasi; manajemen media massa berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 16; mengantar ke pengelolaan limbah radioaktif Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebutkan angka Bq besar dari sampel tanah tanpa menjelaskan konversinya ke dosis efektif mSv yang jauh lebih bermakna bagi kesehatan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Sejarah perkembangan pemahaman tentang batas dosis (ICRP)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar batas dosis (ICRP); Mekanisme batas dosis (ICRP) langkah demi langkah; Bukti, data, dan contoh pendukung batas dosis (ICRP); Penerapan batas dosis (ICRP) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang batas dosis (ICRP) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Keselamatan Pengelolaan Limbah Radioaktif dan Dekontaminasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan limbah radioaktif menurut waktu paruh dan aktivitas, strategi penahanan-isolasi, dan batas pembersihan (clearance level).</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>A. Klasifikasi Limbah Radioaktif IAEA (GSG-1)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Pada akhir subbab, pembaca sanggup membedakan batas dosis (ICRP) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP).</p>
-
+  <p>Memetakan enam kelas limbah dari sangat rendah (VLLW) hingga limbah tingkat tinggi (HLW) yang memancarkan panas peluruhan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Pokok hubungan dasar batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>EW (Exempt Waste), VLLW (Very Low Level), LLW (Low Level), ILW (Intermediate Level), HLW (High Level).</li>
+    <li>Pemisahan limbah berumur pendek (SL, T<sub>1/2</sub> &le; 30 tahun) vs berumur panjang (LL).</li>
+    <li>Perbedaan pengelolaan HLW (isolasi geologis dalam) vs LLW (penyimpanan dekat permukaan).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas dosis (ICRP) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Matriks klasifikasi berdasarkan aktivitas [Bq/g] dan waktu paruh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas dosis (ICRP) bertumpu pada pakem cabang ini: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas dosis (ICRP) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kelompokkan sarung tangan laboratorium terkontaminasi <sup>99m</sup>Tc, resin penukar ion primer reaktor, dan bahan bakar bekas vitrifikasi ke dalam kelas limbah IAEA. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang batas dosis (ICRP) diambil kasus yang memuat batas dosis (ICRP), lalu batas dosis (ICRP) dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas dosis (ICRP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas dosis (ICRP) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tentukan jalur pengelolaan untuk limbah rumah sakit berisi <sup>131</sup>I (delay-and-decay hingga 10 waktu paruh ~80 hari lalu bebas) versus <sup>241</sup>Am (penyimpanan jangka panjang). Latihan: hitung pengurangan aktivitas setelah penyimpanan 10 T<sub>1/2</sub> (faktor 1024).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP). Ruang subbab berikutnya ("Mekanisme batas dosis (ICRP) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rekayasa tambang repositori geologis dalam secara sipil.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas dosis (ICRP) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Ke depan, hasilnya diteruskan ke "Mekanisme batas dosis (ICRP) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang batas dosis (ICRP) dengan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 10.C dan 13.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada batas dosis (ICRP), kekeliruan khas pembaca adalah tertukar antara batas dosis (ICRP) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampur limbah berwaktu paruh pendek dengan limbah berwaktu paruh panjang dalam satu wadah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme batas dosis (ICRP) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konsep Pembebasan (Clearance) dan Pengecualian (Exemption)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan ambang batas aktivitas sangat rendah di mana material tidak lagi memerlukan pengawasan radiologis regulatori.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme batas dosis (ICRP) langkah demi langkah dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); dimensi hitung terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kriteria risiko trivial IAEA: dosis efektif publik kurang dari 10 &mu;Sv/tahun.</li>
+    <li>Perbedaan exemption (sumber masuk kontrol) vs clearance (sumber keluar kontrol).</li>
+    <li>Nilai tipikal clearance untuk <sup>60</sup>Co dan <sup>137</sup>Cs (~0.1–1 Bq/g).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas dosis (ICRP) dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang batas dosis (ICRP), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>D<sub>trivial</sub> &le; 10 &mu;Sv/tahun (0.01 mSv/tahun).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas dosis (ICRP) bertumpu pada pakem cabang ini: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas dosis (ICRP) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan kriteria clearance IAEA GSR Part 3 untuk menilai prosedur pelepasan logam hasil dekomisioning atau limbah medis meluruh. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang batas dosis (ICRP) diambil kasus yang memuat batas dosis (ICRP), lalu batas dosis (ICRP) dikerjakan mengikuti pakem peluruhan alfa menembus penghalang Coulomb (Gamow) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas dosis (ICRP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas dosis (ICRP) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung aktivitas awal maksimum limbah <sup>99m</sup>Tc (T<sub>1/2</sub> = 6 jam) agar meluruh dari 1 MBq menjadi di bawah 1 kBq (10 waktu paruh = 60 jam = 2.5 hari). Latihan: cek bahwa 10 &mu;Sv/tahun adalah 1% dari batas dosis publik tahunan 1 mSv.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar batas dosis (ICRP)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Verifikasi clearance di fasilitas wajib dilengkapi pengukuran spektrometri terkalibrasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang batas dosis (ICRP) dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: Subbab 3.D dan 17.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada batas dosis (ICRP), kekeliruan khas pembaca adalah tertukar antara batas dosis (ICRP) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengencerkan limbah radioaktif pekat secara sengaja hanya untuk turun di bawah batas clearance (dilarang IAEA).</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>C. Tiga Strategi Pengelolaan: Delay-and-Decay, Dilute-and-Disperse, Concentrate-and-Contain</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memilih strategi fisika yang sesuai dengan sifat aktivitas, volume, dan waktu paruh limbah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: peluruhan alfa menembus penghalang Coulomb (Gamow); kerangka kerja terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Delay and decay: untuk radionuklida berumur pendek (jam hingga beberapa minggu).</li>
+    <li>Concentrate and contain: prinsip utama limbah sedang-tinggi (evaporasi, resin, sementasi, vitrifikasi).</li>
+    <li>Dilute and disperse: sangat dibatasi untuk efluen cair/gas sangat rendah di bawah izin pembuangan lingkungan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — batas dosis (ICRP) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang batas dosis (ICRP), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prioritas modern: minimisasi volume limbah dari sumbernya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi pilihan metode pengkondisian limbah cair (presipitasi, evaporasi, imobilisasi dalam matriks semen atau kaca borosilikat). Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 12, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan volume limbah padat yang dihasilkan jika 1.000 L air terkontaminasi <sup>137</sup>Cs diproses melalui kolom resin penukar ion (faktor pengurangan volume ~100 kali) dibandingkan disemen langsung. Latihan: mengapa limbah biologis infeksius yang juga radioaktif memerlukan perlakuan ganda?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme batas dosis (ICRP) langkah demi langkah") dan subbab berikutnya ("Penerapan batas dosis (ICRP) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada prinsip proteksi; detail kimia kaca borosilikat di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme batas dosis (ICRP) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan batas dosis (ICRP) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan batas dosis (ICRP) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan batas dosis (ICRP) pada kasus nyata dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem peluruhan alfa menembus penghalang Coulomb (Gamow) diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung batas dosis (ICRP)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 17.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas dosis (ICRP) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuang limbah cair isotop berumur panjang (misalnya <sup>14</sup>C atau <sup>241</sup>Am) langsung ke saluran pembuangan kota.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>D. Wadah Penyimpanan dan Keselamatan Transportasi IAEA (SSR-6)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas dosis (ICRP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami prinsip perlindungan fisik berlapis pada kemasan transportasi bahan radioaktif (Excepted, Type A, Type B).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Pokok kegagalan model batas dosis (ICRP) pada subbab ini</li>
-    <li>Kerangka: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Indeks Transportasi (TI) = laju dosis maksimum pada jarak 1 m dalam satuan mSv/jam dikali 100.</li>
+    <li>Kategori label putih-I, kuning-II, kuning-III berdasarkan laju dosis permukaan dan TI.</li>
+    <li>Uji ekstrem wadah Type B: jatuh 9 m, tusukan baja, kebakaran 800&deg;C selama 30 menit, perendaman air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas dosis (ICRP) sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>TI = 100 &times; D&#x307;<sub>1m</sub> [mSv/jam]; batas permukaan kemasan umum 2 mSv/jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas dosis (ICRP) diringkas oleh pakem cabang berikut: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas dosis (ICRP) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tentukan label kemasan yang tepat untuk sebuah kontainer sumber radiografi <sup>192</sup>Ir dari nilai laju dosis permukaan dan jarak 1 m. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 12, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas dosis (ICRP) dari awal sampai akhir: rumusan soal, penerapan pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV pada batas dosis (ICRP), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas dosis (ICRP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas dosis (ICRP) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah paket memiliki laju dosis permukaan 0.35 mSv/jam dan laju dosis pada 1 m sebesar 0.018 mSv/jam. Hitung TI = 1.8 dan tentukan kategorinya (Kuning-III karena TI lebih dari 1). Latihan: batas laju dosis permukaan untuk paket Putih-I adalah 5 &mu;Sv/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP). Ruang subbab sebelumnya ("Penerapan batas dosis (ICRP) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memperkenalkan konsep dasar; perizinan pengiriman lintas negara mengacu pada SSR-6 terkini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan batas dosis (ICRP) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas dosis (ICRP) sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 4.D dan 7.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengangkut sumber kategori tinggi dalam kotak kardus biasa atau wadah timbal tanpa uji ketahanan benturan dan panas.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait batas dosis (ICRP)</h3></summary>
-
+  <summary><h3>E. Skenario Penyimpanan Kering Bahan Bakar Bekas (Dry Cask Storage)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas dosis (ICRP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan prinsip pendinginan pasif dan perisai ganda beton–baja pada wadah bahan bakar bekas setelah keluar dari kolam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait batas dosis (ICRP) dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemindahan setelah panas peluruhan turun cukup rendah (~5–10 tahun pendinginan kolam).</li>
+    <li>Penahanan inert helium di dalam tabung baja las rapat.</li>
+    <li>Pelindung luar beton bertulang untuk atenuasi gamma dan neutron (fisi spontan aktinida minor).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Istilah penyusunnya — batas dosis (ICRP) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pendinginan konveksi udara alami pasif tanpa listrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Analisis mengapa wadah penyimpanan kering modern tahan terhadap gempa, banjir, dan kehilangan daya listrik total. Sumber: Lamarsh, J. R., &amp; Baratta, A. J. (2001, Introduction to Nuclear Engineering, Prentice Hall, Bab 10, ISBN 0-201-82498-1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Perkirakan laju dosis permukaan luar cask penyimpanan kering menggunakan fungsi konduksi panas dan atenuasi dinding beton 60 cm. Latihan: mengapa atmosfer dalam dry cask diisi gas mulia helium alih-alih udara biasa?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model batas dosis (ICRP)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup Bab 17; mengantar ke budaya keselamatan dan sintesis Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang batas dosis (ICRP)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 7.A, 7.B, dan 13.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memindahkan bahan bakar bekas terlalu dini dari kolam air ke dry cask sebelum panas peluruhan meluruh.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang batas dosis (ICRP)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas dosis (ICRP) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang batas dosis (ICRP). Pada akhir subbab, pembaca sanggup membedakan batas dosis (ICRP) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang batas dosis (ICRP) dalam sejarah perkembangan pemahaman tentang batas dosis (ICRP)</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas dosis (ICRP), dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (batas dosis (ICRP)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang batas dosis (ICRP) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas dosis (ICRP).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas dosis (ICRP), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang batas dosis (ICRP) yang memuat batas dosis (ICRP): diketahui dan ditanyakan ditulis lebih dulu, pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 diterapkan pada batas dosis (ICRP) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas dosis (ICRP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas dosis (ICRP), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang batas dosis (ICRP) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait batas dosis (ICRP)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait batas dosis (ICRP)" sebagai bekal masuk; tanpa bekal itu, batas dosis (ICRP) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang batas dosis (ICRP) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada ALARA". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Besaran dan hubungan kunci pada ALARA</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui besaran penentu dan hubungan dasar ALARA; Mekanisme ALARA langkah demi langkah; Salah tafsir yang lazim mengenai ALARA; Teknik pengukuran yang terkait dengan ALARA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada ALARA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Budaya Keselamatan, Sistem Manajemen, dan Sintesis Program Proteksi</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini memadukan faktor manusia, kepemimpinan budaya keselamatan, audit kepatuhan regulatori, dan peta sintesis menyeluruh Buku 23.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ALARA</h3></summary>
-
+  <summary><h3>A. Budaya Keselamatan Nuklir (Safety Culture) dan Faktor Manusia</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian besaran dan hubungan kunci pada ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan prinsip INSAG-4/IAEA mengenai sikap kritis (questioning attitude), akuntabilitas, dan pembelajaran dari nyaris celaka (near-miss).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada ALARA</li>
-    <li>Pokok hubungan dasar ALARA pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tiga pilar budaya keselamatan: komitmen manajemen puncak, sikap waspada individu, pelaporan terbuka tanpa hukuman.</li>
+    <li>Bahaya normalisasi penyimpangan (normalization of deviance).</li>
+    <li>Penerapan prinsip human factors dalam desain ruang kendali dan prosedur.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Unsur istilah yang menyusunnya (ALARA) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada ALARA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Just culture: belajar dari kesalahan manusia, menindak pelanggaran sengaja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi studi pola kegagalan organisasi (seperti pembiaran alarm berbunyi berulang tanpa perbaikan) menggunakan kerangka budaya keselamatan IAEA. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Identifikasi tiga tindakan praktis yang dapat diambil pimpinan fasilitas untuk mendorong pekerja segera melaporkan kejadian near-miss tumpahan kecil. Latihan: jelaskan perbedaan antara human error tidak sengaja dan pelanggaran prosedur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada ALARA. Ruang subbab berikutnya ("Mekanisme ALARA langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas psikologi organisasi industri secara teoritis luas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ALARA meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada ALARA. Ke depan, hasilnya diteruskan ke "Mekanisme ALARA langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ALARA dengan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: seluruh bab sebelumnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ALARA, kekeliruan khas pembaca adalah tertukar antara ALARA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalahkan operator lapangan semata setelah insiden tanpa memperbaiki cacat sistemik prosedur atau desain.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme ALARA langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Peran dan Kewenangan Petugas Proteksi Radiasi (RSO / PPR)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian besaran dan hubungan kunci pada ALARA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ALARA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mendefinisikan tanggung jawab teknis, independensi jalur pelaporan, dan kompetensi wajib RSO di fasilitas nuklir dan medis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme ALARA langkah demi langkah dalam besaran dan hubungan kunci pada ALARA</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pemantauan dosis pekerja, kalibrasi alat, pengendalian akses, pencatatan limbah, kesiapsiagaan darurat.</li>
+    <li>Syarat akses pelaporan langsung ke pimpinan tertinggi organisasi (independen dari tekanan produksi).</li>
+    <li>Pemeliharaan rekaman dosis legal (umumnya minimal 30 tahun setelah berhenti bekerja).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Independensi keselamatan terhadap target produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun struktur bagan organisasi minimal fasilitas radiasi industri agar RSO tidak berada di bawah tekanan manajer jadwal produksi. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebutkan 5 catatan wajib dalam buku log proteksi radiasi tahunan sebuah fasilitas sumber terbungkus Kategori 2. Latihan: mengapa arsip dosis pekerja harus disimpan puluhan tahun?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada ALARA. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ALARA") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Persyaratan sertifikasi individu berbeda antar-negara (mis. BAPETEN di Indonesia, NRC di AS).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: Subbab 3.D dan 9.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ALARA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada ALARA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menempatkan fungsi RSO di bawah manajer produksi tanpa wewenang stop-work.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ALARA</h3></summary>
-
+  <summary><h3>C. Inspeksi, Audit Internal, dan Tinjauan Keselamatan Berkala (PSR)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian besaran dan hubungan kunci pada ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan mekanisme verifikasi independen untuk memastikan program proteksi tetap efektif dan mutakhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ALARA dalam besaran dan hubungan kunci pada ALARA</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Audit kepatuhan rutin (bulanan/tahunan) vs Periodic Safety Review (setiap ~10 tahun untuk PLTN).</li>
+    <li>Verifikasi kalibrasi instrumen, keabsahan RWP, uji fungsi interlock, dan simulasi tanggap darurat.</li>
+    <li>Pemantauan indikator kinerja keselamatan (dosis kolektif rata-rata, kejadian kontaminasi).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Siklus perbaikan berkelanjutan (Plan–Do–Check–Act).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rancang daftar periksa 8 butir audit internal untuk ruang radiografi/iradiasi sumber gamma terbungkus. Sumber: Cember, H., &amp; Johnson, T. E. (2008, Introduction to Health Physics, McGraw-Hill, Bab 10, ISBN 978-0-07-142308-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tentukan tren indikator keselamatan jika dosis kolektif tahunan naik dari 0.8 man-Sv menjadi 1.4 man-Sv sementara jam kerja pemeliharaan tetap sama. Latihan: identifikasi akar penyebab potensial yang harus diinvestigasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ALARA langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur audit keuangan maupun keamanan siber fasilitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ALARA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 18.A dan 18.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ALARA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjalankan latihan tanggap darurat hanya sebagai formalitas dokumen tanpa simulasi lapangan nyata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan ALARA</h3></summary>
-
+  <summary><h3>D. Perbedaan Proteksi Reaktor Fisi vs Reaktor Fusi (Perspektif Keselamatan)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian besaran dan hubungan kunci pada ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan profil bahaya keselamatan radiologis antara instalasi fisi (uranium) dan fusi (deuterium–tritium).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ALARA dalam besaran dan hubungan kunci pada ALARA</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Fusi tidak memiliki reaksi berantai runaway maupun produk fisi berumur panjang aktinida.</li>
+    <li>Bahaya radiologis utama fusi: inventaris tritium (<sup>3</sup>H, beta lemah) dan aktivasi struktur oleh neutron 14.1 MeV.</li>
+    <li>Kebutuhan perisai beton–baja lebih tebal untuk neutron fusi dibandingkan neutron fisi (~2 MeV).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Istilah penyusunnya — ALARA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ALARA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fisi: produk fisi + aktinida + panas peluruhan tinggi vs Fusi: <sup>3</sup>H + neutron 14.1 MeV.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan risiko kontaminasi internal (<sup>131</sup>I/<sup>137</sup>Cs/<sup>239</sup>Pu vs <sup>3</sup>H/HTO) dan sumber energi pasca-shutdown antara fisi dan fusi. Sumber: Krane, K. S. (1988, Introductory Nuclear Physics, Wiley, Bab 14, ISBN 978-0-471-80553-3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Evaluasi perbedaan bahaya antara pelepasan 1 GBq gas tritium HT versus 1 GBq uap air tritium HTO (HTO sekitar 10.000 kali lebih berbahaya secara dosis karena absorpsi tubuh!). Latihan: mengapa fusi tetap memerlukan gedung pengungkung dan izin keselamatan radiasi?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ALARA") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada aspek keselamatan radiologi; rekayasa magnet superkonduktor tokamak berada di buku lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem hukum peluruhan eksponensial; aktivitas dalam becquerel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: Subbab 6.D dan 11.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ALARA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (U-235 + neutron termal melepas 200 MeV dan 2-3 neutron); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengklaim reaktor fusi D-T sepenuhnya bebas radioaktivitas dan tidak memerlukan proteksi radiasi maupun manajemen limbah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ALARA</h3></summary>
-
+  <summary><h3>E. Sintesis Akhir: Integrasi Desain Keselamatan dan Peta ke Buku 24</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian besaran dan hubungan kunci pada ALARA. Pada akhir subbab, pembaca sanggup membedakan ALARA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada ALARA.</p>
-
+  <p>Menyatukan seluruh prinsip Buku 23 dalam satu alur kerja rekayasa keselamatan nuklir dan menegaskan jembatan ke aplikasi non-energi di Buku 24.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ALARA dalam besaran dan hubungan kunci pada ALARA</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Alur kerja terpadu: Identifikasi sumber &rarr; Dosimetri &rarr; Standar ICRP/ALARA &rarr; Perisai &amp; Penahanan &rarr; Pemantauan &rarr; Tanggap Darurat &amp; Limbah.</li>
+    <li>Peta kepatuhan batas cakupan (tidak mengulang kronologi rinci Chernobyl).</li>
+    <li>Pratinjau ke Buku 24 (Aplikasi Non-Energi: Isotop Medis dan Iradiasi).</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Unsur istilah yang menyusunnya (ALARA) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada ALARA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>8 pilar kompetensi: Dosimetri, Efek Biologis, ALARA, Perisai, Instrumentasi, Internal/Eksternal, Defense-in-Depth, Darurat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan studi kasus desain mini terintegrasi: hitung batas dosis, pilih ketebalan perisai dua lapis, rancang zonasi area, tentukan instrumen pemantau, dan tulis prosedur limbah untuk sumber industri 100 GBq <sup>60</sup>Co. Sumber: IAEA (2014, Safety Standards Series No. GSR Part 3, ISBN 978-92-0-135310-8).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Verifikasi konsistensi seluruh angka standar kunci ICRP 103 (pekerja 20 mSv/th rata-rata 5 th, publik 1 mSv/th, lensa mata 20 mSv/th, kulit 500 mSv/th). Latihan: susun satu halaman ringkasan checklist keselamatan untuk fasilitas baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada ALARA. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup seluruh Blueprint Buku 23; tidak menambah topik di luar cakupan keselamatan nuklir dan proteksi radiasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada ALARA untuk dipakai pada bab berikutnya, "Mekanisme di balik ALARA". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
+  <p>Merangkum Bab 1–17 dan mengantar ke Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap keselamatan nuklir hanya soal ketebalan beton sambil mengabaikan faktor manusia dan kesiapsiagaan darurat.</p>
   </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Mekanisme di balik ALARA</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian ALARA dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ALARA; Bukti, data, dan contoh pendukung ALARA; Penerapan ALARA pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik ALARA sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian ALARA dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian mekanisme di balik ALARA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ALARA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ALARA dalam mekanisme di balik ALARA</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik ALARA. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ALARA meletakkan bekal bagi seluruh rangkaian mekanisme di balik ALARA. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik ALARA dengan pakem peluruhan alfa menembus penghalang Coulomb (Gamow); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ALARA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian mekanisme di balik ALARA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ALARA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik ALARA</li>
-    <li>Pokok hubungan dasar ALARA pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dimensi hitung terkait: peluruhan alfa menembus penghalang Coulomb (Gamow)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ALARA dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ALARA bertumpu pada pakem cabang ini: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ALARA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik ALARA diambil kasus yang memuat ALARA, lalu ALARA dikerjakan mengikuti pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ALARA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ALARA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ALARA dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ALARA dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan mekanisme di balik ALARA dengan pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ALARA, kekeliruan khas pembaca adalah tertukar antara ALARA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ALARA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian mekanisme di balik ALARA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ALARA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik ALARA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ALARA pada subbab ini</li>
-    <li>Kerangka: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: hukum peluruhan eksponensial; aktivitas dalam becquerel. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ALARA") dan subbab berikutnya ("Penerapan ALARA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ALARA pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan ALARA pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian mekanisme di balik ALARA. Pada akhir subbab, pembaca sanggup membedakan ALARA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik ALARA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ALARA pada kasus nyata dalam mekanisme di balik ALARA</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ALARA sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ALARA diringkas oleh pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ALARA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ALARA dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada ALARA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ALARA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ALARA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ALARA") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ALARA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ALARA" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ALARA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ALARA sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ALARA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik ALARA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ALARA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ALARA secara tepat dalam rangkaian mekanisme di balik ALARA. Pada akhir subbab, pembaca sanggup membedakan ALARA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik ALARA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ALARA dalam mekanisme di balik ALARA</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; kerangka kerja terkait: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ALARA, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Pembaca dikenalkan pada kosakata pokoknya — ALARA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik ALARA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ALARA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ALARA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik ALARA yang memuat ALARA: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan diterapkan pada ALARA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ALARA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ALARA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik ALARA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan ALARA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ALARA pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ALARA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik ALARA untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada perisai beton/air". Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Besaran dan hubungan kunci pada perisai beton/air</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian perisai beton/air dan kedudukannya dalam bab ini; Mekanisme perisai beton/air langkah demi langkah; Bukti, data, dan contoh pendukung perisai beton/air; Penerapan perisai beton/air pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada perisai beton/air sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian perisai beton/air dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perisai beton/air dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perisai beton/air. Ruang subbab berikutnya ("Mekanisme perisai beton/air langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perisai beton/air meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada perisai beton/air. Ke depan, hasilnya diteruskan ke "Mekanisme perisai beton/air langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme perisai beton/air langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perisai beton/air — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perisai beton/air langkah demi langkah dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; dimensi hitung terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perisai beton/air. Ruang subbab sebelumnya ("Pengertian perisai beton/air dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perisai beton/air dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perisai beton/air rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada perisai beton/air. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perisai beton/air.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perisai beton/air pada subbab ini</li>
-    <li>Kerangka: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem peluruhan alfa menembus penghalang Coulomb (Gamow) pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada perisai beton/air. Ruang subbab sebelumnya ("Mekanisme perisai beton/air langkah demi langkah") dan subbab berikutnya ("Penerapan perisai beton/air pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perisai beton/air langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perisai beton/air pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan perisai beton/air pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perisai beton/air.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perisai beton/air pada kasus nyata dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Kerangka: matriks PMNS: sudut surya, atmosfer, dan fase CP delta; dimensi hitung terkait: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perisai beton/air, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Unsur istilah yang menyusunnya (perisai beton/air) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perisai beton/air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perisai beton/air.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perisai beton/air, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada perisai beton/air yang memuat perisai beton/air: diketahui dan ditanyakan ditulis lebih dulu, pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam diterapkan pada perisai beton/air baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perisai beton/air diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perisai beton/air, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perisai beton/air") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perisai beton/air ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perisai beton/air tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Pokok kegagalan model perisai beton/air pada subbab ini</li>
-    <li>Kerangka: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan; kerangka kerja terkait: hukum peluruhan eksponensial; aktivitas dalam becquerel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem U-235 + neutron termal melepas 200 MeV dan 2-3 neutron pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan perisai beton/air pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perisai beton/air pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Pada akhir subbab, pembaca sanggup membedakan perisai beton/air dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perisai beton/air.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perisai beton/air dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; kerangka kerja terkait: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Pembaca dikenalkan pada kosakata pokoknya — perisai beton/air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perisai beton/air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perisai beton/air. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perisai beton/air") dan subbab berikutnya ("Sintesis sementara mengenai perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perisai beton/air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem peluruhan alfa menembus penghalang Coulomb (Gamow); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai perisai beton/air</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perisai beton/air secara tepat dalam rangkaian besaran dan hubungan kunci pada perisai beton/air. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perisai beton/air dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perisai beton/air dalam besaran dan hubungan kunci pada perisai beton/air</li>
-    <li>Kerangka: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam; kerangka kerja terkait: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perisai beton/air sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu. Istilah penyusunnya — perisai beton/air — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada perisai beton/air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perisai beton/air diringkas oleh pakem cabang berikut: IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perisai beton/air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perisai beton/air dari awal sampai akhir: rumusan soal, penerapan pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T pada perisai beton/air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perisai beton/air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perisai beton/air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perisai beton/air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perisai beton/air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perisai beton/air" sebagai bekal masuk; tanpa bekal itu, perisai beton/air kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada perisai beton/air untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi". Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perisai beton/air sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keselamatan Nuklir dan Proteksi Radiasi" (Bidang Fisika, cabang Fisika Nuklir dan Partikel, kelompok Energi Nuklir: Fisi dan Fusi). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV; kerangka kerja terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: fusi D-T melepas 17,6 MeV: alfa 3,5 dan neutron 14,1 MeV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi dengan pakem C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: hukum peluruhan eksponensial; aktivitas dalam becquerel; dimensi hitung terkait: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit; dimensi hitung terkait: NIF Desember 2022: 2,05 MJ laser menjadi 3,15 MJ fusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Nuklir dan Partikel, pokok ini bertumpu pada pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; kerangka kerja terkait: matriks PMNS: sudut surya, atmosfer, dan fase CP delta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: hukum peluruhan eksponensial; aktivitas dalam becquerel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem energi ikat per nukleon memuncak ±8,8 MeV pada Fe-56; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ITER: 500 MW fusi dari 50 MW pemanas, Q&gt;=10, B 5,3 T; dimensi hitung terkait: formula Bethe-Weizsacker: volume, permukaan, Coulomb, asimetri, pasangan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Nuklir dan Partikel — Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: C-14 waktu paruh 5730 tahun menanggalkan hingga ±50 ribu tahun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem bilangan ajaib 2, 8, 20, 28, 50, 82, 126 dari model kulit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Nuklir dan Partikel, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi dengan pakem Pauli 1930 mempostulatkan neutrino dari spektrum beta kontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: U-235 + neutron termal melepas 200 MeV dan 2-3 neutron; kerangka kerja terkait: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Nuklir dan Partikel: Tc-99m dipakai ±80% kedokteran nuklir; induk Mo-99 66 jam. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: matriks PMNS: sudut surya, atmosfer, dan fase CP delta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem IceCube: 1 km kubik es, 5.160 DOM di 1450-2450 m pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: keselamatan Nuklir dan Proteksi Radiasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Energi Nuklir: Fisi dan Fusi. Kedudukan subbab ini pada cabang Fisika Nuklir dan Partikel ditopang oleh pakem hukum peluruhan eksponensial; aktivitas dalam becquerel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
