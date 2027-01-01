@@ -106,7 +106,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Klasifikasikan skala waktu fisik sumber; (2) tentukan jendela pencarian koinsidensi Delta t; (3) hitung pengurangan ekspektasi background.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk pencarian neutrino koinsiden dengan short GRB berdurasi 1 detik, jendela +-500 s menekan background atmosfer lebih dari 10^5 kali dibanding pencarian kontinu satu tahun. Latihan: Mengapa blazar flare memerlukan jendela waktu berhari-hari hingga berbulan-bulan? Jawaban: Karena aktivitas jet AGN berfluktuasi lambat pada skala minggu-bulan.</p>
+  <p>Contoh: Untuk pencarian neutrino koinsiden dengan short GRB berdurasi 1 detik, jendela +-500 s menekan background atmosfer lebih dari 3 x 10^4 kali dibanding pencarian kontinu satu tahun. Latihan: Mengapa blazar flare memerlukan jendela waktu berhari-hari hingga berbulan-bulan? Jawaban: Karena aktivitas jet AGN berfluktuasi lambat pada skala minggu-bulan.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail pencarian stacking GRB dikaji pada Bab 8.B.</p>
   <h4>Keterkaitan</h4>
@@ -677,7 +677,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Ambil daftar pemicu GW dan neutrino di bawah ambang tunggal; (2) cocokkan dalam jendela +-500 s; (3) hitung statistik gabungan dan FAR bersama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua sinyal sub-ambang yang masing-masing muncul sekali per hari, jika cocok dalam jendela 100 s dan area tumpang tindih 1% langit, memiliki laju kebetulan gabungan hanya ~1 per 2.700 tahun! Latihan: Mengapa pencarian gabungan membutuhkan stempel waktu GPS presisi? Jawaban: Agar jendela +-500 s tidak bergeser oleh perbedaan jam lokal.</p>
+  <p>Contoh: Dua sinyal sub-ambang yang masing-masing muncul sekali per hari, jika cocok dalam jendela 100 s dan area tumpang tindih 1% langit, memiliki laju kebetulan gabungan hanya ~1 per 237 tahun! Latihan: Mengapa pencarian gabungan membutuhkan stempel waktu GPS presisi? Jawaban: Agar jendela +-500 s tidak bergeser oleh perbedaan jam lokal.</p>
   <h4>Batas Cakupan</h4>
   <p>Metode Low-Latency Alert LLAMA dibahas pada Bab 7.</p>
   <h4>Keterkaitan</h4>
