@@ -299,7 +299,7 @@
   <h4>Poin bahasan</h4><p>Plot $\ln(C_V T^2)$ terhadap $1/T$ untuk menguji peluruhan eksponensial; plot $\ln C_V$ terhadap $\ln T$ yang mengungkap kemiringan $3$ pada isolator (Debye, 1912).</p>
   <h4>Definisi &amp; notasi</h4><p>Kemiringan log–log $p = d(\ln C_V)/d(\ln T)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk hukum pangkat $C_V \propto T^p$, grafik log–log berupa garis lurus bergradien $p$; model Einstein menghasilkan gradien yang terus membesar $\Theta_E/T - 2$ saat $T \to 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada KCl atau Ag di suhu $10\,\mathrm{K}$, gradien terukur mendekati $3$, bukan eksponensial curam seperti yang diprediksi Einstein. Latihan: Tunjukkan bahwa untuk $C_V = A T^2 e^{-\Theta_E/T}$, $\ln(C_V T^2)$ linier terhadap $1/T$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada KCl atau Ag di suhu $10\,\mathrm{K}$, gradien terukur mendekati $3$, bukan eksponensial curam seperti yang diprediksi Einstein. Perhitungan cepat: pada $T = \Theta_D = 428\,\mathrm{K}$ (Al), $C_V/3R \approx 0{,}952$ sehingga $C_V \approx 23{,}74\,\mathrm{J\,mol^{-1}\,K^{-1}}$. Latihan: Tunjukkan bahwa untuk $C_V = A T^2 e^{-\Theta_E/T}$, $\ln(C_V T^2)$ linier terhadap $1/T$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyimpangan pada suhu sangat rendah akibat cacat atau elektron.</p>
   <h4>Keterkaitan</h4><p>Menguatkan motivasi peralihan dari Bab 4 ke Bab 6–8.</p>
   <h4>Kesalahan umum</h4><p>Menilai kecocokan model hanya dari deviasi absolut kecil di suhu rendah alih-alih deviasi relatif.</p>
@@ -351,7 +351,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan jumlah parameter bebas, perilaku $T \to 0$, perilaku $T \gg \Theta$, dan kemampuan merepresentasikan puncak optik (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>Galat relatif $\delta C = (C_{\text{model}} - C_{\text{eksp}})/C_{\text{eksp}}$, suhu karakteristik efektif.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan kriteria $\chi^2$ tereduksi dan inspeksi residual di tiga rezim: $T < \Theta_D/10$, $\Theta_D/10 \le T \le \Theta_D$, dan $T > \Theta_D$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tembaga ($T = 100\,\mathrm{K}$), prediksi Debye ($14,77$) jauh lebih akurat dibanding Einstein ($15,76\,\mathrm{J\,mol^{-1}\,K^{-1}}$) terhadap nilai eksperimen $\approx 16{,}0\,\mathrm{J\,mol^{-1}\,K^{-1}}$. Latihan: Rancang tabel keputusan pemilihan model untuk (a) argon padat $T=5\,\mathrm{K}$, (b) NaCl $T=300\,\mathrm{K}$, dan (c) skutterudite.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada tembaga ($T = 20\,\mathrm{K}$, $\Theta_D = 343\,\mathrm{K}$, $\Theta_E = 267\,\mathrm{K}$), prediksi Debye ($0.385\,\mathrm{J\,mol^{-1}\,K^{-1}}$) jauh lebih dekat terhadap data eksperimen tembaga ($\approx 0{,}47\,\mathrm{J\,mol^{-1}\,K^{-1}}$) dibanding prediksi Einstein ($0.007\,\mathrm{J\,mol^{-1}\,K^{-1}}$) yang meleset satu orde besaran akibat peluruhan eksponensial. Latihan: Rancang tabel keputusan pemilihan model untuk (a) argon padat $T=5\,\mathrm{K}$, (b) NaCl $T=300\,\mathrm{K}$, dan (c) skutterudite.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan perhitungan DFPT penuh untuk desain material presisi tinggi.</p>
   <h4>Keterkaitan</h4><p>Menjadi panduan evaluasi sebelum memasuki konstruksi teknis Bab 6–8.</p>
   <h4>Kesalahan umum</h4><p>Menilai kedua model hanya dari nilai batas suhu tinggi karena keduanya sama-sama memberi $3R$.</p>
@@ -618,7 +618,7 @@
   <h4>Poin bahasan</h4><p>Bukti historis bahwa saat $T \to 0$, $\Theta_D^{\text{cal}} \to \Theta_D^{\text{el}}$ dalam batas galat eksperimen $\pm 1\,\%$ (contoh Cu, Al, KCl, NaCl); deteksi kontribusi non-kisi tersembunyi bila keduanya berbeda jauh (Ashcroft &amp; Mermin, 1976).</p>
   <h4>Definisi &amp; notasi</h4><p>$\Theta_D^{\text{cal}}$ dari kalorimetri, $\Theta_D^{\text{el}}$ dari konstanta elastik ultrasonik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih persentase $\delta = \frac{|\Theta_D^{\text{cal}} - \Theta_D^{\text{el}}|}{\Theta_D^{\text{el}}} \times 100\,\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk tembaga pada $T \to 0$, baik pengukuran kalorimetri maupun elastik konvergen ke $\Theta_D \approx 343\text{–}345\,\mathrm{K}$ (selisih $<1\,\%$). Latihan: Jika suatu isolator memberikan $\Theta_D^{\text{cal}} = 180\,\mathrm{K}$ namun $\Theta_D^{\text{el}} = 240\,\mathrm{K}$, sebutkan dua penyebab fisik yang mungkin (mis. anomali Schottky atau modus lokal rendah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk tembaga pada $T \to 0$, baik pengukuran kalorimetri maupun elastik konvergen ke $\Theta_D \approx 343\text{–}345\,\mathrm{K}$ (selisih $<1\,\%$). Perhitungan cepat: untuk perak (Ag, $\Theta_D = 225\,\mathrm{K}$), $\beta = 1943{,}76/225^3 = 0{,}171\,\mathrm{mJ\,mol^{-1}\,K^{-4}}$; pada $T = 4\,\mathrm{K}$, $C_L = 10{,}9\,\mathrm{mJ\,mol^{-1}\,K^{-1}}$. Latihan: Jika suatu isolator memberikan $\Theta_D^{\text{cal}} = 180\,\mathrm{K}$ namun $\Theta_D^{\text{el}} = 240\,\mathrm{K}$, sebutkan dua penyebab fisik yang mungkin (mis. anomali Schottky atau modus lokal rendah).</p>
   <h4>Batas Cakupan</h4><p>Metode pengukuran ultrasonik dibahas ringkas di Bab 17.</p>
   <h4>Keterkaitan</h4><p>Merupakan salah satu konfirmasi paling meyakinkan bagi teori Debye (1912).</p>
   <h4>Kesalahan umum</h4><p>Membandingkan $\Theta_D^{\text{el}}$ yang diukur pada $300\,\mathrm{K}$ dengan $\Theta_D^{\text{cal}}$ di $4\,\mathrm{K}$ tanpa koreksi pengerasan modulus.</p>
@@ -631,7 +631,7 @@
   <h4>Poin bahasan</h4><p>Penyimpangan universal gelas silika ($\mathrm{SiO_2}$) di sekitar $5\text{–}15\,\mathrm{K}$; tambahan kontribusi kuasi-linier $C_V \propto T$ di bawah $1\,\mathrm{K}$ akibat sistem dua-tingkat (TLS) (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio kelebihan $(C_V - C_V^D)/T^3$, suhu puncak boson $T_{\text{peak}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot $C_V/T^3$ terhadap $\ln T$ menonjolkan puncak boson dengan jelas dibanding plot $C_V$ linier.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada silika amorf $\mathrm{SiO_2}$ di suhu $\sim 10\,\mathrm{K}$, nilai $C_V/T^3$ mencapai beberapa kali lipat nilai yang diprediksi dari kecepatan bunyi (Tari, 2003). Latihan: Bandingkan bentuk plot $C_V/T^3$ kristal kuarsa dengan kaca silika.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada silika amorf $\mathrm{SiO_2}$ di suhu $\sim 10\,\mathrm{K}$, nilai $C_V/T^3$ mencapai beberapa kali lipat nilai yang diprediksi dari kecepatan bunyi (Tari, 2003). Perhitungan cepat: untuk $\mathrm{MgO}$ ($\Theta_D = 946\,\mathrm{K}$), deviasi dari $T^3$ di $T = 30\,\mathrm{K}$ ($\Theta_D/31{,}5$) kurang dari $1\,\%$. Latihan: Bandingkan bentuk plot $C_V/T^3$ kristal kuarsa dengan kaca silika.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan model teoretis sistem dua-tingkat amorf dibatasi pada pengantar konseptual.</p>
   <h4>Keterkaitan</h4><p>Memberi peringatan batas cakupan saat menganalisis sampel non-kristalin.</p>
   <h4>Kesalahan umum</h4><p>Menghitung $\Theta_D$ kaca dari kemiringan $C_V/T$ tanpa menyadari keberadaan kontribusi linier TLS.</p>
@@ -688,7 +688,7 @@
   <h4>Poin bahasan</h4><p>Pengaruh pembobotan galat tak seragam (heteroskedastisitas); uji penambahan suku $\beta_5 T^4$; diagnosis kelengkungan ke atas maupun ke bawah pada grafik $C/T$ vs $T^2$ (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>Model kuadratik dalam $T^2$: $C/T = \gamma + \beta T^2 + \beta_5 T^4$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah $\gamma$ berubah $>2\,\%$ saat batas atas rentang suhu diturunkan dari $10\,\mathrm{K}$ ke $5\,\mathrm{K}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika terdapat kenaikan tiba-tiba $C/T$ saat $T^2 \to 0$, regresi linier naif pada $2\text{–}10\,\mathrm{K}$ akan melebih-lebihkan $\gamma$ dan meremehkan $\beta$. Latihan: Jelaskan strategi pemilihan rentang suhu optimal memakai analisis residual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika terdapat kenaikan tiba-tiba $C/T$ saat $T^2 \to 0$, regresi linier naif pada $2\text{–}10\,\mathrm{K}$ akan melebih-lebihkan $\gamma$ dan meremehkan $\beta$. Perhitungan cepat: untuk elektron dengan $E_F = 7{,}0\,\mathrm{eV}$ ($T_F = 81\,200\,\mathrm{K}$), $\gamma_{\text{fe}} = 0{,}506\,\mathrm{mJ\,mol^{-1}\,K^{-2}}$ sehingga pada $T = 1\,\mathrm{K}$, $C_e = 0{,}506\,\mathrm{mJ\,mol^{-1}\,K^{-1}}$. Latihan: Jelaskan strategi pemilihan rentang suhu optimal memakai analisis residual.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan algoritma MCMC Bayesian.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori ekspansi $T^5$ (Bab 9.B) dengan praktik olah data laboratorium (Bab 17).</p>
   <h4>Kesalahan umum</h4><p>Menjalankan regresi kuadrat terkecil tanpa bobot ketika ketidakpastian relatif $\delta C/C$ konstan.</p>
@@ -701,7 +701,7 @@
   <h4>Poin bahasan</h4><p>Rumus $C_{\text{tot}} = A T^{-2} + \gamma T + \beta T^3$; asal-usul fisika pemisahan Zeeman/hiperhalus; contoh pada Cu dan logam tanah jarang (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$A$ koefisien ekor Schottky suhu tinggi ($\mathrm{J\,K\,mol^{-1}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada batas $k_B T \gg \Delta$ (celah energi tingkat terendah), berlaku $C_{\text{Sch}} \propto (\Delta/k_B T)^2$, sehingga $C T^2 \approx A + \gamma T^3 + \beta T^5$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Plot $C T^2$ terhadap $T^3$ membantu menentukan $A$ langsung dari intersep sebelum mengurangkannya dari data. Latihan: Tunjukkan secara matematis bahwa fungsi Schottky dua-level memiliki ekor $T^{-2}$ saat $T \to \infty$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Plot $C T^2$ terhadap $T^3$ membantu menentukan $A$ langsung dari intersep sebelum mengurangkannya dari data. Perhitungan cepat: dengan $A = 0{,}02\,\mathrm{mJ\,K\,mol^{-1}}$, $C_{\text{Sch}}(0{,}2\,\mathrm{K}) = 0{,}500\,\mathrm{mJ\,mol^{-1}\,K^{-1}}$ dan $C_{\text{Sch}}(0{,}5\,\mathrm{K}) = 0{,}080\,\mathrm{mJ\,mol^{-1}\,K^{-1}}$, jauh melampaui $\gamma T$ pada $T < 0{,}5\,\mathrm{K}$. Latihan: Tunjukkan secara matematis bahwa fungsi Schottky dua-level memiliki ekor $T^{-2}$ saat $T \to \infty$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas dinamika relaksasi spin–kisi.</p>
   <h4>Keterkaitan</h4><p>Melengkapi identifikasi anomali pada Bab 15 dan 18.</p>
   <h4>Kesalahan umum</h4><p>Membuang titik data $T < 1\,\mathrm{K}$ secara sembarangan tanpa memodelkan kemungkinan adanya ekor Schottky.</p>
@@ -841,7 +841,7 @@
   <h4>Poin bahasan</h4><p>Kuantisasi vektor gelombang keliling menghasilkan sub-pita 1D; hukum linier $T$ pada suhu rendah; pelengkungan ke atas saat sub-pita optik pertama mulai aktif (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$d_t$ diameter nanotube (nm), $\Delta E_{\text{sub}}$ celah energi sub-pita melingkar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Di bawah $k_B T \ll \Delta E_{\text{sub}}$, hanya 4 cabang akustik dasar (1 LA, 1 TW, 2 flex) yang aktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Berkas (bundle) SWCNT memperlihatkan peralihan $T^3$ (antar-tabung) menuju $T^1$ di atas beberapa Kelvin ketika interaksi van der Waals antar-tabung teratasi. Latihan: Hitung perkiraan energi sub-pita pertama untuk $d_t = 1{,}4\,\mathrm{nm}$ dan $v_s = 20\,\mathrm{km\,s^{-1}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Berkas (bundle) SWCNT memperlihatkan peralihan $T^3$ (antar-tabung) menuju $T^1$ di atas beberapa Kelvin ketika interaksi van der Waals antar-tabung teratasi. Perhitungan cepat: pada gelas silika ($\mathrm{SiO_2}$) di $T = 0{,}5\,\mathrm{K}$, suku TLS linier $c_1 T \approx 0{,}6\,\mu\mathrm{J\,g^{-1}\,K^{-1}}$ mendominasi suku Debye $T^3$. Latihan: Hitung perkiraan energi sub-pita pertama untuk $d_t = 1{,}4\,\mathrm{nm}$ dan $v_s = 20\,\mathrm{km\,s^{-1}}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas efek pengikatan molekul gas di dalam pori tabung.</p>
   <h4>Keterkaitan</h4><p>Berhubungan erat dengan analisis rantai 1D pada Bab 6.D.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kopling antar-tabung saat menafsirkan eksperimen bubuk CNT pada $T < 2\,\mathrm{K}$.</p>
@@ -854,7 +854,7 @@
   <h4>Poin bahasan</h4><p>Gelombang permukaan Rayleigh; rasio luas terhadap volume $A/V \propto 1/d$; ekspresi total $C_V = b_3 V T^3 + b_2 A T^2$ pada film tipis atau bubuk kristal nano (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$b_3$ koefisien ruah, $b_2$ koefisien permukaan ($\mathrm{J\,m^{-2}\,K^{-3}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio kontribusi permukaan terhadap ruah sebanding dengan $(A/V) T^{-1} \propto (d T)^{-1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada film tipis berketebalan $d = 10\,\mathrm{nm}$, suku permukaan $T^2$ menjadi sangat signifikan di bawah $10\,\mathrm{K}$. Latihan: Tunjukkan cara menentukan $b_2$ dan $b_3$ dari serangkaian sampel dengan variasi diameter $d$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada film tipis berketebalan $d = 10\,\mathrm{nm}$, suku permukaan $T^2$ menjadi sangat signifikan di bawah $10\,\mathrm{K}$. Perhitungan cepat: untuk nanopartikel Ag berdiameter $d = 15\,\mathrm{nm}$ ($v_m \approx 1890\,\mathrm{m\,s^{-1}}$), pemotongan frekuensi bawah $\nu_{\min} \approx v_m/(2d) = 63\,\mathrm{GHz}$ ($T^* = h\nu_{\min}/k_B \approx 3{,}0\,\mathrm{K}$). Latihan: Tunjukkan cara menentukan $b_2$ dan $b_3$ dari serangkaian sampel dengan variasi diameter $d$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas efek tegangan permukaan intrinsik atau rekonstruksi atomik spesifik.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian pembahasan ukuran dan dimensi setelah Bab 9.E.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan kapasitas panas sampel bubuk mikro/nano tanpa menyatakan luas permukaan spesifiknya.</p>
@@ -872,7 +872,7 @@
   <h4>Poin bahasan</h4><p>Pemisahan energi besar antara akustik dan optik pada kristal berbasis massa kontras tinggi (mis. $\mathrm{MgO}$, $\mathrm{Al_2O_3}$, $\mathrm{UO_2}$); batas suhu tinggi $3pR$ (Ashcroft &amp; Mermin, 1976; Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$p$ jumlah atom per sel primitif, $3$ derajat akustik, $3p - 3$ derajat optik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika rasio massa $M_{\text{berat}}/M_{\text{ringan}} > 3$, celah frekuensi optik–akustik lebar sehingga satu $\Theta_D$ menghasilkan kesalahan sistematik $>10\,\%$ di suhu menengah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada oksida logam berat seperti $\mathrm{CeO_2}$ ($p=3$), getaran oksigen ringan memiliki frekuensi jauh lebih tinggi daripada kation serium. Latihan: Jelaskan perbedaan kurva $C_p(T)$ antara KCl ($M_K \approx M_{Cl}$) dan LiI ($M_{Li} \ll M_I$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada oksida logam berat seperti $\mathrm{CeO_2}$ ($p=3$), getaran oksigen ringan memiliki frekuensi jauh lebih tinggi daripada kation serium. Perhitungan cepat: untuk $\mathrm{NaCl}$ ($p = 2$, $\Theta_D = 321\,\mathrm{K}$), batas Dulong–Petit molar adalah $3pR = 6R = 49{,}89\,\mathrm{J\,mol^{-1}\,K^{-1}}$. Latihan: Jelaskan perbedaan kurva $C_p(T)$ antara KCl ($M_K \approx M_{Cl}$) dan LiI ($M_{Li} \ll M_I$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas transisi feroelektrik atau orde–tak orde.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan rantai diatomik (Bab 6.B) dengan formulasi gabungan (Subbab 13.B).</p>
   <h4>Kesalahan umum</h4><p>Menormalisasi $C_p$ senyawa $AB$ terhadap $3R$ alih-alih $6R$ saat memeriksa hukum Dulong–Petit.</p>
@@ -885,7 +885,7 @@
   <h4>Poin bahasan</h4><p>Rumus $C_V(T) = s_D C_V^D(T/\Theta_D) + \sum_j s_{E,j} C_V^E(T/\Theta_{E,j})$; aturan jumlah bobot $s_D + \sum_j s_{E,j} = p$ (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$s_D = 1$ (untuk 3 cabang akustik per sel primitif), $s_{E,j}$ bobot cabang optik ke-$j$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan batas suhu tinggi $\lim_{T \to \infty} C_V(T) = 3R(s_D + \sum_j s_{E,j}) = 3pR$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk senyawa biner $AB$ ($p = 2$), gunakan $s_D = 1$ ($\Theta_D$ untuk 3 akustik) dan $s_E = 1$ ($\Theta_E$ untuk 3 optik), sehingga total $6R$ saat $T \to \infty$. Latihan: Susun pembagian bobot yang masuk akal untuk $\mathrm{CaF_2}$ ($p = 3$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk senyawa biner $AB$ ($p = 2$), gunakan $s_D = 1$ ($\Theta_D$ untuk 3 akustik) dan $s_E = 1$ ($\Theta_E$ untuk 3 optik), sehingga total $6R$ saat $T \to \infty$. Perhitungan cepat: untuk senyawa biner $AB$ ($p = 2$, $\Theta_D = 300\,\mathrm{K}$, $\Theta_E = 600\,\mathrm{K}$) pada $T = 200\,\mathrm{K}$, $C_V = 22.35 + 12.38 = 34.73\,\mathrm{J\,mol^{-1}\,K^{-1}}$. Latihan: Susun pembagian bobot yang masuk akal untuk $\mathrm{CaF_2}$ ($p = 3$).</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan lebar pita cabang optik yang sangat lebar.</p>
   <h4>Keterkaitan</h4><p>Dipakai pada analisis termodinamika keramik dan termoelektrik di Subbab 13.D.</p>
   <h4>Kesalahan umum</h4><p>Melanggar aturan jumlah bobot sehingga batas $T \to \infty$ tidak lagi tepat sama dengan $3pR$.</p>
@@ -924,7 +924,7 @@
   <h4>Poin bahasan</h4><p>Degenerasi solusi saat menggabungkan 3+ suku Einstein; panduan memakai data hamburan neutron/IR untuk mengunci $\Theta_{E,j}$; uji matriks kovariansi parameter (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$\mathrm{BIC} = \chi^2 + k\ln n_{\text{data}}$, $k$ jumlah parameter bebas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tambahkan suku Einstein baru hanya bila menurunkan $\chi^2$ secara signifikan dan parameter memiliki makna fisis terverifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua suku Einstein berdekatan ($200\,\mathrm{K}$ dan $220\,\mathrm{K}$) hampir selalu berkorelasi sangat kuat dan tidak dapat dipisahkan hanya dari $C_p(T)$. Latihan: Jelaskan mengapa data $C_p(T)$ saja tidak unik untuk merekonstruksi seluruh $g(\omega)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua suku Einstein berdekatan ($200\,\mathrm{K}$ dan $220\,\mathrm{K}$) hampir selalu berkorelasi sangat kuat dan tidak dapat dipisahkan hanya dari $C_p(T)$. Perhitungan cepat: jika parameter orde $\eta$ melompat dari $0$ ke $0{,}6$ dalam selang $\Delta T = 5\,\mathrm{K}$ dengan koefisien Landau $a_0 = 0{,}1\,\mathrm{J\,mol^{-1}\,K^{-1}}$, puncak $\Delta C \approx 0{,}018\,\mathrm{J\,mol^{-1}\,K^{-1}}$ muncul tepat di $T_c$. Latihan: Jelaskan mengapa data $C_p(T)$ saja tidak unik untuk merekonstruksi seluruh $g(\omega)$.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan algoritma dekonvolusi maksimum entropi.</p>
   <h4>Keterkaitan</h4><p>Mengakhiri pemodelan analitik multi-cabang sebelum membahas elektron (Bab 14) dan anharmonisitas (Bab 15).</p>
   <h4>Kesalahan umum</h4><p>Mengejar kecocokan sempurna $R^2 = 0{,}99999$ dengan menambah 6 suhu Einstein fiktif tanpa dasar spektral.</p>
@@ -1012,7 +1012,7 @@
   <h4>Poin bahasan</h4><p>Ekspansi $V(r) = V_0 + \frac{1}{2}k(r-r_0)^2 - g(r-r_0)^3 - h(r-r_0)^4$; pergeseran posisi rata-rata $\langle x \rangle \propto T$; koreksi anharmonik pada energi dalam (Ashcroft &amp; Mermin, 1976).</p>
   <h4>Definisi &amp; notasi</h4><p>$g$ koefisien asimetri kubik, $h$ koefisien kuartik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dari mekanika statistik klasik, $\langle x \rangle \approx \frac{3g k_B T}{k^2}$, menghasilkan ekspansi termal konstan di batas klasik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketika jarak antar-atom membesar karena pemanasan, kekakuan ikatan efektif melunak (frekuensi fonon turun). Latihan: Buktikan bahwa jika $g = 0$ (potensial simetris), $\langle x \rangle = 0$ pada semua suhu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketika jarak antar-atom membesar karena pemanasan, kekakuan ikatan efektif melunak (frekuensi fonon turun). Perhitungan cepat: pada Tungsten (W, $\Theta_D = 400\,\mathrm{K}$, $T = 1000\,\mathrm{K}$), koreksi ekspansi $C_p - C_V = TV\alpha_V^2 B \approx 0{,}41\,\mathrm{J\,mol^{-1}\,K^{-1}}$ (sekitar $1{,}6\,\%$ dari $3R$). Latihan: Buktikan bahwa jika $g = 0$ (potensial simetris), $\langle x \rangle = 0$ pada semua suhu.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan diagram Feynman fonon–fonon.</p>
   <h4>Keterkaitan</h4><p>Melengkapi landasan $C_p - C_V$ di Bab 1.C secara mikroskopis.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap kenaikan $C_p > 3R$ otomatis berasal dari cacat vakansi atau elektronik.</p>
@@ -1064,7 +1064,7 @@
   <h4>Poin bahasan</h4><p>Format polinomial $C_p(t) = A + Bt + Ct^2 + Dt^3 + E/t^2$ dengan $t = T/1000$; peran suku $E/t^2$ dalam meniru penurunan kuantum suhu menengah (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$t = T(\mathrm{K})/1000$, koefisien $A,B,C,D,E$ spesifik rentang suhu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan pernah mengekstrapolasi polinomial Shomate di luar rentang validitasnya, khususnya ke arah $T \to 0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk tembaga padat ($298\text{–}1358\,\mathrm{K}$), polinomial suhu tinggi memberikan pendekatan halus bagi transisi dari mendekati $3R$ ke kenaikan anharmonik linier. Latihan: Jelaskan mengapa suku $E/t^2$ harus bernilai negatif pada kristal harmonik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk tembaga padat ($298\text{–}1358\,\mathrm{K}$), polinomial suhu tinggi memberikan pendekatan halus bagi transisi dari mendekati $3R$ ke kenaikan anharmonik linier. Perhitungan cepat: pada $T = 600\,\mathrm{K}$ untuk Al, suku anharmonik $\Delta C_{\text{anh}} = 3R \cdot c T$ dengan $c = 1{,}5\times 10^{-4}\,\mathrm{K^{-1}}$ memberi tambahan $+2{,}24\,\mathrm{J\,mol^{-1}\,K^{-1}}$. Latihan: Jelaskan mengapa suku $E/t^2$ harus bernilai negatif pada kristal harmonik.</p>
   <h4>Batas Cakupan</h4><p>Persamaan empiris tidak menggantikan fisika model Debye–Einstein untuk suhu kriogenik.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan dunia fisika zat padat dengan aplikasi rekayasa termodinamika.</p>
   <h4>Kesalahan umum</h4><p>Mengekstrapolasi persamaan Shomate hingga $T = 10\,\mathrm{K}$ sehingga menghasilkan nilai kapasitas panas negatif.</p>
@@ -1082,7 +1082,7 @@
   <h4>Poin bahasan</h4><p>Respons linier kerapatan elektron terhadap pergeseran atom; matriks konstanta gaya (IFC); diagonalisasi $\mathbf{D}(\mathbf{q})$ pada kisi $\mathbf{q}$ padat (Baroni et al., 2001).</p>
   <h4>Definisi &amp; notasi</h4><p>$\mathbf{q}$ vektor gelombang fonon, $C_{\alpha\beta}(l\kappa; l'\kappa')$ konstanta gaya harmonik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung $\mathbf{D}(\mathbf{q})$ pada grid kasar, transformasi Fourier balik ke ruang nyata (IFC), lalu interpolasi ke grid $\mathbf{q}$ rapat untuk konvergensi $g(\omega)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada silikon, grid $\mathbf{q}$ $4\times 4\times 4$ untuk DFPT cukup untuk menginterpolasi rapat keadaan akurat pada grid $24\times 24\times 24$ (Baroni et al., 2001). Latihan: Sebutkan syarat simetri translasi (acoustic sum rule) yang harus dipenuhi IFC agar $\omega_{\text{akustik}}(\mathbf{q}=0) = 0$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada silikon, grid $\mathbf{q}$ $4\times 4\times 4$ untuk DFPT cukup untuk menginterpolasi rapat keadaan akurat pada grid $24\times 24\times 24$ (Baroni et al., 2001). Perhitungan cepat: jika $\alpha_V = 4{,}95\times 10^{-5}\,\mathrm{K^{-1}}$, $B = 140\,\mathrm{GPa}$, $V_m = 7{,}11\times 10^{-6}\,\mathrm{m^3\,mol^{-1}}$, dan $C_V = 23{,}7\,\mathrm{J\,mol^{-1}\,K^{-1}}$, maka $\gamma_G = \alpha_V B V_m / C_V = 2{,}08$. Latihan: Sebutkan syarat simetri translasi (acoustic sum rule) yang harus dipenuhi IFC agar $\omega_{\text{akustik}}(\mathbf{q}=0) = 0$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas instalasi atau sintaks kode perangkat lunak tertentu.</p>
   <h4>Keterkaitan</h4><p>Menjawab keterbatasan model isotropik Debye pada Bab 7 dan Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menghitung $g(\omega)$ langsung pada grid $\mathbf{q}$ yang terlalu jarang sehingga menghasilkan histogram kasar penuh galat.</p>
@@ -1095,7 +1095,7 @@
   <h4>Poin bahasan</h4><p>Pengaruh fungsional XC (LDA vs PBE); pelebaran Gaussian/tetrahedron; aturan bahwa munculnya $\omega^2 < 0$ membatalkan validitas $C_V$ harmonik (Baroni et al., 2001).</p>
   <h4>Definisi &amp; notasi</h4><p>Metode tetrahedron linier untuk integrasi zona Brillouin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa $\omega_s(\mathbf{q}) \ge 0$ di seluruh zona Brillouin sebelum mengevaluasi integral Bose–Einstein.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada perovskit kubik suhu tinggi, modus lunak dengan $\omega^2 < 0$ pada perhitungan $0\,\mathrm{K}$ menandakan struktur tersebut baru stabil secara dinamis akibat efek anharmonik suhu tinggi. Latihan: Jelaskan perbedaan dampak galat $2\,\%$ pada frekuensi fonon terhadap $C_V$ di $T = 20\,\mathrm{K}$ vs $T = 500\,\mathrm{K}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada perovskit kubik suhu tinggi, modus lunak dengan $\omega^2 < 0$ pada perhitungan $0\,\mathrm{K}$ menandakan struktur tersebut baru stabil secara dinamis akibat efek anharmonik suhu tinggi. Perhitungan cepat: untuk kristal kubik dengan dua modus transversal ($\gamma_T = -0{,}5$, bobot $0{,}6$) dan satu longitudinal ($\gamma_L = +1{,}8$, bobot $0{,}4$), $\gamma_G = 0{,}6(-0{,}5) + 0{,}4(1{,}8) = +0{,}42$. Latihan: Jelaskan perbedaan dampak galat $2\,\%$ pada frekuensi fonon terhadap $C_V$ di $T = 20\,\mathrm{K}$ vs $T = 500\,\mathrm{K}$.</p>
   <h4>Batas Cakupan</h4><p>Metode fonon dependen-suhu anharmonik dibatasi pada pengantar konseptual.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan stabilitas kristal dengan deteksi transisi fasa pada Bab 11.E.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan mode imajiner kecil di sekitar titik $\Gamma$ saat menghitung $C_V(T)$ suhu rendah.</p>
@@ -1121,7 +1121,7 @@
   <h4>Poin bahasan</h4><p>Persamaan keadaan Birch–Murnaghan; kurva kesetimbangan $V(T)$; ekstraksi $\alpha_V(T)$ dan $C_p(T) = C_V(T) + \alpha_V^2 B_T V T$ (Baroni et al., 2001).</p>
   <h4>Definisi &amp; notasi</h4><p>$V_0(T)$ volume kesetimbangan, $F(T,V)$ energi bebas Helmholtz.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan perhitungan DFPT pada $5\text{–}7$ variasi volume di sekitar $V_0$ ($\pm 3\,\%$), lalu cocokkan $F(T,V)$ pada tiap suhu $T$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada aluminium dan tembaga, QHA mereproduksi data eksperimen $C_p(T)$ hingga sekitar $70\,\%$ dari titik leleh dengan galat di bawah $2\text{–}3\,\%$. Latihan: Jelaskan mengapa fungsional LDA cenderung meramalkan $\Theta_D$ sedikit lebih tinggi daripada PBE.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada aluminium dan tembaga, QHA mereproduksi data eksperimen $C_p(T)$ hingga sekitar $70\,\%$ dari titik leleh dengan galat di bawah $2\text{–}3\,\%$. Perhitungan cepat: saat $\gamma_G$ berubah dari $+1{,}8$ ke $-0{,}4$ di bawah $50\,\mathrm{K}$ pada Si, $\alpha_V = \gamma_G C_V / (BV_m)$ langsung berbalik tanda menjadi negatif. Latihan: Jelaskan mengapa fungsional LDA cenderung meramalkan $\Theta_D$ sedikit lebih tinggi daripada PBE.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengikutsertakan kontribusi elektron tereksitasi secara simultan pada logam panas.</p>
   <h4>Keterkaitan</h4><p>Menyatukan QHA (Bab 15.B) dengan DFPT (Bab 16.A).</p>
   <h4>Kesalahan umum</h4><p>Membandingkan $C_V$ hasil perhitungan harmonik $0\,\mathrm{K}$ langsung dengan $C_p$ eksperimen pada $1000\,\mathrm{K}$.</p>
@@ -1134,7 +1134,7 @@
   <h4>Poin bahasan</h4><p>Tabel komparatif: kebutuhan input, ketepatan $T \to 0$, ketepatan $T \sim \Theta_D/10$, ketepatan $T > \Theta_D$, dan kemampuan prediksi tanpa sampel (Baroni et al., 2001; Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>Galat akar rata-rata kuadrat (RMSE) terhadap data kalorimetri standar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih model paling sederhana yang galatnya sudah berada di bawah ambang ketidakpastian eksperimen untuk tujuan analisis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk penapisan awal (screening) bahan termoelektrik baru, Debye dari konstanta elastik memadai; untuk studi transisi fasa presisi, DFPT+QHA wajib digunakan. Latihan: Tentukan model paling efisien untuk memetakan kapasitas panas $500$ senyawa kandidat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk penapisan awal (screening) bahan termoelektrik baru, Debye dari konstanta elastik memadai; untuk studi transisi fasa presisi, DFPT+QHA wajib digunakan. Perhitungan cepat: untuk logam dengan $B = 100\,\mathrm{GPa}$, $V_m = 10^{-5}\,\mathrm{m^3\,mol^{-1}}$, dan $C_V = 24{,}9\,\mathrm{J\,mol^{-1}\,K^{-1}}$, ketidakpastian $\pm 5\,\%$ pada $\alpha_V$ merambat menjadi $\pm 5\,\%$ pada $\gamma_G$. Latihan: Tentukan model paling efisien untuk memetakan kapasitas panas $500$ senyawa kandidat.</p>
   <h4>Batas Cakupan</h4><p>Model pembelajaran mesin potensial antar-atom tidak diulas rinci.</p>
   <h4>Keterkaitan</h4><p>Menjadi rangkuman metodologis sebelum masuk ke teknik eksperimen Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan simulasi DFPT super-berat hanya untuk menghitung $3R$ pada padatan sederhana di suhu ruang.</p>
@@ -1178,7 +1178,7 @@
   <h4>Poin bahasan</h4><p>Rumus rasio aliran kalor terhadap standar safir ($\mathrm{Al_2O_3}$); laju sapuan $5\text{–}20\,\mathrm{K\,min^{-1}}$; akurasi khas $\pm 1\text{–}3\,\%$ untuk rentang $150\text{–}1000\,\mathrm{K}$ (Tari, 2003).</p>
   <h4>Definisi &amp; notasi</h4><p>$\dot{Q}$ aliran kalor (mW), $m_s$ massa sampel, $m_r$ massa standar safir.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan $c_p^s(T) = c_p^r(T) \cdot \frac{m_r}{m_s} \cdot \frac{\dot{Q}_s - \dot{Q}_0}{\dot{Q}_r - \dot{Q}_0}$ dengan $\dot{Q}_0$ garis dasar kosong.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggunaan safir sintetis sebagai acuan memanfaatkan kurva $C_p(T)$ standar yang sudah terkarakterisasi sangat presisi. Latihan: Jelaskan mengapa laju pemanasan terlalu cepat dapat menggeser puncak transisi fasa ke suhu lebih tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penggunaan safir sintetis sebagai acuan memanfaatkan kurva $C_p(T)$ standar yang sudah terkarakterisasi sangat presisi. Perhitungan cepat: dengan $\dot{Q}_s - \dot{Q}_0 = 12{,}0\,\mathrm{mW}$, $\dot{Q}_r - \dot{Q}_0 = 10{,}5\,\mathrm{mW}$, $m_s = 10{,}0\,\mathrm{mg}$, $m_r = 12{,}0\,\mathrm{mg}$, dan $c_p^r = 0{,}880\,\mathrm{J\,g^{-1}\,K^{-1}}$ (safir pada $500\,\mathrm{K}$), diperoleh $c_p^s = 1{,}21\,\mathrm{J\,g^{-1}\,K^{-1}}$. Latihan: Jelaskan mengapa laju pemanasan terlalu cepat dapat menggeser puncak transisi fasa ke suhu lebih tinggi.</p>
   <h4>Batas Cakupan</h4><p>Tidak cocok untuk pengukuran presisi hukum $T^3$ di bawah $50\,\mathrm{K}$.</p>
   <h4>Keterkaitan</h4><p>Menyediakan data suhu tinggi untuk menguji efek anharmonik Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai cawan sampel dengan massa tutup berbeda antara pengukuran blanko, safir, dan sampel.</p>
@@ -1292,7 +1292,7 @@
   <h4>Poin bahasan</h4><p>Dulong–Petit (batas klasik $3R$); Einstein (kuantisasi tunggal $\Theta_E$); Debye (spektrum kontinum $\omega^2$, hukum $T^3$); Born–von Kármán &amp; DFPT ($g(\omega)$ diskrit penuh) (Petit &amp; Dulong, 1819; Einstein, 1907; Debye, 1912; Baroni et al., 2001).</p>
   <h4>Definisi &amp; notasi</h4><p>Spektrum hierarki model berdasarkan resolusi $g(\omega)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan reduksi: DFPT $\xrightarrow{\text{linier isotropik}}$ Debye $\xrightarrow{\text{satu }\omega_E}$ Einstein $\xrightarrow{k_B T \gg \hbar\omega}$ Dulong–Petit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Semua model kuantum di atas wajib memulihkan nilai $3R$ (per mol atom) pada batas harmonik suhu tinggi. Latihan: Susun diagram alur pemilihan model untuk pembaca baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Semua model kuantum di atas wajib memulihkan nilai $3R$ (per mol atom) pada batas harmonik suhu tinggi. Perhitungan cepat: pada padatan ionik dengan $\kappa = 10\,\mathrm{W\,m^{-1}\,K^{-1}}$, $\rho = 3000\,\mathrm{kg\,m^{-3}}$, dan $c_p = 800\,\mathrm{J\,kg^{-1}\,K^{-1}}$, kapasitas panas volumetriknya $C_v = \rho c_p = 2{,}40\,\mathrm{MJ\,m^{-3}\,K^{-1}}$. Latihan: Susun diagram alur pemilihan model untuk pembaca baru.</p>
   <h4>Batas Cakupan</h4><p>Hanya merangkum domain buku ini.</p>
   <h4>Keterkaitan</h4><p>Menyatukan seluruh narasi dari Bab 1 hingga Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Memandang model Einstein dan Debye sekadar sejarah usang yang tidak lagi dipakai di riset modern.</p>
@@ -1318,7 +1318,7 @@
   <h4>Poin bahasan</h4><p>Konduktivitas termal fonon; difusivitas termal hasil laser flash; peran $C_V$ pada pendinginan kriogenik dan desain peredam termal (Kittel, 2005).</p>
   <h4>Definisi &amp; notasi</h4><p>$\kappa_{\text{ph}}$ konduktivitas termal ($\mathrm{W\,m^{-1}\,K^{-1}}$), $\ell$ lintasan bebas rata-rata fonon (m), $D_{\text{th}}$ difusivitas ($\mathrm{m^2\,s^{-1}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada suhu rendah di mana $\ell$ dibatasi ukuran kristal ($\ell \approx d$), konduktivitas termal insulator mengikuti $C_V \propto T^3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kenaikan tajam $\kappa_{\text{ph}} \propto T^3$ pada kristal safir murni di bawah $20\,\mathrm{K}$ adalah cerminan langsung hukum $T^3$ Debye. Latihan: Hitung difusivitas termal tembaga pada $300\,\mathrm{K}$ dari $\kappa = 401\,\mathrm{W\,m^{-1}\,K^{-1}}$, $\rho = 8960$, dan $c_p = 385\,\mathrm{J\,kg^{-1}\,K^{-1}}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kenaikan tajam $\kappa_{\text{ph}} \propto T^3$ pada kristal safir murni di bawah $20\,\mathrm{K}$ adalah cerminan langsung hukum $T^3$ Debye. Perhitungan cepat: untuk tembaga ($\kappa = 401\,\mathrm{W\,m^{-1}\,K^{-1}}$, $\rho = 8960\,\mathrm{kg\,m^{-3}}$, $c_p = 385\,\mathrm{J\,kg^{-1}\,K^{-1}}$), diperoleh $D_{\text{th}} = \kappa/(\rho c_p) = 1{,}16\times 10^{-4}\,\mathrm{m^2\,s^{-1}}$. Latihan: Hitung difusivitas termal tembaga pada $300\,\mathrm{K}$ dari $\kappa = 401\,\mathrm{W\,m^{-1}\,K^{-1}}$, $\rho = 8960$, dan $c_p = 385\,\mathrm{J\,kg^{-1}\,K^{-1}}$.</p>
   <h4>Batas Cakupan</h4><p>Mekanisme hamburan Umklapp dibahas di buku konduktivitas termal terpisah.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 10 dengan buku tetangga dalam rumpun *Fonon dan Sifat Termal*.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan difusivitas termal $D_{\text{th}}$ langsung ke $C_V$ tanpa mengonversi ke kapasitas panas volumetrik $\rho c_p$.</p>
@@ -1331,7 +1331,7 @@
   <h4>Poin bahasan</h4><p>Teori universal boson peak pada gelas; kapasitas panas material ferroelektrik/hidrida sangat anharmonik; pemisahan kontribusi fonon–spin–kiralitas pada kandidat spin liquid (Tari, 2003; Baroni et al., 2001).</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu transisi gelas $T_g$, pergeseran entropi non-ergodik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tinjau literatur mutakhir dengan selalu memeriksa pemisahan latar belakang Debye/Einstein yang konsisten.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada beberapa kandidat cairan spin kuantum, keberadaan suku linier $\gamma T$ di insulator memicu perdebatan apakah berasal dari fermion netral (spinon) atau pengotor acak. Latihan: Cari satu jurnal terbaru mengenai boson peak dan periksa bagaimana mereka mendefinisikan tingkat Debye acuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada beberapa kandidat cairan spin kuantum, keberadaan suku linier $\gamma T$ di insulator memicu perdebatan apakah berasal dari fermion netral (spinon) atau pengotor acak. Perhitungan cepat: untuk silikon ($n = 3{,}42$, $c_p = 710\,\mathrm{J\,kg^{-1}\,K^{-1}}$), energi termal yang tersimpan per $\mathrm{cm^3}$ untuk $\Delta T = 10\,\mathrm{K}$ adalah $\Delta Q = 16{,}5\,\mathrm{J\,cm^{-3}}$. Latihan: Cari satu jurnal terbaru mengenai boson peak dan periksa bagaimana mereka mendefinisikan tingkat Debye acuan.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas secara teknis metode DMFT atau QMC.</p>
   <h4>Keterkaitan</h4><p>Menyambung ke topik riset lanjutan pascasarjana.</p>
   <h4>Kesalahan umum</h4><p>Menganggap fisika kapasitas panas sudah tuntas sepenuhnya sejak 1912.</p>
@@ -1344,7 +1344,7 @@
   <h4>Poin bahasan</h4><p>Ciri umum superkonduktor (lompatan $\Delta C/\gamma T_c = 1{,}43$ BCS dan peluruhan eksponensial di bawah $T_c$) hanya disebutkan sebagai penunjuk batas; seluruh teori dan eksperimen diserahkan ke cabang *Magnetisme dan Superkonduktivitas*.</p>
   <h4>Definisi &amp; notasi</h4><p>$T_c$ suhu kritis superkonduktor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan uji dasar: di atas $T_c$ logam superkonduktor berperilaku sebagai logam normal sesuai Bab 10 dan Bab 14.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat memetakan $\Theta_D$ timbal atau aluminium dari data $T < T_c$, terapkan medan magnet melebihi $H_c(0)$ atau gunakan data di atas $T_c$. Latihan: Identifikasi mana bagian analisis yang termasuk cakupan Buku 10 dan mana yang masuk cabang Magnetisme dan Superkonduktivitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat memetakan $\Theta_D$ timbal atau aluminium dari data $T < T_c$, terapkan medan magnet melebihi $H_c(0)$ atau gunakan data di atas $T_c$. Perhitungan cepat: pada aluminium ($T_c = 1{,}18\,\mathrm{K}$, $\gamma = 1{,}35\,\mathrm{mJ\,mol^{-1}\,K^{-2}}$), lonjakan kapasitas panas BCS tepat di $T_c$ sebesar $\Delta C = 1{,}43\gamma T_c = 2{,}28\,\mathrm{mJ\,mol^{-1}\,K^{-1}}$. Latihan: Identifikasi mana bagian analisis yang termasuk cakupan Buku 10 dan mana yang masuk cabang Magnetisme dan Superkonduktivitas.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan celah energi BCS maupun teori Ginzburg–Landau.</p>
   <h4>Keterkaitan</h4><p>Menjaga kepatuhan ketat terhadap *Batas Cakupan* pada kepala berkas Blueprint.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan diskusi panjang mekanisme pasangan Cooper di dalam buku fonon dasar.</p>
