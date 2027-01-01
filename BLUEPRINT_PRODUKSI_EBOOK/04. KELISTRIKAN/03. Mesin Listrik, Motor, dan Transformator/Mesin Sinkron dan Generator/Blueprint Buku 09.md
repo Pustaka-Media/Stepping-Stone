@@ -42,7 +42,7 @@
 </tbody>
 </table>
 
-<p><strong>Total struktur:</strong> 20 Bab, 102 Subbab.</p>
+<p><strong>Total struktur:</strong> 20 Bab, 102 Subbab (816 label <code>&lt;h4&gt;</code>; acuan utama IEEE Std 115-2019 &amp; IEC 60034-4-1:2018).</p>
 
 <details>
 <summary><h2>Bab 1: Peta Kerja Generator Sinkron dari Tanpa Beban ke Berbeban Penuh</h2></summary>
