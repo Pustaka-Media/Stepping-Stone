@@ -797,7 +797,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur memetakan sensitivitas beban parsial: (1) hitung $\text{VR}\%$ untuk $I_a = 0{,}25, 0{,}50, 0{,}75,$ dan $1{,}0\,\text{p.u.}$; (2) plot grafik $\text{VR}\%$ terhadap fraksi beban; (3) bandingkan dua pilihan mesin dengan $X_s$ berbeda.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Generator dengan $X_s = 1{,}0\,\text{p.u.}$ pada $\cos\theta = 0{,}8$ lagging ($R_a = 0$) memiliki $\text{VR} = +33{,}4\%$ pada beban $50\%$ ($E_0 = \sqrt{1{,}3^2 + 0{,}4^2} = 1{,}360$), sedangkan pada beban $100\%$ naik menjadi $\text{VR} = +78{,}9\%$ ($E_0 = \sqrt{1{,}6^2 + 0{,}8^2} = 1{,}789$). Latihan pembaca: hitung $\text{VR}\%$ pada beban $50\%$ dan $100\%$ untuk generator lebih kaku dengan $X_s = 0{,}6\,\text{p.u.}$ pada $\cos\theta = 0{,}8$ lagging.</p>
+<p>Generator dengan $X_s = 1{,}0\,\text{p.u.}$ pada $\cos\theta = 0{,}8$ lagging ($R_a = 0$) memiliki $\text{VR} = +36{,}0\%$ pada beban $50\%$ ($E_0 = \sqrt{1{,}3^2 + 0{,}4^2} = 1{,}360$), sedangkan pada beban $100\%$ naik menjadi $\text{VR} = +78{,}9\%$ ($E_0 = \sqrt{1{,}6^2 + 0{,}8^2} = 1{,}789$). Latihan pembaca: hitung $\text{VR}\%$ pada beban $50\%$ dan $100\%$ untuk generator lebih kaku dengan $X_s = 0{,}6\,\text{p.u.}$ pada $\cos\theta = 0{,}8$ lagging.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada sensitivitas intrinsik terhadap $I_a$ dan $X_s$.</p>
 <h4>Keterkaitan</h4>
