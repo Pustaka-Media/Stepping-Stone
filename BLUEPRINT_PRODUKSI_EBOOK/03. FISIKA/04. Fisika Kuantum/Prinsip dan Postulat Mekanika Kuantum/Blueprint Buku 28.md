@@ -34,7 +34,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku pada rezim nonrelativistik tanpa kopling medan elektromagnetik eksternal; gerak pusat massa diperlakukan sebagai gelombang bidang bebas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemakaian mu pada Bab 2 (potensial Coulomb) dan Bab 17 (isotop dan ion mirip hidrogen).</p>
+  <p>Menjadi dasar pemakaian mu pada Bab 1B (potensial Coulomb) dan Bab 13 (isotop dan ion mirip hidrogen).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap elektron mengorbit proton yang diam mutlak sehingga melupakan faktor koreksi 0,054 persen pada konstanta Rydberg.</p>
   </details>
@@ -234,7 +234,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan bentuk V_eff(r) untuk l=0 (tidak ada penghalang sentrifugal) vs l=1 (minimum di r = 2 a_0/Z). Latihan: hitung posisi minimum V_eff untuk l=2, Z=1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada keadaan terikat E < 0; keadaan hamburan kontinu E > 0 dibahas ringkas pada Bab 19.</p>
+  <p>Fokus pada keadaan terikat E < 0; keadaan hamburan kontinu E > 0 dibahas ringkas pada Bab 18.</p>
   <h4>Keterkaitan</h4>
   <p>Titik awal langsung untuk Bab 4 (perilaku asimtotik) dan Bab 5 (solusi deret radial).</p>
   <h4>Kesalahan umum</h4>
@@ -806,7 +806,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada profil 1D P_{nl}(r); bentuk lobus 3D diuraikan pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan solusi tertutup Bab 6B ke visualisasi kuantitatif Bab 8.</p>
+  <p>Menghubungkan solusi tertutup Bab 6B ke Bab 8 (nilai ekspektasi) dan Bab 11 (visualisasi 3D).</p>
   <h4>Kesalahan umum</h4>
   <p>Salah menghitung akar polinomial derajat 2 pada 3s karena memakai faktor r/(2 a_0) bukan r/(3 a_0).</p>
   </details>
@@ -920,7 +920,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perbandingan semi-klasik; tidak mengimplikasikan adanya lintasan klasik tajam bagi elektron (rujukan kerangka: [S-4]).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri radial ke konsep atom Rydberg pada Bab 18.</p>
+  <p>Menghubungkan geometri radial ke konsep atom Rydberg pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyatakan bahwa semua orbital dengan n besar bersifat hampir klasik (orbital ns dengan l=0 tetap sangat lebar dan menyentuh inti).</p>
   </details>
