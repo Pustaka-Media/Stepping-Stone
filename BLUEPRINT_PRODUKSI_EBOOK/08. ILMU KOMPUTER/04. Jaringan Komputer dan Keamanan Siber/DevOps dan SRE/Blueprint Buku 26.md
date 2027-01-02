@@ -1704,7 +1704,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pisahkan proses web, worker antrean, dan penjadwal ke dalam kontainer terpisah agar penskalaan lebih presisi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah platform memiliki 6 layanan mikro terpisah; saat layanan notifikasi mengalami lonjakan beban, hanya kontainer notifikasi yang ditambah dari 2 ke 6 instans tanpa menggandakan 5 layanan lain sehingga menghemat 75 persen kapasitas komputasi dibanding skala monolit. Latihan: Hitung persentase penghematan sumber daya bila dari 8 layanan identik hanya 1 layanan yang diskalakan 4 kali lipat.</p>
+<p>Sebuah platform memiliki 6 layanan mikro terpisah; saat layanan notifikasi mengalami lonjakan beban, hanya kontainer notifikasi yang ditambah dari 2 ke 6 instans tanpa menggandakan 5 layanan lain sehingga menghemat 55,6 persen total kapasitas komputasi dibanding skala monolit (16 instans vs 36 instans). Latihan: Hitung persentase penghematan sumber daya bila dari 8 layanan identik hanya 1 layanan yang diskalakan 4 kali lipat.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas pengemasan microservices dengan Docker; tidak membahas teori Domain-Driven Design.</p>
 <h4>Keterkaitan</h4>
@@ -1865,7 +1865,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Selalu bersihkan kontainer dan volume sementara di tahap akhir pipeline baik saat berhasil maupun gagal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Satu job CI menyalakan 3 kontainer terisolasi selama 2,5 menit lalu membersihkannya; menjalankan 4 job paralel di satu host runner aman tanpa konflik port 5432 atau 6379. Latihan: Hitung total waktu eksekusi bila 6 layananCompose uji dijalankan paralel berpasangan dalam 3 kelompok masing-masing berdurasi 3 menit dibanding berurutan.</p>
+<p>Satu job CI menyalakan 3 kontainer terisolasi selama 2,5 menit lalu membersihkannya; menjalankan 4 job paralel di satu host runner aman tanpa konflik port 5432 atau 6379. Latihan: Hitung total waktu eksekusi bila 6 layanan Compose uji dijalankan paralel berpasangan dalam 3 kelompok masing-masing berdurasi 3 menit dibanding berurutan.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas orkestrasi kontainer sementara di CI; tidak membahas desain kasus uji QA.</p>
 <h4>Keterkaitan</h4>
