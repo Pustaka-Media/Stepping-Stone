@@ -2,6329 +2,2116 @@
 
 <h2>Daftar Bab Buku 05</h2>
 
-<p><strong>Batas Cakupan:</strong> Penemuan Shechtman 1982; struktur with Frank-Kasper phases; penataan ikosahedral; sifat electronic quasiperiodic. TIDAK membahas quasicrystal aplikasi (belum dialokasikan — kandidat buku baru)</p>
+<p><strong>Batas Cakupan:</strong> Penemuan Shechtman 1982; struktur dan fase Frank-Kasper; penataan ikosahedral; sifat elektronik kuasiperiodik. TIDAK membahas aplikasi industri kuasikristal (belum dialokasikan - kandidat buku baru).</p>
+
+<p><strong>Daftar Rujukan Utama:</strong> Shechtman, D., Blech, I., Gratias, D., &amp; Cahn, J. W. (1984). Metallic Phase with Long-Range Orientational Order and No Translational Symmetry. Physical Review Letters, 53(20), 1951-1954. | Levine, D., &amp; Steinhardt, P. J. (1984). Quasicrystals: A New Class of Ordered Structures. Physical Review Letters, 53(26), 2477-2480. | Steurer, W., &amp; Deloudi, S. (2008). Fascinating quasicrystals. Acta Crystallographica A, 64, 1-11. | Nobel Prize in Chemistry 2011 Advanced Information (The Discovery of Quasicrystals).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 1: Penemuan Shechtman 1982 dan Paradigma Keteraturan Aperiodik</h2></summary>
+<p><strong>Catatan:</strong> Meninjau latar belakang sejarah runtuhnya aturan pembatasan kristalografi klasik (1, 2, 3, 4, 6-lipat) dan definisi modern kristal IUCr.</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pengamatan Bersejarah 8 April 1982 (Al-14 at.% Mn)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konteks eksperimen pembekuan cepat (melt-spinning) paduan Al-Mn oleh Dan Shechtman di NBS.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik.</p>
-
+  <p>Menganalisis mengapa pola difraksi elektron 10-lipat yang tajam mengejutkan komunitas kristalografi klasik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; dimensi hitung terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Catatan buku lab Shechtman 8 April 1982 ('10 Fold ???'); sumbu rotasi 5-lipat, 3-lipat, dan 2-lipat; makalah PRL 1984.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Komposisi awal: Al-14 at.% Mn; pendinginan cepat ~ 10^6 K/s menghasilkan fase metastabil ikosahedral.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Identifikasi posisi 10 bintik difraksi melingkar simetris; (2) putar sampel untuk menemukan sumbu 5-lipat, 3-lipat, dan 2-lipat; (3) periksa ketajaman bintik yang setara kristal silikon tunggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jarak sudut antara dua sumbu 5-lipat bersebelahan pada ikosahedron adalah arccos(1/sqrt(5)) = 63,43 deg, sesuai dengan eksperimen miring sampel TEM Shechtman. Latihan: Mengapa bintik difraksi tajam membantah anggapan bahwa sampel adalah gelas logam amorf? Jawaban: Karena material amorf hanya menghasilkan cincin difraksi difus lebar, bukan bintik Bragg diskret tajam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi industri kuasikristal (lapisan anti-lengket, penguat baja) berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Shechtman dkk. (1984), PRL 53, 1951; Nobel Committee (2011); lanjut ke Bab 1.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teorema Bloch: celah membuka di batas zona Brillouin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap penemuan Shechtman langsung diterima tanpa kontroversi (makalah baru terbit 2 tahun kemudian pada 1984).</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Teorema Pembatasan Kristalografi (1, 2, 3, 4, dan 6-lipat)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa simetri rotasi 5-lipat dan &gt;= 7-lipat dilarang pada kristal periodik 2D dan 3D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menurunkan syarat 2 cos(theta) = bilangan bulat untuk operasi rotasi yang kompatibel dengan translasi kisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dimensi hitung terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Syarat jejak matriks rotasi: Tr(R) = 1 + 2 cos(theta) in Z (3D) atau 2 cos(theta) in Z (2D).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai sudut yang diizinkan: 2 cos(theta) in {-2, -1, 0, 1, 2} -&gt; theta = 180, 120, 90, 60, 0 deg (n = 2, 3, 4, 6, 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Pilih dua titik kisi terdekat dipisahkan vektor a; (2) putar kedua titik sebesar +/- theta; (3) syaratkan selisih vektor baru merupakan kelipatan bulat m*a.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem teorema Bloch: celah membuka di batas zona Brillouin pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk rotasi 5-lipat (theta = 72 deg), 2 cos(72 deg) = (sqrt(5) - 1)/2 = 0,6180 (= 1/tau), yang bukan bilangan bulat sehingga kisi periodik 2D/3D tidak mungkin memiliki simetri 5-lipat! Latihan: Hitung nilai 2 cos(theta) untuk simetri 8-lipat (oktagonal, theta = 45 deg)! Jawaban: 2 cos(45 deg) = sqrt(2) = 1,414 (irrasional, dilarang periodik).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian lengkap grup titik 32 dan grup ruang 230 dirujuk ke Blueprint Buku 01.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; dimensi hitung terkait: batas butir menghambat dislokasi; butir kecil = bahan kuat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008), Acta Cryst. A64; Nobel Committee (2011); dari Bab 1.A ke Bab 1.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efek ukuran kuantum: celah titik kuantum membesar saat menyusut); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira teorema pembatasan kristalografi melarang simetri 5-lipat pada molekul tunggal (sebenarnya hanya melarang kisi translasi periodik tak-hingga).</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Hipotesis Kembar Lima-Lipat Pauling vs Bukti Ikosahedral</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau perdebatan ilmiah antara interpretasi multiple twinning Linus Pauling dan bukti HRTEM/difraksi ikosahedral.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik.</p>
-
+  <p>Membedakan pola difraksi kristal kembar ganda (multiple twin) dari kuasikristal sejati.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Skala rasio emas tau = (1+sqrt(5))/2 = 1,6180 pada jari-jari pentagon difraksi kuasikristal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada difraksi kuasikristal ikosahedral, jarak radial bintik sepanjang arah 5-lipat berskala sebagai tau, tau^2, tau^3 (bukan kelipatan bulat periodik).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Ukur posisi radial bintik difraksi sepanjang sumbu simetri; (2) hitung rasio jarak antar-cincin pentagon; (3) uji ada tidaknya pemisahan bintik (splitting) akibat kembaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah cincin pentagon difraksi memiliki jari-jari 10,0 nm^(-1) di ruang resiprokal, maka cincin pentagon sepola berikutnya pada kuasikristal muncul pada 16,18 nm^(-1) (faktor tau) dan 26,18 nm^(-1) (faktor tau^2). Latihan: Apa ciri utama di citra HRTEM yang menyanggah model kembar lima-lipat? Jawaban: Domain kristal kembar terpisah batas butir yang jelas, sedangkan kuasikristal menunjukkan keteraturan aperiodik seragam tanpa domain periodik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian analisis data difraksi elektron mikroskopi dirujuk ke Blueprint Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tanda koefisien Hall membedakan elektron dari lubang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Nobel Committee (2011); Shechtman dkk. (1984); dari Bab 1.B ke Bab 1.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teorema Bloch: celah membuka di batas zona Brillouin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira kembaran 5-lipat nanopartikel emas (decahedral/icosahedral multiply twinned particles) adalah kuasikristal sejati.</p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Definisi Modern Kristal oleh IUCr (1992)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan revisi definisi resmi kristal oleh International Union of Crystallography pasca-penemuan kuasikristal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan definisi klasik (berbasis periodisitas kisi) dari definisi modern (berbasis diagram difraksi diskret).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: efek ukuran kuantum: celah titik kuantum membesar saat menyusut; dimensi hitung terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi IUCr 1992: setiap padatan yang pada dasarnya memiliki diagram difraksi diskret.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Klasifikasi kristal: (1) periodik 3D biasa; (2) termodulasi inkomen-surabel; (3) komposit; (4) kuasikristal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Periksa ketajaman dan sifat diskret puncak difraksi Bragg; (2) uji apakah vektor resiprokal memerlukan d = 3 atau d &gt; 3 indeks bulat; (3) klasifikasikan ke kristal periodik atau aperiodik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem teorema Bloch: celah membuka di batas zona Brillouin pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kuasikristal ikosahedral memerlukan 6 indeks bulat (n_1, n_2, n_3, n_4, n_5, n_6) untuk mengindeks setiap puncak difraksi Bragg 3D yang tajam. Latihan: Apakah kristal dengan modulasi inkomen-surabel 1D juga memerlukan lebih dari 3 indeks? Jawaban: Ya, memerlukan 4 indeks bulat (h, k, l, m).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian indeks 6D ruang super dibahas mendalam pada Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 1.C ke Bab 1.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Masih mendefinisikan kristal semata-mata sebagai susunan atom berulang secara periodik.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Kuasikristal Alami: Mineral Icosahedrite di Khatyrka</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan penemuan luar biasa kuasikristal alami pertama di meteorit Khatyrka (Chukotka, Rusia).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik.</p>
-
+  <p>Menghubungkan stabilitas fase kuasikristal ikosahedral Al-Cu-Fe terhadap kondisi ekstrem tumbukan meteorit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: efek ukuran kuantum: celah titik kuantum membesar saat menyusut; kerangka kerja terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Mineral icosahedrite (Al_63 Cu_24 Fe_13); decagonite (Al_71 Ni_24 Fe_5).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Komposisi icosahedrite hampir identik dengan kuasikristal stabil termodinamika sintetis Tsai/AP-type Al-Cu-Fe.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Verifikasi rasio stoikiometri dengan EDS/EPMA; (2) konfirmasi simetri difraksi ikosahedral 5, 3, 2-lipat; (3) bandingkan asal-usul pembekuan cepat meteorit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Penemuan icosahedrite pada fragmen meteorit CV3 Khatyrka membuktikan bahwa kuasikristal juga terbentuk secara alami di tata surya awal (~4,5 miliar tahun lalu), bukan hanya buatan laboratorium. Latihan: Mengapa penemuan Al-Cu-Fe sintetis oleh Tsai dkk. (1987) lebih mudah diteliti dibanding Al-Mn Shechtman? Jawaban: Karena Al_63Cu_24Fe_13 stabil secara termodinamika (tidak mudah terurai menjadi kristal periodik saat dipanaskan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail geokimia meteorit berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: kuasikristal: Keteraturan Aperiodik untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada penataan ikosahedral". Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 1.D ke Bab 1.F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua kuasikristal bersifat metastabil dan akan hancur bila dianil pada suhu tinggi.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Peta Blok 18 Bab Buku 05</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan peta terstruktur 18 bab (91 subbab) buku Kuasikristal: Keteraturan Aperiodik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membimbing alur baca dari penemuan sejarah dan matematika aperiodik hingga ruang super 6D, klaster atomik, dan sifat elektronik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Blok I Penemuan, Rasio Emas, &amp; Pengubinan Aperiodik (Bab 1-5, 26 subbab); Blok II Ruang Super, Potong-dan-Proyeksi, &amp; Indeksasi Difraksi (Bab 6-9, 20 subbab); Blok III Simetri Ikosahedral, Klaster Atomik, &amp; Fase Frank-Kasper (Bab 10-14, 25 subbab); Blok IV Sifat Elektronik, Fonon, Latihan, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi bab: Bab X.Y merujuk subbab Y dalam Bab X; total 18 bab dan 91 subbab.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Kuasai dasar rasio emas dan pengubinan Penrose di Blok I; (2) pelajari metode cut-and-project ruang 6D di Blok II; (3) bedah struktur klaster Mackay, Bergman, dan Tsai di Blok III; (4) hubungkan pseudogap Fermi dan sifat termal rendah di Blok IV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembaca yang berfokus pada fisika elektronik dapat segera meninjau Blok IV (Bab 15-16) setelah memahami konsep zona pseudo-Brillouin di Bab 9. Latihan: Di blok mana deret Fibonacci 1D dibahas? Jawaban: Blok I (Bab 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup rincian aplikasi rekayasa lapisan industri kuasikristal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 1.E ke Bab 2.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memahami struktur atom 3D kuasikristal tanpa terlebih dahulu memahami metode proyeksi dari ruang berdimensi lebih tinggi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Parameter penentu dan sensitivitasnya pada penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui batas keabsahan dan kegagalan model penataan ikosahedral; Salah tafsir yang lazim mengenai penataan ikosahedral; Pertanyaan terbuka terkait penataan ikosahedral; Sejarah singkat pemahaman tentang penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada penataan ikosahedral sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral</li>
-    <li>Pokok kegagalan model penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 2: Rasio Emas, Deret Fibonacci, dan Keteraturan 1D</h2></summary>
+<p><strong>Catatan:</strong> Menggunakan rantai kuasiperiodik 1D (Fibonacci) sebagai model paling jernih untuk memahami transformasi Fourier kuasikristal.</p>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai penataan ikosahedral</h3></summary>
-
+  <summary><h3>A. Rasio Emas (tau) dan Sifat Aljabarnya</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan bilangan irasional kunci yang mengatur seluruh geometri pentagonal dan ikosahedral.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan identitas pangkat tau^n = F_n * tau + F_{n-1} dan aproksimasi rasionalnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penataan ikosahedral dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dimensi hitung terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>tau = (1 + sqrt(5)) / 2 = 1,618034; persamaan kuadrat tau^2 = tau + 1; 1 / tau = tau - 1 = 0,618034.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batas rasio bilangan Fibonacci: lim (n -&gt; inf) F_{n+1} / F_n = tau.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Selesaikan persamaan kuadrat x^2 - x - 1 = 0; (2) buktikan tau^(-1) = tau - 1; (3) evaluasi tau^3, tau^4, tau^5 sebagai kombinasi linear dari tau dan 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem tanda koefisien Hall membedakan elektron dari lubang pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Menggunakan tau^2 = tau + 1, diperoleh tau^3 = 2 tau + 1 = 4,2361 dan tau^4 = 3 tau + 2 = 6,8541. Latihan: Mengapa rasio emas tau disebut bilangan 'paling irasional'? Jawaban: Karena ekspansi pecahan lanjutannya seluruhnya berisi angka 1 ([1; 1, 1, 1, ...]), sehingga paling lambat dihampiri oleh bilangan rasional.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") dan subbab berikutnya ("Pertanyaan terbuka terkait penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan teori bilangan pecahan lanjutan murni berada di bidang Matematika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penataan ikosahedral rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah tanda antara tau - 1 (0,618) dan tau + 1 (2,618) saat menghitung kebalikan 1/tau.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait penataan ikosahedral</h3></summary>
-
+  <summary><h3>B. Konstruksi Rantai Fibonacci 1D (Aturan Substitusi)</h3></summary>
+  <p><strong>Catatan:</strong> Membangun urutan panjang (L) dan pendek (S) aperiodik namun teratur penuh melalui aturan inflasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghasilkan generasi ke-n rantai Fibonacci dan menghitung rasio jumlah segmen L terhadap S.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penataan ikosahedral dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Aturan inflasi: S -&gt; L, L -&gt; LS; rasio panjang L / S = tau.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Generasi: G_0=S, G_1=L, G_2=LS, G_3=LSL, G_4=LSLLS, G_5=LSLLSLSL (panjang total 1, 1, 2, 3, 5, 8).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Mulai dari benih S; (2) terapkan substitusi paralel S -&gt; L dan L -&gt; LS; (3) hitung jumlah L, S, dan rasio n_L / n_S.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada generasi G_7 (panjang 21), terdapat 13 segmen L dan 8 segmen S, sehingga rasio n_L / n_S = 13/8 = 1,625 (hanya berbeda 0,43% dari tau = 1,618). Latihan: Dapatkah rantai Fibonacci 1D mengandung pola 'SS' (dua pendek bersebelahan)? Jawaban: Tidak pernah, karena setiap S hanya muncul dari L sehingga selalu diapit oleh L.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbandingan dengan deret Thue-Morse (non-Bragg singular continuous) dirujuk ke literatur khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada penataan ikosahedral dengan pakem tanda koefisien Hall membedakan elektron dari lubang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 2.A ke Bab 2.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap urutan aperiodik sama dengan urutan acak (sebenarnya rantai Fibonacci memiliki determinisme dan korelasi jarak jauh sempurna).</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Aproksiman Periodik Rantai Fibonacci</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana mengganti tau dengan rasio rasional F_{n+1}/F_n menghasilkan kristal periodik yang semakin mirip kuasikristal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung panjang sel satuan aproksiman rasional 1/1, 2/1, 3/2, 5/3, 8/5.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penataan ikosahedral dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; kerangka kerja terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Aproksiman orde n memiliki sel satuan periodik sepanjang F_n * L + F_{n-1} * S.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Semakin besar orde n, semakin dekat posisi atom dan spektrum difraksinya dengan kuasikristal ideal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Pilih aproksiman rasional p/q = F_{n+1}/F_n; (2) bentuk rantai periodik sepanjang p+q ubin; (3) bandingkan panjang sel satuan terhadap struktur asli.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika S = 0,25 nm dan L = tau * S = 0,4045 nm, aproksiman 3/2 (5 segmen: 3L + 2S) memiliki sel satuan sepanjang 3*(0,4045) + 2*(0,25) = 1,7135 nm. Latihan: Apa hubungan antara aproksiman kristal dan kuasikristal nyata dalam paduan logam? Jawaban: Banyak paduan di dekat komposisi kuasikristal membentuk kristal aproksiman berparameter kisi besar dengan klaster lokal identik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penataan ikosahedral") dan subbab berikutnya ("Sintesis sementara mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penerapan aproksiman pada fase Frank-Kasper dijelaskan pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem difraksi neutron membaca struktur magnetik dan unsur ringan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 2.B ke Bab 2.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sel satuan aproksiman periodik tak berbeda dari kristal sederhana dengan beberapa atom saja.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai penataan ikosahedral</h3></summary>
-
+  <summary><h3>D. Proyeksi 2D ke 1D untuk Rantai Fibonacci</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan metode cut-and-project paling sederhana: mengiris kisi persegi 2D dengan kemiringan irasional 1/tau.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung posisi atom 1D x_n secara eksak dan memisahkan ruang paralel (fisik) dari ruang tegak lurus (internal).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penataan ikosahedral dalam parameter penentu dan sensitivitasnya pada penataan ikosahedral</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dimensi hitung terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Ruang paralel E_par (sudut alpha dengan tan(alpha) = 1/tau); ruang tegak lurus E_perp; jendela penerimaan (acceptance window).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>x_n = n + (1/tau) * floor((n+1)/tau) (dalam satuan tertentu); rata-rata jarak antar-atom d_bar = (L*tau + S)/(tau + 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: tanda koefisien Hall membedakan elektron dari lubang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Gambar kisi persegi 2D; (2) tarik garis E_par dengan kemiringan 1/tau; (3) proyeksikan semua titik kisi di dalam strip lebar unit ke garis E_par.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah titik kisi (m, n) jatuh di dalam pita strip sejajar E_par, proyeksinya menghasilkan lompatan L (bila langkah naik m-&gt;m+1) atau S (bila langkah n-&gt;n+1), mereproduksi rantai Fibonacci secara tepat! Latihan: Apa yang terjadi jika kemiringan garis E_par diubah menjadi bilangan rasional 3/2? Jawaban: Struktur yang terproyeksi menjadi kristal periodik (aproksiman 3/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Generalisasi metode ini ke ruang 6D untuk kuasikristal ikosahedral dibahas pada Bab 6-7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada penataan ikosahedral untuk dipakai pada bab berikutnya, "Bukti dan data mengenai penemuan Shechtman 1982". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada penataan ikosahedral dengan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Steurer &amp; Deloudi (2008); Levine &amp; Steinhardt (1984); dari Bab 2.C ke Bab 2.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan ruang fisik E_par dengan ruang komplementer E_perp.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Difraksi dan Spektrum Fourier Rantai Fibonacci</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa rantai aperiodik Fibonacci tetap menghasilkan puncak Bragg tajam padat (dense set).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung posisi puncak difraksi q_{h,h'} sebagai kombinasi linear dua basis vektor resiprokal.</p>
+  <h4>Poin bahasan</h4>
+  <p>q_{h,h'} = (2 pi / a_lat) * (h + h'/tau) / sqrt(1 + tau^(-2)); faktor bentuk bergantung pada q_perp.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Intensitas puncak difraksi I(q) sebanding dengan fungsi sinc^2(q_perp * W / 2), dengan W = lebar jendela penerimaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Tentukan indeks dua dimensi (h, h'); (2) hitung posisi fisik q_par dan posisi internal q_perp; (3) evaluasi intensitas memakai sinc^2(q_perp W / 2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Meskipun puncak Bragg mengisi garis q_par secara rapat (dense), hanya puncak dengan nilai |q_perp| kecil yang memiliki intensitas kuat (tampak jelas di eksperimen), karena selubung sinc^2 meluruh cepat sebagai 1 / q_perp^2. Latihan: Mengapa puncak lemah di dekat puncak kuat sering berskala faktor tau? Jawaban: Karena pasangan indeks (h, h') -&gt; (h', h+h') mengalikan q_par dengan tau sambil mengecilkan q_perp dengan faktor 1/tau!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Generalisasi faktor struktur ke 6D dirinci di Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 2.D ke Bab 3.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rantai Fibonacci harus memancarkan puncak difraksi tak terhingga yang sama terang di seluruh sumbu q.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar penemuan Shechtman 1982; Bukti, data, dan contoh pendukung penemuan Shechtman 1982; Penerapan penemuan Shechtman 1982 pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai penemuan Shechtman 1982.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penemuan Shechtman 1982 dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem teorema Bloch: celah membuka di batas zona Brillouin pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai penemuan Shechtman 1982. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 3: Pengubinan Aperiodik 2D: Penrose dan Ammann-Beenker</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan model geometris 2D yang menjadi prototipe langsung struktur kuasikristal dekagonal dan oktagonal.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>A. Pengubinan Penrose: Layang-Layang/Panah dan Belah Ketupat</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan dua jenis ubin belah ketupat (rhombi) bersudut 72/108 deg (tebal) dan 36/144 deg (tipis).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung rasio luas dan rasio jumlah ubin tebal terhadap ubin tipis pada pengubinan Penrose.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Pokok hubungan dasar penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Sudut ubin tebal: 72 deg &amp; 108 deg (luas ~ sin 72 = 0,9511); ubin tipis: 36 deg &amp; 144 deg (luas ~ sin 36 = 0,5878).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio jumlah ubin N_thick / N_thin = tau = 1,618; rasio luas = sin(72)/sin(36) = 2 cos(36) = tau!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Terapkan aturan pencocokan tepi (matching rules); (2) hitung luas masing-masing belah ketupat bersisi 1; (3) verifikasi bahwa N_thick / N_thin mendekati tau.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Perbandingan luas satu ubin tebal terhadap satu ubin tipis tepat sama dengan sin(72 deg)/sin(36 deg) = 2 cos(36 deg) = tau = 1,6180. Latihan: Berapa besar sudut lancip ubin panah (dart) dan layang-layang (kite) Penrose? Jawaban: Kite memiliki sudut (72, 72, 72, 144) deg; Dart memiliki sudut (36, 36, 72, 216) deg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai penemuan Shechtman 1982. Ruang subbab sebelumnya ("Pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian variasi warna pencocokan Ammann bars dirujuk ke literatur matematika diskret.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai penemuan Shechtman 1982 dengan pakem difraksi neutron membaca struktur magnetik dan unsur ringan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Levine &amp; Steinhardt (1984); Steurer &amp; Deloudi (2008); lanjut ke Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penemuan Shechtman 1982, kekeliruan khas pembaca adalah tertukar antara penemuan Shechtman 1982 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap ubin belah ketupat Penrose dapat disusun periodik bila aturan pencocokan tepi diabaikan (memang bisa, tapi kehilangan sifat aperiodiknya).</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>B. Aturan Pencocokan (Matching Rules) dan Inflasi-Deflasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana aturan panah lokal memaksa keteraturan aperiodik jangka panjang tanpa periodisitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai penemuan Shechtman 1982.</p>
-
+  <p>Menunjukkan operasi deflasi (memecah ubin besar menjadi himpunan ubin kecil berskala 1/tau).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; kerangka kerja terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Skala inflasi = tau = 1,618; sifat self-similarity skala makro terhadap mikro.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Hanya terdapat 8 konfigurasi titik sudut lokal (vertex configurations) yang diizinkan pada pengubinan Penrose rhomb.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa kecocokan tanda panah pada tepi ubin bertetangga; (2) lakukan dekomposisi ubin skala 1 ke skala 1/tau; (3) hitung pertumbuhan jumlah ubin per langkah inflasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dalam pengubinan Penrose, sekitar 1/tau^2 ~ 38,2% bagian luas bidang diisi ubin tipis dan sisanya ~61,8% diisi ubin tebal. Latihan: Apa konsekuensi jika terdapat satu ubin yang dipasang melanggar aturan pencocokan lokal? Jawaban: Terbentuk cacat lokal mirip dislokasi atau phason flip yang merusak keteraturan di sekitarnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai penemuan Shechtman 1982. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penemuan Shechtman 1982") dan subbab berikutnya ("Penerapan penemuan Shechtman 1982 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dinamika phason dalam kuasikristal nyata dibahas pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penemuan Shechtman 1982 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai penemuan Shechtman 1982 dengan pakem tanda koefisien Hall membedakan elektron dari lubang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan penemuan Shechtman 1982 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penemuan Shechtman 1982 pada kasus nyata dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; kerangka kerja terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem tanda koefisien Hall membedakan elektron dari lubang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 3.A ke Bab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penemuan Shechtman 1982 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai penemuan Shechtman 1982. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira pengubinan Penrose tidak memiliki batasan lokal jumlah tetangga (faktanya hanya 8 jenis vertex yang sah).</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>C. Pengubinan Ammann-Beenker (Simetri 8-Lipat / Oktagonal)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan ubin aperiodik bersimetri 8-lipat menggunakan persegi dan belah ketupat 45 derajat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung rasio perak (silver ratio) delta_S = 1 + sqrt(2) pada geometri oktagonal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Pokok kegagalan model penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Ubin: persegi (luas 1) dan rhomb 45/135 deg (luas sin 45 = 1/sqrt(2)); rasio perak delta_S = 1 + sqrt(2) = 2,4142.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada batas tak-hingga, rasio jumlah ubin belah ketupat terhadap persegi N_rhomb / N_square = sqrt(2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: batas butir menghambat dislokasi; butir kecil = bahan kuat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Evaluasi luas masing-masing ubin; (2) kalikan jumlah dengan luas untuk mendapat rasio luas total; (3) bandingkan dengan kuasikristal oktagonal Cr-Ni-Si.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada ubin Ammann-Beenker bersisi 1, rasio luas total belah ketupat terhadap persegi adalah (sqrt(2) * 1/sqrt(2)) / 1 = 1 (tepat 50% luas persegi dan 50% luas belah ketupat!). Latihan: Berapa nilai sudut rotasi simetri dasar ubin Ammann-Beenker? Jawaban: 45 derajat (360 / 8).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai penemuan Shechtman 1982. Ruang subbab sebelumnya ("Penerapan penemuan Shechtman 1982 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ubin dodekagonal 12-lipat (segitiga + persegi) disinggung singkat pada Bab 3.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penemuan Shechtman 1982 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai penemuan Shechtman 1982 dengan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 3.B ke Bab 3.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rasio emas tau (1,618) alih-alih rasio perak (2,414) untuk sistem simetri 8-lipat.</p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>D. Kuasikristal Aksial: Dekagonal, Oktagonal, dan Dodekagonal</h3></summary>
+  <p><strong>Catatan:</strong> Menjembatani ubin 2D ke struktur 3D nyata yang periodik di 1 arah dan kuasiperiodik di 2 arah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan kuasikristal 1D-periodik/2D-kuasiperiodik (aksial) dari 3D-kuasiperiodik (ikosahedral).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penemuan Shechtman 1982 dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dimensi hitung terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dekagonal (10-lipat, mis. Al-Ni-Co, Al-Cu-Co); Oktagonal (8-lipat, Cr-Ni-Si); Dodekagonal (12-lipat, Cr-Ni).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sumbu c periodik (~ 0,4 - 1,6 nm), bidang a-b kuasiperiodik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Ambil pola difraksi sepanjang sumbu unik c (tampak lapisan periodik); (2) ambil pola tegak lurus c (tampak simetri 8, 10, atau 12-lipat); (3) cocokkan dengan model tumpukan lapisan ubin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kuasikristal dekagonal Al_70Ni_15Co_15 memiliki periodisitas sepanjang sumbu 10-lipat sebesar ~0,4 nm (atau kelipatan superstructure 0,8 nm dan 1,6 nm), dan susunan atomik kuasiperiodik di bidang tegak lurusnya. Latihan: Mengapa kuasikristal dekagonal hanya memerlukan ruang super 5D (bukan 6D)? Jawaban: Karena 2D kuasiperiodik membutuhkan 4 dimensi (seperti Penrose dari 5D-&gt;2D atau 4D-&gt;2D) + 1 dimensi periodik = 5D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai penemuan Shechtman 1982. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Struktur klaster kolumnar dekagonal dirinci di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai penemuan Shechtman 1982 dengan pakem tanda koefisien Hall membedakan elektron dari lubang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 3.C ke Bab 3.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh arah pada kuasikristal dekagonal bersifat aperiodik.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>E. Pola Garis Difraksi Simulasi Ubin 2D (FFT)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa transformasi Fourier cepat (FFT) ubin Penrose langsung melahirkan pola bintik 10-lipat tajam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian bukti dan data mengenai penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai penemuan Shechtman 1982.</p>
-
+  <p>Menjelaskan kemunculan simetri 10-lipat (bukan 5-lipat) pada pola difraksi akibat hukum Friedel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penemuan Shechtman 1982 dalam bukti dan data mengenai penemuan Shechtman 1982</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; dimensi hitung terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Hukum Friedel: I(q) = I(-q) menambahkan inversi pusat sehingga sumbu 5-lipat tampak 10-lipat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kepadatan puncak Bragg diskret berhingga pada batas resolusi instrumen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Letakkan titik atom pada setiap sudut ubin Penrose; (2) hitung FFT 2D; (3) identifikasi cincin pentagon/dekagon yang berskala tau.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Suatu kisi dengan sumbu 5-lipat tanpa pusat inversi tetap menghasilkan pola difraksi 10-lipat (sesuai pengamatan awal '10 Fold ???' Shechtman) karena hukum Friedel memaksa simetri inversi pada intensitas |F(q)|^2. Latihan: Apakah simetri 3-lipat pada proyeksi ikosahedral berubah menjadi 6-lipat dalam pola difraksi? Jawaban: Ya, 3-lipat ditambah inversi pusat menjadi 6-lipat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Indeksasi penuh pola difraksi 5, 3, dan 2-lipat dirinci pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Pendalaman: penataan ikosahedral". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai penemuan Shechtman 1982 dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 3.D ke Bab 4.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan simetri 10-lipat pada pola difraksi elektron dengan simetri dekagonal tanpa memeriksa sumbu 3-lipat dan 2-lipat lain.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian penataan ikosahedral dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar penataan ikosahedral; Mekanisme penataan ikosahedral langkah demi langkah; Bukti, data, dan contoh pendukung penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: penataan ikosahedral sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penataan ikosahedral dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pendalaman: penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penataan ikosahedral dalam pendalaman: penataan ikosahedral</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); kerangka kerja terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada pendalaman: penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian pendalaman: penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: penataan ikosahedral dengan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 4: Polihedra Ikosahedral dan Geometri 3D</h2></summary>
+<p><strong>Catatan:</strong> Mempelajari bangun dasar kuasikristal 3D: ikosahedron, dodekahedron, rhombohedron prolate/oblate, dan Ammann-Kramer.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar penataan ikosahedral</h3></summary>
-
+  <summary><h3>A. Grup Titik Ikosahedral (m-3-5 atau I_h)</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi seluruh unsur simetri rotasi, refleksi, dan inversi pada ikosahedron beraturan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pendalaman: penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung orde grup titik I_h = 120 dan sudut antar-sumbu simetri utama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: penataan ikosahedral</li>
-    <li>Pokok hubungan dasar penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dimensi hitung terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>6 sumbu 5-lipat, 10 sumbu 3-lipat, 15 sumbu 2-lipat, 15 bidang cermin, dan 1 pusat inversi (i).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada pendalaman: penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Orde grup rotasi murni I = 60; grup penuh I_h = m-3-5 memiliki 120 elemen simetri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Daftar 12 titik sudut ikosahedron dengan koordinat (+/- 1, +/- tau, 0) dan permutasi sikliknya; (2) hitung sudut antar-vektor sumbu; (3) petakan ke zona difraksi TEM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem difraksi neutron membaca struktur magnetik dan unsur ringan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dua titik sudut bersebelahan pada ikosahedron memiliki produk titik dot = tau^2 - 1 = tau, dan kuadrat panjang vektor = 1 + tau^2, sehingga cos(theta) = tau / (1 + tau^2) = 1/sqrt(5) -&gt; theta = 63,43 deg. Latihan: Berapa sudut antara sumbu 5-lipat dan sumbu 3-lipat terdekat pada ikosahedron? Jawaban: 37,38 derajat (sesuai diagram stereografik ikosahedral).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: penataan ikosahedral. Ruang subbab sebelumnya ("Pengertian penataan ikosahedral dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme penataan ikosahedral langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Representasi grup karakter I_h dirujuk ke buku teori grup fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penataan ikosahedral dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme penataan ikosahedral langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: penataan ikosahedral dengan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Shechtman dkk. (1984); lanjut ke Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira sumbu 5-lipat ikosahedron berjumlah 12 (12 adalah jumlah titik sudutnya, karena tiap sumbu menembus 2 sudut berlawanan maka hanya 6 sumbu).</p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme penataan ikosahedral langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Rhombohedron Prolate dan Oblate (3D Penrose Tiling)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas ubin belah ketupat 2D menjadi blok pembangun 3D kuasikristal ikosahedral (Ammann tiling).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pendalaman: penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung sudut muka dan perbandingan volume kedua rhombohedron 3D.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penataan ikosahedral langkah demi langkah dalam pendalaman: penataan ikosahedral</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kedua blok dibatasi 6 muka rhomb emas bersudut 63,43 deg dan 116,57 deg.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio volume prolate (gemuk) terhadap oblate (pipih) tepat sama dengan tau = 1,618; rasio jumlah N_pro / N_obl = tau.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Gunakan vektor basis 6 sumbu 5-lipat e_1..e_6; (2) hitung determinan volume |e_i . (e_j x e_k)|; (3) bandingkan rasio volume dua kombinasi berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem tanda koefisien Hall membedakan elektron dari lubang diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk rusuk a = 1, volume rhombohedron prolate adalah V_P = 0.7608 dan oblate V_O = 0.4702 sehingga rasio V_P / V_O = 1.6180 (= tau = 1,6180, sama dengan rasio jumlah N_P / N_O = tau). Latihan: Berapa persen ruang 3D diisi oleh rhombohedron prolate? Jawaban: tau^2 / (tau^2 + 1) = 72,36% (sekitar 72,4% prolate dan 27,6% oblate).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: penataan ikosahedral. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penataan ikosahedral") dan subbab berikutnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan ubin triacontahedron rhombic dirujuk ke literatur geometri kristal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Levine &amp; Steinhardt (1984); Steurer &amp; Deloudi (2008); dari Bab 4.A ke Bab 4.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penataan ikosahedral ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (batas butir menghambat dislokasi; butir kecil = bahan kuat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira rasio jumlah ubin 3D dan 2D sama dengan rasio volume ruang total (pada 3D: jumlah = tau, volume = tau, sehingga porsi volume = tau^2/(tau^2+1) = 72,4%).</p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Koordinasi Ikosahedral Lokal pada Cairan Logam (Frank 1952)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa atom logam cair sering memilih klaster lokal ikosahedral (12 tetangga) berenergi lebih rendah daripada FCC/HCP.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pendalaman: penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung beda energi ikat klaster 13 atom ikosahedral terhadap kuboktahedral (FCC).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: penataan ikosahedral</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Klaster ikosahedral 13-atom: 1 pusat + 12 kulit (42 ikatan antar-tetangga kulit); kuboktahedron: hanya 36 ikatan antar-tetangga kulit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: tanda koefisien Hall membedakan elektron dari lubang. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada pendalaman: penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jarak pusat-ke-kulit sekitar 5% lebih pendek daripada jarak antar-tetangga di kulit pada ikosahedron sempurna.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung jumlah pasangan ikatan tetangga terdekat pada kedua klaster 13-atom; (2) evaluasi selisih energi Lennard-Jones; (3) jelaskan frustrasi geometris 3D yang mencegah pengisian ruang periodik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan 12 atom di kulit, ikosahedron memiliki 12 + 30 = 42 pasang kontak tetangga (6 pasang lebih banyak dari FCC), menjelaskan mengapa Frank (1952) memprediksi kuatnya pendinginan lanjut (undercooling) logam cair. Latihan: Mengapa klaster ikosahedral murni tidak dapat memenuhi ruang 3D tanpa distorsi? Jawaban: Karena sudut dihedral tetrahedron reguler 70,53 deg tidak membagi 360 deg (5 x 70,53 = 352,65 deg, menyisakan celah 7,35 deg!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: penataan ikosahedral. Ruang subbab sebelumnya ("Mekanisme penataan ikosahedral langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kaitan langsung frustrasi ini dengan fase Frank-Kasper dibahas di Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penataan ikosahedral langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pendalaman: penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penataan ikosahedral dalam pendalaman: penataan ikosahedral</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; kerangka kerja terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem teorema Bloch: celah membuka di batas zona Brillouin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") dan subbab berikutnya ("Pertanyaan terbuka terkait penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: penataan ikosahedral dengan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 4.B ke Bab 4.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira bola keras identik dapat disusun menjadi ikosahedron sempurna tanpa regangan jarak radial.</p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait penataan ikosahedral</h3></summary>
-
+  <summary><h3>D. Perbedaan Celah Sudut (Disclination) dan Fase TCP</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana jaringan garis disklination negatif mengompensasi celah 7,35 deg dalam fase terkemas rapat topologis (TCP).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pendalaman: penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung bilangan koordinasi Frank-Kasper Z = 12, 14, 15, dan 16.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penataan ikosahedral dalam pendalaman: penataan ikosahedral</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; kerangka kerja terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Z = 12 (0 disklination), Z = 14 (2), Z = 15 (3), Z = 16 (4 garis disklination bertemu di pusat).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penurunan singkat: hanya 4 polihedron koordinasi (Kasper polyhedra) yang sah tanpa kontak non-tetrahedral.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa jumlah muka segitiga dan sudut tiap vertex; (2) identifikasi jumlah simpul berkoordinasi 6 (disklination); (3) klasifikasikan ke Z12-Z16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem teorema Bloch: celah membuka di batas zona Brillouin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Atom dengan koordinasi Z = 16 memiliki tepat 12 vertex berkoordinasi-5 dan 4 vertex berkoordinasi-6 (membentuk susunan tetrahedral 4 garis disklination). Latihan: Mengapa fase Frank-Kasper disebut juga fase terkemas rapat topologis (TCP)? Jawaban: Karena seluruh ruang 3D dibagi habis menjadi tetrahedron terdistorsi tanpa rongga oktahedral.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi langsung pada struktur paduan intermetalik dirinci pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: penataan ikosahedral untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang penemuan Shechtman 1982". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: penataan ikosahedral dengan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 4.C ke Bab 4.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan bilangan koordinasi 14 pada fase Frank-Kasper dengan koordinasi BCC (8+6).</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Sifat Fraktal dan Simetri Inflasi 3D</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana skala linier tau^3 muncul pada kisi ikosahedral primitif (P-type).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung faktor pembesaran volume pada operasi inflasi tau^3.</p>
+  <h4>Poin bahasan</h4>
+  <p>Untuk P-type: faktor inflasi = tau^3 = 2 tau + 1 = 4,236; faktor volume = tau^9 ~ 76,01.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk F-type (face-centered icosahedral): faktor inflasi = tau = 1,618.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Tentukan tipe kisi ikosahedral (P-type vs F-type); (2) hitung faktor skala rusuk; (3) evaluasi jumlah ubin baru per ubin lama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada kisi primitif (P-type) kuasikristal Al-Mn, klaster yang identik berulang pada jarak yang diperbesar tau^3 = 4,236 kali lipat, sehingga volumenya mengembang (4,236)^3 = 76,0 kali lipat. Latihan: Apa perbedaan pola difraksi P-type dan F-type pada rasio skala bintik? Jawaban: F-type menunjukkan aturan pemadaman sistematis (extinction rules) dengan skala dasar tau, sedangkan P-type memiliki rasio bintang tau^3 di arah tertentu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan supergrup 6D P, F, dan I dibahas di Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 4.D ke Bab 5.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua kuasikristal ikosahedral selalu memiliki inflasi skala tau^3.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar penemuan Shechtman 1982; Mekanisme penemuan Shechtman 1982 langkah demi langkah; Penerapan penemuan Shechtman 1982 pada kasus nyata; Batas keabsahan dan kegagalan model penemuan Shechtman 1982. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 5: Klasifikasi Termodinamika dan Stabilitas Kuasikristal</h2></summary>
+<p><strong>Catatan:</strong> Meninjau keluarga besar paduan kuasikristal sintetis dari Al-Mn metastabil hingga sistem biner stabil Cd-Yb.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>A. Kuasikristal Metastabil vs Stabil Termodinamika</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan paduan generasi pertama yang membutuhkan rapid solidification dari generasi kedua yang tumbuh sebagai kristal tunggal besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi kriteria pertumbuhan lambat (Czochralski/flux growth) pada kuasikristal stabil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Pokok hubungan dasar penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; dimensi hitung terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Metastabil: Al-Mn, Al-Cr; Stabil: Al-Cu-Fe, Al-Pd-Mn, Al-Ni-Co (D), Cd-Yb (biner!).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kuasikristal stabil bertahan hingga titik lebur peritektik/kongruen tanpa berubah menjadi kristal periodik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Periksa diagram fasa terner/biner; (2) uji pemanasan annealing lama dengan DSC dan XRD; (3) tentukan apakah terjadi transformasi eksotermik ke fase kristalin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kuasikristal stabil biner Cd_5,7Yb (ditemukan Tsai dkk. tahun 2000) dapat ditumbuhkan dari leburan lambat menjadi butir dodekahedron/triakontahedron tunggal berukuran milimeter. Latihan: Apa keunggulan utama kuasikristal stabil biner seperti Cd-Yb bagi ilmuwan? Jawaban: Tidak adanya gangguan kimiawi (chemical disorder) unsur ketiga sehingga memudahkan penentuan koordinat atom eksak!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Ruang subbab berikutnya ("Mekanisme penemuan Shechtman 1982 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian struktur klaster Tsai pada Cd-Yb dibahas di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Mekanisme penemuan Shechtman 1982 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); lanjut ke Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penemuan Shechtman 1982 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira kuasikristal selalu harus mengandung minimal 3 unsur (Cd-Yb dan Sc-Zn membuktikan kuasikristal biner stabil).</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme penemuan Shechtman 1982 langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Aturan Hume-Rothery Elektronik (e/a) untuk Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan peran rasio elektron valensi per atom (e/a) dalam menstabilkan fase kuasikristal lewat pembukaan pseudogap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung nilai e/a rata-rata paduan menggunakan valensi efektif unsur transisi (Raynor).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penemuan Shechtman 1982 langkah demi langkah dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; dimensi hitung terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Valensi Raynor: Al = 3, Cu = 1, Fe = -2,66, Mn = -3,66, Pd = 0; target e/a ~ 1,75 (Mackay) dan ~ 2,15 (Bergman/Tsai).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Persamaan: e/a = sum(x_i * v_i).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Kalikan fraksi atom x_i dengan valensi efektif v_i; (2) jumlahkan semua komponen; (3) bandingkan dengan jendela stabilitas kuasikristal 1,75 - 1,85 atau 2,0 - 2,2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem difraksi neutron membaca struktur magnetik dan unsur ringan diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk Al_63Cu_24Fe_13, nilai e/a = 0,63*(3) + 0,24*(1) + 0,13*(-2,66) = 1,89 + 0,24 - 0,346 = 1,78 (tepat di pusat jendela stabilitas kuasikristal kelas Mackay!). Latihan: Mengapa unsur transisi Fe/Mn diberi valensi negatif pada skema Raynor? Jawaban: Karena pita-d yang belum penuh menyerap elektron konduksi sp dari aluminium.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penemuan Shechtman 1982") dan subbab berikutnya ("Penerapan penemuan Shechtman 1982 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mekanisme fisika kuantum pembukaan pseudogap Hume-Rothery dirinci di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penemuan Shechtman 1982 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem teorema Bloch: celah membuka di batas zona Brillouin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 5.A ke Bab 5.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penemuan Shechtman 1982 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan bilangan oksidasi kimia (+2/+3) untuk Fe dan Al alih-alih valensi elektron efektif Raynor.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan penemuan Shechtman 1982 pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Stabilitas Energi vs Entropi (Random Tiling Model)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua hipotesis besar penyebab stabilitas kuasikristal: energi potensial murni (matching rules) vs entropi konfigurasi phason.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982.</p>
-
+  <p>Menganalisis tanda perubahan energi bebas F = U - TS pada suhu tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penemuan Shechtman 1982 pada kasus nyata dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); kerangka kerja terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Energi rendah (T -&gt; 0): mengutamakan keteraturan sempurna; Entropi phason (T tinggi): mengizinkan fluktuasi ubin lokal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>F_QC &lt; F_approx pada jendela suhu stabil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Bandingkan entalpi pembentukan U_QC vs U_approx; (2) estimasi kontribusi entropi acak phason S_phason; (3) amati perubahan lebar puncak difraksi terhadap suhu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada kuasikristal Al-Cu-Fe dan Al-Ni-Co, pengamatan difraksi hamburan difus termal membuktikan adanya eksitasi phason termal nyata yang membantu menstabilkan fase pada suhu tinggi (~700-900 C). Latihan: Jika entropi phason dominan menstabilkan suatu kuasikristal, apa yang cenderung terjadi bila sampel didinginkan sangat lambat mendekati 0 K? Jawaban: Cenderung bertransformasi menjadi kristal aproksiman periodik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Ruang subbab sebelumnya ("Mekanisme penemuan Shechtman 1982 langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dinamika hidrodinamik phason dibahas di Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penemuan Shechtman 1982 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 5.B ke Bab 5.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penemuan Shechtman 1982 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap stabilitas kuasikristal hanya ditentukan oleh satu faktor saja tanpa memisahkan kontribusi energi elektronik dan entropi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>D. Kuasikristal Non-Logam: Materi Lunak, Polimer, dan Fotonik</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas wawasan ke penemuan keteraturan kuasiperiodik di luar paduan logam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan skala panjang struktur kuasikristal logam (~nm) terhadap misel polimer dan kristal fotonik (~10-500 nm).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Pokok kegagalan model penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; dimensi hitung terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kuasikristal dendrimer, kopolimer blok ABC, nanopartikel rakit diri (self-assembly), dan struktur fotonik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prinsip universal: simetri aperiodik tidak terbatas pada ikatan logam, melainkan gejala optimasi geometri dan entropi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Identifikasi skala blok pembangun (atom vs makromolekul); (2) cek simetri 12-lipat dodekagonal yang lazim di materi lunak; (3) amati bandgap fotonik isotropik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kopolimer blok berbentuk bintang mampu membentuk fase kuasikristal dodekagonal 12-lipat dengan skala kisi ~30 nm yang teramati langsung di SAXS dan TEM. Latihan: Mengapa kuasikristal fotonik menarik dibanding kristal fotonik periodik? Jawaban: Karena simetri rotasi tingginya (10 atau 12-lipat) menghasilkan zona Brillouin hampir bulat sehingga bandgap fotonik lebih isotropik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan penemuan Shechtman 1982 pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain perangkat optik kristal fotonik berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penemuan Shechtman 1982 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penemuan Shechtman 1982 dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") dan subbab berikutnya ("Pertanyaan terbuka terkait penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 5.C ke Bab 5.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penemuan Shechtman 1982 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tanda koefisien Hall membedakan elektron dari lubang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira kuasikristal hanya mungkin terjadi pada paduan aluminium dan logam transisi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>E. Rangkuman Kriteria Pencarian Kuasikristal Baru</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum syarat empiris (ukuran atom, rasio e/a, entalpi pencampuran) untuk menemukan fase kuasikristal baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982.</p>
-
+  <p>Menyusun checklist desain eksplorasi komposisi paduan baru berbasis fisika.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penemuan Shechtman 1982 dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Checklist: rasio jari-jari atom ~ 0,8-0,88, rasio e/a sekitar 1,75 atau 2,15, keberadaan fase aproksiman Frank-Kasper di dekatnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fase aproksiman merupakan petunjuk terkuat keberadaan kuasikristal di diagram fasa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Cari fase intermetalik kompleks berklaster ikosahedral di diagram fasa; (2) sesuaikan komposisi ke nilai e/a target; (3) uji sintesis dengan arc-melting + annealing atau melt-spinning.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Penemuan keluarga Tsai-type (Cd-Yb, Ag-In-Yb, Au-Al-Yb) dipandu langsung oleh keberadaan kristal aproksiman 1/1 kubik (Cd_6Yb) yang sudah diketahui sejak 1970-an. Latihan: Mengapa penemuan kristal aproksiman selalu mendahului optimasi kuasikristal baru? Jawaban: Karena komposisi kimia dan ikatan klaster lokalnya hampir identik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") dan subbab berikutnya ("Sintesis sementara mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan lanjut klaster Tsai dirinci di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 dengan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penemuan Shechtman 1982 dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem tanda koefisien Hall membedakan elektron dari lubang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang penemuan Shechtman 1982. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang penemuan Shechtman 1982 dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 5.D ke Bab 6.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih komposisi acak tanpa memeriksa keberadaan fase aproksiman tetangga.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui mekanisme struktur with Frank-Kasper phases langkah demi langkah; Bukti, data, dan contoh pendukung struktur with Frank-Kasper phases; Pertanyaan terbuka terkait struktur with Frank-Kasper phases; Sejarah singkat pemahaman tentang struktur with Frank-Kasper phases. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 6: Formalisme Ruang Super (Superspace) 6D</h2></summary>
+<p><strong>Catatan:</strong> Mengangkat kuasikristal 3D menjadi kristal periodik sempurna di ruang berdimensi enam (6D) agar seluruh alat kristalografi klasik kembali berlaku.</p>
 
   <details>
-  <summary><h3>A. Mekanisme struktur with Frank-Kasper phases langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pemisahan Ruang 6D menjadi E_par dan E_perp</h3></summary>
+  <p><strong>Catatan:</strong> Mendekomposisi ruang Euklides 6D menjadi jumlah langsung dua subruang ortogonal 3D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur with Frank-Kasper phases tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan makna fisik ruang eksternal E_par dan ruang internal/phason E_perp.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme struktur with Frank-Kasper phases langkah demi langkah dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; kerangka kerja terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>R^6 = E_par (3D fisik) (+) E_perp (3D internal); vektor 6D V = (v_par, v_perp).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur with Frank-Kasper phases dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — difraksi neutron membaca struktur magnetik dan unsur ringan. Istilah penyusunnya — struktur with Frank-Kasper phases — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kisi 6D bersifat periodik penuh dengan 6 vektor basis ortonormal e_1..e_6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur with Frank-Kasper phases bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur with Frank-Kasper phases dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tetapkan 6 vektor basis mengarah ke 6 sudut ikosahedron di E_par; (2) tentukan pasangan ortogonalnya di E_perp menggunakan permutasi Galois tau -&gt; -1/tau; (3) periksa ortogonalitas antar-baris matriks rotasi 6x6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases diambil kasus yang memuat struktur with Frank-Kasper phases, lalu struktur with Frank-Kasper phases dikerjakan mengikuti pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur with Frank-Kasper phases dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur with Frank-Kasper phases harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Setiap vektor kisi 6D n = (n_1, n_2, n_3, n_4, n_5, n_6) in Z^6 memiliki proyeksi unik (r_par, r_perp), dan simetri rotasi 5-lipat tetap terwujud sebagai rotasi ortogonal yang sah di ruang 6D! Latihan: Mengapa rotasi 5-lipat DIIZINKAN dalam ruang periodik 6D? Jawaban: Karena jejak matriks 6x6 rotasi 5-lipat bernilai bilangan bulat (Tr = 2 + 2 cos 72 + 2 cos 144 = 2 + 0,618 - 1,618 = 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian matriks representasi tak-tereduksi grup I_h di R^6 dirujuk ke Steurer &amp; Deloudi (2008).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, struktur with Frank-Kasper phases meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases dengan pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada struktur with Frank-Kasper phases, kekeliruan khas pembaca adalah tertukar antara struktur with Frank-Kasper phases dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap ruang E_perp adalah dimensi spasial tambahan alam semesta (sebenarnya murni alat bantu matematis kristalografi).</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung struktur with Frank-Kasper phases</h3></summary>
-
+  <summary><h3>B. Konstruksi Matriks Proyeksi M (6D -&gt; 3D + 3D)</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan matriks transformasi ortogonal eksplisit untuk memetakan indeks bulat 6D ke koordinat Kartesius 3D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur with Frank-Kasper phases — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung r_par dan r_perp untuk suatu vektor kisi 6D tertentu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung struktur with Frank-Kasper phases pada subbab ini</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; kerangka kerja terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Faktor normalisasi N = 1 / sqrt(2*(2+tau)) = 1 / sqrt(2*(2,618)) atau variasi a_6D / sqrt(2(1+tau^2)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur with Frank-Kasper phases, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Pembaca dikenalkan pada kosakata pokoknya — struktur with Frank-Kasper phases — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konstanta kisi hiperkubik 6D a_6D ~ 0,65 nm untuk Al-Mn dan ~ 0,75 nm untuk Al-Pd-Mn.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur with Frank-Kasper phases.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur with Frank-Kasper phases, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Susun 6 vektor kolom dari koordinat (+/-1, +/-tau, 0) di blok atas; (2) tukar tau -&gt; -1/tau (konjugasi aljabar) di blok bawah; (3) normalisasi baris agar ortonormal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases yang memuat struktur with Frank-Kasper phases: diketahui dan ditanyakan ditulis lebih dulu, pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah diterapkan pada struktur with Frank-Kasper phases baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur with Frank-Kasper phases diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur with Frank-Kasper phases, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk Al-Mn dengan parameter kisi 6D a_6D = 0,6497 nm, jarak terdekat antar-titik kisi yang diproyeksikan membentuk rusuk rhombohedron kuasiperiodik a_R = a_6D / sqrt(2) = 0,4594 nm. Latihan: Apa syarat agar dua vektor berbeda di Z^6 menghasilkan proyeksi r_par yang hampir berdekatan? Jawaban: Proyeksi r_perp keduanya saling berbeda jauh sehingga tidak sama-sama lolos jendela penerimaan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Ruang subbab sebelumnya ("Mekanisme struktur with Frank-Kasper phases langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan tabel rotasi 120 elemen grup I_h berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme struktur with Frank-Kasper phases langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 6.A ke Bab 6.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan permutasi tanda/nilai konjugat tau -&gt; -1/tau saat menyusun baris ruang E_perp.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait struktur with Frank-Kasper phases</h3></summary>
-
+  <summary><h3>C. Tiga Jenis Kisi Bravais Ikosahedral 6D (P, F, dan I)</h3></summary>
+  <p><strong>Catatan:</strong> Mengklasifikasikan seluruh kisi Bravais yang kompatibel dengan simetri ikosahedral di ruang 6D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Pada akhir subbab, pembaca sanggup membedakan struktur with Frank-Kasper phases dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases.</p>
-
+  <p>Membedakan syarat paritas indeks 6D untuk kisi primitif (P), face-centered (F), dan body-centered (I).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait struktur with Frank-Kasper phases dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; kerangka kerja terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>P: semua n_i bulat; F: sum(n_i) genap; I: semua n_i sama paritas (semua genap atau semua ganjil).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur with Frank-Kasper phases sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (struktur with Frank-Kasper phases) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sebagian besar kuasikristal stabil (Al-Cu-Fe, Al-Pd-Mn) bertipe F (face-centered icosahedral, FCI).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur with Frank-Kasper phases diringkas oleh pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur with Frank-Kasper phases pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Periksa paritas penjumlahan 6 indeks h_1+h_2+h_3+h_4+h_5+h_6; (2) tentukan aturan pemadaman difraksi; (3) klasifikasikan ke P, F, atau I.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur with Frank-Kasper phases dari awal sampai akhir: rumusan soal, penerapan pakem teorema Bloch: celah membuka di batas zona Brillouin pada struktur with Frank-Kasper phases, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur with Frank-Kasper phases yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur with Frank-Kasper phases dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Suatu puncak difraksi dengan indeks (1, 0, 0, 0, 0, 0) memiliki jumlah indeks = 1 (ganjil) sehingga hanya diizinkan pada kisi P, tetapi padam pada kisi F dan I! Latihan: Apa syarat jumlah indeks untuk kisi F di ruang resiprokal (dual dari F)? Jawaban: Semua indeks harus memiliki paritas yang sama (semua genap atau semua ganjil, karena dual F adalah I).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung struktur with Frank-Kasper phases") dan subbab berikutnya ("Sejarah singkat pemahaman tentang struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Daftar 11 grup ruang ikosahedral 6D lengkap dirujuk ke Steurer &amp; Deloudi (2008).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung struktur with Frank-Kasper phases" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur with Frank-Kasper phases sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 6.B ke Bab 6.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kisi resiprokal dari F-type juga memiliki syarat jumlah indeks genap (dual dari F adalah I!).</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang struktur with Frank-Kasper phases</h3></summary>
-
+  <summary><h3>D. Indeksasi Elser dan Cahn-Shechtman-Gratias (CSG)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan sistem indeksasi 6 angka bulat (h,h',k,k',l,l') yang umum di jurnal eksperimen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur with Frank-Kasper phases — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengonversi indeks 6D ke panjang vektor hamburan |q_par| dan |q_perp|.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang struktur with Frank-Kasper phases dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sistem CSG memakai pasangan bilangan (N, M) sebagai indeks kuadrat norm: Q^2 = (N + M*tau) / [2*(2+tau)] * (2 pi / a_R)^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur with Frank-Kasper phases, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (struktur with Frank-Kasper phases) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>N = sum(h_i^2); M dihitung dari produk silang pasangan indeks.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur with Frank-Kasper phases.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur with Frank-Kasper phases, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung N = sum(h_i^2) (selalu bulat genap untuk FCI); (2) hitung indeks kedua M; (3) verifikasi kecocokan posisi puncak Bragg terhadap sudut 2-theta XRD.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases yang memuat struktur with Frank-Kasper phases: diketahui dan ditanyakan ditulis lebih dulu, pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang diterapkan pada struktur with Frank-Kasper phases baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur with Frank-Kasper phases diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur with Frank-Kasper phases, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada skema CSG untuk kisi P, puncak kuat pertama (100000) punya N=1, M=0, dan puncak kuat utama (110000) atau (211111) memiliki nilai M/N mendekati tau untuk meminimalkan |q_perp|. Latihan: Mengapa puncak dengan nilai M/N jauh lebih besar atau kecil dari tau tampak sangat redup? Jawaban: Karena komponen |q_perp|-nya besar sehingga ditekan oleh faktor bentuk jendela penerimaan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait struktur with Frank-Kasper phases") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tabel indeksasi lengkap puncak XRD Al-Cu-Fe dirujuk ke literatur kristalografi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait struktur with Frank-Kasper phases" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Shechtman dkk. (1984); dari Bab 6.C ke Bab 6.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua indeks (N, M) CSG dapat menentukan arah 3D puncak (hanya menentukan besar panjang radial |q_par|).</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases</h3></summary>
-
+  <summary><h3>E. Grup Ruang Super dan Elemen Simetri Screw/Glide</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau secara singkat perluasan grup ruang klasik dengan translasi fraksional di ruang E_par dan E_perp.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil struktur with Frank-Kasper phases dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi aturan pemadaman sistematis akibat bidang luncur (glide plane) ikosahedral.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dimensi hitung terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Contoh grup ruang ikosahedral: Pm-3-5 (P-type) dan Fm-3-5 (F-type).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur with Frank-Kasper phases dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — difraksi neutron membaca struktur magnetik dan unsur ringan. Pembaca dikenalkan pada kosakata pokoknya — struktur with Frank-Kasper phases — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Operasi simetri 6D: {R_6D | t_6D}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur with Frank-Kasper phases bertumpu pada pakem cabang ini: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur with Frank-Kasper phases dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Cek refleksi khusus bidang cermin 2-lipat; (2) amati apakah puncak dengan indeks tertentu menghilang sistematis; (3) simpulkan apakah simetri mengandung glide plane.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases diambil kasus yang memuat struktur with Frank-Kasper phases, lalu struktur with Frank-Kasper phases dikerjakan mengikuti pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur with Frank-Kasper phases dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur with Frank-Kasper phases harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kuasikristal stabil Al-Cu-Fe dan Al-Pd-Mn keduanya terkonfirmasi memiliki grup ruang 6D Fm-3-5 dengan keteraturan F-type sangat tinggi. Latihan: Apakah sumbu screw 5_1 mungkin hadir pada kuasikristal ikosahedral? Jawaban: Tidak pada ikosahedral, namun sumbu screw 10_5 sangat umum pada kuasikristal dekagonal (mis. P10_5/mmc)!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penurunan tabel karakter lengkap berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang struktur with Frank-Kasper phases" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases untuk dipakai pada bab berikutnya, "Penataan ikosahedral". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami struktur with Frank-Kasper phases dengan pakem teorema Bloch: celah membuka di batas zona Brillouin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 6.D ke Bab 7.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan antara grup titik simetri difraksi dan grup ruang 6D sebenarnya.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui bukti, data, dan contoh pendukung penataan ikosahedral; Batas keabsahan dan kegagalan model penataan ikosahedral; Pertanyaan terbuka terkait penataan ikosahedral; Sejarah singkat pemahaman tentang penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penataan ikosahedral sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam penataan ikosahedral</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penataan ikosahedral. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem difraksi neutron membaca struktur magnetik dan unsur ringan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 7: Metode Cut-and-Project dan Permukaan Atomik (AS)</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan bagaimana posisi eksak setiap atom kuasikristal di 3D dikodekan ke dalam obyek geometris kompak 3D di E_perp yang disebut atomic surface (occupation domain).</p>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model penataan ikosahedral</h3></summary>
-
+  <summary><h3>A. Konsep Atomic Surface (Occupation Domain)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa satu titik kisi di 6D digantikan oleh sebuah polihedron 3D (domain okupasi) di subruang internal E_perp.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan mengapa seluruh struktur tak-hingga 3D kuasikristal dapat disimpan hanya dalam satu sel satuan hiperkubik 6D.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam penataan ikosahedral</li>
-    <li>Pokok kegagalan model penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hyper-atom = { titik r_par = 0 } x AS (polihedron 3D di E_perp).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu atom muncul di ruang fisik E_par tepat ketika irisan bidang potong E_par memotong atomic surface AS tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: difraksi neutron membaca struktur magnetik dan unsur ringan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Tempatkan atomic surface AS di titik kisi 6D; (2) iris ruang 6D dengan hyperplane E_par; (3) catat setiap titik perpotongan sebagai posisi atom nyata di ruang 3D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk pengubinan Penrose 3D (Ammann tiling), atomic surface idealnya adalah sebuah Rhombic Triacontahedron (polihedron 30-muka belah ketupat) di ruang E_perp. Latihan: Apa yang berubah jika ukuran atomic surface AS diperbesar di ruang E_perp? Jawaban: Kerapatan jumlah atom per satuan volume di ruang fisik E_par ikut meningkat (bila tidak memicu jarak antar-atom terlalu dekat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") dan subbab berikutnya ("Pertanyaan terbuka terkait penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian bentuk atomic surface kompleks berunsur banyak (Al-Pd-Mn) dibahas di Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penataan ikosahedral dalam penataan ikosahedral</li>
-    <li>Kerangka: batas butir menghambat dislokasi; butir kecil = bahan kuat; dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — difraksi neutron membaca struktur magnetik dan unsur ringan. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan penataan ikosahedral dengan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penataan ikosahedral dalam penataan ikosahedral</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema Bloch: celah membuka di batas zona Brillouin diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penataan ikosahedral") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penataan ikosahedral dalam penataan ikosahedral</li>
-    <li>Kerangka: batas butir menghambat dislokasi; butir kecil = bahan kuat; dimensi hitung terkait: basis p atom memberi 3 cabang akustik dan 3p-3 optik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penataan ikosahedral. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem teorema Bloch: celah membuka di batas zona Brillouin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 7.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penataan ikosahedral ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap atomic surface berada di ruang fisik 3D nyata (sebenarnya berada di ruang internal E_perp).</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam penataan ikosahedral</h3></summary>
-
+  <summary><h3>B. Syarat Kedekatan (Closeness Condition) dan Jarak Minimum Atom</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan batasan bentuk permukaan luar atomic surface agar tidak terjadi tumpang tindih atom yang tak-fisis di 3D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penataan ikosahedral.</p>
-
+  <p>Memverifikasi bagaimana batas wajah AS mencegah jarak antar-atom &lt; d_min (~0,25 nm pada logam).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penataan ikosahedral dalam penataan ikosahedral</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dua titik kisi berjarak pendek v_par tidak boleh memiliki proyeksi v_perp yang menyebabkan irisan simultan AS_1 dan AS_2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: batas butir menghambat dislokasi; butir kecil = bahan kuat. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konsekuensi: pergeseran bentuk tepi AS memicu phason flip (lompatan atom diskret).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Pilih dua vektor tetangga dekat di 6D; (2) cek apakah AS(0) beririsan dengan AS(v_perp); (3) potong bagian tumpang tindih sesuai komposisi kimia.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada model ideal paduan Al-Mn, jika sebuah atom terlalu dekat (&lt; 0,24 nm), maka satu belahan dari domain okupasi dikosongkan dan belahan pasangannya diisi sehingga selalu tepat 1 situs yang terisi. Latihan: Apa yang terjadi secara fisis di 3D jika hyperplane E_par sedikit digeser sejajar E_perp? Jawaban: Sebagian titik potong melompat dari satu posisi atom ke posisi tetangga terdekat (phason flip).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model kimiawi dekorasi atom per shell dirinci pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penataan ikosahedral untuk dipakai pada bab berikutnya, "Teknik analisis terkait penemuan Shechtman 1982". Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 7.A ke Bab 7.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat atomic surface berbentuk bola tanpa memeriksa pelanggaran jarak minimum atom tetangga.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Kerapatan Atom dan Volume Atomic Surface</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus eksak kerapatan jumlah atom n (atom/nm^3) dari volume atomic surface di E_perp dan volume sel satuan 6D.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung kerapatan massa teoretis kuasikristal dari informasi ruang super 6D.</p>
+  <h4>Poin bahasan</h4>
+  <p>n_atom = sum_k V_AS(k) / V_6D = sum_k V_AS(k) / a_6D^6.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan: V_AS [nm^3], V_6D [nm^6] -&gt; n_atom [nm^(-3)].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Hitung volume setiap domain okupasi V_AS(k) di E_perp; (2) jumlahkan seluruh spesies unsur; (3) bagi dengan volume sel satuan 6D a_6D^6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk struktur P-type dengan a_6D = 0,65 nm (V_6D = 0,0754 nm^6), jika jumlah total volume domain okupasi dalam 1 sel 6D adalah 4,5 nm^3, maka kerapatan atomnya adalah n_atom = 4,5 / 0,0754 = 59,7 atom/nm^3 (khas logam berbasis Al ~60 atom/nm^3!). Latihan: Mengapa satuan volume ruang internal harus sama-sama nm^3? Jawaban: Karena kedua subruang E_par dan E_perp masing-masing berdimensi tiga dengan metrik ortogonal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan okupansi kimiawi parsial dirujuk ke jurnal kristalografi 6D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 7.B ke Bab 7.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi V_AS dengan a_6D^3 alih-alih a_6D^6.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pergeseran E_perp: Phason Strain dan Aproksiman</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana memiringkan (shear) ruang potong E_par secara linear terhadap E_perp mengubah kuasikristal menjadi kristal aproksiman periodik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung matriks regangan phason untuk menghasilkan aproksiman 1/1, 2/1, dan 3/2.</p>
+  <h4>Poin bahasan</h4>
+  <p>r_perp' = r_perp + M_phason * r_par; bila kemiringan rasional, kisi potong memotong periodik titik-titik kisi 6D.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Regangan phason seragam mengubah posisi puncak Bragg proporsional terhadap q_perp!</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Ganti nilai irasional tau dengan rasio Fibonacci F_{n+1}/F_n pada matriks proyeksi; (2) hitung parameter kisi kubik aproksiman a_approx; (3) cocokkan dengan pergeseran puncak difraksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memasukkan aproksiman 1/1 (tau -&gt; 1/1 = 1) pada matriks proyeksi Al-Mn menghasilkan kristal kubik alpha-AlMnSi (a = 1,264 nm) yang benar-benar ada di alam dan tersusun dari klaster Mackay identik. Latihan: Apa ciri khas eksperimen XRD bila sampel kuasikristal mengalami regangan phason linear? Jawaban: Puncak difraksi bergeser dari posisi ideal sebanding dengan besar |q_perp| (bukan |q_par| seperti regangan elastis biasa!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis pelebaran puncak akibat phason acak dirinci di Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 7.C ke Bab 7.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan regangan elastis fonon (sebanding q_par) dengan regangan phason (sebanding q_perp).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Kelebihan dan Keterbatasan Deskripsi 6D</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi peran pendekatan superspace sebagai kerangka baku pemecahan struktur kuasikristal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan keakuratan deskripsi 6D terhadap pemodelan klaster lokal 3D.</p>
+  <h4>Poin bahasan</h4>
+  <p>6D unggul untuk indeksasi, simetri grup ruang, dan perhitungan transformasi Fourier; klaster 3D unggul untuk intuisi ikatan kimia.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keduanya saling melengkapi (metode modern menggabungkan keduanya).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Gunakan 6D untuk analisis data difraksi sinar-X/neutron; (2) proyeksikan hasil ke 3D untuk memvisualisasikan lingkungan koordinasi atom; (3) validasi dengan citra HAADF-STEM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam penentuan struktur Cd_5,7Yb oleh Takakura dkk. (2007), metode 6D mengungkap bahwa seluruh struktur terbentuk oleh satu jenis klaster Tsai yang saling berbagi wajah. Latihan: Mengapa atomic surface pada kuasikristal nyata berbentuk polihedron berfacet tajam, bukan bola mulus? Jawaban: Karena adanya syarat kedekatan diskret dan stoikiometri ikatan kimia antar-atom.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian struktur klaster Tsai dibahas pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 7.D ke Bab 8.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pendekatan 6D dan pendekatan klaster 3D saling bertentangan satu sama lain.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Teknik analisis terkait penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui mekanisme penemuan Shechtman 1982 langkah demi langkah; Bukti, data, dan contoh pendukung penemuan Shechtman 1982; Batas keabsahan dan kegagalan model penemuan Shechtman 1982; Salah tafsir yang lazim mengenai penemuan Shechtman 1982. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 8: Difraksi dan Faktor Struktur Kuasikristal</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan rumus faktor struktur F(Q) di ruang 6D dan membandingkan hasil difraksi sinar-X, neutron, serta elektron.</p>
 
   <details>
-  <summary><h3>A. Mekanisme penemuan Shechtman 1982 langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Faktor Struktur 6D dan Transformasi Fourier Atomic Surface</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa intensitas puncak Bragg kuasikristal ditentukan oleh transformasi Fourier dari domain okupasi di E_perp.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian teknik analisis terkait penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung kontribusi masing-masing spesies atom terhadap F(q_par, q_perp).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penemuan Shechtman 1982 langkah demi langkah dalam teknik analisis terkait penemuan Shechtman 1982</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>F(Q) = (1/V_6D) sum_k f_k(q_par) * exp(-B_par q_par^2) * exp(-B_perp q_perp^2) * FT[AS_k](q_perp) * exp(i Q . r_k).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Terdapat DUA faktor Debye-Waller: termal/fonon (B_par) dan phason (B_perp)!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Hitung faktor hamburan atom f_k pada q_par; (2) hitung transformasi Fourier bentuk AS_k pada q_perp; (3) kalikan dengan faktor peluruhan Debye-Waller fonon dan phason.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kenaikan faktor Debye-Waller phason B_perp akibat pendinginan cepat menyebabkan puncak-puncak satelit ber-|q_perp| besar melemah dan melebar drastis sementara puncak utama ber-|q_perp| kecil tetap tajam. Latihan: Faktor mana yang bertanggung jawab atas penurunan intensitas puncak difraksi terhadap suhu tinggi secara reversibel? Jawaban: Faktor Debye-Waller fonon exp(-B_par q_par^2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penemuan Shechtman 1982. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Integrasi numerik polyhedron 3D (metode Gauss) di E_perp dirujuk ke perangkat lunak Jana2020.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian teknik analisis terkait penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 8.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penemuan Shechtman 1982 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan faktor redaman phason B_perp saat mencocokkan intensitas difraksi kuasikristal.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>B. Ciri Pola Difraksi Elektron Zona 5-, 3-, dan 2-Lipat</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan posisi puncak terang pada pola difraksi elektron sumbu utama ikosahedral.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian teknik analisis terkait penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali ciri rasio emas tau dan tau^3 pada citra SAED (Selected Area Electron Diffraction).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait penemuan Shechtman 1982</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; kerangka kerja terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Zona 5-lipat: simetri 10-lipat (cincin pentagon/dekagon); Zona 3-lipat: simetri 6-lipat; Zona 2-lipat: simetri 2-lipat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut putar goniometer TEM: 5-lipat ke 3-lipat = 37,38 deg; 5-lipat ke 2-lipat = 31,72 deg; 3-lipat ke 2-lipat = 20,91 deg.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Pusatkan berkas pada satu sumbu 5-lipat; (2) miringkan sampel sebesar 31,72 deg sepanjang garis kikuchi untuk menemukan sumbu 2-lipat; (3) konfirmasi sudut 37,38 deg ke sumbu 3-lipat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem tanda koefisien Hall membedakan elektron dari lubang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Menemukan satu pola 10-lipat saja belum cukup membuktikan fase ikosahedral; wajib memiringkan sampel pada sudut 31,72 deg dan 37,38 deg untuk memastikan adanya sumbu 2-lipat dan 3-lipat yang konsisten dengan grup I_h. Latihan: Jika sumbu c 10-lipat diputar 90 deg justru menunjukkan sumbu periodik 2-lipat, fase apa itu? Jawaban: Kuasikristal dekagonal (bukan ikosahedral).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penemuan Shechtman 1982. Ruang subbab sebelumnya ("Mekanisme penemuan Shechtman 1982 langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengoperasian kamera CCD dan goniometer TEM dibahas di Blueprint Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penemuan Shechtman 1982 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait penemuan Shechtman 1982 dengan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian teknik analisis terkait penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait penemuan Shechtman 1982</li>
-    <li>Pokok kegagalan model penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penemuan Shechtman 1982. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait penemuan Shechtman 1982 dengan pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian teknik analisis terkait penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penemuan Shechtman 1982 dalam teknik analisis terkait penemuan Shechtman 1982</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem teorema Bloch: celah membuka di batas zona Brillouin pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penemuan Shechtman 1982. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") dan subbab berikutnya ("Pertanyaan terbuka terkait penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Nobel Committee (2011); Shechtman dkk. (1984); dari Bab 8.A ke Bab 8.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penemuan Shechtman 1982 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait penemuan Shechtman 1982. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melakukan klaim penemuan kuasikristal ikosahedral hanya dari satu citra difraksi 10-lipat tanpa tilting.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>C. Difraksi Sinar-X Resolusi Tinggi dan Pemisahan Puncak</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keunggulan sinkrotron dalam mengukur ribuan puncak lemah dan memeriksa pergeseran q_perp.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian teknik analisis terkait penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menganalisis profil lebar puncak FWHM sebagai fungsi |q_par| dan |q_perp|.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penemuan Shechtman 1982 dalam teknik analisis terkait penemuan Shechtman 1982</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; dimensi hitung terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pelebaran fonon/regangan elastis: Delta q_par proportional to |q_par|; pelebaran phason: Delta q_par proportional to |q_perp|.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Resolusi sinkrotron Delta q / q ~ 10^(-4) memungkinkan deteksi distorsi simetri sangat kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Ukur FWHM setiap puncak Bragg; (2) plot FWHM terhadap |q_par| dan |q_perp| secara terpisah; (3) bedakan apakah sampel mengandung mikro-regangan normal atau disorder phason.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kuasikristal Al_63Cu_24Fe_13 hasil anil optimal di sinkrotron memiliki lebar puncak sangat tajam setara kristal silikon sempurna (Delta q ~ 10^(-4) A^(-1)), membuktikan kualitas keteraturan jarak jauh yang luar biasa. Latihan: Apa arti fisis jika FWHM berkorelasi kuat dengan |q_perp| tetapi tidak dengan |q_par|? Jawaban: Sampel didominasi oleh fluktuasi regangan phason acak (random phason strain).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penemuan Shechtman 1982. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori umum difraktometri sinar-X dibahas di Blueprint Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 8.B ke Bab 8.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan pelebaran puncak kuasikristal semata-mata sebagai ukuran kristalit kecil (Scherrer) tanpa memeriksa korelasi q_perp.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>D. Peran Difraksi Neutron dan Hamburan Difus</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa neutron sangat penting untuk membedakan unsur transisi berdekatan (Fe, Co, Ni, Mn).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian teknik analisis terkait penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan panjang hamburan neutron (b_coh) terhadap nomor atom Z sinar-X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982 dalam teknik analisis terkait penemuan Shechtman 1982</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Contoh: pada sinar-X f(Mn)~25, f(Fe)~26, f(Cu)~29 (hampir sama); pada neutron b(Mn)=-3,73 fm, b(Fe)=+9,45 fm, b(Cu)=+7,72 fm!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kontras negatif Mn memungkinkan penentuan posisi atom Mn tanpa ambigu pada Al-Pd-Mn.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: difraksi neutron membaca struktur magnetik dan unsur ringan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Pilih kombinasi hamburan sinar-X dan neutron pada sampel sama; (2) lakukan substitusi isotop jika perlu; (3) pecahkan kontras kimia dan urutan lokal (short-range order) dari hamburan difus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Karena panjang hamburan neutron mangan bernilai negatif (-3,73 fm) sedangkan aluminium positif (+3,45 fm), difraksi neutron memberikan kontras kimia luar biasa tajam untuk memetakan subkisi Mn dalam Al-Pd-Mn. Latihan: Mengapa hamburan difus di sekitar puncak Bragg kuasikristal sangat kaya informasi? Jawaban: Karena memuat tanda elastisitas fonon dan fluktuasi phason sekaligus (Huang diffuse scattering).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penemuan Shechtman 1982. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengukuran dinamika fonon dengan inelastic neutron scattering disinggung di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Teknik analisis terkait penataan ikosahedral". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait penemuan Shechtman 1982 dengan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 8.C ke Bab 8.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan hanya XRD untuk memisahkan posisi atom Mn, Fe, dan Co pada kuasikristal multi-unsur.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Masalah Fasa dan Metode Charge Flipping 6D</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan algoritma rekonstruksi struktur modern yang memecahkan fasa puncak Bragg langsung di ruang super.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan prinsip iterasi bolak-balik ruang nyata 6D dan ruang resiprokal 6D.</p>
+  <h4>Poin bahasan</h4>
+  <p>Algoritma SUPERFLIP (Oszlanyi-Suto): membalik tanda kerapatan elektron di bawah ambang batas delta.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cocok sekali untuk menemukan bentuk asli atomic surface tanpa asumsi model awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Berikan fasa acak awal pada amplitudo |F_obs(Q)|; (2) lakukan FFT 6D ke ruang nyata; (3) balik tanda rho &lt; delta, lalu kembali ke ruang Fourier dan pertahankan |F_obs|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menggunakan metode charge flipping 6D pada data difraksi sinar-X kristal tunggal, para peneliti dapat memvisualisasikan langsung potongan irisan polihedron atomic surface sebelum melakukan penghalusan (refinement) parameter. Latihan: Mengapa charge flipping sangat populer untuk kuasikristal? Jawaban: Karena tidak memerlukan asumsi awal mengenai bentuk geometris maupun jumlah domain okupasi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Panduan teknis perangkat lunak SUPERFLIP/Jana2020 dirujuk ke manual resmi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 8.D ke Bab 9.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba metode langsung (direct methods) 3D biasa untuk memetakan atomic surface di ruang internal.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Teknik analisis terkait penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui mekanisme penataan ikosahedral langkah demi langkah; Bukti, data, dan contoh pendukung penataan ikosahedral; Penerapan penataan ikosahedral pada kasus nyata; Batas keabsahan dan kegagalan model penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait penataan ikosahedral sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 9: Zona Pseudo-Brillouin dan Difraksi Energi Tinggi</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan bagaimana himpunan padat puncak Bragg kuat membentuk polyhedron tertutup mirip bola di ruang resiprokal (kunci stabilitas elektronik).</p>
 
   <details>
-  <summary><h3>A. Mekanisme penataan ikosahedral langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pembentukan Zona Pseudo-Brillouin (Jones Zone)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa bidang Bragg dari puncak difraksi terkuat membentuk polihedron bersudut banyak yang hampir berbentuk bola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait penataan ikosahedral.</p>
-
+  <p>Membandingkan rasio bentuk bola zona pseudo-Brillouin terhadap zona Brillouin kristal kubik biasa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penataan ikosahedral langkah demi langkah dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: basis p atom memberi 3 cabang akustik dan 3p-3 optik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Untuk Al-Cu-Fe: indeks puncak kuat (18, 29) dan (20, 32) membentuk 42-muka (atau 12+30 muka) yang sangat mendekati bola!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jari-jari bola Fermi k_F berada tepat menyentuh bidang batas zona pseudo-Brillouin (2 k_F = G_strong).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Identifikasi puncak-puncak difraksi paling terang pada pola XRD; (2) gambar bidang pembagi tegak lurus (bisector) tiap vektor G kuat; (3) hitung volume polihedron terdalam (Jones zone).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Karena simetri ikosahedral sangat tinggi, variasi jarak dari pusat Gamma ke permukaan zona pseudo-Brillouin hanya berkisar beberapa persen (~3-5%), jauh lebih bulat dibanding zona Brillouin FCC/BCC. Latihan: Apa dampak elektron yang memenuhi syarat 2 k_F = G_strong di hampir semua arah? Jawaban: Membuka celah energi semu (pseudogap) dalam di sekitar energi Fermi E_F sehingga menurunkan energi kinetik total elektron!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penataan ikosahedral. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kaitan langsung pseudogap terhadap resistivitas listrik ekstrem tinggi dibahas di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian teknik analisis terkait penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 9.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penataan ikosahedral ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap kuasikristal tidak memiliki zona Brillouin atau mekanisme hamburan Bragg elektron karena tidak periodik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung penataan ikosahedral</h3></summary>
-
+  <summary><h3>B. Syarat Hume-Rothery: 2 k_F = |q_strong|</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung hubungan antara kerapatan elektron valensi e/a dan panjang vektor hamburan difraksi terkuat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memprediksi komposisi stabil kuasikristal dari data jari-jari k_F dan parameter kisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>k_F = (3 pi^2 * n_e)^(1/3); syarat stabilitas: 2 k_F ~ G_strong.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk kuasikristal Al-Cu-Fe, n_e = (e/a) * n_atom.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung kerapatan atom n_atom (~60 nm^(-3)); (2) kalikan dengan e/a (~1,78); (3) hitung 2 k_F dan bandingkan dengan |q_par| puncak paling terang XRD.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan n_atom = 60 nm^(-3) dan e/a = 1,78 -&gt; n_e = 106,8 nm^(-3), diperoleh k_F = (3 pi^2 * 106,8)^(1/3) = 14,68 nm^(-1), sehingga 2 k_F = 29,36 nm^(-1) (hampir tepat sama dengan posisi puncak kuat Al-Cu-Fe di Q ~ 29-31 nm^(-1)!). Latihan: Jika e/a terlalu tinggi sehingga 2 k_F &gt; G_strong, apakah fase kuasikristal tetap stabil? Jawaban: Stabilitas menurun karena elektron mulai mengisi pita di atas pseudogap yang berenergi lebih tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait penataan ikosahedral. Ruang subbab sebelumnya ("Mekanisme penataan ikosahedral langkah demi langkah") dan subbab berikutnya ("Penerapan penataan ikosahedral pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan struktur pita aproksiman dengan DFT disinggung di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penataan ikosahedral langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penataan ikosahedral pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait penataan ikosahedral dengan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan penataan ikosahedral pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penataan ikosahedral pada kasus nyata dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; kerangka kerja terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: difraksi neutron membaca struktur magnetik dan unsur ringan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 9.A ke Bab 9.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penataan ikosahedral rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait penataan ikosahedral. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem difraksi neutron membaca struktur magnetik dan unsur ringan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah faktor 2 saat membandingkan k_F (radius bola Fermi) dengan |q_par| (diameter bola Fermi 2 k_F).</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Hukum Penskalaan Multiplikasi Puncak (Scaling Relation)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis hubungan antara puncak utama G_0 dan puncak turunan tau * G_0 di sepanjang arah simetri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait penataan ikosahedral.</p>
-
+  <p>Menghitung faktor pengali jarak antar-puncak difraksi yang konsisten dengan grup I_h.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Pokok kegagalan model penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dimensi hitung terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Transformasi inflasi: G' = tau * G (di E_par) dan G'_perp = (-1/tau) * G_perp (di E_perp).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: teorema Bloch: celah membuka di batas zona Brillouin. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Transformasi ini memetakan kisi 6D ke dirinya sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Pilih puncak difraksi kuat pada zona 5-lipat; (2) kalikan posisinya dengan tau = 1,618 dan tau^2 = 2,618; (3) periksa keberadaan puncak pada posisi tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika puncak utama zona 2-lipat berada pada d = 0,210 nm (Q = 29,9 nm^(-1)), puncak terkait dengan skala tau berada pada d = 0,210 / 1,618 = 0,130 nm (Q = 48,4 nm^(-1)). Latihan: Mengapa puncak berskala tau memiliki komponen |q_perp| yang lebih kecil? Jawaban: Karena perkalian tau di ruang fisik E_par selalu disertai perkalian -1/tau di ruang internal E_perp.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait penataan ikosahedral. Ruang subbab sebelumnya ("Penerapan penataan ikosahedral pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi penskalaan pada pola kikuchi EBSD berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penataan ikosahedral pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait penataan ikosahedral.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penataan ikosahedral dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dimensi hitung terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem tanda koefisien Hall membedakan elektron dari lubang pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penataan ikosahedral dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem teorema Bloch: celah membuka di batas zona Brillouin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") dan subbab berikutnya ("Sintesis sementara mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait penataan ikosahedral dengan pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 9.B ke Bab 9.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap semua puncak pada pola difraksi kuasikristal memiliki spasi konstan seperti kisi kubik.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai penataan ikosahedral</h3></summary>
-
+  <summary><h3>D. Difraksi Sinar-X Energi Tinggi untuk Peta Ruang Resiprokal 3D</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keuntungan panjang gelombang pendek (lambda &lt; 0,02 nm) pada studi kuasikristal kristal tunggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian teknik analisis terkait penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung jumlah puncak Bragg yang terjangkau bola Ewald pada energi sinar-X 100 keV.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penataan ikosahedral dalam teknik analisis terkait penataan ikosahedral</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jari-jari bola Ewald k = 2 pi / lambda; E = 100 keV -&gt; lambda = 0,0124 nm -&gt; k = 507 nm^(-1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memungkinkan pemetaan lengkap irisan 2D ruang resiprokal pada bidang 5-, 3-, dan 2-lipat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Pilih energi foton sinkrotron tinggi; (2) kumpulkan data rotasi kristal penuh; (3) rekonstruksi bidang resiprokal (H, K, 0) untuk inspeksi visual simetri dan difus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan E = 100 keV (lambda = 0,0124 nm), sudut Bragg puncak utama Al-Cu-Fe (d = 0,21 nm) sangat kecil, yaitu sin(theta) = 0,0124 / 0,42 = 0,0295 -&gt; 2 theta = 3,38 deg, sehingga seluruh pola difraksi tertangkap dalam satu detektor panel datar! Latihan: Mengapa sinar-X energi tinggi mengurangi koreksi serapan sampel? Jawaban: Karena daya tembus sinar-X keras di paduan logam jauh lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait penataan ikosahedral. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian desain beamline sinkrotron tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait penataan ikosahedral untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar penataan ikosahedral". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan teknik analisis terkait penataan ikosahedral dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 9.C ke Bab 9.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sinar-X Cu K-alpha standar untuk sampel tebal berelemen berat tanpa koreksi serapan.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Rangkuman Uji Kebenaran Simetri Kuasikristal dari Difraksi</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan protokol keputusan baku untuk memastikan suatu material benar-benar kuasikristal (bukan kembar atau aproksiman).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji 3 syarat difraksi utama: diskret, simetri terlarang, dan tidak ada periodisitas 3D.</p>
+  <h4>Poin bahasan</h4>
+  <p>Checklist: puncak tajam tak-terbelah, skala irasional tau/delta_S, indeksasi 6D konsisten pada 3 sumbu berbeda.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menolak hipotesis kristal aproksiman orde tinggi bila resolusi difraksi mampu memisahkan posisi puncak irasional.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Verifikasi ketajaman puncak; (2) uji rotasi penuh 5-, 3-, 2-lipat; (3) lakukan indeksasi 6D dan hitung galat residual posisi puncak Delta q.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada sampel kristal aproksiman orde 2/1, puncak-puncak difraksi yang tadinya simetris 10-lipat mulai mengalami pergeseran dan pemisahan sangat kecil (~10^(-3) nm^(-1)) yang terdeteksi di sinkrotron. Latihan: Apa langkah penentu terakhir jika difraksi sinar-X masih tampak meragukan antara aproksiman tinggi dan kuasikristal? Jawaban: Mengambil citra HAADF-STEM resolusi atomik langsung pada arah sumbu utama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur pencitraan atomik HAADF-STEM dibahas pada Blueprint Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 9.D ke Bab 10.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim fase kuasikristal hanya dari satu puncak XRD serbuk yang tampak mirip.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian penataan ikosahedral dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar penataan ikosahedral; Sejarah singkat pemahaman tentang penataan ikosahedral; Teknik pengukuran yang terkait dengan penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar penataan ikosahedral sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penataan ikosahedral dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pertanyaan terbuka seputar penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar penataan ikosahedral.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penataan ikosahedral dalam pertanyaan terbuka seputar penataan ikosahedral</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; dimensi hitung terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: tanda koefisien Hall membedakan elektron dari lubang. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar penataan ikosahedral. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem difraksi neutron membaca struktur magnetik dan unsur ringan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 10: Klasifikasi Klaster Atomik Ikosahedral</h2></summary>
+<p><strong>Catatan:</strong> Membahas tiga arsitektur klaster dasar kuasikristal ikosahedral: Mackay, Bergman, dan Tsai.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar penataan ikosahedral</h3></summary>
-
+  <summary><h3>A. Klaster Mackay (54 Atom) pada Al-Mn dan Al-Pd-Mn</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan struktur kulit konsentris klaster Mackay yang menjadi blok bangunan utama kuasikristal tipe i-Al-TM.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pertanyaan terbuka seputar penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi komposisi dan geometri tiap kulit konsentris pada klaster Mackay.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar penataan ikosahedral</li>
-    <li>Pokok hubungan dasar penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dimensi hitung terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kulit 1: ikosahedron dalam (12 atom Al, tanpa pusat atau pusat kosong); Kulit 2: ikosidodekahedron (30 atom Al) + ikosahedron luar (12 atom Mn/TM).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total: 12 + 30 + 12 = 54 atom (sering ditambah pusat kosong atau 1 atom).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Susun 12 atom Al pada jarak ~0,25 nm; (2) tempatkan 30 atom Al pada titik tengah tepi ikosahedron luar; (3) tempatkan 12 atom logam transisi di puncak ikosahedron luar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem tanda koefisien Hall membedakan elektron dari lubang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rasio jari-jari kulit luar terhadap kulit dalam pada klaster Mackay mendekati diameter ~1,0 nm, di mana atom Mn terisolasi dengan baik oleh atom Al sehingga mengurangi kontak Mn-Mn langsung. Latihan: Berapa jumlah total atom pada satu klaster Mackay standar tanpa atom pusat? Jawaban: 54 atom (12 + 30 + 12).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian penataan ikosahedral dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Varian klaster pseudo-Mackay pada Al-Pd-Mn dirujuk ke Steurer &amp; Deloudi (2008).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penataan ikosahedral dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar penataan ikosahedral dengan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 10.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap klaster Mackay memiliki atom pusat wajib (sering kali pusatnya kosong!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang penataan ikosahedral</h3></summary>
-
+  <summary><h3>B. Klaster Bergman (45 Atom) pada Al-Li-Cu dan Mg-Zn-Al</h3></summary>
+  <p><strong>Catatan:</strong> Membedah arsitektur kulit klaster Bergman yang menjadi blok bangunan kuasikristal kelas Frank-Kasper.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pertanyaan terbuka seputar penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar penataan ikosahedral.</p>
-
+  <p>Membandingkan susunan kulit klaster Bergman terhadap klaster Mackay.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penataan ikosahedral dalam pertanyaan terbuka seputar penataan ikosahedral</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; dimensi hitung terkait: basis p atom memberi 3 cabang akustik dan 3p-3 optik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pusat: 1 atom; Kulit 1: ikosahedron (12 atom); Kulit 2: dodekahedron pentagonal (20 atom); Kulit 3: ikosahedron lebih besar (12 atom).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total: 1 + 12 + 20 + 12 = 45 atom (bila mencakup kulit luar rhombic triacontahedron menjadi 105-137 atom).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Letakkan 1 atom pusat; (2) bungkus dengan 12 atom ikosahedron; (3) tambahkan 20 atom di atas 20 muka segitiga (dodekahedron) dan 12 atom di atas puncak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kristal aproksiman 1/1 kubik Mg_32(Al,Zn)_49 (ditemukan Bergman dkk. tahun 1957) merupakan kristal periodik BCC yang disusun sepenuhnya oleh klaster Bergman yang saling terkemas rapat! Latihan: Apa perbedaan jumlah atom kulit ke-2 antara Bergman dan Mackay? Jawaban: Bergman memakai dodekahedron (20 atom), sedangkan Mackay memakai ikosidodekahedron (30 atom).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar penataan ikosahedral. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penataan ikosahedral") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hubungan langsung dengan fase Frank-Kasper dibahas penuh pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pertanyaan terbuka seputar penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar penataan ikosahedral.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penataan ikosahedral dalam pertanyaan terbuka seputar penataan ikosahedral</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; kerangka kerja terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: difraksi neutron membaca struktur magnetik dan unsur ringan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar penataan ikosahedral. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 10.A ke Bab 10.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penataan ikosahedral rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar penataan ikosahedral. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem difraksi neutron membaca struktur magnetik dan unsur ringan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampuradukkan urutan dodekahedron (20) pada Bergman dengan ikosidodekahedron (30) pada Mackay.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Klaster Tsai (66 Atom + Tetrahedral) pada Cd-Yb dan Ag-In-Yb</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan keluarga klaster kuasikristal biner stabil generasi ketiga yang merusak simetri ikosahedral lokal di pusatnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian pertanyaan terbuka seputar penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar penataan ikosahedral.</p>
-
+  <p>Menjelaskan empat kulit konsentris klaster Tsai dan peran tetrahedron dalam yang berorientasi acak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penataan ikosahedral dalam pertanyaan terbuka seputar penataan ikosahedral</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; kerangka kerja terkait: basis p atom memberi 3 cabang akustik dan 3p-3 optik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kulit 1: tetrahedron (4 atom Cd, merusak simetri I_h!); Kulit 2: dodekahedron (20 atom Cd); Kulit 3: ikosahedron (12 atom Yb); Kulit 4: ikosidodekahedron (30 atom Cd).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total inti: 4 + 20 + 12 + 30 = 66 atom (termasuk kulit luar rhombic triacontahedron mencapai 158 atom).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Letakkan tetrahedron Cd_4 di pusat; (2) kelilingi dengan dodekahedron Cd_20; (3) susun ikosahedron Yb_12 dan ikosidodekahedron Cd_30 di luarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema Bloch: celah membuka di batas zona Brillouin diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada kuasikristal biner Cd_5,7Yb, orientasi tetrahedron Cd_4 di dalam rongga dodekahedron dapat berotasi secara dinamis pada suhu ruang dan membeku (orientational ordering) menjadi struktur teratur pada suhu kriogenik (~110 K). Latihan: Mengapa klaster Tsai sangat unik dibanding Mackay dan Bergman? Jawaban: Karena mengandung tetrahedron terdalam (4 atom) yang memecah simetri pusat inversi secara lokal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar penataan ikosahedral. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penemuan feromagnetisme dan superkonduktivitas pada sistem Tsai disinggung di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar penataan ikosahedral untuk dipakai pada bab berikutnya, "Penemuan Shechtman 1982". Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 10.B ke Bab 10.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua kulit konsentris klaster Tsai memiliki simetri ikosahedral penuh.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Aturan Covering (Quasi-Unit Cell) oleh Gummelt</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan konsep alternatif di luar ubin saling-lepas: satu jenis klaster dekagonal/ikosahedral yang boleh saling tumpang tindih secara teratur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan bagaimana tumpang tindih (covering) memaksa keteraturan aperiodik tanpa aturan pencocokan tepi terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Satu jenis prototile dekagon Gummelt dengan pola asimetris dua warna.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep ini mendekati mekanisme pertumbuhan fisik nyata di mana klaster atomik saling berbagi atom tepi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Identifikasi diameter klaster atomik utama; (2) izinkan dua jenis overlap (luas kecil dan besar); (3) amati munculnya jaringan aperiodik jangka panjang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada kuasikristal dekagonal Al_72Ni_20Co_8, citra HAADF-STEM resolusi atomik menunjukkan klaster dekagonal berdiameter ~2 nm yang saling tumpang tindih tepat mengikuti aturan Gummelt. Latihan: Apa perbedaan mendasar konsep tiling Penrose dengan covering Gummelt? Jawaban: Tiling melarang ubin saling tumpang tindih, sedangkan covering mengizinkan dan memanfaatkan tumpang tindih spesifik untuk memaksa keteraturan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Visualisasi atomik HAADF-STEM dibahas di Blueprint Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 10.C ke Bab 10.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tumpang tindih pada model covering menciptakan tumpukan atom ganda (atom-atom bersama saling berbagi situs tunggal).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan Ringkas Tiga Kelas Kuasikristal Ikosahedral</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel perbandingan e/a, sistem kimia, klaster dasar, dan stabilitas ketiga kelas utama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengklasifikasikan sembarang paduan kuasikristal baru ke dalam keluarga Mackay, Bergman, atau Tsai.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mackay (e/a~1,75, Al-Pd-Mn, Al-Cu-Fe); Bergman (e/a~2,15, Mg-Zn-Al, Al-Li-Cu); Tsai (e/a~2,0-2,15, Cd-Yb, Au-Al-Yb).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor penyusun geometris: perbandingan jari-jari atom besar (Yb, Mg, Al) terhadap kecil (Cd, Zn, Mn).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Evaluasi rasio e/a paduan; (2) periksa keberadaan kristal aproksiman 1/1 tetangga; (3) tentukan kelas klaster dominannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Paduan Au-Al-Yb dengan atom Yb berjari-jari besar dan e/a ~ 2,1 langsung tergolong keluarga Tsai (memiliki klaster Cd_5,7Yb-like). Latihan: Kelas kuasikristal mana yang pertama kali ditemukan Shechtman pada 1982? Jawaban: Kelas Mackay (Al-Mn).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian perbandingan terhadap fase Frank-Kasper dilanjutkan pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 10.D ke Bab 11.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan komposisi e/a kelas Mackay (~1,75) dengan kelas Bergman/Tsai (~2,15).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar penemuan Shechtman 1982; Mekanisme penemuan Shechtman 1982 langkah demi langkah; Bukti, data, dan contoh pendukung penemuan Shechtman 1982; Batas keabsahan dan kegagalan model penemuan Shechtman 1982. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 11: Struktur Atomik 3D dan Keteraturan Kimiawi</h2></summary>
+<p><strong>Catatan:</strong> Menelaah bagaimana atom-atom tersusun di antara klaster (glue atoms) dan bagaimana dekorasi kimia membedakan kisi P dari kisi F.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>A. Atom Perekat (Glue Atoms) di Antara Klaster</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa klaster bola/polihedron ikosahedral tidak dapat mengisi 100% ruang 3D sendiri sehingga memerlukan atom penghubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung fraksi atom yang berada di dalam klaster vs di ruang pengisi antar-klaster.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam penemuan Shechtman 1982</li>
-    <li>Pokok hubungan dasar penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; dimensi hitung terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pada Al-Pd-Mn dan Cd-Yb, klaster utama dihubungkan melalui dua jenis ikatan: sepanjang sumbu 2-lipat (b) dan sumbu 3-lipat (c).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak antar-pusat klaster berskala dengan rusuk rhombohedron a_R.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Bangun jaringan kerangka pusat klaster (mis. 3D Penrose tiling); (2) tempatkan klaster pada setiap simpul utama; (3) isi rongga interstisial dengan glue atoms untuk menjaga jarak minimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem tanda koefisien Hall membedakan elektron dari lubang pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada kuasikristal Cd_5,7Yb, sekitar 90% atom tergabung dalam klaster Tsai dan ~10% sisanya berperan sebagai atom perekat (double Friauf polyhedra) yang mengunci orientasi antar-klaster. Latihan: Mengapa klaster ikosahedral saja tanpa glue atoms meninggalkan ruang kosong terlalu besar? Jawaban: Karena polihedron beraturan berkoordinasi tinggi tidak dapat memenuhi ruang Euklides 3D secara rapat (tiling).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme penemuan Shechtman 1982 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail variasi jarak ikatan kimia DFT dirujuk ke jurnal fisika zat padat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Mekanisme penemuan Shechtman 1982 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 11.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penemuan Shechtman 1982 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penemuan Shechtman 1982. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengasumsikan struktur kuasikristal hanyalah bola-bola keras klaster yang saling menempel tanpa atom perekat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme penemuan Shechtman 1982 langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Keteraturan Kimiawi: Transisi P-type ke F-type</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa kisi primitif P dapat berubah menjadi superstruktur F-type (face-centered) akibat perbedaan jenis atom pada subkisi genap dan ganjil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan keteraturan topologis (posisi) dari keteraturan kimiawi (spesies atom).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penemuan Shechtman 1982 langkah demi langkah dalam penemuan Shechtman 1982</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; dimensi hitung terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>P-type memiliki 1 jenis atom rata-rata di tiap simpul 6D; F-type memiliki 2 subkisi kimia berbeda (paritas jumlah indeks genap vs ganjil).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Superstruktur FCI memiliki konstanta kisi 6D dua kali lipat dari tipe P (a_F = 2 * a_P ~ 1,29 nm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa kemunculan puncak superlattice berindeks ganjil; (2) ukur variasi intensitas sebagai fungsi suhu; (3) amati potensi transisi orde-disorde kimia F -&gt; P.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Paduan Al_63Cu_24Fe_13 dan Al_70Pd_20Mn_10 keduanya mengkristal dalam superkisi F-type karena perbedaan kuat jenis atom pada dua jenis simpul klaster (pseudo-Mackay). Latihan: Jika perbedaan kimiawi antara kedua subkisi dihilangkan (diacak), kisi F berubah kembali menjadi kisi apa? Jawaban: Kisi primitif P.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penemuan Shechtman 1982. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penemuan Shechtman 1982") dan subbab berikutnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis termodinamika transisi F -&gt; P berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan penemuan Shechtman 1982 dengan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 11.A ke Bab 11.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penemuan Shechtman 1982, kekeliruan khas pembaca adalah tertukar antara penemuan Shechtman 1982 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira transisi F -&gt; P mengubah simetri titik ikosahedral (keduanya tetap m-3-5).</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>C. Pemetaan Langsung Atomik dengan HAADF-STEM</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana kontras Z^1,7 pada mikroskop elektron transmisi pindai (STEM) mengungkap posisi kolom atom berat secara langsung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan kolom atom Yb (Z=70) atau Pd (Z=46) dari Al (Z=13) dan Cd (Z=48).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam penemuan Shechtman 1982</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; kerangka kerja terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Intensitas HAADF-STEM sebanding dengan Z^alpha (alpha ~ 1,6 - 2,0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sangat efektif pada kuasikristal dekagonal (memiliki kolom atom lurus periodik sepanjang sumbu 10-lipat!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Sejajarkan sumbu 10-lipat (atau 5-lipat) paralel dengan berkas elektron; (2) kumpulkan elektron terhambur sudut tinggi; (3) verifikasi posisi cincin pentagon dan dekagon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem batas butir menghambat dislokasi; butir kecil = bahan kuat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pencitraan HAADF-STEM pada kuasikristal dekagonal Al-Ni-Co berhasil menunjukkan langsung posisi terang atom Co/Ni (Z=27/28) membentuk cincin bunga berdiameter 2 nm di dalam latar belakang redup Al (Z=13). Latihan: Mengapa pencitraan atomik HAADF-STEM lebih mudah pada kuasikristal dekagonal dibanding ikosahedral? Jawaban: Karena kuasikristal dekagonal memiliki kolom atom yang lurus periodik sepanjang sumbu c.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme penemuan Shechtman 1982 langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Instrumentasi korektor aberasi STEM dirinci pada Blueprint Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penemuan Shechtman 1982 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan penemuan Shechtman 1982 dengan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penemuan Shechtman 1982.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam penemuan Shechtman 1982</li>
-    <li>Pokok kegagalan model penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dimensi hitung terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penemuan Shechtman 1982. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan penemuan Shechtman 1982 dengan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penemuan Shechtman 1982 dalam penemuan Shechtman 1982</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem difraksi neutron membaca struktur magnetik dan unsur ringan diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penemuan Shechtman 1982. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 11.B ke Bab 11.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penemuan Shechtman 1982 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap semua titik terang pada citra STEM mencerminkan kepadatan atom tinggi tanpa memperhitungkan nomor atom Z.</p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>D. Analisis Permukaan Kuasikristal (STM dan LEED)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa permukaan bersih kuasikristal di vakum ultra-tinggi (UHV) bersifat datar, teratur, dan memunculkan undakan bertinggi rasio emas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung rasio tinggi undakan teras (step heights) permukaan 5-lipat Al-Pd-Mn.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982 dalam penemuan Shechtman 1982</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; dimensi hitung terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tinggi undakan tipikal pada permukaan 5-lipat Al-Pd-Mn: S = 0,252 nm dan L = tau * S = 0,408 nm.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pola STM memperlihatkan fitur pentagonal ('bintang gelap' / dark stars) seragam tanpa rekonstruksi besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Belah atau sputter-anneal sampel di UHV; (2) ukur profil tinggi undakan dengan STM; (3) hitung rasio L / S ~ 1,618 dan cocokkan dengan potongan ruang 6D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pengukuran teras atomik pada permukaan 5-lipat i-Al-Pd-Mn menghasilkan urutan tinggi undakan L, S, L, L, S, L, S yang membentuk rantai Fibonacci 1D sempurna sepanjang arah normal permukaan! Latihan: Mengapa energi permukaan kuasikristal sangat rendah? Jawaban: Karena kepadatan ikatan permukaan tinggi dan tidak adanya struktur periodik sederhana menurunkan energi adhesi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penemuan Shechtman 1982. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") dan subbab berikutnya ("Sintesis sementara mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi pelapisan anti-gesek permukaan berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem teorema Bloch: celah membuka di batas zona Brillouin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 11.C ke Bab 11.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap permukaan kuasikristal selalu kasar/amorf seperti patahan gelas.</p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>E. Evaluasi Model 3D dari Data Eksperimen Gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun alur kerja validasi silang antara XRD/neutron 6D, HAADF-STEM, dan STM permukaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan konsistensi model atomik terhadap kerapatan massa, stoikiometri, dan jarak minimum ikatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penemuan Shechtman 1982 dalam penemuan Shechtman 1982</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dimensi hitung terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kriteria validasi: faktor keandalan R_F &lt; 5%, deviasi densitas &lt; 1%, seluruh jarak r_ij &gt; 0,23 nm.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pemodelan komputasional energi total (DFT pada aproksiman 1/1) digunakan sebagai verifikasi akhir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Periksa kecocokan stoikiometri model terhadap EPMA/EDS; (2) evaluasi jarak antar-atom terdekat; (3) bandingkan simulasi STEM/STM terhadap citra nyata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Model struktur Cd_5,7Yb berhasil mencapai faktor kecocokan R ~ 4% sekaligus cocok sempurna dengan densitas eksperimen ~ 8,3 g/cm^3 dan stoikiometri terukur. Latihan: Apa tanda bahaya utama dalam penghalusan (refinement) struktur kuasikristal? Jawaban: Munculnya jarak atom tak-fisis (&lt; 0,20 nm) atau okupansi parsial di luar kendala kimia.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penemuan Shechtman 1982. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup skrip komputasi Jana2020 langkah demi langkah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar struktur with Frank-Kasper phases". Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 11.D ke Bab 12.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima nilai faktor R rendah tanpa memeriksa kewajaran jarak ikatan antar-atom.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Pertanyaan terbuka seputar struktur with Frank-Kasper phases</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian struktur with Frank-Kasper phases dan kedudukannya dalam bab ini; Penerapan struktur with Frank-Kasper phases pada kasus nyata; Pertanyaan terbuka terkait struktur with Frank-Kasper phases; Teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar struktur with Frank-Kasper phases sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian struktur with Frank-Kasper phases dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian pertanyaan terbuka seputar struktur with Frank-Kasper phases. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur with Frank-Kasper phases — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian struktur with Frank-Kasper phases dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; dimensi hitung terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur with Frank-Kasper phases, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Pembaca dikenalkan pada kosakata pokoknya — struktur with Frank-Kasper phases — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar struktur with Frank-Kasper phases, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur with Frank-Kasper phases.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur with Frank-Kasper phases, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar struktur with Frank-Kasper phases yang memuat struktur with Frank-Kasper phases: diketahui dan ditanyakan ditulis lebih dulu, pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar diterapkan pada struktur with Frank-Kasper phases baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur with Frank-Kasper phases diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur with Frank-Kasper phases, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar struktur with Frank-Kasper phases dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan struktur with Frank-Kasper phases pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, struktur with Frank-Kasper phases meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar struktur with Frank-Kasper phases. Ke depan, hasilnya diteruskan ke "Penerapan struktur with Frank-Kasper phases pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem teorema Bloch: celah membuka di batas zona Brillouin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 12: Kuasikristal Dekagonal dan Struktur Kolumnar</h2></summary>
+<p><strong>Catatan:</strong> Memperdalam kelas kuasikristal 2D yang periodik di 1 arah (sumbu 10-lipat) sehingga menjembatani struktur 2D Penrose dan 3D ikosahedral.</p>
 
   <details>
-  <summary><h3>B. Penerapan struktur with Frank-Kasper phases pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Arsitektur Kolumnar Periodik Sepanjang Sumbu 10-Lipat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan tumpukan lapisan datar periodik (A, B, A, B) yang masing-masing membentuk ubin aperiodik 2D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian pertanyaan terbuka seputar struktur with Frank-Kasper phases. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur with Frank-Kasper phases — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung variasi periodisitas sumbu c (~0,4, 0,8, 1,2, 1,6 nm) pada keluarga Al-Ni-Co dan Al-Mn.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan struktur with Frank-Kasper phases pada kasus nyata dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: batas butir menghambat dislokasi; butir kecil = bahan kuat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Lapisan dasar berjarak ~0,2 nm; periodisitas dasar 2 lapisan (~0,4 nm) atau 4/6/8 lapisan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur with Frank-Kasper phases dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (struktur with Frank-Kasper phases) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar struktur with Frank-Kasper phases umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Grup ruang dekagonal umum: P10_5/mmc (mengandung sumbu screw 10_5).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur with Frank-Kasper phases bertumpu pada pakem cabang ini: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur with Frank-Kasper phases dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Identifikasi periodisitas sumbu unik dari citra SAED tegak lurus sumbu 10-lipat; (2) periksa keberadaan bidang difusi antar-lapisan; (3) petakan klaster kolumnar 2 nm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar struktur with Frank-Kasper phases diambil kasus yang memuat struktur with Frank-Kasper phases, lalu struktur with Frank-Kasper phases dikerjakan mengikuti pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur with Frank-Kasper phases dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur with Frank-Kasper phases harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada d-Al_72Ni_20Co_8, setiap lapisan atomik dipisahkan jarak ~0,20 nm membentuk periodisitas dua-lapisan c = 0,408 nm sepanjang sumbu 10-lipat. Latihan: Apa perbedaan simetri sumbu 10-lipat dengan 10_5 screw? Jawaban: Sumbu 10_5 memutar 36 deg lalu menggeser sejauh c/2, yang menyebabkan pemadaman sistematis puncak (0,0,0,0,l) dengan l ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases. Ruang subbab sebelumnya ("Pengertian struktur with Frank-Kasper phases dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian diagram fasa rumit sistem terner Al-Ni-Co dirujuk ke literatur khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian struktur with Frank-Kasper phases dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar struktur with Frank-Kasper phases dengan pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 12.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada struktur with Frank-Kasper phases, kekeliruan khas pembaca adalah tertukar antara struktur with Frank-Kasper phases dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira kuasikristal dekagonal memiliki 6 sumbu 5-lipat seperti ikosahedral (hanya punya 1 sumbu unik 10-lipat!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait struktur with Frank-Kasper phases</h3></summary>
-
+  <summary><h3>B. Anisotropi Ekstrem Sifat Transpor Listrik dan Termal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan perbedaan mencolok antara arah periodik (konduktif mirip logam) dan arah kuasiperiodik (resistif tinggi).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian pertanyaan terbuka seputar struktur with Frank-Kasper phases. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok struktur with Frank-Kasper phases tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan rasio resistivitas rho_quasi / rho_periodic pada d-Al-Ni-Co.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait struktur with Frank-Kasper phases dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dimensi hitung terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sepanjang sumbu c (periodik): rho_c ~ 40-60 mikrometer-ohm*cm; bidang a-b (kuasiperiodik): rho_ab ~ 200-1000 mikrometer-ohm*cm.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: struktur with Frank-Kasper phases dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (struktur with Frank-Kasper phases) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar struktur with Frank-Kasper phases umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Anisotropi resistivitas mencapai 5 sampai 20 kali lipat pada kristal tunggal yang sama!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada struktur with Frank-Kasper phases bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal struktur with Frank-Kasper phases dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Siapkan dua sampel berorientasi paralel c dan tegak lurus c; (2) ukur resistivitas empat-titik rho(T); (3) amati tanda koefisien suhu d(rho)/dT.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar struktur with Frank-Kasper phases diambil kasus yang memuat struktur with Frank-Kasper phases, lalu struktur with Frank-Kasper phases dikerjakan mengikuti pakem batas butir menghambat dislokasi; butir kecil = bahan kuat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data struktur with Frank-Kasper phases dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga struktur with Frank-Kasper phases harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada d-Al_70Ni_15Co_15, koefisien suhu resistivitas sepanjang arah periodik bernilai positif (mirip logam normal), sedangkan pada bidang kuasiperiodik bernilai negatif/hampir datar (mirip semilogam/kuasikristal ikosahedral!). Latihan: Mengapa anisotropi ini membuktikan secara langsung peran keteraturan aperiodik? Jawaban: Karena komposisi kimia dan jenis atomnya identik di kedua arah; hanya keteraturan periodik vs aperiodik yang berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar struktur with Frank-Kasper phases dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan struktur with Frank-Kasper phases pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan mekanisme fisika kuantum konduktivitas dirinci di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan struktur with Frank-Kasper phases pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar struktur with Frank-Kasper phases dengan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian pertanyaan terbuka seputar struktur with Frank-Kasper phases. Pada akhir subbab, pembaca sanggup membedakan struktur with Frank-Kasper phases dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; dimensi hitung terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti struktur with Frank-Kasper phases sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (struktur with Frank-Kasper phases) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar struktur with Frank-Kasper phases umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur struktur with Frank-Kasper phases diringkas oleh pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi struktur with Frank-Kasper phases pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus struktur with Frank-Kasper phases dari awal sampai akhir: rumusan soal, penerapan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R pada struktur with Frank-Kasper phases, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data struktur with Frank-Kasper phases yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang struktur with Frank-Kasper phases dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar struktur with Frank-Kasper phases dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait struktur with Frank-Kasper phases") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait struktur with Frank-Kasper phases" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil struktur with Frank-Kasper phases sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 12.A ke Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada struktur with Frank-Kasper phases rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap sifat resistivitas tinggi kuasikristal semata-mata disebabkan oleh adanya unsur aluminium atau transisi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases</h3></summary>
-
+  <summary><h3>C. Anisotropi Konduktivitas Termal dan Sifat Mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penghantaran panas oleh elektron dan fonon pada arah periodik vs aperiodik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan struktur with Frank-Kasper phases secara tepat dalam rangkaian pertanyaan terbuka seputar struktur with Frank-Kasper phases. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai struktur with Frank-Kasper phases — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengevaluasi hukum Wiedemann-Franz pada kuasikristal dekagonal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam struktur with Frank-Kasper phases dalam pertanyaan terbuka seputar struktur with Frank-Kasper phases</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; kerangka kerja terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sepanjang sumbu c: kappa_c tinggi (mirip paduan logam); bidang a-b: kappa_ab sangat rendah (~1-3 W/(m*K)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah struktur with Frank-Kasper phases, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Unsur istilah yang menyusunnya (struktur with Frank-Kasper phases) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar struktur with Frank-Kasper phases umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Anisotropi juga muncul pada kecepatan bunyi dan kemudahan deformasi slip sepanjang sumbu c.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks struktur with Frank-Kasper phases.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada struktur with Frank-Kasper phases, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Ukur konduktivitas termal total kappa_tot; (2) kurangi kontribusi elektronik memakai hukum Wiedemann-Franz; (3) bandingkan sisa konduktivitas fonon kappa_ph di kedua arah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar struktur with Frank-Kasper phases yang memuat struktur with Frank-Kasper phases: diketahui dan ditanyakan ditulis lebih dulu, pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut diterapkan pada struktur with Frank-Kasper phases baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada struktur with Frank-Kasper phases diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada struktur with Frank-Kasper phases, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada suhu ruang, konduktivitas termal bidang a-b kuasikristal dekagonal dapat 3-5 kali lebih rendah daripada arah periodik sumbu c. Latihan: Mengapa fonon mudah dihamburkan pada bidang kuasiperiodik? Jawaban: Karena ketiadaan translasi periodik mematahkan hukum kekekalan momentum kristal normal sehingga meredam mode gelombang panjang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar struktur with Frank-Kasper phases dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan fonon dan phason lengkap dibahas di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan struktur with Frank-Kasper phases" sebagai bekal masuk; tanpa bekal itu, struktur with Frank-Kasper phases kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar struktur with Frank-Kasper phases untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar sifat electronic quasiperiodic". Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 12.B ke Bab 12.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kontribusi fonon dalam total konduktivitas termal (pada kuasikristal, fonon justru dominan!).</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Indeksasi 5D untuk Kuasikristal Dekagonal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa 4 dimensi untuk bidang aperiodik 2D ditambah 1 dimensi periodik cukup untuk mengindeks seluruh puncak Bragg dekagonal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menulis vektor resiprokal 5D Q = (h_1, h_2, h_3, h_4, h_5) dan menghitung |q_par|.</p>
+  <h4>Poin bahasan</h4>
+  <p>Basis 5D: 4 vektor bintang 5-lipat di bidang a-b (dengan jumlah 5 vektor = 0) + 1 vektor c* tegak lurus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grup ruang 5D umum: P10_5/mmc.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Tentukan indeks h_5 dari jarak lapisan periodik c*; (2) indeks 4 koordinat bidang a-b; (3) verifikasi jarak radial pada citra difraksi 10-lipat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setiap puncak difraksi pada bidang nol (h_5 = 0) memerlukan 4 indeks bulat (h_1, h_2, h_3, h_4) dan menghasilkan simetri 10-lipat murni di ruang resiprokal. Latihan: Mengapa 4 basis cukup untuk bidang 2D bersimetri 5-lipat padahal ada 5 arah simetri? Jawaban: Karena jumlah kelima vektor simetri 5-lipat sama dengan nol (v_1 + v_2 + v_3 + v_4 + v_5 = 0) sehingga satu vektor bersifat bergantung linear.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian proyeksi 5D -&gt; 2D+1D dirujuk ke Steurer &amp; Deloudi (2008).</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 12.C ke Bab 12.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kuasikristal dekagonal selalu membutuhkan 6 indeks bebas independen seperti ikosahedral.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Fase Aproksiman Dekagonal dan Transformasi Termal</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah kristal ortorombik berparameter kisi besar yang muncul di sekitar komposisi dekagonal stabil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan parameter kisi aproksiman (a, b) terhadap rasio bilangan Fibonacci.</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh aproksiman W-(AlCoNi) dan Al_13Fe_4 (monoklinik, klaster pentagonal).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak transisi reversibel antara fase dekagonal dan superstruktur/aproksiman terjadi di rentang 700-1000 C.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Bandingkan pola difraksi lapisan h_5 = 0 antara fase dekagonal dan aproksiman; (2) amati transformasi pemanasan in-situ; (3) identifikasi sumbu periodik bersama c.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kristal Al_13Fe_4 (ditemukan lama sebelum 1982) mengandung lapisan-lapisan klaster pentagonal yang secara lokal hampir identik dengan kuasikristal dekagonal Al-Mn. Latihan: Mengapa fase aproksiman dekagonal hampir selalu berstuktur ortorombik atau monoklinik? Jawaban: Karena proyeksi 2D simetri 10-lipat ke kisi rasional menghasilkan dua periode berbeda sepanjang sumbu tegak lurus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan lanjut fase Frank-Kasper dilanjutkan pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 12.D ke Bab 13.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kuasikristal dekagonal tidak dapat mengalami transformasi fasa ke kristal periodik saat komposisi digeser sedikit.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar sifat electronic quasiperiodic</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui mekanisme sifat electronic quasiperiodic langkah demi langkah; Bukti, data, dan contoh pendukung sifat electronic quasiperiodic; Penerapan sifat electronic quasiperiodic pada kasus nyata; Salah tafsir yang lazim mengenai sifat electronic quasiperiodic. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar sifat electronic quasiperiodic sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 13: Fase Frank-Kasper dan Kristal Aproksiman</h2></summary>
+<p><strong>Catatan:</strong> Membedah hubungan erat antara kuasikristal dan fase terkemas rapat topologis (TCP) seperti Laves, sigma, dan mu.</p>
 
   <details>
-  <summary><h3>A. Mekanisme sifat electronic quasiperiodic langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Arsitektur Fase Frank-Kasper (TCP) Klasik</h3></summary>
+  <p><strong>Catatan:</strong> Mengklasifikasikan keluarga besar fase intermetalik TCP yang disusun seluruhnya oleh tetrahedron dan klaster Z12-Z16.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan struktur Laves (C14, C15, C36), A15, sigma, dan mu berdasarkan proporsi koordinasi Frank-Kasper.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sifat electronic quasiperiodic langkah demi langkah dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Kerangka: efek ukuran kuantum: celah titik kuantum membesar saat menyusut; kerangka kerja terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>A15 (Cr_3Si): 25% Z12 + 75% Z14; Laves (MgCu_2, C15): 66,7% Z12 + 33,3% Z16; sigma (FeCr): Z12, Z14, Z15.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Seluruh rongga antar-atom adalah tetrahedron terdistorsi (tidak ada oktahedron!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Hitung bilangan koordinasi rata-rata Z_bar dari komposisi fasa; (2) identifikasi rasio jari-jari atom r_A / r_B (ideal Laves = sqrt(3/2) = 1,225); (3) klasifikasikan ke tipe struktur TCP.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada fase Laves C15 (AB_2, mis. MgCu_2), 1 atom besar (Z16) dipasangkan dengan 2 atom kecil (Z12), sehingga koordinasi rata-ratanya adalah Z_bar = (16 + 2*12) / 3 = 13,33. Latihan: Berapa rasio jari-jari ideal atom besar terhadap kecil pada fase Laves? Jawaban: sqrt(3/2) = 1,225.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar sifat electronic quasiperiodic dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian sifat superkonduktor A15 (Nb_3Sn) dirujuk ke kelompok Magnetisme dan Superkonduktivitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat electronic quasiperiodic meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar sifat electronic quasiperiodic dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 13.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sifat electronic quasiperiodic, kekeliruan khas pembaca adalah tertukar antara sifat electronic quasiperiodic dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap fase Frank-Kasper adalah kristal aperiodik (mereka periodik biasa dengan sel satuan besar dan koordinasi lokal mirip kuasikristal!).</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>B. Hubungan Bilangan Koordinasi Rata-Rata terhadap Frustrasi Ikosahedral</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep polihedron 120-sisi {3,3,5} di ruang melengkung S^3 (model Sadoc-Mosseri) yang melandasi fase TCP dan kuasikristal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat electronic quasiperiodic — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung koordinasi rata-rata ideal Z_bar ~ 13,397 (angka Coxeter) pada ruang Euklides datar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sifat electronic quasiperiodic pada subbab ini</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Dalam bola 3D melengkung S^3, 120 tetrahedron membentuk ikosahedron sempurna bebas cacat; saat diproyeksikan ke ruang datar R^3 wajib muncul garis disklination.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Angka Coxeter: Z_ideal ~ 13,397 (sangat dekat dengan nilai fase Laves 13,33 dan sigma 13,47!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Bandingkan Z_bar suatu paduan terhadap 13,397; (2) identifikasi jaringan disklination; (3) hubungkan dengan kecenderungan membentuk fase kuasikristal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem tanda koefisien Hall membedakan elektron dari lubang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada fase sigma (30 atom/sel: 10 Z12 + 16 Z14 + 4 Z15), koordinasi rata-ratanya adalah Z_bar = (120 + 224 + 60) / 30 = 13,47, sangat dekat dengan batas frustrasi ideal Coxeter 13,397! Latihan: Mengapa bilangan koordinasi rata-rata pada paduan kuasikristal Bergman selalu mendekati 13,4? Jawaban: Karena kedua fase mengoptimalkan pengemasan tetrahedral lokal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Mekanisme sifat electronic quasiperiodic langkah demi langkah") dan subbab berikutnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Geometri hiperbolik dan S^3 murni berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sifat electronic quasiperiodic langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sifat electronic quasiperiodic pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar sifat electronic quasiperiodic dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sifat electronic quasiperiodic pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sifat electronic quasiperiodic pada kasus nyata dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; dimensi hitung terkait: batas butir menghambat dislokasi; butir kecil = bahan kuat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem batas butir menghambat dislokasi; butir kecil = bahan kuat pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sifat electronic quasiperiodic") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 13.A ke Bab 13.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat electronic quasiperiodic rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira angka koordinasi rata-rata 13,4 muncul secara kebetulan pada fase TCP.</p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>C. Kristal Aproksiman 1/1 dan 2/1 pada Sistem Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung hubungan matematis antara parameter kisi kubik aproksiman a_{p/q} terhadap parameter kisi 6D a_6D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memverifikasi rasio parameter kisi a_{2/1} / a_{1/1} ~ tau = 1,618.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sifat electronic quasiperiodic dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: basis p atom memberi 3 cabang akustik dan 3p-3 optik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>a_{p/q} = (2 a_6D / sqrt(2 + tau)) * (p * tau + q) / sqrt(2) (bentuk penskalaan p, q bilangan Fibonacci).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Contoh: alpha-AlMnSi (1/1, a = 1,264 nm); Cd_6Yb (1/1, a = 1,564 nm); Cd_5,8Yb (2/1, a = 2,53 nm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: batas butir menghambat dislokasi; butir kecil = bahan kuat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tentukan pasangan bilangan Fibonacci (p, q); (2) hitung a_{2/1} dari a_{1/1}; (3) bandingkan terhadap hasil XRD eksperimen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada sistem Cd-Yb, rasio parameter kisi kubik aproksiman 2/1 terhadap 1/1 adalah 2,53 / 1,564 = 1,6176 (tepat sama dengan rasio emas tau = 1,6180!). Latihan: Jika aproksiman 1/1 memiliki ~160 atom per sel satuan, kira-kira berapa atom dalam aproksiman 2/1? Jawaban: Sekitar tau^3 = 4,236 kali lebih banyak (~680 atom/sel!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Daftar komprehensif aproksiman kuasikristal dirujuk ke literatur kristalografi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sifat electronic quasiperiodic pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar sifat electronic quasiperiodic dengan pakem tanda koefisien Hall membedakan elektron dari lubang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 13.B ke Bab 13.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sifat electronic quasiperiodic, kekeliruan khas pembaca adalah tertukar antara sifat electronic quasiperiodic dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira volume sel satuan aproksiman 2/1 hanya dua kali lipat dari aproksiman 1/1 (sebenarnya tau^3 = 4,24 kali!).</p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>D. Peran Fase Frank-Kasper sebagai Jembatan Model Teoretis</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana para fisikawan menggunakan aproksiman periodik (1/1, 2/1) untuk menjalankan perhitungan kuantum DFT.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan mengapa teorema Bloch hanya berlaku di aproksiman periodik namun memprediksi akurat sifat kuasikristal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sifat electronic quasiperiodic dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; kerangka kerja terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sel satuan 1/1 (~160 atom) sudah cukup menangkap lingkungan tetangga hingga jarak ~1,5 nm.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: batas butir menghambat dislokasi; butir kecil = bahan kuat. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prediksi densitas keadaan elektronik (DOS) dan pseudogap DFT pada aproksiman 1/1 cocok sangat baik dengan eksperimen fotoemisi kuasikristal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Ambil struktur atomik aproksiman 1/1 terdekat; (2) jalankan perhitungan DFT periodik; (3) bandingkan kurva DOS terhadap data XPS/UPS kuasikristal nyata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Perhitungan pita energi DFT pada aproksiman 1/1 alpha-AlMnSi sukses memprediksi keberadaan pseudogap dalam selebar ~0,5 eV tepat di energi Fermi E_F. Latihan: Mengapa teorema Bloch tidak bisa diterapkan langsung pada kuasikristal sempurna? Jawaban: Karena kuasikristal tidak memiliki vektor translasi periodik kisi Bravais.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sifat electronic quasiperiodic") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan lebih dalam sifat elektronik disajikan di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 13.C ke Bab 13.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hasil DFT pada aproksiman 1/1 tidak relevan sama sekali terhadap kuasikristal induknya.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>E. Ringkasan Perbandingan Kristal Sederhana, TCP/Aproksiman, dan Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan spektrum keteraturan atomik dari logam sederhana hingga paduan aperiodik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan jumlah atom per sel satuan, simetri rotasi, dan derajat kekacauan phason ketiga kelas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sifat electronic quasiperiodic dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; kerangka kerja terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Sederhana (1-4 atom/sel, periodik); TCP/Aproksiman (16-1000+ atom/sel, periodik, klaster ikosahedral); Kuasikristal (tak-hingga, aperiodik, simetri terlarang).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat electronic quasiperiodic, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kuasikristal merupakan batas n -&gt; inf dari deret aproksiman Fibonacci.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat electronic quasiperiodic.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat electronic quasiperiodic, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Periksa jumlah atom per sel; (2) identifikasi keberadaan klaster Z12-Z16; (3) uji simetri difraksi global.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sifat electronic quasiperiodic yang memuat sifat electronic quasiperiodic: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema Bloch: celah membuka di batas zona Brillouin diterapkan pada sifat electronic quasiperiodic baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat electronic quasiperiodic diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat electronic quasiperiodic, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Menelusuri deret Cu (FCC, 4 atom) -&gt; MgCu_2 (Laves, 24 atom) -&gt; alpha-AlMnSi (1/1, 138 atom) -&gt; i-AlMn (kuasikristal, inf) memperlihatkan evolusi kontinu kompleksitas struktur padat. Latihan: Kelas mana yang memiliki sifat listrik paling mendekati semilogam? Jawaban: Kuasikristal (dan aproksiman orde tingginya).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sifat electronic quasiperiodic") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasa gelas logam amorf secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pertanyaan terbuka seputar sifat electronic quasiperiodic. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat electronic quasiperiodic — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic dalam pertanyaan terbuka seputar sifat electronic quasiperiodic</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; dimensi hitung terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar sifat electronic quasiperiodic untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang penataan ikosahedral". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar sifat electronic quasiperiodic dengan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 13.D ke Bab 14.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap gelas logam amorf berada di antara aproksiman dan kuasikristal (gelas tidak memiliki keteraturan orientasional jarak jauh).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian penataan ikosahedral dan kedudukannya dalam bab ini; Mekanisme penataan ikosahedral langkah demi langkah; Bukti, data, dan contoh pendukung penataan ikosahedral; Batas keabsahan dan kegagalan model penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang penataan ikosahedral sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penataan ikosahedral dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penataan ikosahedral dalam salah tafsir yang lazim tentang penataan ikosahedral</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; kerangka kerja terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme penataan ikosahedral langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Mekanisme penataan ikosahedral langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem tanda koefisien Hall membedakan elektron dari lubang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 14: Cacat pada Kuasikristal: Dislokasi dan Phason</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan jenis cacat unik yang tidak mungkin ada di kristal periodik biasa: derajat kebebasan phason dan dislokasi 6D.</p>
 
   <details>
-  <summary><h3>B. Mekanisme penataan ikosahedral langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Konsep Derajat Kebebasan Fonon vs Phason</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan dua medan perpindahan elastis kuasikristal dari ruang super 6D: u_par (fonon) dan u_perp (phason).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan pergeseran atom kolektif kontinu (fonon) dari lompatan konfigurasi diskret (phason flip).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penataan ikosahedral langkah demi langkah dalam salah tafsir yang lazim tentang penataan ikosahedral</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>u_6D = (u_par, u_perp); energi elastis total memuat konstanta fonon (lambda, mu), phason (K_1, K_2), dan kopling fonon-phason (K_3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Bragg n-lambda=2d sin theta membaca jarak antar bidang. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Relaksasi fonon terjadi secepat kecepatan bunyi (~ns); relaksasi phason bersifat difusif lambat (~jam/hari pada suhu tinggi!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: batas butir menghambat dislokasi; butir kecil = bahan kuat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Pisahkan perpindahan ruang super ke komponen paralel dan tegak lurus; (2) identifikasi apakah energi berubah secara gelombang bunyi atau lompatan lokal; (3) ukur relaksasi termal pasca-deformasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah kuasikristal Al-Pd-Mn dipanaskan ke 700 C, lompatan phason teraktivasi termal dengan waktu karakteristik ~ detik hingga jam (bukan pikodetik seperti fonon!). Latihan: Mengapa gerak phason selalu terhenti (membeku) di suhu ruang? Jawaban: Karena phason memerlukan lompatan atom melewati penghalang energi aktivasi ~1-2 eV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang penataan ikosahedral. Ruang subbab sebelumnya ("Pengertian penataan ikosahedral dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori hidrodinamika kontinu penuh Lubensky dirujuk ke literatur fisika benda terkondensasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penataan ikosahedral dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang penataan ikosahedral dengan pakem teorema Bloch: celah membuka di batas zona Brillouin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 14.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira phason adalah jenis gelombang bunyi elastis cepat seperti fonon akustik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung penataan ikosahedral</h3></summary>
-
+  <summary><h3>B. Dislokasi pada Kuasikristal: Vektor Burgers 6D</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa setiap dislokasi nyata dalam kuasikristal membawa vektor Burgers berdimensi 6: B = (b_par, b_perp).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung rasio komponen phason terhadap fonon |b_perp| / |b_par| untuk dislokasi kuasikristal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang penataan ikosahedral</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Untuk dislokasi bergerak pada kuasikristal Al-Pd-Mn, |b_perp| / |b_par| umumnya ~ tau^n (b_perp besar atau kecil).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pergerakan dislokasi di ruang fisik selalu meninggalkan jejak dinding phason (phason wall) di belakangnya!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: tanda koefisien Hall membedakan elektron dari lubang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tentukan vektor Burgers 6D B = (b_par, b_perp); (2) hitung magnitudo komponen fonon dan phason; (3) amati jejak pita phason pada pengamatan TEM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem batas butir menghambat dislokasi; butir kecil = bahan kuat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah dislokasi bervektor B dengan rasio |b_perp|/|b_par| = tau bergerak di suhu ruang, dinding phason yang ditinggalkan menaikkan energi sistem drastis sehingga kuasikristal sangat keras dan getas di suhu ruang! Latihan: Mengapa kuasikristal Al-Pd-Mn berubah menjadi ulet pada suhu di atas ~600 C? Jawaban: Karena difusi atom di suhu tinggi memungkinkan phason wall di belakang dislokasi sembuh (relaksasi) secara termal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang penataan ikosahedral. Ruang subbab sebelumnya ("Mekanisme penataan ikosahedral langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengamatan kontras ganda g_par . b_par + g_perp . b_perp = 0 di TEM dirujuk ke literatur spesialis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penataan ikosahedral langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang penataan ikosahedral dengan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang penataan ikosahedral</li>
-    <li>Pokok kegagalan model penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang penataan ikosahedral. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penataan ikosahedral") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penataan ikosahedral dalam salah tafsir yang lazim tentang penataan ikosahedral</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dimensi hitung terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem batas butir menghambat dislokasi; butir kecil = bahan kuat diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penataan ikosahedral") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem difraksi neutron membaca struktur magnetik dan unsur ringan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 14.A ke Bab 14.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penataan ikosahedral ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (graphene tanpa celah; h-BN isolator bercelah 5,97 eV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap kriteria ketidaktampakan dislokasi kuasikristal cukup g_par . b_par = 0 tanpa suku internal g_perp . b_perp.</p>
   </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Dinding Phason dan Penguatan / Pelunakan Deformasi</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa deformasi plastis suhu tinggi pada kuasikristal justru memicu pelunakan regangan (work softening).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian salah tafsir yang lazim tentang penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang penataan ikosahedral.</p>
-
+  <p>Menghubungkan akumulasi cacat phason terhadap penurunan hambatan gerak dislokasi lanjutan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penataan ikosahedral dalam salah tafsir yang lazim tentang penataan ikosahedral</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; kerangka kerja terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penurunan tegangan alir saat regangan bertambah pada uji tekan T &gt; 650 C.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: difraksi neutron membaca struktur magnetik dan unsur ringan. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saat phason merusak keteraturan aperiodik lokal, klaster penyusun melemah sehingga dislokasi berikutnya meluncur lebih mudah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Lakukan uji tekan suhu tinggi pada laju regangan rendah; (2) amati puncak tegangan awal diikuti pelunakan tajam; (3) periksa jejak phason wall dengan TEM pasca-deformasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Berbeda dari logam biasa yang mengalami pengerasan regangan (work hardening), kristal tunggal i-Al-Pd-Mn yang ditekan pada 750 C menunjukkan pelunakan tajam setelah puncak luluh awal ~400 MPa. Latihan: Apakah fenomena work softening menguntungkan bagi komponen struktural beban statis? Jawaban: Tidak, karena dapat memicu lokalisasi regangan (shear banding) dan kegagalan mendadak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang penataan ikosahedral. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian desain baja penguat presipitat kuasikristal berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang penataan ikosahedral untuk dipakai pada bab berikutnya, "Bukti dan data mengenai sifat electronic quasiperiodic". Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 14.B ke Bab 14.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penataan ikosahedral rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang penataan ikosahedral. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan perilaku kurva tegangan-regangan kuasikristal suhu tinggi dengan logam FCC murni.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Cacat Titik dan Kekosongan pada Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan peran kekosongan termal dan difusi diri pada paduan kuasikristal terhadap logam kristal biasa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi mekanisme difusi atom berbantuan phason flip vs vakansi klasik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Energi aktivasi difusi diri Al/Pd dalam i-Al-Pd-Mn mendekati ~1,5 - 2,5 eV.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep 'kekosongan' kurang kaku pada struktur yang secara alami memuat situs parsial kosong di atomic surface.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Ukur profil difusi perunut radioaktif (radiotracer); (2) bandingkan kurva Arrhenius suhu tinggi vs rendah; (3) evaluasi penyimpangan yang mengindikasikan mekanisme phason.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengukuran difusi perunut pada i-Al-Pd-Mn menunjukkan mekanisme difusi berbasis vakansi mendominasi pada suhu tinggi, sedangkan kontribusi kolektif phason flip diperkirakan berperan pada skala lompatan lokal pendek. Latihan: Apa kesulitan utama mendefinisikan energi pembentukan vakansi tunggal di kuasikristal? Jawaban: Karena tidak semua situs atom memiliki lingkungan tetangga lokal yang sama persis!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Spektroskopi annihilasi positron (PAS) untuk cacat titik umum dibahas di Blueprint Buku 04.</p>
+  <h4>Keterkaitan</h4>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 14.C ke Bab 14.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan seluruh situs atom di kuasikristal memiliki energi pembentukan kekosongan Q_v yang identik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kriteria Kekerasan Tinggi dan Kerapuhan Suhu Ruang</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum mengapa kuasikristal bersifat sangat keras (6-10 GPa Vickers) namun getas pada suhu ruang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan kekakuan ikatan kovalen-logam, pseudogap, dan terkuncinya dislokasi phason.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kekerasan Vickers i-Al-Cu-Fe ~ 7-8 GPa (~700-800 HV), jauh di atas aluminium murni (~0,25 GPa!).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketangguhan patah rendah: K_IC ~ 1-1,5 MPa*m^(1/2) (mendekati kaca silika).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Bandingkan nilai kekerasan terhadap paduan aluminium konvensional; (2) cek ketiadaan gerak dislokasi di bawah 0,7 T_m; (3) simpulkan batas penggunaan mekanis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Meskipun sebagian besar tersusun dari aluminium (&gt;60 at.%), kuasikristal Al-Cu-Fe hampir 30 kali lebih keras daripada aluminium murni akibat pseudogap elektronik dan penghalang phason bagi dislokasi! Latihan: Mengapa kuasikristal suhu ruang lebih mirip keramik dibanding logam dalam sifat mekanisnya? Jawaban: Karena kekerasan tinggi namun ketangguhan retak K_IC rendah (getas).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rekayasa komposit kuasikristal-logam untuk menaikkan K_IC berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 14.D ke Bab 15.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahan berunsur 70% aluminium selalu bersifat lunak dan ulet di suhu ruang.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Bukti dan data mengenai sifat electronic quasiperiodic</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui mekanisme sifat electronic quasiperiodic langkah demi langkah; Bukti, data, dan contoh pendukung sifat electronic quasiperiodic; Penerapan sifat electronic quasiperiodic pada kasus nyata; Batas keabsahan dan kegagalan model sifat electronic quasiperiodic. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai sifat electronic quasiperiodic sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 15: Sifat Elektronik Kuasiperiodik dan Pseudogap</h2></summary>
+<p><strong>Catatan:</strong> Mengupas paradoks terbesar kuasikristal: tersusun dari 100% atom logam namun bersifat hampir seperti isolator pada suhu sangat rendah!</p>
 
   <details>
-  <summary><h3>A. Mekanisme sifat electronic quasiperiodic langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pembukaan Pseudogap pada Energi Fermi E_F</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penurunan drastis densitas keadaan elektronik (DOS) di sekitar E_F akibat interaksi zona pseudo-Brillouin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat electronic quasiperiodic — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengevaluasi kedalaman pseudogap dari pengukuran panas spesifik elektronik gamma.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sifat electronic quasiperiodic langkah demi langkah dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; kerangka kerja terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>N(E_F) pada i-Al-Cu-Fe dan i-Al-Pd-Mn hanya ~10% hingga 30% dari prediksi model elektron bebas (FE).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sifat electronic quasiperiodic, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Koefisien Sommerfeld panas spesifik: C_el = gamma * T, dengan gamma sebanding dengan N(E_F).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Ukur panas spesifik suhu sangat rendah C(T) = gamma*T + beta*T^3; (2) ekstrak nilai gamma; (3) hitung rasio gamma_exp / gamma_FE.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem difraksi neutron membaca struktur magnetik dan unsur ringan pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada i-Al_62Cu_25,5Fe_12,5, koefisien panas spesifik elektron gamma hanya ~0,29 mJ/(mol*K^2), jauh di bawah nilai aluminium murni (~1,35 mJ/(mol*K^2)), mengonfirmasi pseudogap yang sangat dalam! Latihan: Apa dampak langsung dari rendahnya N(E_F) terhadap energi total elektron? Jawaban: Menurunkan energi elektronik total sehingga menstabilkan fase kuasikristal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian pengukuran spektroskopi fotoemisi (PES/ARPES) dirujuk ke literatur riset.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat electronic quasiperiodic meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat electronic quasiperiodic rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai sifat electronic quasiperiodic. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap pseudogap kuasikristal adalah bandgap isolator sejati (pada kuasikristal DOS di E_F sangat kecil tetapi tetap tidak tepat nol).</p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>B. Resistivitas Listrik Ekstrem Tinggi dan Ketergantungan Suhu Negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa kualitas struktural yang lebih baik justru MENAIKKAN resistivitas listrik kuasikristal (berkebalikan dari logam normal!).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menganalisis kebalikan aturan Matthiessen pada konduktivitas sigma(T) kuasikristal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sifat electronic quasiperiodic pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada i-Al-Pd-Re: resistivitas pada T = 4 K mencapai &gt; 1 ohm*cm (~10.000 kali lebih tinggi dari logam biasa!).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: tanda koefisien Hall membedakan elektron dari lubang. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konduktivitas bertambah seiring naiknya suhu atau bertambahnya cacat/ketidakteraturan (inverse Matthiessen's rule).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: difraksi neutron membaca struktur magnetik dan unsur ringan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Bandingkan kurva rho(T) logam murni vs kuasikristal i-Al-Cu-Fe; (2) evaluasi efek annealing (memperbaiki kristalinitas); (3) ukur perubahan sigma(T) pada medan magnet (magnetoresistansi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Saat sampel i-Al_63Cu_24Fe_13 dianil sehingga cacat strukturalnya berkurang dan puncak XRD makin tajam, resistivitasnya pada 4 K justru melonjak naik beberapa kali lipat! Latihan: Mengapa memperbanyak cacat justru menurunkan resistivitas kuasikristal? Jawaban: Karena kekacauan mengaburkan batas zona pseudo-Brillouin dan mengisi sedikit keadaan di dalam pseudogap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Mekanisme sifat electronic quasiperiodic langkah demi langkah") dan subbab berikutnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model konduktivitas hopping/variable-range hopping (VRH) pada i-Al-Pd-Re dirujuk ke jurnal fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sifat electronic quasiperiodic langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sifat electronic quasiperiodic pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sifat electronic quasiperiodic pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sifat electronic quasiperiodic pada kasus nyata dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sifat electronic quasiperiodic") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai sifat electronic quasiperiodic dengan pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 15.A ke Bab 15.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sifat electronic quasiperiodic, kekeliruan khas pembaca adalah tertukar antara sifat electronic quasiperiodic dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerapkan aturan Matthiessen logam biasa untuk memprediksi bahwa kuasikristal yang lebih sempurna akan semakin konduktif.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>C. Keadaan Elektronik Kritis (Critical Wave Functions)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep unik fungsi gelombang elektron yang tidak diperluas (Bloch) dan tidak terlokalisasi penuh (Anderson), melainkan multifraktal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan tiga kelas fungsi gelombang: Extended (logam), Localized (isolator), dan Critical (kuasikristal).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Pokok kegagalan model sifat electronic quasiperiodic pada subbab ini</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; kerangka kerja terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pada rantai Fibonacci 1D, spektrum energi membentuk himpunan Cantor berlebar total nol (singular continuous).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — tanda koefisien Hall membedakan elektron dari lubang. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsekuensi: elektron bergerak sangat lambat secara sub-difusif (x^2 ~ t^{2 beta}, dengan beta &lt; 1/2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Klasifikasikan sifat ruang fungsi gelombang psi(r); (2) hitung indeks multifraktal atau eksponen difusi; (3) hubungkan dengan mobilitas pembawa muatan sangat rendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem batas butir menghambat dislokasi; butir kecil = bahan kuat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dalam potensi kuasiperiodik ideal, fungsi gelombang kritis dapat melompat-lompat secara swa-serupa (self-similar) di seluruh sampel dengan amplitudo yang meluruh sebagai hukum pangkat, bukan eksponensial. Latihan: Apa dampak sifat fungsi gelombang kritis terhadap konduktivitas listrik? Jawaban: Menghambat transportasi balistik sehingga menghasilkan resistivitas tinggi walau tanpa cacat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penurunan eksak spektrum Cantor model Kohmoto dirujuk ke literatur teori benda terkondensasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sifat electronic quasiperiodic pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai sifat electronic quasiperiodic dengan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat electronic quasiperiodic — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sifat electronic quasiperiodic dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; dimensi hitung terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat electronic quasiperiodic, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat electronic quasiperiodic.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat electronic quasiperiodic, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai sifat electronic quasiperiodic yang memuat sifat electronic quasiperiodic: diketahui dan ditanyakan ditulis lebih dulu, pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik diterapkan pada sifat electronic quasiperiodic baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat electronic quasiperiodic diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat electronic quasiperiodic, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sifat electronic quasiperiodic") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tanda koefisien Hall membedakan elektron dari lubang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 15.B ke Bab 15.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat electronic quasiperiodic ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan fungsi gelombang kuasikristal dengan lokalisasi Anderson akibat pengotor acak.</p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>D. Efek Hall, Termoelektrik (Seebeck), dan Transpor Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana tanda koefisien Hall dan koefisien Seebeck berubah tajam akibat bentuk asimetris pseudogap di sekitar E_F.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Pada akhir subbab, pembaca sanggup membedakan sifat electronic quasiperiodic dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai sifat electronic quasiperiodic.</p>
-
+  <p>Menghitung angka manfaat termoelektrik zT secara konseptual dari rasio S^2 sigma / kappa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sifat electronic quasiperiodic dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Kerangka: basis p atom memberi 3 cabang akustik dan 3p-3 optik; kerangka kerja terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>zT = (S^2 * sigma / kappa) * T; koefisien Seebeck i-Al-Cu-Fe dapat mencapai +50 hingga +100 mikrometer-V/K (jauh di atas logam biasa ~1-5 mikrometer-V/K).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: tanda koefisien Hall membedakan elektron dari lubang. Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sifat electronic quasiperiodic, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Koefisien Hall R_H sangat sensitif terhadap komposisi (bahkan dapat berganti tanda dari positif ke negatif!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Ukur tegangan termoelektrik S(T); (2) gabungkan dengan sigma(T) dan kappa(T); (3) evaluasi potensi zT (biasanya masih ~0,1-0,25 karena sigma terlalu rendah).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Karena kurva DOS memiliki kemiringan sangat curam di tepi pseudogap tepat dekat E_F, pergeseran kecil energi Fermi langsung memicu koefisien Seebeck besar (~80 uV/K). Latihan: Mengapa kuasikristal murni belum mengalahkan Bi_2Te_3 dalam aplikasi termoelektrik? Jawaban: Karena meskipun S besar dan kappa rendah, nilai konduktivitas listrik sigma-nya masih terlalu kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sifat electronic quasiperiodic") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengembangan paduan aproksiman termoelektrik berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 15.C ke Bab 15.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua paduan berbasis aluminium pasti memiliki koefisien Seebeck kecil negatif seperti Al murni.</p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic</h3></summary>
-
+  <summary><h3>E. Sifat Optik dan Reflektansi Inframerah Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan lenyapnya puncak Drude logam normal pada spektrum konduktivitas optik sigma_1(omega).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian bukti dan data mengenai sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan mengapa permukaan kuasikristal logam tampak agak kusam keabu-abuan dibanding cermin logam murni.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic dalam bukti dan data mengenai sifat electronic quasiperiodic</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Konduktivitas optik sigma_1(omega) meningkat dengan frekuensi (tidak turun seperti Drude 1/(1 + omega^2 tau^2)) hingga puncak transisi antar-pita ~1-2 eV.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — teorema Bloch: celah membuka di batas zona Brillouin. Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sifat electronic quasiperiodic, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perilaku ini membuktikan rendahnya kerapatan elektron bebas dan kuatnya efek pseudogap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Ukur reflektansi R(omega) dari inframerah jauh hingga UV; (2) lakukan analisis Kramers-Kronig untuk memperoleh sigma_1(omega); (3) bandingkan terhadap hukum Drude.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem difraksi neutron membaca struktur magnetik dan unsur ringan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada energi foton rendah (omega -&gt; 0), konduktivitas optik i-Al-Cu-Fe turun drastis menuju nilai DC yang sangat kecil (~200 S/cm), berlawanan tajam dengan aluminium murni yang melonjak tinggi menuju puncak Drude (&gt;10^5 S/cm). Latihan: Apa yang menyebabkan absennya puncak Drude pada kuasikristal? Jawaban: Rendahnya kerapatan elektron di E_F dan waktu hamburan super pendek akibat pseudogap dan sifat kritis gelombang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail spektroskopi ellipsometri tidak dibahas rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai sifat electronic quasiperiodic untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai sifat electronic quasiperiodic dengan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 15.D ke Bab 16.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira logam tanpa puncak Drude harus selalu tembus pandang seperti kaca.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung penemuan Shechtman 1982; Salah tafsir yang lazim mengenai penemuan Shechtman 1982; Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penemuan Shechtman 1982 dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; kerangka kerja terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: difraksi neutron membaca struktur magnetik dan unsur ringan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tanda koefisien Hall membedakan elektron dari lubang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 16: Dinamika Kisi (Fonon), Sifat Termal, dan Magnetisme</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan sifat konduktivitas termal ultra-rendah, mode phason dinamis, dan fenomena magnetik/kuantum pada keluarga Tsai.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>A. Konduktivitas Termal Ultra-Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa paduan logam kuasikristal memiliki konduktivitas termal setara kaca atau keramik isolator termal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memisahkan komponen konduktivitas elektronik kappa_el dan fonon kappa_ph.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pada suhu ruang: kappa(i-Al-Cu-Fe) ~ 1,5 - 2,0 W/(m*K), dibandingkan Al murni ~ 237 W/(m*K) (&gt;100 kali lebih rendah!).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai kappa tetap rendah dan naik perlahan bersama suhu hingga mendekati titik lebur (mirip kaca).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Ukur difusivitas termal alpha, densitas rho, dan kapasitas panas C_p; (2) hitung kappa = alpha * rho * C_p; (3) bandingkan kontribusi elektronik melalui hukum Wiedemann-Franz L_0 T / rho.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan resistivitas rho = 2000 uOhm*cm pada T = 300 K, hukum Wiedemann-Franz (L_0 = 2,44 x 10^(-8) W*Ohm/K^2) memberi kontribusi elektronik kappa_el = 2,44e-8 * 300 / 2e-5 = 0,366 W/(m*K), sehingga &gt;75% transportasi panas ditanggung oleh fonon! Latihan: Mengapa kuasikristal menarik sebagai lapisan penghalang termal (thermal barrier coating)? Jawaban: Karena kappa sangat rendah namun memiliki sifat ikatan/kompatibilitas logam dengan substrat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Ruang subbab sebelumnya ("Pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rekayasa pelapisan plasma spray thermal barrier berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penemuan Shechtman 1982 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penemuan Shechtman 1982 dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982</li>
-    <li>Kerangka: batas butir menghambat dislokasi; butir kecil = bahan kuat; dimensi hitung terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); lanjut ke Bab 16.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penemuan Shechtman 1982 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (graphene tanpa celah; h-BN isolator bercelah 5,97 eV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira logam yang didominasi 63% aluminium otomatis merupakan konduktor panas yang baik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>B. Spektrum Fonon dan Hamburan Neutron Tak-Elastik</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan perilaku cabang fonon akustik berenergi rendah dari mode terlokalisasi/flat pada energi tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan tidak adanya batas zona Brillouin tajam pada kurva dispersi fonon.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982 dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982</li>
-    <li>Kerangka: efek ukuran kuantum: celah titik kuantum membesar saat menyusut; dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pada q -&gt; 0, cabang akustik longitudinal dan transversal terdefinisi baik (kecepatan suara linear).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di atas energi ~10-15 meV, puncak dispersi melebar tajam dan mendatar (pseudo-dispersionless modes).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Ukur faktor struktur dinamis S(q, omega) dengan inelastic neutron scattering; (2) ekstrak kecepatan suara c_L, c_T dari kemiringan q kecil; (3) identifikasi energi crossover.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada i-Al-Pd-Mn, di bawah ~10 meV fonon berperilaku seperti gelombang elastis kontinu biasa, namun di atas ~15 meV getaran atomik menjadi terlokalisasi di dalam klaster Mackay sehingga menghambat transport energi panas. Latihan: Apa perbedaan kurva dispersi fonon kuasikristal dibanding kristal biasa di sekitar batas zona? Jawaban: Tidak mengalami penurunan simetris kembali ke nol (folding periodik).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penemuan Shechtman 1982") dan subbab berikutnya ("Sintesis sementara mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail perhitungan teori matriks dinamik aproksiman dirujuk ke jurnal spesialis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 16.A ke Bab 16.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kuasikristal tidak memiliki gelombang bunyi akustik terdefinisi pada panjang gelombang besar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai penemuan Shechtman 1982</h3></summary>
-
+  <summary><h3>C. Kapasitas Panas Suhu Rendah dan Sifat Mirip Gelas</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis hubungan C(T) / T terhadap T^2 untuk memisahkan kontribusi elektron dan kisi (Debye).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penemuan Shechtman 1982 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan suhu Debye Theta_D dan anomali berlebih pada T &lt; 50 K.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penemuan Shechtman 1982 dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; dimensi hitung terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>C(T) = gamma * T + beta * T^3; beta = (12 pi^4 / 5) * R / Theta_D^3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai suhu Debye Theta_D pada Al-Cu-Fe dan Al-Pd-Mn berkisar 400-500 K (mirip atau sedikit lebih tinggi dari Al ~428 K).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Plot C/T terhadap T^2 pada suhu &lt; 10 K; (2) perpotongan sumbu y = gamma (elektron); (3) kemiringan = beta untuk menghitung Theta_D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Nilai gamma yang sangat kecil (~0,29 mJ/(mol*K^2)) disertai nilai Theta_D tinggi (~450 K) membuktikan kekakuan kisi yang baik dan pseudogap elektronik yang dalam. Latihan: Pada plot C/T vs T^2, apa arti fisik bila kurva menyimpang ke atas pada suhu &lt; 1 K? Jawaban: Dapat menandakan kontribusi spin magnetik lokal, Schottky, atau keadaan tunneling dua-level.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan superkonduktivitas suhu sangat rendah disinggung di Bab 16.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang penataan ikosahedral". Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
+  <p>Steurer &amp; Deloudi (2008); dari Bab 16.B ke Bab 16.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kemiringan kurva C/T vs T^2 pada suhu ruang (hukum T^3 Debye hanya berlaku untuk T &lt;&lt; Theta_D).</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Fenomena Kuantum Eksotik: Kekritisan Kuantum dan Feromagnetisme</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan temuan mutakhir di sistem berbasis tanah jarang (Yb, Tb, Gd) keluarga Tsai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan penemuan quantum criticality pada Au-Al-Yb dan tatanan feromagnetik jangka panjang pada Au-Ga-Tb.</p>
+  <h4>Poin bahasan</h4>
+  <p>Au_51Al_34Yb_15: suseptibilitas magnetik divergen chi ~ T^(-0,51) tanpa tuning tekanan! Au-Ga-Tb (2021): feromagnetisme kuasikristal sejati.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Superkonduktivitas kuasikristal pertama (2018): Al-Zn-Mg dengan T_c ~ 0,05 K.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Ukur suseptibilitas magnetik chi(T) hingga suhu mK; (2) amati divergensi hukum pangkat (non-Fermi liquid); (3) konfirmasi transisi fasa magnetik dengan hamburan neutron.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada kuasikristal Au_51Al_34Yb_15, perilaku non-Fermi liquid dan titik kritis kuantum muncul secara intrinsik pada tekanan nol tanpa doping tambahan, fenomena yang sangat langka pada kristal periodik biasa. Latihan: Apa pentingnya penemuan superkonduktivitas dan feromagnetisme di kuasikristal? Jawaban: Membuktikan bahwa keteraturan kuantum kolektif (pasangan Cooper, spin teratur) dapat bertahan tanpa periodisitas translasi kisi!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian teori mikroskopik superconductivity aperiodik dirujuk ke jurnal PRL/Nature Physics.</p>
+  <h4>Keterkaitan</h4>
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 16.C ke Bab 16.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ketiadaan periodisitas otomatis melarang munculnya feromagnetisme atau superkonduktivitas.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Paradoks Sifat Fisis Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum daftar kontras sifat kuasikristal terhadap logam biasa yang membentuk identitas disiplin ini.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan setiap sifat makroskopis ekstrem (keras, isolator panas, resistif) ke akar strukturalnya (aperiodisitas, pseudogap, phason).</p>
+  <h4>Poin bahasan</h4>
+  <p>Keras (6-10 GPa), getas, resistif tinggi (d(rho)/dT &lt; 0), isolator termal (~2 W/mK), gesekan rendah, energi permukaan rendah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akar: keteraturan orientasional jangka panjang tanpa translasi periodik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>(1) Hubungkan setiap sifat ke skala atomik/elektroniknya; (2) bandingkan dengan logam murni; (3) identifikasi potensi keunikan karakterisasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Komposisi Al_63Cu_24Fe_13 secara naif tampak seperti paduan aluminium biasa, namun ternyata keras seperti baja, mengantarkan panas seburuk kaca, dan memiliki koefisien gesekan sangat rendah! Latihan: Mengapa sifat permukaan kuasikristal cocok untuk aplikasi anti-lengket (tanpa membahas rekayasa industri)? Jawaban: Energi permukaan rendah akibat kepadatan ikatan dan pseudogap elektron di permukaan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi pelapisan industri dikecualikan sesuai batas cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Nobel Committee (2011); Steurer &amp; Deloudi (2008); dari Bab 16.D ke Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjelaskan sifat ekstrem kuasikristal semata-mata sebagai akibat ukuran butir nanometrik.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian penataan ikosahedral dan kedudukannya dalam bab ini; Mekanisme penataan ikosahedral langkah demi langkah; Pertanyaan terbuka terkait penataan ikosahedral; Sejarah singkat pemahaman tentang penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang penataan ikosahedral sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian penataan ikosahedral dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian batas keabsahan uraian tentang penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penataan ikosahedral dalam batas keabsahan uraian tentang penataan ikosahedral</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: batas butir menghambat dislokasi; butir kecil = bahan kuat. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem difraksi neutron membaca struktur magnetik dan unsur ringan diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme penataan ikosahedral langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Mekanisme penataan ikosahedral langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 17: Latihan Analisis Geometri, Difraksi, dan Ruang Super</h2></summary>
+<p><strong>Catatan:</strong> Menguji penguasaan kuantitatif seluruh bab kuasikristal melalui serangkaian soal perhitungan terpadu.</p>
 
   <details>
-  <summary><h3>B. Mekanisme penataan ikosahedral langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Latihan Rasio Emas, Fibonacci, dan Ubin 2D/3D</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan perhitungan aljabar tau, ekspansi rantai Fibonacci, serta proporsi ubin Penrose dan Ammann-Beenker.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian batas keabsahan uraian tentang penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang penataan ikosahedral.</p>
-
+  <p>Melatih kelincahan manipulatif identitas tau^2 = tau + 1 tanpa kalkulator.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penataan ikosahedral langkah demi langkah dalam batas keabsahan uraian tentang penataan ikosahedral</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; kerangka kerja terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>tau = 1,618034; tau^2 = 2,618034; delta_S = 1 + sqrt(2) = 2,414214.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — batas butir menghambat dislokasi; butir kecil = bahan kuat. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio volume prolate/oblate = tau; rasio jumlah = tau.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Nyatakan tau^n dalam bentuk a*tau + b; (2) evaluasi jumlah L dan S generasi ke-n; (3) hitung persen luas atau volume ubin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Hitung tau^5! Menggunakan tau^2=tau+1, tau^3=2tau+1, tau^4=3tau+2, maka tau^5 = 5tau + 3 = 5(1,618034) + 3 = 11,0902. Latihan: Pada pengubinan Ammann-Beenker (oktagonal), jika terdapat 1000 persegi, kira-kira berapa jumlah belah ketupat 45 derajat? Jawaban: 1000 * sqrt(2) ~ 1414 belah ketupat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang penataan ikosahedral. Ruang subbab sebelumnya ("Pengertian penataan ikosahedral dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk kembali ke Bab 2-4.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penataan ikosahedral dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang penataan ikosahedral dengan pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); lanjut ke Bab 17.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan tau terlalu kasar (mis. 1,6) pada pangkat tinggi sehingga galat menumpuk.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait penataan ikosahedral</h3></summary>
-
+  <summary><h3>B. Latihan Aturan Hume-Rothery e/a dan Zona Pseudo-Brillouin</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi stabilitas elektronik komposisi paduan baru menggunakan kriteria Raynor dan 2 k_F = G_strong.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian batas keabsahan uraian tentang penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung posisi prediksi puncak difraksi utama dari densitas atom dan e/a.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penataan ikosahedral dalam batas keabsahan uraian tentang penataan ikosahedral</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>k_F = (3 pi^2 * n_e)^(1/3); valensi Al=3, Cu=1, Fe=-2,66, Mn=-3,66, Pd=0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: teorema Bloch: celah membuka di batas zona Brillouin. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Target jendela stabilitas Mackay ~ 1,75 - 1,85.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Hitung e/a rata-rata; (2) kalikan dengan n_atom untuk mendapat n_e; (3) hitung 2 k_F dan bandingkan dengan data XRD.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk Al_70Pd_20Mn_10, nilai e/a = 0,70*(3) + 0,20*(0) + 0,10*(-3,66) = 2,10 - 0,366 = 1,734 (~1,75, tepat di zona stabilitas Mackay!). Latihan: Jika sebuah kuasikristal memiliki 2 k_F = 30 nm^(-1), berapa jarak bidang d-spacing puncak utama yang diharapkan? Jawaban: d = 2 pi / G = 2 pi / 30 = 0,209 nm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme penataan ikosahedral langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk kembali ke Bab 5.B dan Bab 9.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penataan ikosahedral langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 17.A ke Bab 17.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor 2 pi dalam konversi antara panjang vektor hamburan Q [nm^(-1)] dan d-spacing [nm].</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Latihan Proyeksi 6D, Kerapatan Atom, dan Aproksiman</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung paritas kisi P/F/I, kerapatan atom n_atom, serta parameter kisi aproksiman 2/1 dari 1/1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian batas keabsahan uraian tentang penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji pemahaman kuantitatif hubungan ruang super 6D terhadap parameter terukur di 3D.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penataan ikosahedral dalam batas keabsahan uraian tentang penataan ikosahedral</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dimensi hitung terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>a_{2/1} = tau * a_{1/1}; n_atom = sum V_AS / a_6D^6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — batas butir menghambat dislokasi; butir kecil = bahan kuat. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Aturan paritas: F-type di ruang nyata -&gt; semua indeks resiprokal sama paritas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa jumlah indeks 6D; (2) hitung a_{2/1} dari aproksiman 1/1; (3) verifikasi rasio jumlah atom tau^3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika kristal aproksiman 1/1 memiliki parameter kisi a = 1,264 nm (alpha-AlMnSi), maka perkiraan parameter kisi aproksiman 2/1 adalah 1,264 * 1,618 = 2,045 nm. Latihan: Apakah puncak difraksi (2, 1, 0, 0, 0, 0) diizinkan pada kisi resiprokal FCI (dual dari F)? Jawaban: Tidak, karena mencampur indeks genap (2, 0) dan ganjil (1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang penataan ikosahedral. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penataan ikosahedral") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk kembali ke Bab 6-7 dan Bab 13.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang penataan ikosahedral dengan pakem difraksi neutron membaca struktur magnetik dan unsur ringan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 17.B ke Bab 17.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan aturan sum genap (milik F di ruang nyata) untuk memeriksa pemadaman di ruang resiprokal.</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam penataan ikosahedral</h3></summary>
-
+  <summary><h3>D. Latihan Diagnosa Difraksi dan Sifat Termal</h3></summary>
+  <p><strong>Catatan:</strong> Menafsirkan kurva FWHM vs q_perp, rasio sudut tilting goniometer, serta hukum Wiedemann-Franz.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian batas keabsahan uraian tentang penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan penyebab pelebaran puncak difraksi serta menghitung fraksi panas elektronik vs fonon.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penataan ikosahedral dalam batas keabsahan uraian tentang penataan ikosahedral</li>
-    <li>Kerangka: batas butir menghambat dislokasi; butir kecil = bahan kuat; dimensi hitung terkait: basis p atom memberi 3 cabang akustik dan 3p-3 optik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>L_0 = 2,44 x 10^(-8) W*Ohm/K^2; sudut tilting 5-3 = 37,38 deg; 5-2 = 31,72 deg.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penataan ikosahedral sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: teorema Bloch: celah membuka di batas zona Brillouin. Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Regangan phason sebanding dengan |q_perp|, bukan |q_par|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penataan ikosahedral diringkas oleh pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penataan ikosahedral pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>(1) Cek sudut miring TEM antar-sumbu; (2) evaluasi korelasi FWHM terhadap q_par dan q_perp; (3) hitung kappa_el dan bandingkan terhadap kappa_tot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penataan ikosahedral dari awal sampai akhir: rumusan soal, penerapan pakem difraksi neutron membaca struktur magnetik dan unsur ringan pada penataan ikosahedral, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penataan ikosahedral yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penataan ikosahedral dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Suatu kuasikristal dengan rho = 500 uOhm*cm pada T = 300 K memiliki kappa_el = 2,44e-8 * 300 / 5e-6 = 1,46 W/(m*K). Jika kappa_tot terukur 2,2 W/(m*K), maka kappa_ph = 0,74 W/(m*K). Latihan: Mengapa puncak ber-|q_perp| besar tiba-tiba menjadi sangat tajam kembali setelah sampel dianil lama? Jawaban: Karena annealing suhu tinggi merelaksasi cacat/regangan phason acak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang penataan ikosahedral. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") dan subbab berikutnya ("Sintesis sementara mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk kembali ke Bab 8 dan Bab 16.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penataan ikosahedral sebagai bahan mentahnya.</p>
-
+  <p>Steurer &amp; Deloudi (2008); dari Bab 17.C ke Bab 17.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengonversi satuan mikrometer-ohm*cm ke ohm*m (1 uOhm*cm = 10^(-8) Ohm*m).</p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai penataan ikosahedral</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Verifikasi Perhitungan Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan checklist verifikasi konvensi indeks, satuan, dan asumsi model sebelum merampungkan naskah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian batas keabsahan uraian tentang penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjamin akurasi konsistensi angka dan notasi di seluruh buku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penataan ikosahedral dalam batas keabsahan uraian tentang penataan ikosahedral</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Checklist 5 butir: tau vs delta_S, dualitas kisi F/I, faktor 2 k_F, faktor 2 pi konversi d-Q, satuan uOhm*cm -&gt; Ohm*m.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: teorema Bloch: celah membuka di batas zona Brillouin. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dapat digunakan sebagai lembar audit editorial naskah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Periksa konsistensi tau = 1,618034; (2) pastikan semua klaim ikosahedral memuat 3 sumbu berbeda; (3) cek kewajaran orde magnitudo densitas atom (~50-65 nm^(-3)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Selalu uji kembali bahwa volume atomic surface yang dihitung menghasilkan kerapatan logam wajar (~50-70 atom/nm^3). Latihan: Apa dual dari kisi F-type di ruang resiprokal? Jawaban: Kisi I-type (semua indeks sama paritas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk kembali ke seluruh bab.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang penataan ikosahedral untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan penataan ikosahedral". Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem tanda koefisien Hall membedakan elektron dari lubang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 17.D ke Bab 18.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan parameter kisi 6D dan 3D tanpa menyebutkan faktor konversi a_R = a_6D / sqrt(2).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Contoh penerapan gagasan penataan ikosahedral</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar penataan ikosahedral; Mekanisme penataan ikosahedral langkah demi langkah; Salah tafsir yang lazim mengenai penataan ikosahedral; Sejarah singkat pemahaman tentang penataan ikosahedral. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan penataan ikosahedral sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 18: Sintesis Konsep dan Rangkuman Kuasikristal</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan keseluruhan gambaran fisika keteraturan aperiodik serta menjembatani pembaca ke karakterisasi mikroskopi elektron (Buku 06).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar penataan ikosahedral</h3></summary>
-
+  <summary><h3>A. Peta Konseptual Terpadu Keteraturan Aperiodik</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum benang merah dari rasio emas dan Fibonacci hingga ruang 6D, klaster atomik, dan sifat fisik ekstrem.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian contoh penerapan gagasan penataan ikosahedral. Pada akhir subbab, pembaca sanggup membedakan penataan ikosahedral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan penataan ikosahedral.</p>
-
+  <p>Menyusun narasi utuh bagaimana satu prinsip geometri (keteraturan tanpa periodisitas) mengubah seluruh fisika zat padat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan penataan ikosahedral</li>
-    <li>Pokok hubungan dasar penataan ikosahedral pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dimensi hitung terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Aperiodisitas -&gt; Ruang Super 6D -&gt; Klaster Ikosahedral -&gt; Pseudogap -&gt; Sifat isolator panas &amp; resistif tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penataan ikosahedral, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: tanda koefisien Hall membedakan elektron dari lubang. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Definisi modern IUCr: difraksi diskret adalah ciri utama kristal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: difraksi neutron membaca struktur magnetik dan unsur ringan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penataan ikosahedral.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penataan ikosahedral, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Telusuri rantai sebab-akibat dari simetri lokal ke difraksi global; (2) kaitkan ke ruang 6D dan phason; (3) simpulkan implikasi sifat elektronik dan termal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penataan ikosahedral yang memuat penataan ikosahedral: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema Bloch: celah membuka di batas zona Brillouin diterapkan pada penataan ikosahedral baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penataan ikosahedral diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penataan ikosahedral, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Ketiadaan translasi periodik memaksa lahirnya derajat kebebasan phason, mengunci dislokasi sehingga material sangat keras, sekaligus membuka pseudogap yang membuat logam menjadi hampir isolator pada suhu rendah. Latihan: Sebutkan 3 pilar bukti yang menggugurkan aturan kristalografi klasik pada 1984! Jawaban: Difraksi bintik tajam diskret, simetri 5/10-lipat dengan rasio skala tau, dan ditemukannya 3 jenis sumbu ikosahedral pada satu butir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan penataan ikosahedral. Ruang subbab berikutnya ("Mekanisme penataan ikosahedral langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merangkum seluruh isi buku tanpa menambah topik baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penataan ikosahedral meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan penataan ikosahedral. Ke depan, hasilnya diteruskan ke "Mekanisme penataan ikosahedral langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); lanjut ke Bab 18.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penataan ikosahedral ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (difraksi neutron membaca struktur magnetik dan unsur ringan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memisahkan matematika pengubinan Penrose dari struktur atomik nyata tanpa menghubungkannya melalui metode cut-and-project.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme penataan ikosahedral langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Tabel Referensi Cepat Parameter Kuasikristal Penting</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun konstanta numerik rasio emas, rasio perak, sudut ikosahedral, valensi Raynor, dan tipe klaster.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian contoh penerapan gagasan penataan ikosahedral. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penataan ikosahedral tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyediakan lembar rujukan praktis bagi penulis dan peneliti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penataan ikosahedral langkah demi langkah dalam contoh penerapan gagasan penataan ikosahedral</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>tau = 1,618; delta_S = 2,414; sudut 5-3 = 37,38 deg; 5-2 = 31,72 deg; Mackay (54), Bergman (45), Tsai (66).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — Bragg n-lambda=2d sin theta membaca jarak antar bidang. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Semua angka terverifikasi dari publikasi Nobel 2011 dan Steurer &amp; Deloudi (2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Cari konstanta sesuai kelas kuasikristal; (2) cek konsistensi satuan; (3) gunakan dalam penulisan rumus dan tabel buku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sudut ikosahedral 5-2 = 31,72 deg dan 5-3 = 37,38 deg selalu tetap untuk seluruh kuasikristal ikosahedral tanpa bergantung pada jenis unsurnya. Latihan: Berapa nilai rasio elektron per atom e/a untuk stabilitas kelas Mackay? Jawaban: Sekitar 1,75 (1,7-1,85).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan penataan ikosahedral dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penataan ikosahedral") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk kembali ke Bab 1-16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penataan ikosahedral dengan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 18.A ke Bab 18.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira sudut antar-sumbu ikosahedral bergantung pada konstanta kisi a_6D.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai penataan ikosahedral</h3></summary>
-
+  <summary><h3>C. Arah Riset Terkini dalam Fisika Kuasikristal</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau secara singkat pertanyaan terbuka: pertumbuhan presisi, sifat topologis elektronik, dan kuasikristal 2D twisted bilayer graphene.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian contoh penerapan gagasan penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memetakan perkembangan modern kuasikristal di ranah material kuantum abad ke-21.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penataan ikosahedral dalam contoh penerapan gagasan penataan ikosahedral</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dimensi hitung terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Twisted bilayer graphene pada sudut 30 deg (kuasikristal dodekagonal murni 2D!); isolator topologis kuasiperiodik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Unsur istilah yang menyusunnya (penataan ikosahedral) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan penataan ikosahedral umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kuasikristal terus menjadi lahan riset aktif melampaui paduan logam klasik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: difraksi neutron membaca struktur magnetik dan unsur ringan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Tinjau pertemuan antara kuasikristal dan fisika material 2D; (2) evaluasi peran simetri rotasi 12-lipat; (3) catat tantangan teori tanpa teorema Bloch.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem teorema Bloch: celah membuka di batas zona Brillouin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dua lapisan graphene yang ditumpuk dan diputar tepat 30 derajat membentuk kuasikristal dodekagonal 12-lipat murni berketebalan dua atom yang menampilkan pola difraksi 12-lipat tajam tanpa periodisitas! Latihan: Mengapa kuasikristal magnetik dan superkonduktor masih sangat jarang ditemukan? Jawaban: Karena pseudogap menurunkan kerapatan elektron di E_F yang lazimnya dibutuhkan untuk pasangan Cooper dan interaksi RKKY.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penataan ikosahedral. Ruang subbab sebelumnya ("Mekanisme penataan ikosahedral langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup rincian teori fisika material 2D graphene secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penataan ikosahedral langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penataan ikosahedral dengan pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 18.B ke Bab 18.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap riset kuasikristal sudah selesai seluruhnya setelah Penghargaan Nobel 2011.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang penataan ikosahedral</h3></summary>
-
+  <summary><h3>D. Daftar Glosarium Simbol dan Istilah Kunci</h3></summary>
+  <p><strong>Catatan:</strong> Menyeragamkan seluruh notasi teknis ruang 6D, pengubinan, dan sifat transpor kuasikristal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian contoh penerapan gagasan penataan ikosahedral. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penataan ikosahedral dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjaga konsistensi editorial naskah buku di seluruh 18 bab.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penataan ikosahedral dalam contoh penerapan gagasan penataan ikosahedral</li>
-    <li>Kerangka: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dimensi hitung terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>tau (rasio emas), delta_S (rasio perak), E_par/E_perp (ruang fisik/internal), AS (atomic surface), B_par/B_perp (Debye-Waller fonon/phason), e/a (rasio elektron/atom).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — tanda koefisien Hall membedakan elektron dari lubang. Pembaca dikenalkan pada kosakata pokoknya — penataan ikosahedral — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan penataan ikosahedral, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hindari penggunaan simbol phi ganda tanpa keterangan (rasio emas ditulis tau).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>(1) Periksa konsistensi simbol tau di seluruh bab; (2) bedakan q_par dan q_perp; (3) tulis satuan eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dalam literatur kristalografi Eropa dan Nobel 2011, rasio emas ditulis tau (bukan phi), sehingga buku ini konsisten memakai tau = 1,618034. Latihan: Apa perbedaan antara B_par dan B_perp pada faktor struktur F(Q)? Jawaban: B_par adalah redaman termal getaran fonon di ruang fisik, sedangkan B_perp adalah redaman kekacauan phason di ruang internal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penataan ikosahedral. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penataan ikosahedral") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar editorial internal buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penataan ikosahedral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penataan ikosahedral dengan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan penataan ikosahedral</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penataan ikosahedral secara tepat dalam rangkaian contoh penerapan gagasan penataan ikosahedral. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penataan ikosahedral — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penataan ikosahedral dalam contoh penerapan gagasan penataan ikosahedral</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; kerangka kerja terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penataan ikosahedral dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — difraksi neutron membaca struktur magnetik dan unsur ringan. Istilah penyusunnya — penataan ikosahedral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan penataan ikosahedral. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penataan ikosahedral bertumpu pada pakem cabang ini: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penataan ikosahedral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penataan ikosahedral diambil kasus yang memuat penataan ikosahedral, lalu penataan ikosahedral dikerjakan mengikuti pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penataan ikosahedral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penataan ikosahedral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan penataan ikosahedral. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penataan ikosahedral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penataan ikosahedral" sebagai bekal masuk; tanpa bekal itu, penataan ikosahedral kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan penataan ikosahedral untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan penemuan Shechtman 1982". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penataan ikosahedral dengan pakem tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 18.C ke Bab 18.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penataan ikosahedral, kekeliruan khas pembaca adalah tertukar antara penataan ikosahedral dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Contoh penerapan gagasan penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui bukti, data, dan contoh pendukung penemuan Shechtman 1982; Penerapan penemuan Shechtman 1982 pada kasus nyata; Sejarah singkat pemahaman tentang penemuan Shechtman 1982; Teknik pengukuran yang terkait dengan penemuan Shechtman 1982. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian contoh penerapan gagasan penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan penemuan Shechtman 1982</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penemuan Shechtman 1982. Ruang subbab berikutnya ("Penerapan penemuan Shechtman 1982 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Penerapan penemuan Shechtman 1982 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penemuan Shechtman 1982 dengan pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencampuradukkan penggunaan tau untuk rasio emas dan waktu relaksasi hamburan elektron dalam satu persamaan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan penemuan Shechtman 1982 pada kasus nyata</h3></summary>
-
+  <summary><h3>E. Verifikasi Sumber Utama dan Jembatan ke Buku 06</h3></summary>
+  <p><strong>Catatan:</strong> Menutup buku dengan daftar pustaka primer terverifikasi serta transisi ke mikroskopi elektron SEM/TEM.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian contoh penerapan gagasan penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memastikan seluruh klaim sejarah, definisi, dan rumus merujuk langsung ke literatur baku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penemuan Shechtman 1982 pada kasus nyata dalam contoh penerapan gagasan penemuan Shechtman 1982</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; kerangka kerja terkait: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Shechtman dkk. (1984), PRL 53, 1951; Levine &amp; Steinhardt (1984), PRL 53, 2477; Steurer &amp; Deloudi (2008), Acta Cryst. A64; Nobel Committee (2011).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Transisi ke Blueprint Buku 06: Mikroskopi Elektron (SEM dan TEM untuk Morfologi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>(1) Verifikasi tahun, volume, dan halaman jurnal primer; (2) petakan topik instrumentasi yang ditunda ke Buku 06; (3) siapkan alur penulisan bab naskah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem batas butir menghambat dislokasi; butir kecil = bahan kuat diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Teknik pemiringan sampel goniometer TEM, pola SAED, dan pencitraan atomik HAADF-STEM yang dipakai sepanjang Buku 05 diuraikan prinsip instrumennya secara penuh pada Blueprint Buku 06. Latihan: Siapa perumus pertama istilah 'quasicrystal' pada tahun 1984? Jawaban: Dov Levine dan Paul J. Steinhardt (PRL 53, 2477, 1984).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi industri lapisan kuasikristal dikecualikan sesuai batas cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Shechtman dkk. (1984); Steurer &amp; Deloudi (2008); Nobel Committee (2011); dari Bab 18.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penemuan Shechtman 1982 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian contoh penerapan gagasan penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penemuan Shechtman 1982 dalam contoh penerapan gagasan penemuan Shechtman 1982</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan penemuan Shechtman 1982. Ruang subbab sebelumnya ("Penerapan penemuan Shechtman 1982 pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penemuan Shechtman 1982 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan penemuan Shechtman 1982 dengan pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian contoh penerapan gagasan penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penemuan Shechtman 1982 dalam contoh penerapan gagasan penemuan Shechtman 1982</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan penemuan Shechtman 1982. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penemuan Shechtman 1982") dan subbab berikutnya ("Sintesis sementara mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penemuan Shechtman 1982 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan penemuan Shechtman 1982. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian contoh penerapan gagasan penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penemuan Shechtman 1982 dalam contoh penerapan gagasan penemuan Shechtman 1982</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; kerangka kerja terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan penemuan Shechtman 1982. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Studi kasus: sifat electronic quasiperiodic pada sistem nyata". Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem batas butir menghambat dislokasi; butir kecil = bahan kuat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Studi kasus: sifat electronic quasiperiodic pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui pengertian sifat electronic quasiperiodic dan kedudukannya dalam bab ini; Penerapan sifat electronic quasiperiodic pada kasus nyata; Pertanyaan terbuka terkait sifat electronic quasiperiodic; Sejarah singkat pemahaman tentang sifat electronic quasiperiodic. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: sifat electronic quasiperiodic pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sifat electronic quasiperiodic dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sifat electronic quasiperiodic dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem difraksi neutron membaca struktur magnetik dan unsur ringan pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata. Ruang subbab berikutnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat electronic quasiperiodic meletakkan bekal bagi seluruh rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan sifat electronic quasiperiodic pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sifat electronic quasiperiodic pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat electronic quasiperiodic — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sifat electronic quasiperiodic pada kasus nyata dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata</li>
-    <li>Kerangka: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; kerangka kerja terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: sifat electronic quasiperiodic pada sistem nyata diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata. Ruang subbab sebelumnya ("Pengertian sifat electronic quasiperiodic dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sifat electronic quasiperiodic dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan studi kasus: sifat electronic quasiperiodic pada sistem nyata dengan pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sifat electronic quasiperiodic, kekeliruan khas pembaca adalah tertukar antara sifat electronic quasiperiodic dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sifat electronic quasiperiodic dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: teorema Bloch: celah membuka di batas zona Brillouin</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: sifat electronic quasiperiodic pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: difraksi neutron membaca struktur magnetik dan unsur ringan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: sifat electronic quasiperiodic pada sistem nyata diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: sifat electronic quasiperiodic pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sifat electronic quasiperiodic pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan studi kasus: sifat electronic quasiperiodic pada sistem nyata dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sifat electronic quasiperiodic tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sifat electronic quasiperiodic dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat electronic quasiperiodic, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada studi kasus: sifat electronic quasiperiodic pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: efek ukuran kuantum: celah titik kuantum membesar saat menyusut. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat electronic quasiperiodic.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat electronic quasiperiodic, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sifat electronic quasiperiodic pada sistem nyata yang memuat sifat electronic quasiperiodic: diketahui dan ditanyakan ditulis lebih dulu, pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p diterapkan pada sifat electronic quasiperiodic baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat electronic quasiperiodic diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat electronic quasiperiodic, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: sifat electronic quasiperiodic pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sifat electronic quasiperiodic") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sifat electronic quasiperiodic dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dimensi hitung terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat electronic quasiperiodic, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat electronic quasiperiodic.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat electronic quasiperiodic, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sifat electronic quasiperiodic pada sistem nyata yang memuat sifat electronic quasiperiodic: diketahui dan ditanyakan ditulis lebih dulu, pakem batas butir menghambat dislokasi; butir kecil = bahan kuat diterapkan pada sifat electronic quasiperiodic baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat electronic quasiperiodic diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat electronic quasiperiodic, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat electronic quasiperiodic ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bragg n-lambda=2d sin theta membaca jarak antar bidang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian studi kasus: sifat electronic quasiperiodic pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sifat electronic quasiperiodic — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sifat electronic quasiperiodic dalam studi kasus: sifat electronic quasiperiodic pada sistem nyata</li>
-    <li>Kerangka: teorema Bloch: celah membuka di batas zona Brillouin; dimensi hitung terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: sifat electronic quasiperiodic pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: teorema Bloch: celah membuka di batas zona Brillouin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: sifat electronic quasiperiodic pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: sifat electronic quasiperiodic pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: sifat electronic quasiperiodic". Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Pendalaman: sifat electronic quasiperiodic</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar sifat electronic quasiperiodic; Bukti, data, dan contoh pendukung sifat electronic quasiperiodic; Penerapan sifat electronic quasiperiodic pada kasus nyata; Salah tafsir yang lazim mengenai sifat electronic quasiperiodic. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: sifat electronic quasiperiodic sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pendalaman: sifat electronic quasiperiodic. Pada akhir subbab, pembaca sanggup membedakan sifat electronic quasiperiodic dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: sifat electronic quasiperiodic.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: sifat electronic quasiperiodic</li>
-    <li>Pokok hubungan dasar sifat electronic quasiperiodic pada subbab ini</li>
-    <li>Kerangka: batas butir menghambat dislokasi; butir kecil = bahan kuat; dimensi hitung terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — graphene tanpa celah; h-BN isolator bercelah 5,97 eV. Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: sifat electronic quasiperiodic, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: teorema Bloch: celah membuka di batas zona Brillouin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: sifat electronic quasiperiodic. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sifat electronic quasiperiodic meletakkan bekal bagi seluruh rangkaian pendalaman: sifat electronic quasiperiodic. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: sifat electronic quasiperiodic dengan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sifat electronic quasiperiodic, kekeliruan khas pembaca adalah tertukar antara sifat electronic quasiperiodic dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pendalaman: sifat electronic quasiperiodic. Pada akhir subbab, pembaca sanggup membedakan sifat electronic quasiperiodic dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: sifat electronic quasiperiodic.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: sifat electronic quasiperiodic</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sifat electronic quasiperiodic pada subbab ini</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat electronic quasiperiodic, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: sifat electronic quasiperiodic, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat electronic quasiperiodic.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat electronic quasiperiodic, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: sifat electronic quasiperiodic yang memuat sifat electronic quasiperiodic: diketahui dan ditanyakan ditulis lebih dulu, pakem kuasikristal Shechtman 1982: simetri lima kali nonperiodik diterapkan pada sifat electronic quasiperiodic baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat electronic quasiperiodic diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat electronic quasiperiodic, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sifat electronic quasiperiodic") dan subbab berikutnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sifat electronic quasiperiodic pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem difraksi neutron membaca struktur magnetik dan unsur ringan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sifat electronic quasiperiodic pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pendalaman: sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sifat electronic quasiperiodic pada kasus nyata dalam pendalaman: sifat electronic quasiperiodic</li>
-    <li>Kerangka: graphene tanpa celah; h-BN isolator bercelah 5,97 eV; kerangka kerja terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sifat electronic quasiperiodic, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: batas butir menghambat dislokasi; butir kecil = bahan kuat. Pembaca dikenalkan pada kosakata pokoknya — sifat electronic quasiperiodic — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: sifat electronic quasiperiodic, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sifat electronic quasiperiodic.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sifat electronic quasiperiodic, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: sifat electronic quasiperiodic yang memuat sifat electronic quasiperiodic: diketahui dan ditanyakan ditulis lebih dulu, pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar diterapkan pada sifat electronic quasiperiodic baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sifat electronic quasiperiodic diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sifat electronic quasiperiodic, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sifat electronic quasiperiodic") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sifat electronic quasiperiodic ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pendalaman: sifat electronic quasiperiodic. Pada akhir subbab, pembaca sanggup membedakan sifat electronic quasiperiodic dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: sifat electronic quasiperiodic.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sifat electronic quasiperiodic dalam pendalaman: sifat electronic quasiperiodic</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; kerangka kerja terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Istilah penyusunnya — sifat electronic quasiperiodic — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: sifat electronic quasiperiodic. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: sifat electronic quasiperiodic dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sifat electronic quasiperiodic pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sifat electronic quasiperiodic pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sifat electronic quasiperiodic rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: sifat electronic quasiperiodic. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pendalaman: sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sifat electronic quasiperiodic dalam pendalaman: sifat electronic quasiperiodic</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; kerangka kerja terkait: graphene tanpa celah; h-BN isolator bercelah 5,97 eV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sifat electronic quasiperiodic sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: batas butir menghambat dislokasi; butir kecil = bahan kuat. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada pendalaman: sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sifat electronic quasiperiodic diringkas oleh pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sifat electronic quasiperiodic pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sifat electronic quasiperiodic dari awal sampai akhir: rumusan soal, penerapan pakem pasangan Cooper BCS dan rasio celah universal 2Delta/kBTc pada sifat electronic quasiperiodic, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sifat electronic quasiperiodic yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sifat electronic quasiperiodic dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sifat electronic quasiperiodic") dan subbab berikutnya ("Sintesis sementara mengenai sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sifat electronic quasiperiodic", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sifat electronic quasiperiodic sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sifat electronic quasiperiodic</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sifat electronic quasiperiodic secara tepat dalam rangkaian pendalaman: sifat electronic quasiperiodic. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sifat electronic quasiperiodic dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sifat electronic quasiperiodic dalam pendalaman: sifat electronic quasiperiodic</li>
-    <li>Kerangka: difraksi neutron membaca struktur magnetik dan unsur ringan; dimensi hitung terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sifat electronic quasiperiodic dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — batas butir menghambat dislokasi; butir kecil = bahan kuat. Unsur istilah yang menyusunnya (sifat electronic quasiperiodic) diurai lebih dulu, sebab kekeliruan pada pendalaman: sifat electronic quasiperiodic umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sifat electronic quasiperiodic bertumpu pada pakem cabang ini: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sifat electronic quasiperiodic dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: sifat electronic quasiperiodic diambil kasus yang memuat sifat electronic quasiperiodic, lalu sifat electronic quasiperiodic dikerjakan mengikuti pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sifat electronic quasiperiodic dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sifat electronic quasiperiodic harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: sifat electronic quasiperiodic. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sifat electronic quasiperiodic") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sifat electronic quasiperiodic" sebagai bekal masuk; tanpa bekal itu, sifat electronic quasiperiodic kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: sifat electronic quasiperiodic untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami penemuan Shechtman 1982". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan pendalaman: sifat electronic quasiperiodic dengan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Perbandingan pendekatan dalam memahami penemuan Shechtman 1982</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar penemuan Shechtman 1982; Bukti, data, dan contoh pendukung penemuan Shechtman 1982; Batas keabsahan dan kegagalan model penemuan Shechtman 1982; Sejarah singkat pemahaman tentang penemuan Shechtman 1982. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami penemuan Shechtman 1982 sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982</li>
-    <li>Pokok hubungan dasar penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — penemuan Shechtman 1982 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami penemuan Shechtman 1982, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem teorema Bloch: celah membuka di batas zona Brillouin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penemuan Shechtman 1982 meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami penemuan Shechtman 1982 dengan pakem Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penemuan Shechtman 1982, kekeliruan khas pembaca adalah tertukar antara penemuan Shechtman 1982 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: Bragg n-lambda=2d sin theta membaca jarak antar bidang; kerangka kerja terkait: tanda koefisien Hall membedakan elektron dari lubang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: tanda koefisien Hall membedakan elektron dari lubang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penemuan Shechtman 1982") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem batas butir menghambat dislokasi; butir kecil = bahan kuat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982</li>
-    <li>Pokok kegagalan model penemuan Shechtman 1982 pada subbab ini</li>
-    <li>Kerangka: kuasikristal Shechtman 1982: simetri lima kali nonperiodik; kerangka kerja terkait: batas butir menghambat dislokasi; butir kecil = bahan kuat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem difraksi neutron membaca struktur magnetik dan unsur ringan pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penemuan Shechtman 1982") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Pada akhir subbab, pembaca sanggup membedakan penemuan Shechtman 1982 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penemuan Shechtman 1982 dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982</li>
-    <li>Kerangka: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p; kerangka kerja terkait: kuasikristal Shechtman 1982: simetri lima kali nonperiodik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penemuan Shechtman 1982 sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — penemuan Shechtman 1982 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penemuan Shechtman 1982 diringkas oleh pakem cabang berikut: Debye Cv sebanding T pangkat tiga; Dulong-Petit 3R. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penemuan Shechtman 1982 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penemuan Shechtman 1982 dari awal sampai akhir: rumusan soal, penerapan pakem ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar pada penemuan Shechtman 1982, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penemuan Shechtman 1982 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penemuan Shechtman 1982 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami penemuan Shechtman 1982 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penemuan Shechtman 1982") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penemuan Shechtman 1982 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penemuan Shechtman 1982 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982 dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; kerangka kerja terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penemuan Shechtman 1982, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penemuan Shechtman 1982.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penemuan Shechtman 1982, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami penemuan Shechtman 1982 yang memuat penemuan Shechtman 1982: diketahui dan ditanyakan ditulis lebih dulu, pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik diterapkan pada penemuan Shechtman 1982 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penemuan Shechtman 1982 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penemuan Shechtman 1982, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penemuan Shechtman 1982") dan subbab berikutnya ("Sintesis sementara mengenai penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penemuan Shechtman 1982", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai penemuan Shechtman 1982</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penemuan Shechtman 1982 secara tepat dalam rangkaian perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penemuan Shechtman 1982 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penemuan Shechtman 1982 dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); kerangka kerja terkait: difraksi neutron membaca struktur magnetik dan unsur ringan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penemuan Shechtman 1982 dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (penemuan Shechtman 1982) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami penemuan Shechtman 1982 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penemuan Shechtman 1982 bertumpu pada pakem cabang ini: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penemuan Shechtman 1982 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami penemuan Shechtman 1982 diambil kasus yang memuat penemuan Shechtman 1982, lalu penemuan Shechtman 1982 dikerjakan mengikuti pakem teorema Bloch: celah membuka di batas zona Brillouin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penemuan Shechtman 1982 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penemuan Shechtman 1982 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami penemuan Shechtman 1982. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam penemuan Shechtman 1982" sebagai bekal masuk; tanpa bekal itu, penemuan Shechtman 1982 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami penemuan Shechtman 1982 untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik". Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami penemuan Shechtman 1982 dengan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kuasikristal: Keteraturan Aperiodik" (Bidang Fisika, cabang Fisika Zat Padat dan Material, kelompok Kristalografi dan Difraksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah; kerangka kerja terkait: Bragg n-lambda=2d sin theta membaca jarak antar bidang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: batas butir menghambat dislokasi; butir kecil = bahan kuat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tanda koefisien Hall membedakan elektron dari lubang diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem difraksi neutron membaca struktur magnetik dan unsur ringan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (batas butir menghambat dislokasi; butir kecil = bahan kuat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tanda koefisien Hall membedakan elektron dari lubang; dimensi hitung terkait: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem teorema Bloch: celah membuka di batas zona Brillouin pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem Bragg n-lambda=2d sin theta membaca jarak antar bidang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); dimensi hitung terkait: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: batas butir menghambat dislokasi; butir kecil = bahan kuat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik dengan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ZT=S kuadrat sigma T/kappa; kappa kisi rendah dikejar; kerangka kerja terkait: efek ukuran kuantum: celah titik kuantum membesar saat menyusut</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem efek ukuran kuantum: celah titik kuantum membesar saat menyusut pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Zat Padat dan Material ditopang oleh pakem tanda koefisien Hall membedakan elektron dari lubang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Matthiessen: rho total = residu + fonon(T); T^5 di suhu rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: efek ukuran kuantum: celah titik kuantum membesar saat menyusut; dimensi hitung terkait: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Zat Padat dan Material — kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Bragg n-lambda=2d sin theta membaca jarak antar bidang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem batas butir menghambat dislokasi; butir kecil = bahan kuat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Zat Padat dan Material, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik dengan pakem basis p atom memberi 3 cabang akustik dan 3p-3 optik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tujuh sistem kristal, 14 kisi Bravais, indeks Miller (hkl); kerangka kerja terkait: doping 10^13-10^18 per cm kubik membentuk tipe-n atau tipe-p</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Zat Padat dan Material: kuasikristal Shechtman 1982: simetri lima kali nonperiodik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis p atom memberi 3 cabang akustik dan 3p-3 optik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem graphene tanpa celah; h-BN isolator bercelah 5,97 eV diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: kuasikristal: Keteraturan Aperiodik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kristalografi dan Difraksi. Pada peta cabang Fisika Zat Padat dan Material, pokok ini bertumpu pada pakem difraksi neutron membaca struktur magnetik dan unsur ringan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengutip sumber yang tidak terverifikasi atau mencampur tahun penemuan lab (1982) dengan tahun terbit makalah (1984).</p>
   </details>
 
 </details>
