@@ -36,10 +36,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah solenoida menghasilkan H = 1,0 × 10⁵ A/m pada bahan paramagnetik dengan χ = 2,0 × 10⁻⁴; maka M = 20 A/m dan μ₀M = 2,51 × 10⁻⁵ T, sehingga B ≈ 0,1257 T. Latihan: Hitung M dan μ₀M jika H = 5,0 × 10⁴ A/m dan χ = 3,0 × 10⁻⁴. (Kunci: M = 15 A/m; μ₀M ≈ 1,88 × 10⁻⁵ T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya berlaku untuk bahan linier, homogen, dan isotropis tanpa histeresis.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi fondasi notasi SI bagi seluruh bab Buku 31.</p>
 
   <h4>Kesalahan umum</h4>
@@ -70,10 +70,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Air murni memiliki χ_SI = −9,04 × 10⁻⁶ dan ρ = 1.000 kg/m³, sehingga χ_mass = −9,04 × 10⁻⁹ m³/kg dan χ_mol = −9,04 × 10⁻⁶ × 1,8×10⁻⁵ ≈ −1,63 × 10⁻¹⁰ m³/mol. Latihan: Konversikan suseptibilitas CGS χ_CGS = 2,5 × 10⁻⁵ menjadi χ_SI. (Kunci: 4π × 2,5×10⁻⁵ ≈ 3,14 × 10⁻⁴). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Perlu ketelitian membaca satuan cm³/mol vs m³/mol dalam tabel buku teks lama.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Memungkinkan perbandingan langsung nilai χ teori Curie/Langevin dengan tabel NIST.</p>
 
   <h4>Kesalahan umum</h4>
@@ -104,10 +104,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bismut (Bi) memiliki χ ≈ −1,66 × 10⁻⁴ (diamagnetik terkuat di antara unsur biasa), sedangkan oksigen cair memiliki χ ≈ +3,4 × 10⁻³ (paramagnetik). Latihan: Jika suatu garam pada 300 K memiliki χ = 1,2 × 10⁻⁴ dan pada 100 K menjadi 3,6 × 10⁻⁴, klasifikasikan sifat magnetiknya. (Kunci: paramagnetik hukum Curie, karena χ·T konstan = 0,036 K). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Logam sederhana memiliki paramagnetisme Pauli yang hampir bebas suhu (dibahas di Bab 11).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menegaskan batas cakupan Buku 31 terhadap Buku 32 (Feromagnetisme) dan Buku 33 (Antiferomagnetisme).</p>
 
   <h4>Kesalahan umum</h4>
@@ -137,10 +137,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Nilai μ_B / k_B = 9,274×10⁻²⁴ / 1,381×10⁻²³ ≈ 0,6717 K/T; artinya medan 1 T membelah energi spin-½ (ΔU = 2μ_B B) setara suhu ≈ 1,34 K. Latihan: Hitung pemisahan energi Zeeman ΔU = 2μ_B B (dalam eV) untuk elektron bebas di dalam medan B = 5,0 T. (Kunci: ≈ 5,79 × 10⁻⁴ eV = 0,579 meV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Momen magnetik inti atom (~μ_N) sekitar 1.836 kali lebih kecil daripada μ_B karena massa proton.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi satuan dasar seluruh perhitungan paramagnetisme di Bab 5–10.</p>
 
   <h4>Kesalahan umum</h4>
@@ -171,10 +171,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Air (ρ = 1.000 kg/m³, χ = −9,04×10⁻⁶) dapat dilevitasi bila B (dB/dz) = (4π×10⁻⁷ × 1.000 × 9,81) / 9,04×10⁻⁶ ≈ 1.364 T²/m! Latihan: Hitung nilai B (dB/dz) minimum untuk melevitasi bismut (ρ = 9.780 kg/m³, χ = −1,66 × 10⁻⁴). (Kunci: ≈ 726 T²/m). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Keseimbangan levitasi juga menuntut stabilitas lateral (cekungan medan sesuai pengecualian teorema Earnshaw).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjelaskan prinsip kerja neraca magnetik Gouy dan Faraday yang dibahas pada Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
@@ -211,10 +211,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada medan B = 1,0 T, frekuensi sudut Larmor elektron adalah ω_L = 1,602×10⁻¹⁹ / (2 × 9,109×10⁻³¹) ≈ 8,79 × 10¹⁰ rad/s (≈ 14,0 GHz). Latihan: Hitung ω_L elektron pada medan B = 4,0 T. (Kunci: ≈ 3,52 × 10¹¹ rad/s ≈ 56,0 GHz). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya berlaku jika ω_L jauh lebih kecil daripada frekuensi orbit asli elektron ω₀ (~10¹⁶ rad/s).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi langkah awal penurunan rumus suseptibilitas diamagnetik Langevin pada subbab berikut.</p>
 
   <h4>Kesalahan umum</h4>
@@ -244,10 +244,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk gas helium pada STP (N = 2,69×10²⁵ m⁻³, Z = 2, ⟨r²⟩ ≈ 3,6×10⁻²¹ m²), rumus Langevin memberi χ_dia = −(4π×10⁻⁷ × 2,69×10²⁵ × 2 × (1,602×10⁻¹⁹)² × 3,6×10⁻²¹) / (6 × 9,109×10⁻³¹) ≈ −1,14 × 10⁻⁹. Latihan: Jika ⟨r²⟩ sebuah atom kulit luar 2× lebih besar pada N dan Z sama, berapa kali lebih besar |χ_dia|-nya? (Kunci: 2× lebih besar). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Akurat untuk atom/ion kulit tertutup (gas mulia, ion alkali-halida); kurang tepat untuk molekul non-simetris.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Memperlihatkan mengapa semua materi memiliki kontribusi diamagnetik dasar.</p>
 
   <h4>Kesalahan umum</h4>
@@ -277,10 +277,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Akibat teorema Bohr–van Leeuwen, diamagnetisme Langevin hanya bertahan dalam mekanika kuantum karena orbit elektron terkuantisasi (tidak bebas mengambil energi kontinu). Latihan: Sebutkan dua sifat kuantum yang mematahkan teorema Bohr–van Leeuwen di zat padat. (Kunci: kuantisasi tingkat energi/orbit dan keberadaan spin intrinsik elektron). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya berlaku pada kesetimbangan termal tanpa efek mekanika kuantum atau batas kinetik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Memberi landasan teoretis bagi peralihan ke formulasi kuantum di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
@@ -310,10 +310,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada senyawa ionik garam kompleks besar (M_r ≈ 500 g/mol), koreksi diamagnetik tipikal berada di kisaran χ_dia ≈ −0,5 × M_r × 10⁻⁶ emu/mol ≈ −2,5 × 10⁻⁴ emu/mol (≈ −3,1 × 10⁻⁹ m³/mol SI). Latihan: Jika χ_mol terukur suatu garam adalah +1,5 × 10⁻⁸ m³/mol dan koreksi diamagnetik Pascal adalah −2,0 × 10⁻⁹ m³/mol, berapa χ_mol,para murninya? (Kunci: 1,7 × 10⁻⁸ m³/mol). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Kurang akurat untuk senyawa aromatik terkonjugasi dengan arus cincin delokalisasi besar (seperti grafit/benzena).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi teknik wajib saat mengolah data eksperimen magnetometri SQUID di Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
@@ -343,10 +343,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rasio suseptibilitas diamagnetik bismut (−1,66×10⁻⁴) dibanding air (−9,04×10⁻⁶) ialah ≈ 18,4 kali lebih kuat! Latihan: Jika suatu bahan semilogam anisotropik memiliki χ_∥ = −2,0 × 10⁻⁵ dan χ_⊥ = −3,0 × 10⁻⁴, berapa rasio anisotropi diamagnetiknya? (Kunci: 15×). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Belum mencakup fenomena diamagnetisme sempurna (χ = −1, efek Meissner) pada superkonduktor yang dibahas di Buku 34.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan menuju diamagnetisme Landau pada elektron bebas Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
@@ -382,10 +382,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena χ = −(μ₀ / V) ∂²E / ∂B², turunan kedua dari suku positif ΔE_dia langsung menghasilkan suseptibilitas negatif χ_dia = −(μ₀ e² / 4m_e) ⟨x² + y²⟩ / V. Latihan: Untuk satu mol atom dengan ⟨x²+y²⟩ = (2/3)⟨r²⟩, verifikasi faktor 1/4 × 2/3 sama dengan berapa? (Kunci: 1/6, persis sama dengan rumus Langevin!). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pemilihan gauge lain hanya menggeser fasa fungsi gelombang tanpa mengubah besaran fisis χ.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengonfirmasi rumus klasik Bab 2 secara eksak dari mekanika kuantum.</p>
 
   <h4>Kesalahan umum</h4>
@@ -415,10 +415,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bila celah energi keadaan eksitasi pertama Δ = 0,1 eV dibandingkan Δ = 1,0 eV (10× lebih kecil), maka kontribusi paramagnetik Van Vleck melonjak 10 kali lebih besar! Latihan: Hitung orde besaran χ_mol,VV jika |⟨n|L_z|0⟩|² = 1 dan Δ = 1,0 eV (1,602×10⁻¹⁹ J; N_A = 6,022×10²³). (Kunci: ≈ 8,1 × 10⁻¹⁰ m³/mol). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Jika celah energi Δ sebanding k_B T (seperti pada ion Eu³⁺ dan Sm³⁺), populasi termal keadaan eksitasi mulai aktif dan χ menjadi bergantung suhu.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjelaskan penyimpangan paramagnetisme lemah pada logam transisi tertentu dan kompleks kulit tertutup.</p>
 
   <h4>Kesalahan umum</h4>
@@ -448,10 +448,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ion MnO₄⁻ (d⁰, tanpa elektron tak berpasangan) justru bersifat paramagnetik lemah karena transisi transfer muatan berenergi relatif rendah membuat χ_VV lebih besar daripada |χ_dia|. Latihan: Jika suatu ion memiliki χ_dia = −1,2 × 10⁻⁸ m³/mol dan χ_VV = +1,8 × 10⁻⁸ m³/mol, berapa χ_tot dan sifat magnetiknya? (Kunci: +0,6 × 10⁻⁸ m³/mol; paramagnetik lemah bebas suhu). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pemisahan eksperimental χ_dia dan χ_VV pada satu suhu sulit dilakukan tanpa data suhu atau perhitungan ab-initio.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi gambaran koreksi latar belakang Pascal dari Bab 2D.</p>
 
   <h4>Kesalahan umum</h4>
@@ -481,10 +481,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada B = 10 T, jarak energi tingkat Landau elektron bebas ialah ħω_c = 2 μ_B B = 2 × 9,274×10⁻²⁴ × 10 ≈ 1,85 × 10⁻²² J ≈ 1,16 meV (setara suhu ~13,4 K). Latihan: Hitung ħω_c (dalam meV) pada medan B = 5,0 T. (Kunci: ≈ 0,58 meV). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada suhu ruang (k_B T ≈ 25 meV), efek osilasi Landau terhapus oleh pelebaran termal dan hanya menyisakan rata-rata χ_Landau.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyiapkan perbandingan χ_Landau = −(1/3) χ_Pauli pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
@@ -516,10 +516,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika sebuah sampel pada 300 K tampak sedikit diamagnetik (χ = −2×10⁻⁶) namun mengandung sedikit pengotor paramagnetik Curie, saat didinginkan ke 3 K suku Curie naik 100× sehingga total χ berubah menjadi positif kuat! Latihan: Jika χ_tot(T) = χ₀ + C/T dengan χ₀ = −1,0 × 10⁻⁵ dan C = 3,0 × 10⁻³ K, pada suhu T berapa χ_tot tepat bernilai nol? (Kunci: T = 300 K). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pendekatan C/T mulai meleset pada suhu sangat rendah (μ_B B ~ k_B T) ketika saturasi Brillouin muncul.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjembatani pembahasan diamagnetisme (Bab 2–3) ke paramagnetisme Curie (Bab 4–6).</p>
 
   <h4>Kesalahan umum</h4>
@@ -557,10 +557,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ion Mn²⁺ / Fe³⁺ (3d⁵, setengah penuh) memiliki S = 5/2, L = 0, J = 5/2 → ⁶S_5/2. Latihan: Tentukan S, L, J, dan simbol suku keadaan dasar untuk ion Nd³⁺ (4f³, 3 elektron pada 7 orbital m_l = +3..−3). (Kunci: S = 3/2, L = 3+2+1 = 6 (I), kurang dari setengah penuh → J = |6 − 3/2| = 9/2 → ⁴I_9/2). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Aturan Hund berlaku bagi ion bebas; pada kristal 3d, medan kristal dapat memecah degenerasi orbital dan meredam L.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi input utama perhitungan faktor g Landé pada subbab berikutnya.</p>
 
   <h4>Kesalahan umum</h4>
@@ -590,10 +590,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk Nd³⁺ (⁴I_9/2: S=3/2, L=6, J=9/2), J(J+1)=99/4, S(S+1)=15/4, L(L+1)=42 → g_J = 1 + (24,75 + 3,75 − 42) / 49,5 = 1 − 13,5/49,5 = 8/11 ≈ 0,727. Latihan: Hitung g_J untuk ion Gd³⁺ (4f⁷, ⁸S_7/2: S = 7/2, L = 0, J = 7/2). (Kunci: g_J = 2,000). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Rumus memakai pendekatan g_s = 2 persis; koreksi QED g_e = 2,0023 hanya mengubah digit keempat.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan aturan Hund Bab 4A dengan besar momen magnetik efektif Bab 4C.</p>
 
   <h4>Kesalahan umum</h4>
@@ -623,10 +623,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk Nd³⁺ (g_J = 8/11, J = 9/2), p_eff = (8/11) × √(4,5 × 5,5) = 0,727 × 4,975 ≈ 3,62 μ_B (sangat cocok dengan eksperimen ~3,5–3,6 μ_B!). Latihan: Hitung p_eff teoretis untuk ion Dy³⁺ (4f⁹, ⁶H_15/2: S = 5/2, L = 5, J = 15/2, g_J = 4/3). (Kunci: (4/3)√(7,5×8,5) ≈ 10,65 μ_B). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pengecualian utama pada 4f ialah Sm³⁺ dan Eu³⁺ karena celah multiplet spin-orbit rendah yang mendekati k_B T di 300 K.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan numerik menuju konstanta Curie pada Bab 5 dan Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
@@ -657,10 +657,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ion Cr³⁺ (3d³, ⁴F_3/2) memiliki nilai bebas p_eff = 0,77 μ_B (g_J = 2/5), namun hasil eksperimen garam menunjukkan 3,8 μ_B — tepat sesuai prediksi spin-only √[3(5)] = √15 ≈ 3,87 μ_B! Latihan: Hitung prediksi spin-only untuk ion Ni²⁺ (3d⁸, n = 2 elektron tak berpasangan). (Kunci: √[2(4)] = √8 ≈ 2,83 μ_B). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada ion 3d lebih dari setengah penuh (seperti Co²⁺ dan Ni²⁺), kopling spin-orbit memulihkan sebagian kecil L sehingga p_eff sedikit di atas spin-only.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengontraskan sifat ion 3d (terekspos) vs 4f (terlindung) pada Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
@@ -691,10 +691,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kompleks [Fe(H₂O)₆]²⁺ (ligan lemah) bersifat spin tinggi dengan n = 4 (μ_eff ≈ 4,90 μ_B), sedangkan [Fe(CN)₆]⁴⁻ (ligan kuat) bersifat spin rendah t₂g⁶ (n = 0, diamagnetik). Latihan: Tentukan nilai n dan μ_eff spin-only untuk ion Co²⁺ (3d⁷) dalam keadaan spin tinggi vs spin rendah. (Kunci: tinggi n=3 → 3,87 μ_B; rendah n=1 → 1,73 μ_B). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Beberapa senyawa transisi berada tepat di batas Δ_oct ≈ P sehingga mengalami fenomena spin-crossover terhadap suhu.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan kimia koordinasi dengan magnetisme eksperimental Buku 31.</p>
 
   <h4>Kesalahan umum</h4>
@@ -731,10 +731,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada x = 1,0, coth(1) ≈ 1,3130 sehingga L(1) = 1,3130 − 1 = 0,3130 (31,3% dari magnetisasi jenuh!). Latihan: Hitung nilai pendekatan linier x/3 untuk x = 0,30 dan bandingkan dengan nilai eksak coth(0,30) − 1/0,30 ≈ 0,0994. (Kunci: x/3 = 0,1000; selisih hanya ~0,6%). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Mengasumsikan dipol tidak saling berinteraksi satu sama lain dan orientasi sudut bersifat kontinu (batas J → ∞).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menurunkan hukum Curie klasik sebagai limit medan lemah / suhu tinggi.</p>
 
   <h4>Kesalahan umum</h4>
@@ -764,10 +764,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk m = 1 μ_B (9,274×10⁻²⁴ J/T), B = 1 T, dan T = 300 K, parameter x = 9,274×10⁻²⁴ / (1,381×10⁻²³ × 300) = 2,24 × 10⁻³ (sangat kecil dibanding 1, sehingga hukum Curie sangat akurat!). Latihan: Hitung nilai x untuk m = 5 μ_B, B = 2 T, dan T = 300 K. (Kunci: ≈ 0,0224). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada bahan nyata dengan interaksi kecil antar dipol, hukum Curie berubah menjadi hukum Curie–Weiss χ = C / (T − θ_CW).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi bentuk klasik pembanding bagi hukum Curie kuantum (Brillouin) pada Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
@@ -797,10 +797,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada T = 2 K dan B = 10 T dengan m = 5 μ_B, diperoleh x = (5 × 0,6717 × 10) / 2 ≈ 16,8; maka fungsi Langevin memberi M/M_s ≈ 1 − 1/16,8 ≈ 94,0%. Latihan: Berapa nilai rasio B/T (dalam T/K) yang diperlukan agar dipol m = 4 μ_B mencapai x = 10? (Kunci: 10 / (4 × 0,6717) ≈ 3,72 T/K). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada ion kuantum ber-J kecil, kejenuhan berlangsung lebih cepat daripada prediksi kurva Langevin klasik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan batas tinggi x pada Bab 5 dengan pengukuran magnetometri VSM/SQUID suhu rendah.</p>
 
   <h4>Kesalahan umum</h4>
@@ -831,10 +831,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena entropi hanya bergantung pada rasio B / T, menurunkan medan magnet secara adiabatik dari B_i = 4,0 T ke B_f = 0,1 T dari suhu awal T_i = 1,0 K secara ideal mendinginkan sampel ke T_f = T_i × (B_f / B_i) = 1,0 × (0,1/4,0) = 0,025 K (25 mK)! Latihan: Jika B_i = 5,0 T, T_i = 2,0 K, dan B_f = 0,25 T, berapa suhu akhir ideal T_f? (Kunci: 0,10 K = 100 mK). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Interaksi dipol-dipol internal membentuk medan efektif lokal B_loc yang membatasi suhu minimum T_f = T_i √(B_f² + B_loc²) / B_i.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menunjukkan aplikasi termodinamika nyata dari paramagnetisme Curie tanpa menyentuh feromagnetisme.</p>
 
   <h4>Kesalahan umum</h4>
@@ -864,10 +864,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah nanopartikel bermomen raksasa m_p = 5.000 μ_B pada 300 K sudah memiliki x = 1 pada medan hanya B = 300 / (5.000 × 0,6717) ≈ 0,089 T (89 mT!). Latihan: Hitung nilai medan B yang memberi x = 1 pada 300 K untuk nanopartikel bermomen m_p = 10.000 μ_B. (Kunci: ≈ 0,045 T = 45 mT). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Superparamagnetisme bukan paramagnetisme atomik sejati melainkan fenomena kolektif berbatas suhu blok T_B.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan batas klasik Langevin (J → ∞) ke aplikasi biomedis MRI dan ferrofluida.</p>
 
   <h4>Kesalahan umum</h4>
@@ -905,10 +905,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk sistem spin-½ (J = 1/2, g = 2), terdapat tepat 2 tingkat: m_s = +½ (E = −μ_B B) dan m_s = −½ (E = +μ_B B); fungsi partisinya Z = 2 cosh(μ_B B / k_B T). Latihan: Berapa banyak tingkat energi Zeeman yang muncul untuk ion Gd³⁺ (J = 7/2) di dalam medan magnet luar? (Kunci: 2(7/2) + 1 = 8 tingkat). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pendekatan ini mengabaikan interaksi pertukaran antar ion serta pemisahan medan kristal tingkat dasar.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi dasar penurunan fungsi Brillouin B_J(y) pada subbab berikut.</p>
 
   <h4>Kesalahan umum</h4>
@@ -938,10 +938,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk J = ½, faktor (J+1)/(3J) = (1,5)/(1,5) = 1,0 → B_1/2(y) ≈ y; sedangkan pada batas klasik J → ∞, (J+1)/(3J) → 1/3 → L(y) ≈ y/3! Latihan: Hitung koefisien linier (J+1)/(3J) untuk ion Gd³⁺ (J = 7/2) dan bandingkan dengan nilai klasik 1/3. (Kunci: 4,5 / 10,5 = 3/7 ≈ 0,429 vs 0,333). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada kurva M/M_s vs B/T, data eksperimen garam Cr³⁺, Fe³⁺, dan Gd³⁺ menumpuk persis di atas kurva Brillouin masing-masing.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyempurnakan rumus klasik Bab 5 menjadi bentuk kuantum eksak.</p>
 
   <h4>Kesalahan umum</h4>
@@ -970,10 +970,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk garam Gd³⁺ (p_eff ≈ 7,94 μ_B, p_eff² = 63), konstanta Curie molar ialah C_mol = 1,571×10⁻⁶ × 63 ≈ 9,90 × 10⁻⁵ m³·K/mol; pada 300 K, χ_mol = 9,90×10⁻⁵ / 300 = 3,30 × 10⁻⁷ m³/mol. Latihan: Hitung C_mol (dalam m³·K/mol) dan χ_mol pada T = 100 K untuk garam Mn²⁺ (p_eff = 5,92 μ_B, p_eff² = 35). (Kunci: C_mol ≈ 5,50 × 10⁻⁵ m³·K/mol; χ_mol ≈ 5,50 × 10⁻⁷ m³/mol). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Konversi praktis ke satuan lama cm³·K/mol (emu): C_emu ≈ 0,125 × p_eff² (karena 1,571×10⁻⁶ × 10⁶ / 4π = 0,125).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyatukan mekanika kuantum Bab 4 dengan termodinamika hukum Curie Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1005,10 +1005,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada T = 1,0 K dan B = 2,0 T, y = 0,6717 × 2 / 1 = 1,343; maka tanh(1,343) ≈ 0,872 (87,2% polarisasi bersih!), dan N₊/N₋ = exp(2,687) ≈ 14,7. Latihan: Hitung persentase polarisasi tanh(y) sistem spin-½ pada T = 4,0 K dan B = 6,0 T. (Kunci: y ≈ 1,008; tanh(1,008) ≈ 0,765 = 76,5%). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya berlaku untuk doublet spin murni tanpa efek medan kristal atau interaksi pertukaran.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi model paling sederhana untuk eksperimen EPR/ESR pada Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1038,10 +1038,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari regresi grafik 1/χ_mol vs T diperoleh kemiringan 2,04 × 10⁴ mol/(m³·K), sehingga C_mol = 1 / 2,04×10⁴ ≈ 4,90 × 10⁻⁵ m³·K/mol; maka p_eff = √(4,90×10⁻⁵ / 1,571×10⁻⁶) ≈ 5,58 μ_B. Latihan: Jika perpotongan sumbu-T grafik 1/χ vs T berada di T = −12 K, apa jenis interaksi lemah antar dipolnya? (Kunci: interaksi antiferomagnetik lemah, θ_CW = −12 K). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Plot 1/χ vs T wajib dilakukan setelah koreksi diamagnetik χ_dia; jika tidak, kurva akan melengkung di suhu tinggi.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi penghubung alami menuju interaksi kolektif pada Buku 32 (θ_CW lebih dari 0) dan Buku 33 (θ_CW kurang dari 0).</p>
 
   <h4>Kesalahan umum</h4>
@@ -1078,10 +1078,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dua dipol m = 1 μ_B terpisah r = 0,30 nm (3 Å): U_dd ≈ (10⁻⁷ × (9,274×10⁻²⁴)²) / (2,7×10⁻²⁹) ≈ 3,19 × 10⁻²⁵ J → T_dd ≈ 0,023 K! Latihan: Hitung T_dd bila momen ion naik menjadi m = 5 μ_B pada jarak r = 0,30 nm. (Kunci: 25 × 0,023 ≈ 0,58 K). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada garam paramagnetik terhidrasi (jarak r lebih dari 0,6 nm), interaksi dipol bahkan jatuh ke orde milikelvin.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjelaskan penyebab suhu dasar pendinginan ADR Bab 5D tertahan di kisaran milikelvin.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1112,10 +1112,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk bola paramagnetik (N_d = 1/3) dengan χ = 3,0 × 10⁻³, koreksi demagnetisasi hanyalah 1 / (1 + 0,001) ≈ 0,999 (selisih hanya 0,1%!). Latihan: Jika suatu bahan ber-suseptibilitas tinggi χ = 10 berbentuk pelat tipis tegak lurus medan (N_d = 1), berapa χ_app yang terukur? (Kunci: 10 / 11 ≈ 0,909). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Rumus H_d = −N_d M eksak hanya untuk benda berbentuk elipsoida (bola, pelat tak hingga, silinder tak hingga).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyiapkan konsep koreksi demagnetisasi untuk pengukuran bahan feromagnetik di Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1145,10 +1145,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Suatu bahan paramagnetik memiliki C = 0,020 K dan θ_CW = −25 K; pada T = 75 K, suseptibilitasnya ialah χ = 0,020 / (75 − (−25)) = 2,0 × 10⁻⁴ (bukan 2,67 × 10⁻⁴!). Latihan: Hitung χ bahan tersebut pada suhu T = 175 K. (Kunci: 0,020 / 200 = 1,0 × 10⁻⁴). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pendekatan medan rata-rata ini gagal di dekat titik transisi fase magnetik sebenarnya (T_C atau T_N).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan konseptual langsung menuju Buku 32 (Weiss feromagnet) dan Buku 33 (Néel antiferomagnet).</p>
 
   <h4>Kesalahan umum</h4>
@@ -1178,10 +1178,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu oksida lantanida memiliki θ_CW = −50 K namun belum menunjukkan tatanan hingga suhu 1,0 K, maka indeks frustrasinya f lebih dari 50 (frustrasi ekstrem!). Latihan: Hitung indeks frustrasi untuk senyawa dengan θ_CW = −120 K dan T_N = 10 K. (Kunci: f = 12). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Cacat kisi dan gangguan kimiawi dapat melepaskan frustrasi dan memicu pembekuan spin-glass.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menunjukkan batas validitas hukum Curie–Weiss pada bahan modern.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1212,10 +1212,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada C_mol = 5,0 × 10⁻⁵ m³·K/mol dan θ_CW = −10 K, pada 300 K nilai χ_mol·T = 4,84 × 10⁻⁵ (turun 3%), sedangkan pada 10 K turun separuh menjadi 2,50 × 10⁻⁵! Latihan: Jika χ_mol·T naik dari 4,0×10⁻⁵ di 300 K menjadi 6,0×10⁻⁵ di 30 K, apakah θ_CW positif atau negatif? (Kunci: positif, interaksi feromagnetik lemah). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Plot χ·T sangat peka terhadap kesalahan koreksi diamagnetik Pascal pada suhu tinggi.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi teknik standar kimia magnetik untuk mendiagnosis kurva eksperimen.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1252,10 +1252,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada suhu cair O₂ (90 K, ρ = 1.141 kg/m³), hukum Curie memprediksi χ ≈ 3,5 × 10⁻³ (paramagnetik kuat, lebih dari 300 kali lebih kuat daripada air diamagnetik!). Latihan: Hitung μ_eff spin-only untuk molekul radikal bebas NO yang memiliki tepat 1 elektron tak berpasangan pada orbital π*. (Kunci: √[1(3)] = 1,73 μ_B). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada tekanan sangat tinggi atau fase padat suhu rendah, oksigen dapat berpasangan menjadi fasa antiferomagnetik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengilustrasikan aturan Hund Bab 4 pada skala molekul diatomik.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1285,10 +1285,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Data suseptibilitas molar gas mulia kira-kira naik dari He (−2,4×10⁻¹¹ m³/mol) → Ne (−8,5×10⁻¹¹) → Ar (−2,5×10⁻¹⁰) → Kr (−3,6×10⁻¹⁰) → Xe (−5,5×10⁻¹⁰ m³/mol SI). Latihan: Hitung rasio |χ_mol,dia(Xe)| terhadap |χ_mol,dia(He)| dari data di atas. (Kunci: ≈ 22,9× lebih kuat!). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada kepadatan gas normal, χ volumetrik sangat kecil (~10⁻⁹) sehingga sulit diukur tanpa neraca sangat peka.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi benchmark utama pengujian fungsi gelombang atomik Hartree–Fock.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1318,10 +1318,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena jari-jari cincin benzena (~0,14 nm) lebih besar daripada jari-jari orbital atom tunggal (~0,07 nm), kuadrat jari-jari ⟨ρ²⟩ bertambah sekitar 4× lipat, memperbesar komponen χ_⊥ secara mencolok. Latihan: Jika suatu molekul planar memiliki χ_∥ = −4,0 × 10⁻¹⁰ dan χ_⊥ = −10,0 × 10⁻¹⁰ m³/mol, berapa nilai rata-rata isotropiknya χ_avg = (2χ_∥ + χ_⊥) / 3? (Kunci: −6,0 × 10⁻¹⁰ m³/mol). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pendekatan elektron bebas cincin mengabaikan efek korugasi potensial karbon.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan konsep arus induksi Larmor Bab 2 dengan spektroskopi NMR kimia organik.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1351,10 +1351,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada STP, oksigen murni memiliki χ_O2 ≈ +1,7 × 10⁻⁶ sehingga udara kering (21% O₂) memiliki χ ≈ 0,21 × 1,7×10⁻⁶ ≈ +3,6 × 10⁻⁷. Latihan: Jika konsentrasi O₂ dinaikkan ke 50% (campuran medis) pada tekanan dan suhu yang sama, berapa taksiran χ campurannya? (Kunci: ≈ +8,5 × 10⁻⁷). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Uap air dan gas NO/NO₂ (paramagnetik) dapat memengaruhi pembacaan jika tidak disaring.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menunjukkan aplikasi komersial langsung hukum Curie pada instrumen analisis gas.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1384,10 +1384,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada sebuah solenoid Bitter 16 T dengan gradien medan dB/dz = 90 T/m, produk B (dB/dz) = 1.440 T²/m sudah melampaui syarat levitasi air 1.364 T²/m! Latihan: Jika suatu magnet hanya mampu menghasilkan B = 10 T, berapa gradien minimum dB/dz yang dibutuhkan agar air dapat melayang? (Kunci: 136,4 T/m). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Karena gaya bekerja pada setiap molekul air secara merata, tidak ada tekanan mekanis berbahaya seperti penyangga padat.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengaplikasikan rumus gaya Bab 1E pada demonstrasi fisika terkenal.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1424,10 +1424,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada ion d³ (t₂g³ e_g⁰), energi stabilisasi medan kristal (CFSE) ialah 3 × (−0,4 Δ_oct) = −1,2 Δ_oct. Latihan: Hitung CFSE (dalam satuan Δ_oct) untuk ion d⁸ (t₂g⁶ e_g²). (Kunci: 6(−0,4) + 2(+0,6) = −1,2 Δ_oct). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Model elektrostatis titik sederhana disempurnakan oleh teori medan ligan (MO) yang memuat kovalensi.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Memperdalam dasar mekanisme spin-tinggi vs spin-rendah Bab 4E.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1457,10 +1457,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika Δ_oct untuk ion Co²⁺ dengan ligan tertentu ialah 1,2 eV, maka taksiran Δ_tet sekitar (4/9) × 1,2 ≈ 0,53 eV (jauh di bawah energi pemasangan P ~2 eV). Latihan: Jika Δ_oct = 18.000 cm⁻¹, berapa taksiran Δ_tet dalam cm⁻¹? (Kunci: 8.000 cm⁻¹). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Distorsi geometri ke arah bujur sangkar planar mengubah skema pemisahan menjadi empat tingkat terpisah.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi gambaran geometri koordinasi dari Bab 9A.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1490,10 +1490,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk ψ = (|+2⟩ + |−2⟩)/√2, ⟨ψ| L_z |ψ⟩ = ½(⟨+2|L_z|+2⟩ + ⟨−2|L_z|−2⟩) = ½(2ħ − 2ħ) = 0! Latihan: Hitung nilai ekspektasi ⟨L_z⟩ untuk keadaan real d_yz = (|+1⟩ + |−1⟩)/(i√2). (Kunci: ½(ħ − ħ) = 0). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Bila degenerasi masih tersisa pada t₂g (seperti ion Co²⁺ oktahedral 3d⁷), sebagian kecil momentum orbital tetap hidup.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Memberi bukti teoretis ketat di balik fakta empiris spin-only pada Bab 4D.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1524,10 +1524,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk ion Cu²⁺ (3d⁹, λ ≈ −830 cm⁻¹, Δ ≈ 12.000 cm⁻¹) dengan α = 4 (arah z): g_∥ ≈ 2(1 − 4×(−830)/12.000) ≈ 2,28! Latihan: Perkirakan g_eff untuk ion Cr³⁺ (λ = +90 cm⁻¹, Δ = 17.000 cm⁻¹, α = 4). (Kunci: ≈ 2(1 − 0,021) ≈ 1,958). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Nilai g bergantung pada arah kristal (tensor g dengan komponen g_∥ dan g_⊥).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi dasar pembacaan spektrum resonansi paramagnetik elektron (EPR) Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1557,10 +1557,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada suatu kompleks Ni²⁺ (S = 1) dengan D = +5 K, pada suhu di bawah 5 K populasi jatuh ke keadaan non-magnetik m_S = 0 sehingga suseptibilitas χ(T) mendatar (tidak lagi naik 1/T!). Latihan: Jika S = 1 memiliki D = +10 K, pada energi berapa tingkat m_S = ±1 berada di atas m_S = 0? (Kunci: 10 K ≈ 0,86 meV). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>ZFS juga muncul dalam bentuk ortorombik dengan parameter tambahan E(S_x² − S_y²).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjelaskan mengapa kurva χ·T beberapa garam turun di suhu sangat rendah meski tanpa interaksi antar ion.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1590,10 +1590,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada ion Cu²⁺, lubang tunggal menempati orbital d_x²−y² pada bidang x–y sehingga menghasilkan anisotropi faktor g besar (g_∥ ≈ 2,25 vs g_⊥ ≈ 2,05). Latihan: Sebutkan 1 ion 3d spin-tinggi lain selain Cu²⁺ (d⁹) yang mengalami distorsi Jahn–Teller kuat karena e_g ganjil. (Kunci: Mn³⁺ atau Cr²⁺, konfigurasi d⁴: t₂g³ e_g¹). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada suhu tinggi, distorsi dapat berosilasi cepat di antara sumbu x, y, z (efek Jahn–Teller dinamik).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi gambaran struktur lokal ion paramagnetik sebelum perbandingan 3d vs 4f.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1630,10 +1630,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk ion Gd³⁺ (4f⁷), baik rumus J penuh maupun spin-only kebetulan memberi hasil sama yaitu 7,94 μ_B karena L = 0; tetapi untuk Dy³⁺ (4f⁹), spin-only hanya 5,92 μ_B sedangkan nilai eksperimennya 10,6 μ_B (sesuai penuh g_J√[J(J+1)] = 10,65 μ_B!). Latihan: Bandingkan p_eff bebas vs spin-only untuk ion Tb³⁺ (4f⁸, S=3, L=3, J=6, g_J=3/2). (Kunci: penuh = 9,72 μ_B; spin-only = 6,93 μ_B). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada suhu sangat rendah (di bawah ~50–100 K), pemisahan medan kristal 4f mulai menyebabkan anisotropi magnetik kuat.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengontraskan perilaku Bab 4C (4f) vs Bab 4D (3d).</p>
 
   <h4>Kesalahan umum</h4>
@@ -1663,10 +1663,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada 300 K, fraksi populasi Boltzmann tingkat ⁷F₁ (degenerasi 3) terhadap ⁷F₀ (degenerasi 1) kira-kira 3 × exp(−480/300) ≈ 0,606 (sangat signifikan!). Latihan: Hitung faktor Boltzmann exp(−Δ / k_B T) untuk tingkat ⁶H_7/2 Sm³⁺ (Δ/k_B = 1.500 K) pada T = 300 K. (Kunci: exp(−5) ≈ 0,0067). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Untuk Eu³⁺, celah multiplet kecil juga memerlukan penjumlahan eksplisit atas seluruh tingkat ⁷F_J.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi contoh nyata paling terkenal dari paramagnetisme Van Vleck Bab 3B.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1696,10 +1696,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rasio μ_eff² ion Gd³⁺ (S=7/2 → p_eff² = 63) terhadap ion Cu²⁺ (S=1/2 → p_eff² = 3) ialah 63 / 3 = 21 kali lebih kuat mempercepat relaksasi magnetik! Latihan: Bandingkan rasio μ_eff² ion Mn²⁺ (S = 5/2, p_eff² = 35) terhadap Gd³⁺ (p_eff² = 63). (Kunci: 35 / 63 ≈ 0,556 atau 55,6%). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Efisiensi kontras MRI nyata juga bergantung pada laju pertukaran molekul air dan waktu rotasi molekul kelat.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan konsep paramagnetisme isotropik Gd³⁺ ke aplikasi medis nyata.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1729,10 +1729,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada aloi berbahan dasar Fe (3d), jarak atomik pendek memungkinkan pertukaran kuat, sedangkan tambahan atom Nd/Dy (4f) mengunci arah momen melalui anisotropi kristal 4f. Latihan: Mengapa ion 4f saja umumnya memiliki suhu tatanan magnetik lebih rendah daripada logam 3d? (Kunci: karena kulit 4f tersembunyi di dalam sehingga tumpang tindih pertukaran langsung antar ion tetangga sangat lemah). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pembahasan mendalam mekanisme pertukaran dan magnet permanen disajikan pada Buku 32.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyiapkan transisi konseptual dari Buku 31 ke Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1761,10 +1761,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Baik Ti³⁺ (d¹) maupun Cu²⁺ (d⁹) memiliki tepat 1 elektron/lubang tak berpasangan (spin-only 1,73 μ_B), namun eksperimen Cu²⁺ sedikit lebih tinggi (~1,8–2,0 μ_B) karena g lebih dari 2 (λ negatif). Latihan: Sebutkan pasangan ion d^n dan d^(10−n) yang sama-sama memiliki nilai spin-only 4,90 μ_B. (Kunci: d⁴ dan d⁶ spin-tinggi, misalnya Cr²⁺/Mn³⁺ dan Fe²⁺). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya berlaku bagi kompleks spin tinggi; kompleks spin rendah memiliki n berbeda.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi rujukan cepat saat menganalisis sampel garam logam transisi di laboratorium.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1802,10 +1802,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk tembaga dengan E_F = 7,0 eV (T_F ≈ 81.200 K), pada suhu ruang 300 K hanya fraksi 300 / 81.200 ≈ 0,37% elektron konduksi yang dapat berpartisipasi membalik spin! Latihan: Berapa persen elektron aktif pada suhu ruang 300 K untuk logam natrium dengan E_F = 3,24 eV (T_F ≈ 37.600 K)? (Kunci: ≈ 0,80%). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Sifat bebas suhu ini berlaku selama T ≪ T_F (semua suhu padat biasa hingga titik leleh logam).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi dasar fisika magnetisme logam sebelum kriteria Stoner di Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1836,10 +1836,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk natrium (n = 2,65×10²⁸ m⁻³, E_F = 3,24 eV = 5,19×10⁻¹⁹ J), diperoleh χ_Pauli = 3 × 4π×10⁻⁷ × 2,65×10²⁸ × (9,274×10⁻²⁴)² / (2 × 5,19×10⁻¹⁹) ≈ +8,28 × 10⁻⁶ (bebas suhu!). Latihan: Hitung χ_Pauli untuk kalium (n = 1,40×10²⁸ m⁻³, E_F = 2,12 eV = 3,40×10⁻¹⁹ J). (Kunci: ≈ +6,68 × 10⁻⁶). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada logam nyata, interaksi elektron-elektron (faktor penguatan Stoner) dan efek massa efektif m* menggeser nilai χ_Pauli.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi pintu masuk langsung menuju kriteria feromagnetisme pita Stoner di Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1869,10 +1869,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada tembaga (m* ≈ m_e), kontribusi elektron konduksi bersih +(2/3)χ_Pauli ≈ +1,0×10⁻⁵ dikalahkan oleh diamagnetisme ion inti Cu⁺ (χ_core ≈ −2,0×10⁻⁵) sehingga tembaga secara total bersifat diamagnetik (χ ≈ −1,0×10⁻⁵)! Latihan: Hitung rasio χ_Landau / χ_Pauli untuk semikonduktor bermassa efektif m* = 0,2 m_e. (Kunci: −(1/3)(5)² ≈ −8,33 — diamagnetik kuat!). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Nilai χ_Pauli lebih dari |χ_Landau| hanya bila m* lebih besar dari m_e / √3 ≈ 0,58 m_e.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyatukan teori Landau Bab 3D dengan diamagnetisme kuat bismut Bab 2E.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1903,10 +1903,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Logam paladium memiliki U g(E_F) ≈ 0,90 sehingga faktor Stoner S = 1 / (1 − 0,90) = 10× (paramagnetik diperkuat!). Latihan: Jika suatu aloi Pd–Ni dinaikkan kadar Ni-nya hingga U g(E_F) = 0,96, berapa kali lipat penguatan Stonernya? (Kunci: 1 / 0,04 = 25×). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Menjelaskan pula mengapa sedikit pengotor Fe/Co di dalam Pd membentuk momen raksasa terpolarisasi.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan paling mulus dari paramagnetisme logam Buku 31 ke feromagnetisme pita Stoner Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1936,10 +1936,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika periode osilasi suatu logam adalah Δ(1/B) = 2,0 × 10⁻⁴ T⁻¹, maka luas penampang permukaan Ferminya ialah S_F = (2π × 1,602×10⁻¹⁹) / (1,055×10⁻³⁴ × 2,0×10⁻⁴) ≈ 4,77 × 10¹⁹ m⁻². Latihan: Hitung periode Δ(1/B) bila luas penampang ekstrem S_F = 1,0 × 10²⁰ m⁻². (Kunci: ≈ 9,54 × 10⁻⁵ T⁻¹). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya teramati bila ω_c τ ≫ 1 (sampel kristal tunggal sangat murni pada suhu ~1–4 K).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup bab magnetisme elektron bebas secara eksperimental.</p>
 
   <h4>Kesalahan umum</h4>
@@ -1976,10 +1976,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk garam paramagnetik Curie (M = C H / T), diperoleh (∂M/∂T)_H = −C H / T² negatif, sehingga (∂S/∂H)_T = −μ₀ C H / T² negatif — membuktikan menaikkan medan magnet secara isotermal menurunkan entropi spin! Latihan: Hitung densitas energi magnetisasi u_m = ½ μ₀ χ H² (dalam J/m³) untuk bahan dengan χ = 2,0 × 10⁻³ pada H = 1,0 × 10⁵ A/m. (Kunci: ≈ 12,6 J/m³). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Tanda kerja μ₀ H dM mengecualikan energi medan hampa ½ μ₀ H².</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi dasar penurunan ketat efek magnetokalorik pada subbab berikut.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2009,10 +2009,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada medan B = 5,0 T, Δ/k_B = 2 × 0,6717 × 5 = 6,72 K; maka puncak kapasitas panas Schottky terjadi pada suhu T_peak ≈ 0,417 × 6,72 ≈ 2,80 K. Latihan: Pada medan B berapa puncak Schottky spin-½ muncul tepat di suhu helium cair T = 4,2 K? (Kunci: Δ/k_B = 10,07 K → B ≈ 7,50 T). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Di suhu di atas puncak, ekor T⁻² sering dipakai untuk mengukur besar celah Δ tanpa EPR.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan sistem dua-level Bab 6D dengan pengukuran kalorimetri suhu rendah.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2042,10 +2042,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Garam gadolinium Gd³⁺ (J = 7/2, 8 tingkat) menyimpan entropi magnetik maksimum ΔS_m = 8,314 × ln 8 ≈ 17,3 J/(mol·K). Latihan: Hitung entropi magnetik maksimum per mol untuk ion spin-tinggi Co²⁺ (S = 3/2, jika dianggap spin-only 4 tingkat). (Kunci: 8,314 × ln 4 ≈ 11,53 J/(mol·K)). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Kontribusi getaran kisi fonon (∝ T³) harus dikurangkan terlebih dahulu sebelum mengintegrasikan C_m / T.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyediakan alat verifikasi independen terhadap nilai J dari plot Curie–Weiss.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2075,10 +2075,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena C_kisi ∝ T³ turun sangat cepat di suhu kriogenik, pendinginan ADR sangat efektif di bawah ~4 K namun kurang efektif di suhu ruang menggunakan garam paramagnetik biasa. Latihan: Jika suatu bahan memiliki −(T/C_H)μ₀(∂M/∂T)_H = 0,25 K/T, berapa perkiraan ΔT_ad untuk perubahan medan ΔB = 2,0 T? (Kunci: +0,50 K). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pendinginan magnetik suhu ruang umumnya memakai transisi fase magnetik orde pertama di sekitar suhu Curie (Buku 32).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi analisis mekanisme ADR kualitatif dari Bab 5D.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2108,10 +2108,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada garam CMN (cerium magnesium nitrate) yang paling mendekati paramagnet ideal, deviasi dari hukum Curie dan tatanan magnetik lemah tetap muncul di sekitar T ≈ 1,9 mK sehingga entropi runtuh menuju nol. Latihan: Apa konsekuensi hukum ketiga terhadap nilai turunan (∂M/∂T)_H saat T → 0? (Kunci: menuju nol karena (∂S/∂H)_T = μ₀(∂M/∂T)_H → 0). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Sistem spin-glass menunjukkan entropi sisa non-kesetimbangan akibat pembekuan kinetik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup landasan termodinamika Buku 31 secara konseptual utuh.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2149,10 +2149,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika tabung sampel berluas penampang A = 1,0 × 10⁻⁵ m² dalam medan B = 0,80 T mengalami kenaikan berat semu Δm = 2,0 mg (1,96 × 10⁻⁵ N), maka χ = (2 × 4π×10⁻⁷ × 1,96×10⁻⁵) / (10⁻⁵ × 0,64) ≈ +7,70 × 10⁻⁶ (paramagnetik). Latihan: Berapa perubahan gaya (dalam mN) bila sampel diamagnetik dengan χ = −1,0 × 10⁻⁴, A = 2,0 × 10⁻⁵ m², dan B = 1,0 T? (Kunci: ≈ −0,80 mN). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Metode Gouy membutuhkan sampel seragam yang cukup banyak (~100–500 mg) dan tidak cocok untuk kristal tunggal mikroskopis.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengaplikasikan rumus gaya gradien medan Bab 1E pada alat ukur laboratorium nyata.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2183,10 +2183,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu sampel serbuk bermassa 50 mg (ρ = 2.500 kg/m³, V = 2,0×10⁻⁸ m³) memberikan momen m = 4,0 × 10⁻⁷ A·m² pada B = 1,0 T (H = 7,96×10⁵ A/m), maka M = 20 A/m dan χ = 2,51 × 10⁻⁵. Latihan: Hitung magnetisasi M (A/m) jika sampel bervolume 1,0 × 10⁻⁸ m³ menghasilkan momen m = 5,0 × 10⁻⁷ A·m². (Kunci: 50 A/m). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Kepekaan VSM bisa kalah oleh derau getaran mekanis saat mengukur sinyal diamagnetik sangat lemah.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi jembatan karakterisasi antara paramagnetisme Buku 31 dan histeresis feromagnetik Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2217,10 +2217,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika kumparan pickup SQUID berluas 1,0 cm² (10⁻⁴ m²), perubahan medan hanya sebesar 1 Φ₀ setara dengan ΔB = 2,068×10⁻¹⁵ / 10⁻⁴ ≈ 2,07 × 10⁻¹¹ T (20,7 pikotesla!). Latihan: Hitung perubahan medan magnet ΔB (dalam pT) yang menghasilkan 1 Φ₀ melalui kumparan seluas 4,0 cm². (Kunci: ≈ 5,17 pT). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pengotor besi jejak seukuran debu mikroskopis dapat mendominasi sinyal sampel diamagnetik di SQUID.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi instrumen standar pengukuran kurva χ(T) presisi tinggi di seluruh fisika zat padat.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2250,10 +2250,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu kompleks Cu²⁺ menunjukkan resonansi EPR X-band (ν = 9,50 GHz) pada medan B_res = 0,305 T, maka faktor g lokalnya ialah g = 0,0714 × 9,50 / 0,305 ≈ 2,22 (mengonfirmasi kontribusi spin-orbit λ negatif!). Latihan: Hitung medan resonansi B_res untuk sampel radikal bebas g = 2,00 pada spektrometer Q-band (ν = 35,0 GHz). (Kunci: ≈ 1,25 T). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Ion dengan relaksasi spin sangat cepat hanya menunjukkan garis EPR tajam pada suhu kriogenik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengukur langsung faktor g yang diturunkan secara teoretis di Bab 4B dan Bab 9D.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2283,10 +2283,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena radius orbital 4f lebih rapat di sekitar inti dibanding 3d, sinyal hamburan neutron magnetik ion lantanida masih terukur jelas pada sudut hamburan Q yang lebih besar. Latihan: Mengapa sinar-X konvensional sulit membedakan arah spin elektron dibanding neutron? (Kunci: karena hamburan sinar-X didominasi muatan seluruh elektron inti, bukan momen spin tak berpasangan). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Untuk menentukan struktur tatanan spin periodik, materi harus berada di bawah T_C atau T_N (Buku 32–33).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyiapkan metode eksperimen difraksi neutron yang penting bagi antiferomagnet Buku 33.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2323,10 +2323,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: C_mol = 1 / 3,66×10⁴ ≈ 2,73 × 10⁻⁵ m³·K/mol → p_eff = √(2,73×10⁻⁵ / 1,571×10⁻⁶) = √17,4 ≈ 4,17 μ_B. Nilai ini berada tepat di kisaran d³ spin-only 3,87 (sedikit naik? tidak, Cr³⁺ biasa ~3,8) atau lebih khas bagi d⁷ spin-tinggi Co²⁺ (spin-only 3,87 + kontribusi orbital). Latihan: Bila suatu sampel lain memiliki C_mol = 5,50 × 10⁻⁵ m³·K/mol, berapa p_eff-nya dan ion 3d mana yang cocok? (Kunci: 5,92 μ_B; d⁵ spin-tinggi Mn²⁺ atau Fe³⁺). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Uji tambahan (seperti EPR atau spektroskopi UV-Vis) dianjurkan untuk membedakan konfigurasi yang memiliki n sama (misal d⁴ vs d⁶).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Merangkai prosedur Bab 1B, 2D, 4D, dan 6E menjadi satu alur kerja laboratorium.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2357,10 +2357,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk Gd₂O₃ (z = 2, p_eff Gd³⁺ = 7,94 μ_B, p_eff² = 63), diperoleh C_mol = 2 × 1,571×10⁻⁶ × 63 ≈ 1,98 × 10⁻⁴ m³·K/mol! Sedangkan untuk Nd₂O₃ (z = 2, p_eff ≈ 3,62 μ_B, p_eff² = 13,1), C_mol ≈ 4,12 × 10⁻⁵ m³·K/mol (4,8× lebih kecil). Latihan: Jika suatu senyawa Dy₂O₃ (z = 2) memiliki p_eff per ion Dy³⁺ = 10,65 μ_B, berapa C_mol per mol rumus Dy₂O₃? (Kunci: ≈ 3,56 × 10⁻⁴ m³·K/mol). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada suhu rendah, interaksi super-exchange antar ion M³⁺ menghasilkan nilai θ_CW negatif kecil.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengaplikasikan perhitungan 4f Bab 10A pada kimia stoikiometri oksida nyata.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2391,10 +2391,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah sampel tembaga menunjukkan χ = −1,0 × 10⁻⁵ pada suhu ruang, namun naik ke +1,0 × 10⁻⁵ pada T = 4 K; maka C_imp ≈ (2,0×10⁻⁵) × 4 = 8,0 × 10⁻⁵ K! Dibanding C murni Fe (~0,05–0,5 K tergantung momen), sampel tersebut mengandung pengotor ratusan ppm. Latihan: Jika suatu plot χ vs 1/T memiliki intersep χ₀ = +1,5 × 10⁻⁵ dan kemiringan 3,0 × 10⁻⁴ K, berapa nilai χ pada T = 300 K dan T = 10 K? (Kunci: 300 K: +1,6 × 10⁻⁵; 10 K: +4,5 × 10⁻⁵). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pengotor feromagnetik (klaster besi) menimbulkan kontribusi konstan bergantung medan H (kurva Honda–Owen).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengintegrasikan Bab 3E dan Bab 11 pada evaluasi kemurnian sampel logam.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2424,10 +2424,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk garam Gd³⁺ (g_J = 2, J = 7/2 → g_J J = 7), pada B = 2 T dan T = 2 K (B/T = 1 T/K), y = 7 × 0,6717 × 1 ≈ 4,70 (sudah mendekati saturasi!). Latihan: Hitung nilai y untuk ion spin-½ (g_J J = 1) pada rasio B/T yang sama (1 T/K). (Kunci: y = 0,672 — masih jauh dari saturasi!). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Metode collapse plot M vs B/T adalah uji standar cepat keidealan paramagnet di laboratorium.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyatukan teori Brillouin Bab 6B dengan analisis data VSM/SQUID Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2457,10 +2457,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Magnet neodymium yang menghasilkan B = 0,50 T dengan gradien lokal 150 T/m menghasilkan produk B (dB/dz) = 75 T²/m (melebihi syarat 60,3 T²/m → grafit langsung melayang!). Latihan: Hitung rasio syarat B(dB/dz) levitasi air (1.364 T²/m) terhadap grafit pirolitik (60,3 T²/m). (Kunci: ≈ 22,6× lebih mudah melayangkan grafit!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Posisi pelat harus ditempatkan mendatar agar komponen χ_⊥ yang dominan sejajar medan vertikal.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengkontraskan skala laboratorium ekstrem (air, Bab 8E) dengan eksperimen meja sederhana (grafit).</p>
 
   <h4>Kesalahan umum</h4>
@@ -2497,10 +2497,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Air menolak medan ~10⁹ kali lebih lemah daripada daya tarik besi biasa, tetapi pada gradien 1.400 T²/m gaya tolak tersebut tetap tepat menyamai berat gravitasi air itu sendiri. Latihan: Jika suatu bahan ber-χ = 1,0 × 10⁻⁴ dan besi ber-χ = 1,0 × 10³ berada di gradien medan yang sama, berapa rasio gayanya? (Kunci: 10⁷ kali lebih kecil pada paramagnet). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada magnet rumah tangga biasa (gradien kecil), gaya pada air tidak terasa oleh tangan manusia.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mempertegas klasifikasi dasar Bab 1C.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2530,10 +2530,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada logam tembaga, kontribusi elektron konduksi Pauli (+1,0×10⁻⁵) justru lebih kecil dari diamagnetisme inti Cu⁺ (−2,0×10⁻⁵) sehingga tembaga tampil diamagnetik bersih (−1,0×10⁻⁵). Latihan: Jika χ_dia = −1,5 × 10⁻⁵ dan C = 3,0 × 10⁻³ K, di atas suhu T berapa bahan tersebut akan tampak diamagnetik bersih? (Kunci: T lebih dari 200 K). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Dalam perhitungan akurat sifat paramagnetik, koreksi χ_dia Pascal tetap selalu ditambahkan.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 2D dan Bab 3E dengan ketelitian analisis data.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2563,10 +2563,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk ion Gd³⁺ (g_J J = 7) pada B = 5 T dan T = 10 K, parameter y = 7 × 0,6717 × 5 / 10 ≈ 2,35 (sudah jauh di zona melengkung Brillouin, bukan zona linier Curie!). Latihan: Berapa suhu minimum T agar y kurang dari 0,2 untuk ion Gd³⁺ (g_J J = 7) di dalam medan B = 2,0 T? (Kunci: T lebih dari 47,0 K). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Dalam eksperimen, grafik χ(T) wajib diukur pada medan kecil (B ≤ 0,1 T) saat mencari nilai C di suhu rendah.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Melengkapi batas kevalidan Bab 5B dan Bab 6C.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2596,10 +2596,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada T = 300 K, jika logam Na berperilaku seperti uap atom Na berkerapatan sama (2,65×10²⁸ m⁻³), suseptibilitasnya akan menjadi ~1,0 × 10⁻³, padahal nilai terukurnya hanya ~+8 × 10⁻⁶! Latihan: Mengapa uap natrium encer tetap mengikuti hukum Curie sedangkan logam natrium mengikuti Pauli? (Kunci: pada uap, elektron terlokalisasi di tiap atom tanpa pita Fermi bersama). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Saat atom logam terpisah cukup jauh (transisi Mott), perilaku berubah kembali dari Pauli ke Curie.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mempertegas kontras fundamental Bab 6 vs Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2629,10 +2629,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah keping grafit pirolitik membutuhkan magnet neodymium sangat dekat dan gradien tajam untuk melayang tipis ~1 mm; sebaliknya superkonduktor YBCO berpendingin nitrogen cair dapat melayang tinggi di atas magnet lemah dan tetap terkunci terbalik. Latihan: Berapa rasio |χ_Meissner| (1,0) terhadap |χ_air| (9,04 × 10⁻⁶)? (Kunci: ≈ 1,11 × 10⁵ kali lebih kuat!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Tidak ada aliran arus permanen makroskopis tanpa hambatan pada diamagnetisme atomik biasa.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjaga batas tegas antara Buku 31 (diamagnetisme atomik) dan Buku 34 (superkonduktor).</p>
 
   <h4>Kesalahan umum</h4>
@@ -2673,10 +2673,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika sebuah jurnal melaporkan χ_mol,emu = 1,0 × 10⁻³ cm³/mol, konversi SI ialah χ_mol,SI = 4π × 10⁻⁶ × 10⁻³ = 1,257 × 10⁻⁸ m³/mol. Cek rumus p_eff pada 300 K (C_emu = 0,300): 2,828√0,3 = 1,55 μ_B; versi SI (C_SI = 3,77×10⁻⁶): 797,8√(3,77×10⁻⁶) = 1,55 μ_B (identik!). Latihan: Konversikan medan magnet H = 1.000 Oe ke satuan SI (A/m). (Kunci: ≈ 7,96 × 10⁴ A/m). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Faktor 4π kerap hilang saat menyalin angka χ dari buku teks kimia anorganik lama.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjamin konsistensi angka di seluruh Buku 31, 32, dan 33.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2706,10 +2706,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pemisahan medan kristal oktahedral Δ_oct = 15.000 cm⁻¹ setara energi 15.000 / 8.065,5 ≈ 1,86 eV (≈ 21.600 K — jauh di atas k_B T suhu ruang!). Latihan: Konversikan pemisahan medan nol D = 10 cm⁻¹ ke satuan kelvin dan meV. (Kunci: ≈ 14,4 K ≈ 1,24 meV). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Untuk konversi cepat di laboratorium: 1 cm⁻¹ ≈ 1,439 K ≈ 29,98 GHz.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyelesaikan hambatan pembacaan data lintas bab (Bab 4, 9, dan 13).</p>
 
   <h4>Kesalahan umum</h4>
@@ -2738,10 +2738,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk ion bebas Fe²⁺ (3d⁶, ⁵D₄: S=2, L=2, J=4), S(S+1)=6, L(L+1)=6 sehingga keduanya saling meniadakan dan g_J = 1 + 20/40 = 1,50 tepat! Latihan: Verifikasi nilai g_J untuk ion Eu³⁺ (⁷F₁: S = 3, L = 3, J = 1). (Kunci: 1 + [2 + 12 − 12]/4 = 1,50). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada J = 0 (seperti ⁷F₀), g_J tidak terdefinisi karena pembagi 2J(J+1) bernilai nol.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjaga akurasi tabel perhitungan Bab 4 dan Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2771,10 +2771,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika sebuah perhitungan diamagnetisme Langevin memberi χ_dia = −1,2 × 10⁻³, langsung periksa apakah Anda lupa faktor satuan meter pada ⟨r²⟩ (~10⁻²⁰ m², bukan Å²!). Latihan: Jika suatu bahan dilaporkan memiliki χ_dia = −2,5 pada suhu ruang tanpa pendinginan superkonduktor, indikasi kesalahan apa yang paling mungkin? (Kunci: salah faktor satuan, karena batas ekstrem diamagnetisme sempurna adalah −1). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pada bahan feromagnetik (Buku 32), nilai χ bisa melampaui 10³–10⁵ karena tatanan kolektif.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjadi kebiasaan kendali mutu numerik bagi setiap pembaca.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2809,10 +2809,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memverifikasi faktor 1,571 × 10⁻⁶ = (4π×10⁻⁷ × 6,022×10²³ × (9,274×10⁻²⁴)²) / (3 × 1,381×10⁻²³) ≈ 1,571 × 10⁻⁶ m³·K/mol. Latihan: Hitung nilai numerik μ_B / h dalam satuan GHz/T. (Kunci: 9,274×10⁻²⁴ / 6,626×10⁻³⁴ ≈ 13,996 GHz/T). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Untuk hitungan fisika zat padat standar, pembulatan 3–4 angka penting sudah sangat memadai.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menjaga presisi lintas seluruh bab Buku 31 hingga Buku 33.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2849,10 +2849,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada 300 K: χ_para = 1,833 × 10⁻⁷ m³/mol; χ_tot = 1,803 × 10⁻⁷ (koreksi ~1,6%). Pada 50 K: χ_para = 1,100 × 10⁻⁶ m³/mol; χ_tot = 1,097 × 10⁻⁶ (koreksi tinggal ~0,27%). Latihan: Ulangi hitungan pada T = 1.000 K (jika stabil) dan cari persen pengaruh χ_dia terhadap χ_para. (Kunci: χ_para = 5,50 × 10⁻⁸; koreksi ≈ 5,5%). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pengabaian koreksi diamagnetik paling merusak data pada suhu tinggi saat χ_para mengecil.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengintegrasikan Bab 2D, 4D, dan 6C dalam satu hitungan penuh.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2882,10 +2882,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: S = (7−3)/2 = 2; L = 3+2+1 = 6 (I); J = 6+2 = 8 (⁵I₈). g_J = 1 + [72 + 6 − 42]/144 = 1 + 36/144 = 1,25 tepat! p_eff = 1,25 × √72 ≈ 10,61 μ_B; C_mol = 1,571×10⁻⁶ × 112,5 ≈ 1,77 × 10⁻⁴ m³·K/mol. Latihan: Kerjakan langkah identik untuk ion Er³⁺ (4f¹¹, S = 3/2, L = 6, J = 15/2). (Kunci: g_J = 6/5 = 1,20; p_eff ≈ 9,58 μ_B; C_mol ≈ 1,44 × 10⁻⁴ m³·K/mol). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Ion Ho³⁺ dan Dy³⁺ memiliki momen atomik efektif terbesar di antara semua unsur stabil tabel periodik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Mengintegrasikan Bab 4A–C dengan Bab 6C.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2915,10 +2915,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada B_f = 0, rumus memberi T_f = 1,5 × (0,04 / 4,0) = 0,015 K (15 mK), bukan 0 K! Latihan: Jika digunakan garam encer CMN dengan B_loc lebih kecil yaitu 0,004 T pada T_i = 1,2 K dan B_i = 3,0 T, berapa suhu akhir teoretisnya? (Kunci: 1,6 mK). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Hanya valid di atas suhu transisi tatanan magnetik internal garam tersebut.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 5D, Bab 7A, dan Hukum Ketiga Termodinamika Bab 12E.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2948,10 +2948,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: g_∥ = 0,0714 × 9,40 / 0,295 ≈ 2,275; g_⊥ = 0,0714 × 9,40 / 0,328 ≈ 2,046. Dari g_∥: Δ = −8×(−830) / 0,275 ≈ 24.145 cm⁻¹ (≈ 3,0 eV, masuk akal!). Latihan: Bila sebuah ion Cr³⁺ (λ = +90 cm⁻¹) menunjukkan g = 1,978, berapa taksiran celah Δ = −8λ / (g − 2)? (Kunci: ≈ 32.700 cm⁻¹ — lebih besar? cek tanda: g−2 = −0,022 → +720/0,022 ≈ 32.700 cm⁻¹ atau 16.360 cm⁻¹ jika α=2). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Nilai koefisien α bergantung pada orbital eksitasi spesifik (α = 4 untuk d_x²−y² → d_xy, α = 1 untuk d_xz/d_yz).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyatukan teori perturbasi Bab 9D dengan instrumen EPR Bab 13D.</p>
 
   <h4>Kesalahan umum</h4>
@@ -2981,10 +2981,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: χ_Pauli = (3 × 4π×10⁻⁷ × 4,7×10²⁸ × 8,60×10⁻⁴⁷) / (2 × 8,81×10⁻¹⁹) ≈ +8,65 × 10⁻⁶; χ_Landau ≈ −2,88 × 10⁻⁶; bersih konduksi = +5,77 × 10⁻⁶. Maka χ_tot = +5,77×10⁻⁶ − 1,20×10⁻⁵ = −6,23 × 10⁻⁶ (diamagnetik lemah!). Latihan: Jika χ_core hanya −2,0 × 10⁻⁶ pada logam lain dengan χ_Pauli = +9,0 × 10⁻⁶ (m* = m_e), berapa χ_tot? (Kunci: +6,0×10⁻⁶ − 2,0×10⁻⁶ = +4,0 × 10⁻⁶, paramagnetik). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Koreksi interaksi elektron-elektron (Stoner) belum dimasukkan dalam rumus gas bebas ini.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup seluruh rangkaian latihan dengan sintesis magnetisme logam Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
@@ -3022,10 +3022,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu isolator oksida transisi menunjukkan χ positif naik tajam saat didinginkan menuju 4 K, mekanisme dominannya adalah Curie–Brillouin dengan koreksi latar belakang Larmor kecil. Latihan: Sebutkan 2 mekanisme paramagnetik yang hampir tidak bergantung pada suhu T. (Kunci: paramagnetisme Pauli dan paramagnetisme Van Vleck). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Bila interaksi pertukaran antar spin menjadi dominan, sistem keluar dari lingkup Buku 31 menuju Buku 32–33.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menyimpulkan benang merah konseptual dari Bab 1 hingga Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
@@ -3059,10 +3059,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pengujian butir 6: logam paladium memiliki U g(E_F) ≈ 0,90 sehingga χ_Pauli diperkuat 10× lipat dan tepat berada di ambang feromagnetisme. Latihan: Uji mandiri: bila plot 1/χ vs T memotong sumbu T pada nilai positif θ_CW = +1.043 K (misal besi), apa implikasi interaksinya? (Kunci: interaksi feromagnetik sangat kuat antar spin). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Persyaratan utama untuk Buku 32 adalah kesadaran bahwa interaksi pertukaran berasal dari energi elektrostatis Pauli, bukan gaya dipol magnetik.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup proses belajar Buku 31 dengan tolok ukur objektif.</p>
 
   <h4>Kesalahan umum</h4>
@@ -3092,10 +3092,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rasio medan molekuler besi (~1.550 T) terhadap medan dipol klasik (~0,034 T) adalah sekitar 45.000 kali lebih kuat! Latihan: Taksir medan molekuler efektif B_mol = k_B T_C / μ_B untuk kobalt (T_C ≈ 1.394 K). (Kunci: 1.394 / 0,6717 ≈ 2.075 T). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Pembahasan formal integral pertukaran Heisenberg J_ex S₁·S₂ dan kriteria Stoner disajikan lengkap pada Buku 32.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menciptakan rasa ingin tahu langsung yang menghubungkan akhir Buku 31 ke awal Buku 32.</p>
 
   <h4>Kesalahan umum</h4>
@@ -3127,10 +3127,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Keberadaan agen kontras Gd³⁺ meningkatkan ketajaman pemindaian tumor MRI berkat nilai p_eff² = 63 yang sangat besar dibanding ion biologis lain. Latihan: Pasangkan sensor gas O₂ industri dengan sifat kuantum yang mendasarinya. (Kunci: dua elektron tak berpasangan paralel pada orbital π* menghasilkan keadaan dasar triplet paramagnetik S = 1). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Tidak mencakup perangkat spintronika atau rekaman magnetik (dibahas pada Buku 32, 33, dan 36).</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menguatkan relevansi terapan seluruh teori Buku 31.</p>
 
   <h4>Kesalahan umum</h4>
@@ -3161,10 +3161,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Nilai magneton Bohr eksak berbasis definisi SI baru terdapat pada NIST CODATA 2022 yaitu 9,274 010 0657 × 10⁻²⁴ J/T. Latihan: Langkah pertama apa yang wajib dilakukan ketika menemukan nilai suseptibilitas tertulis 'cm³/mol' pada makalah kimia lama? (Kunci: kalikan dengan 4π × 10⁻⁶ untuk mengubahnya ke m³/mol SI). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Syarat batas &amp; asumsi</h4>
+  <h4>Batas cakupan</h4>
   <p>Edisi buku teks baru tetap konsisten dengan nilai fundamental SI 2019/CODATA 2022.</p>
 
-  <h4>Kaitan antarbab</h4>
+  <h4>Keterkaitan</h4>
   <p>Menutup Buku 31 secara tuntas dan akademik.</p>
 
   <h4>Kesalahan umum</h4>
