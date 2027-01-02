@@ -35,7 +35,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada magnetit Fe₃O₄, dua subkisi berlawanan tidak seimbang sehingga menyisakan momen bersih ~4,1 μ_B per unit rumus; sebaliknya pada MnO kedua subkisi tepat saling menghapus (0 μ_B/rumus). Latihan: Jika suatu bahan oksida memiliki M_A = 5,0 μ_B dan M_B = 5,0 μ_B antiparalel, klasifikasikan sifat magnetiknya. (Kunci: antiferomagnetik). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada permukaan atau nanopartikel sangat kecil, ketidakseimbangan spin tepi dapat memunculkan momen lemah pada antiferomagnet.</p>
 
   <h4>Keterkaitan</h4>
@@ -68,7 +68,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Oksida MnO memiliki T_N ≈ 118 K; di atas 118 K kurva mengikuti Curie–Weiss dengan θ_CW ≈ −610 K, namun tepat di 118 K suseptibilitas berbelok turun menuju dua pertiga nilai puncaknya saat T → 0. Latihan: Bila suatu kristal antiferomagnetik polikristal memiliki puncak χ(T_N) = 3,0 × 10⁻³, taksir nilai χ(T → 0). (Kunci: ≈ 2,0 × 10⁻³). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Kurva χ(T) kristal tunggal terbagi dua cabang di bawah T_N: χ_∥ (menuju 0) dan χ_⊥ (mendatar konstan).</p>
 
   <h4>Keterkaitan</h4>
@@ -100,7 +100,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Garnet gadolinium besi (GdIG, Gd₃Fe₅O₁₂) bertipe-N: pada suhu rendah momen subkisi Gd³⁺ mendominasi, tetapi meluruh cepat sehingga tepat pada T_comp ≈ 286 K tepat menyamai subkisi Fe³⁺ (M_net = 0)! Latihan: Pada T lebih tinggi dari T_comp pada GdIG, subkisi mana yang mendominasi magnetisasi total? (Kunci: subkisi Fe³⁺ karena meluruh lebih lambat terhadap suhu). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Suhu kompensasi momentum sudut dapat sedikit berbeda dari suhu kompensasi magnetisasi bila faktor g subkisi berbeda.</p>
 
   <h4>Keterkaitan</h4>
@@ -133,7 +133,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pembahasan head recording induktif/ferit masuk penuh di Buku 33, sedangkan katup spin (spin valve) TMR dan memori AFM terahertz berada di Buku 36. Latihan: Sebutkan 2 contoh bahan khas yang dikaji mendalam dalam Buku 33. (Kunci: MnO sebagai prototipe antiferomagnet dan Fe₃O₄ sebagai prototipe ferrimagnet). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Sifat isolasi listrik oksida ferit menjadi keunggulan besar pada aplikasi frekuensi tinggi MHz–GHz.</p>
 
   <h4>Keterkaitan</h4>
@@ -168,7 +168,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di antara keempat bahan jangkar tersebut, NiO (523 K), Fe₃O₄ (858 K), dan YIG (560 K) sudah teratur secara magnetik jauh di atas suhu ruang 300 K, sementara MnO (118 K) baru teratur setelah didinginkan nitrogen cair. Latihan: Urutkan keempat bahan dari suhu transisi terendah ke tertinggi. (Kunci: MnO 118 K → NiO 523 K → YIG 560 K → Fe₃O₄ 858 K). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Nilai eksak T_N atau T_C dapat bergeser beberapa kelvin akibat stoikiometri oksigen dan ukuran kristal.</p>
 
   <h4>Keterkaitan</h4>
@@ -207,7 +207,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu kristal memiliki hanya interaksi antar-subkisi (λ' = 0) dan berada di medan luar H = 0, kedua persamaan menjadi B_A = −μ₀|λ| M_B dan B_B = −μ₀|λ| M_A sehingga M_A = −M_B menjadi solusi swakonsisten! Latihan: Bila λ' = 0, H = 0, |λ| = 500, dan M_B = −1,0 × 10⁵ A/m, berapa kuat medan internal efektif μ₀H_A yang dirasakan subkisi A? (Kunci: +62,8 T ke arah positif!). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada struktur fcc seperti MnO, interaksi antar-tetangga kedua (intra-subkisi) justru penting sehingga λ' ≠ 0.</p>
 
   <h4>Keterkaitan</h4>
@@ -240,7 +240,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada MnO, θ_CW ≈ −610 K sedangkan T_N ≈ 118 K; rasio |θ_CW| / T_N ≈ 5,2 membuktikan kuatnya interaksi antiferomagnetik intra-subkisi (λ' negatif) dan frustrasi geometri fcc! Latihan: Jika suatu bahan AFM memiliki C/2 = 0,20 K, |λ| = 400, dan λ' = −100, hitung T_N dan θ_CW. (Kunci: T_N = 60 K; θ_CW = −100 K). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Untuk interaksi intra-subkisi feromagnetik (λ' positif), berlaku sebaliknya: T_N lebih besar dari |θ_CW| (seperti pada FeF₂ atau lapisan berkopling AFM).</p>
 
   <h4>Keterkaitan</h4>
@@ -273,7 +273,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu kristal tunggal antiferomagnetik memiliki χ_⊥ = 2,4 × 10⁻³, maka konstanta medan molekuler antar-subkisinya langsung diperoleh: |λ| = 1 / 2,4×10⁻³ ≈ 417! Latihan: Bila suhu turun menuju 0 K, berapa rasio χ_∥ / χ_⊥ pada model Néel ideal? (Kunci: menuju 0). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pengukuran χ_∥ dan χ_⊥ pada kristal tunggal adalah cara tercepat menentukan arah sumbu mudah spin antiferomagnet.</p>
 
   <h4>Keterkaitan</h4>
@@ -306,7 +306,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Data klasik serbuk MnF₂ (T_N = 67 K) menunjukkan χ_poly naik hingga puncak di 67 K lalu melandai turun mendekati 67% dari nilai puncaknya saat T → 0. Latihan: Jika suatu sampel bubuk AFM memiliki χ_poly(0) = 1,4 × 10⁻³ dan χ_poly(T_N) = 2,1 × 10⁻³, apakah sesuai prediksi rasio 2/3 Néel? (Kunci: 1,4 / 2,1 = 0,667 = 2/3, tepat!). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Jika sampel bubuk memiliki tekstur atau anisotropi bentuk, rasio χ(0)/χ(T_N) sedikit bergeser dari 2/3.</p>
 
   <h4>Keterkaitan</h4>
@@ -339,7 +339,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada pemindaian difraksi neutron magnetik, intensitas puncak Bragg superstruktur magnetik berbanding lurus dengan |L|², sehingga langsung melacak pertumbuhan |L(T)| di bawah T_N! Latihan: Jika M_A = +5,0 × 10⁵ ẑ A/m dan M_B = −5,0 × 10⁵ ẑ A/m, hitung M_net dan vektor Néel L. (Kunci: M_net = 0; L = +1,0 × 10⁶ ẑ A/m). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Karena medan magnet seragam H tidak berkopling linier langsung dengan L, mengendalikan domain antiferomagnetik jauh lebih menantang daripada feromagnet.</p>
 
   <h4>Keterkaitan</h4>
@@ -380,7 +380,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di atas T_N = 118 K, puncak difraksi neutron (½ ½ ½) MnO hilang total; begitu didinginkan di bawah 118 K, puncak (½ ½ ½) muncul kuat dan terus tumbuh seiring penurunan suhu! Latihan: Hitung perbandingan volume sel satuan magnetik (2a)³ terhadap sel satuan kimia (a³) pada MnO. (Kunci: 8 kali lipat). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Munculnya tatanan (111) juga disertai distorsi rombohedral kecil kisi MnO akibat magnetostriksi.</p>
 
   <h4>Keterkaitan</h4>
@@ -414,7 +414,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada ion Mn²⁺ (3d⁵), seluruh lima orbital d di sub-pita mayoritas terisi sehingga ikatan 180° Mn–O–Mn memaksa spin antiparalel kuat (T_N = 118 K); pada NiO (3d⁸, orbital e_g terisi separuh tepat mengarah ke O²⁻!), t jauh lebih besar sehingga T_N melonjak ke 523 K! Latihan: Jika integral hopping t naik 1,5× lipat pada U tetap, berapa kali lebih kuat |J_superexchange|? (Kunci: 1,5² = 2,25× lebih kuat). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Rumus sederhana −2t²/U menjelaskan hubungan langsung antara kovalensi ikatan oksida dan tingginya T_N.</p>
 
   <h4>Keterkaitan</h4>
@@ -448,7 +448,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dalam senyawa perovskite seperti LaFeO₃ (Fe³⁺–O–Fe³⁺ mendekati 180°), T_N melampaui 740 K! Sebaliknya, pada ikatan sudut tertekuk 140°–150°, tumpang tindih melemah sehingga T_N turun. Latihan: Prediksi tanda superexchange pada ikatan linier 180° antara dua ion Ni²⁺ (e_g²–e_g² terisi separuh). (Kunci: antiferomagnetik kuat, terbukti dari T_N NiO = 523 K). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hibridisasi kovalen kuat dan distorsi Jahn–Teller dapat memodifikasi aturan sederhana ini.</p>
 
   <h4>Keterkaitan</h4>
@@ -482,7 +482,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan berkas neutron termal berpanjang gelombang λ = 0,154 nm (1,54 Å), puncak magnetik pertama MnO muncul di sin θ = 0,154 / (2 × 0,513) ≈ 0,150 → θ ≈ 8,6° (2θ ≈ 17,3°!). Latihan: Hitung sudut 2θ untuk puncak kedua refleksi kimia (111) MnO (d = 0,256 nm, λ = 0,154 nm). (Kunci: sin θ ≈ 0,301 → 2θ ≈ 35,0°). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Jika suhu dinaikkan di atas 118 K, puncak di 2θ ≈ 17,3° lenyap seketika sementara puncak di 35,0° tetap ada!</p>
 
   <h4>Keterkaitan</h4>
@@ -515,7 +515,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di bawah suhu spin-flip T_SF ≈ 123 K, gelombang spin Cr berputar dari polarisasi transversal (tegak lurus Q) menjadi longitudinal (sejajar Q). Latihan: Sebutkan 1 perbedaan utama asal tatanan AFM pada MnO dibanding Cr. (Kunci: MnO berasal dari superexchange lokal antar ion Mn²⁺ lewat O²⁻; Cr berasal dari nesting permukaan Fermi elektron konduksi terdelokalisasi). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Penambahan sedikit mangan ( kurang dari 2% Mn) menggeser E_F dan mengubah SDW Cr menjadi komensurat penuh.</p>
 
   <h4>Keterkaitan</h4>
@@ -555,7 +555,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada suatu kristal AFM dengan μ₀H_E = 50 T dan μ₀H_A = 0,50 T, medan spin-flop ialah μ₀H_SF = √(2 × 50 × 0,50) = √50 ≈ 7,07 T (jauh di bawah medan saturasi 2 H_E = 100 T!). Latihan: Hitung μ₀H_SF jika μ₀H_E = 40 T dan μ₀H_A = 0,80 T. (Kunci: √64 = 8,0 T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Transisi spin-flop merupakan transisi orde pertama yang menimbulkan sedikit histeresis pada kurva M(H).</p>
 
   <h4>Keterkaitan</h4>
@@ -588,7 +588,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kristal FeCl₂ memiliki lapisan feromagnetik yang terkopel antiferomagnetik lemah antar lapisan; cukup medan ~1,1 T saja untuk membalik seluruh lapisan menjadi paralel penuh! Latihan: Jika suatu antiferomagnet berlapis memiliki μ₀H_E = 2,0 T dan μ₀H_A = 10,0 T, apakah ia mengalami spin-flop atau metamagnetisme? (Kunci: metamagnetisme, karena H_A lebih besar dari H_E). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Koreksi demagnetisasi sampel dapat melebarkan transisi metamagnetik menjadi daerah fase campuran.</p>
 
   <h4>Keterkaitan</h4>
@@ -621,7 +621,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada MnF₂ atau NiO, kecepatan magnon dapat mencapai puluhan kilometer per detik (jauh melampaui kecepatan suara fonon di kristal!). Karena dispersi linier, C_mag bergabung bersama C_fonon ∝ T³ pada suhu rendah. Latihan: Jika panjang gelombang magnon AFM pada k kecil digandakan (k → k/2), bagaimana perubahan energinya? (Kunci: turun setengahnya, bukan seperempatnya!). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Adanya anisotropi H_A membuka celah energi (gap) di k = 0: ℏω(0) = g μ_B √(2 H_E H_A).</p>
 
   <h4>Keterkaitan</h4>
@@ -654,7 +654,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk NiO dengan μ₀H_E ≈ 500 T dan μ₀H_A ≈ 0,13 T, √(2 × 500 × 0,13) ≈ 11,4 T → frekuensi AFMR mencapai f ≈ 28 × 11,4 ≈ 320 GHz (bahkan mendekati 1 THz pada cabang tinggi)! Latihan: Hitung frekuensi AFMR (dalam GHz) untuk MnF₂ bila μ₀H_E = 53 T dan μ₀H_A = 0,82 T. (Kunci: √86,9 ≈ 9,32 T → ≈ 261 GHz). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Peningkatan medan luar H sejajar sumbu mudah memisahkan AFMR menjadi dua cabang: ω_± = γ(√(2H_E H_A) ± H).</p>
 
   <h4>Keterkaitan</h4>
@@ -687,7 +687,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sementara dinding domain feromagnetik biasa terbatas di ~100–300 m/s akibat Walker breakdown (Buku 32 Bab 12D), simulasi dan eksperimen menunjukkan dinding antiferomagnetik dapat melaju mendekati kecepatan magnon ~10–30 km/s! Latihan: Sebutkan 2 alasan mengapa bit memori berbasis AFM lebih tahan gangguan dibanding bit FM. (Kunci: tidak memancarkan medan nyasar antar bit dan tidak mudah terhapus medan magnet luar). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Operasi listrik AFM modern (spin-orbit torque switching) menjadi fokus lanjut Buku 36.</p>
 
   <h4>Keterkaitan</h4>
@@ -727,7 +727,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada magnetit Fe₃O₄, subkisi tetrahedral A berisi 1 ion Fe³⁺ per rumus, sedangkan subkisi oktahedral B berisi 1 Fe³⁺ + 1 Fe²⁺; jadi jelas C_B lebih besar daripada C_A! Latihan: Sebutkan dua perbedaan mendasar antara model Néel antiferomagnet vs ferrimagnet. (Kunci: pada ferrimagnet C_A ≠ C_B dan umumnya λ_AA ≠ λ_BB, sehingga menghasilkan M_net ≠ 0 di bawah T_C). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada beberapa ferrimagnet kompleks (misal garnet), terdapat tiga subkisi aktif (a, d, dan c).</p>
 
   <h4>Keterkaitan</h4>
@@ -760,7 +760,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kurva eksperimen 1/χ(T) magnetit Fe₃O₄ menunjukkan T_C ≈ 858 K di mana 1/χ turun ke nol, tetapi ekstrapolasi garis lurus dari suhu di atas 1.200 K memotong sumbu-T jauh di daerah negatif! Latihan: Jika suatu bahan memiliki kurva 1/χ(T) melengkung cekung ke bawah memotong T = +560 K dan asimtot suhu tingginya memotong T negatif, jenis tatanan magnetik apa yang dimiliki? (Kunci: ferrimagnetik). (Sumber: C. Kittel (2004), Introduction to Solid State Physics, 8th ed., Wiley).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada suhu mendekati T_C, fluktuasi kritis turut menggeser kelengkungan eksperimen dari hiperbola ideal.</p>
 
   <h4>Keterkaitan</h4>
@@ -793,7 +793,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Paduan amorf tipis GdFeCo dan garnet GdIG dimanfaatkan pada perekaman magneto-optik (MO) karena di suhu ruang (dekat T_comp) koersivitasnya tinggi dan stabil, namun sedikit pemanasan laser langsung menjatuhkan koersivitas untuk menulis bit! Latihan: Mengapa koersivitas H_c melonjak tajam saat suhu mendekati T_comp? (Kunci: karena M_net → 0 sehingga torsi medan luar μ₀ M_net H melemah menuju nol). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tepat di T_comp, arah momen dominan berbalik 180° terhadap medan luar saat melewati suhu tersebut.</p>
 
   <h4>Keterkaitan</h4>
@@ -826,7 +826,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada ferit nikel NiFe₂O₄ (spinel terbalik: [Fe³⁺]_A [Ni²⁺ Fe³⁺]_B O₄): momen A = 5 μ_B, momen B = 2 + 5 = 7 μ_B → n_B = 7 − 5 = 2,0 μ_B (eksperimen ~2,2 μ_B karena g_Ni sedikit lebih dari 2!). Latihan: Hitung momen bersih n_B (μ_B/rumus) untuk ferit kobalt CoFe₂O₄ (spinel terbalik: [Fe³⁺]_A [Co²⁺ Fe³⁺]_B O₄). (Kunci: 8 − 5 = 3,0 μ_B; eksperimen ~3,4 μ_B). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Penyimpangan kecil dari nilai bulat biasanya berasal dari inversi parsial kation atau kontribusi orbital Co²⁺/Ni²⁺.</p>
 
   <h4>Keterkaitan</h4>
@@ -859,7 +859,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada x = 0,25 (Ni₀.₇₅Zn₀.₂₅Fe₂O₄), momen per rumus melompat dari 2,0 μ_B menjadi 2 + 8(0,25) = 4,0 μ_B (dua kali lipat lebih kuat hanya dengan menambah ion non-magnetik!). Latihan: Hitung prediksi ideal n_B(x) pada x = 0,40 untuk ferit Ni–Zn. (Kunci: 2 + 3,2 = 5,2 μ_B). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Bila x melebihi ~0,5, subkisi A terlalu encer sehingga interaksi A–B runtuh dan spin B mulai membelok miring (canting Yafet–Kittel) — M_s turun kembali.</p>
 
   <h4>Keterkaitan</h4>
@@ -899,7 +899,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari 4,1 μ_B per unit rumus dan volume sel satuan kubik a = 0,8396 nm (8 rumus/sel), magnetisasi jenuh 0 K magnetit ialah M_0 = (8 × 4,1 × 9,274×10⁻²⁴) / (0,8396×10⁻⁹)³ ≈ 5,14 × 10⁵ A/m (μ₀M_0 ≈ 0,65 T; suhu ruang ≈ 0,60 T!). Latihan: Hitung fraksi magnetisasi jenuh magnetit (0,60 T) dibandingkan besi murni (2,15 T). (Kunci: ≈ 27,9%). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada suhu tinggi (T_C = 858 K), Fe₃O₄ menjadi paramagnetik.</p>
 
   <h4>Keterkaitan</h4>
@@ -932,7 +932,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Akibat konduktivitas tersebut, magnetit murni tidak cocok sebagai inti transformator frekuensi MHz karena rugi arus eddy, berbeda dari ferit isolator NiZn. Latihan: Mengapa elektron yang melompat di situs B tetap menjaga arah spinnya? (Kunci: karena interaksi double exchange Hund melarang elektron melompat dengan spin terbalik terhadap inti Fe³⁺). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Di bawah suhu Verwey ~120 K, lompatan elektron membeku sehingga Fe₃O₄ berubah menjadi isolator.</p>
 
   <h4>Keterkaitan</h4>
@@ -965,7 +965,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sedikit oksidasi (δ ≈ 0,01 dalam Fe₃₋δO₄) dapat menurunkan suhu Verwey hingga 20–30 K dan meredam lonjakan resistivitasnya secara drastis! Latihan: Apa yang terjadi pada konduktivitas listrik magnetit saat suhu diturunkan melewati 120 K? (Kunci: anjlok sekitar 100 kali lipat akibat pembekuan lompatan elektron). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Fenomena Verwey juga menjadi alat paleomagnetisme untuk mendeteksi butiran magnetit di batuan bumi.</p>
 
   <h4>Keterkaitan</h4>
@@ -999,7 +999,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena γ-Fe₂O₃ stabil secara kimia dan tidak mudah teroksidasi lanjut seperti Fe₃O₄, partikel jarum γ-Fe₂O₃ mendominasi industri pita rekaman audio/video selama puluhan tahun! Latihan: Mengapa α-Fe₂O₃ (karat merah biasa) hampir tidak tertarik magnet kulkas dibanding Fe₃O₄? (Kunci: karena α-Fe₂O₃ bersifat antiferomagnetik dengan momen canting yang sangat lemah). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada suhu di bawah suhu Morin (~260 K), spin α-Fe₂O₃ berputar sejajar sumbu-c sehingga momen canting menghilang total.</p>
 
   <h4>Keterkaitan</h4>
@@ -1031,7 +1031,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada aplikasi hipertermia magnetik kanker, medan AC ratusan kHz memanaskan nanopartikel Fe₃O₄ secara lokal ke 42–45 °C melalui rugi relaksasi Néel dan Brown. Latihan: Hitung energi K·V / (k_B T) pada 300 K untuk bola magnetit berdiameter 25 nm (K = 13 kJ/m³). (Kunci: V ≈ 8,18×10⁻²⁴ m³ → K·V/k_B T ≈ 25,7, tepat di ambang pemblokiran!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Ukuran partikel yang terlalu besar ( lebih dari 30 nm) mulai memiliki histeresis dan risiko aglomerasi dalam aliran darah.</p>
 
   <h4>Keterkaitan</h4>
@@ -1072,7 +1072,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada catu daya switching (SMPS) laptop berfrekuensi 200 kHz, transformator memakai inti ferit MnZn yang tidak memerlukan laminasi tipis; sebaliknya manik ferit (ferrite bead) peredam derau USB/HDMI pada puluhan MHz memakai NiZn. Latihan: Mengapa inti ferit MnZn lebih besar ukuran fluks jenuhnya dibanding NiZn? (Kunci: karena saturasi B_s MnZn ~0,45–0,50 T lebih tinggi daripada NiZn ~0,30–0,35 T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Kelemahan utama semua ferit dibanding baja silikon ialah nilai saturasi B_s yang rendah (~0,4 T vs 2,0 T).</p>
 
   <h4>Keterkaitan</h4>
@@ -1103,9 +1103,9 @@
   <p>Suhu Curie tinggi T_C ≈ 723 K (450 °C) dan tahan korosi total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rasio pengurangan momen akibat antiparalel pada BaFe₁₂O₁₉ ialah hanya tersisa 4/12 = 33% dari total momen 12 ion Fe³⁺ (namun tetap cukup menghasilkan B_r ≈ 0,40 T!). Latihan: Hitung μ₀H_A kira-kira untuk BaFe₁₂O₁₉ dengan K₁ = 0,33 MJ/m³ dan μ₀M_s = 0,48 T. (Kunci: 2 × 3,3×10⁵ / 0,48 ≈ 1,38 T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
+  <p>Contoh: Rasio pengurangan momen akibat antiparalel pada BaFe₁₂O₁₉ ialah hanya tersisa 4/12 = 33% dari total momen 12 ion Fe³⁺ (namun tetap cukup menghasilkan B_r ≈ 0,40 T!). Latihan: Hitung μ₀H_A kira-kira untuk BaFe₁₂O₁₉ dengan K₁ = 0,33 MJ/m³ dan μ₀M_s = 0,48 T. (Kunci: H_A = 2 × 3,3×10⁵ / 0,48 ≈ 1,38 × 10⁶ A/m → μ₀H_A ≈ 1,73 T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Ferit heksagonal tipe-M juga dimanfaatkan pada frekuensi milimeter GHz berkat medan anisotropi alaminya yang tinggi.</p>
 
   <h4>Keterkaitan</h4>
@@ -1139,7 +1139,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Akibat redaman Gilbert α ~ 10⁻⁴, panjang rambatan gelombang spin (magnon) di YIG dapat mencapai skala milimeter — ribuan kali lebih jauh dibandingkan di Permalloy! Latihan: Jika ada 40 ion Fe³⁺ dalam satu sel satuan YIG (8 unit rumus Y₃Fe₅O₁₂), berapa total momen magnetik bersih satu sel satuan? (Kunci: 8 × 5 = 40 μ_B). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Ketiadaan ion Fe²⁺ adalah syarat mutlak agar sifat isolator dan redaman rendah YIG terjaga.</p>
 
   <h4>Keterkaitan</h4>
@@ -1172,7 +1172,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada isolator gelombang mikro 45°, gelombang maju diputar +45° lalu melewati polarisator kedua tanpa rugi; gelombang pantul balik diputar tambahan +45° (total 90°!) sehingga langsung diserap habis oleh penyerap. Latihan: Mengapa sirkulator YIG krusial bagi sumber gelombang mikro berdaya tinggi? (Kunci: untuk mencegah daya pantulan beban merusak atau mengganggu kestabilan osilator sumber). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Frekuensi kerja ditentukan oleh medan bias magnet permanen di sekeliling keping ferit.</p>
 
   <h4>Keterkaitan</h4>
@@ -1206,7 +1206,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk mengganti inti transformator 100 kHz, kita memilih spinel MnZn; untuk rotor motor kipas murah, heksagonal SrFe₁₂O₁₉; untuk filter radar 10 GHz ber-Q tinggi, garnet YIG. Latihan: Keluarga ferit mana yang memiliki nilai momen bersih per unit rumus paling besar? (Kunci: heksagonal BaFe₁₂O₁₉ dengan 20 μ_B/rumus). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Kualitas akhir sangat bergantung pada suhu sinter dan kontrol atmosfer oksigen saat pembakaran keramik.</p>
 
   <h4>Keterkaitan</h4>
@@ -1246,7 +1246,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada hematit α-Fe₂O₃ (D/J ≈ 10⁻³), sudut miring sangat kecil (~0,05°) namun sudah cukup menghasilkan magnetisasi lemah terukur ~2.000 A/m (≈ 0,0025 T) di suhu ruang! Latihan: Jika suatu bahan AFM memiliki J_ex = 10 meV dan D = 0,20 meV, berapa sudut miring θ_cant kira-kira (dalam radian dan derajat)? (Kunci: 0,01 rad ≈ 0,57°). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Aturan Moriya menetapkan komponen D apa yang diizinkan nol/tak nol berdasarkan simetri kristal.</p>
 
   <h4>Keterkaitan</h4>
@@ -1279,7 +1279,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kristal YFeO₃ (T_N ≈ 640 K) memanfaatkan momen canting kecilnya agar keadaan domain antiferomagnetik mudah dicitrakan menggunakan mikroskop polarisasi Faraday! Latihan: Mengapa ikatan linier ideal 180° dengan pusat inversi tepat di atom O²⁻ memiliki nilai D = 0? (Kunci: karena inversi ruang membalik arah vektor posisi sehingga melarang suku antisimetris D·(S₁×S₂)). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada suhu rendah, interaksi dengan ion tanah jarang R³⁺ dapat memicu reorientasi spin spontan.</p>
 
   <h4>Keterkaitan</h4>
@@ -1312,7 +1312,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena T_N Mn₃Sn berada di 420 K (~147 °C), sinyal efek Hall anomalinya sudah aktif kuat di suhu ruang tanpa perlu pendinginan kriogenik. Latihan: Berapa jumlah vektor momen sama besar dalam satu segitiga datar 120° sehingga penjumlahan vektornya bernilai nol? (Kunci: 3 vektor sama besar bersudut 120° saling meniadakan tepat nol). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Menjadi salah satu bahan paling panas dalam riset antiferomagnet spintronika (dibahas lanjut di Buku 36).</p>
 
   <h4>Keterkaitan</h4>
@@ -1345,7 +1345,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika kekuatan DMI D diperbesar dua kali lipat pada A_ex tetap, panjang heliks dan ukuran diameter skyrmion menyusut setengah kali lebih kecil! Latihan: Mengapa lapisan logam berat (Pt, Ir, W) dibutuhkan di bawah film tipis Co untuk memunculkan skyrmion? (Kunci: untuk menyediakan kopling spin-orbit kuat dan memutus simetri inversi sehingga DMI antarmuka aktif). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Detail dinamika arus skyrmion berada di ranah spintronika Buku 36.</p>
 
   <h4>Keterkaitan</h4>
@@ -1378,7 +1378,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada suatu sampel oksida piroklor terfrustrasi, plot ZFC membentuk puncak tumpul di T_f = 12 K sementara kurva FC tetap mendatar tinggi di bawah 12 K — tanda klasik pembekuan spin-glass. Latihan: Sebutkan 1 perbedaan utama kurva ZFC–FC pada spin-glass dibanding antiferomagnet kristal bersih. (Kunci: pada AFM bersih, ZFC dan FC umumnya tetap berimpit di puncak T_N tanpa bifurkasi lebar). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Spin-glass tidak memiliki tatanan Bragg magnetik pada difraksi neutron.</p>
 
   <h4>Keterkaitan</h4>
@@ -1418,7 +1418,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika sebuah film ganda Permalloy/IrMn memiliki medan balik kiri μ₀H_c1 = −35 mT dan medan kanan μ₀H_c2 = +5 mT, maka pergeseran exchange bias ialah μ₀H_ex = −(−35 + 5)/2 = +15 mT (loop tergeser 15 mT ke kiri!) dan koersivitas μ₀H_c = (5 − (−35))/2 = 20 mT. Latihan: Jika tebal lapisan FM t_FM digandakan dari 5 nm ke 10 nm, bagaimana perubahan besar H_ex? (Kunci: turun setengahnya karena H_ex ∝ 1/t_FM). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Bila suhu naik melewati suhu blocking T_B (≤ T_N), efek exchange bias menghilang.</p>
 
   <h4>Keterkaitan</h4>
@@ -1451,7 +1451,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk film Co (μ₀M_FM = 1,79 T, t_FM = 5 nm) dengan μ₀H_ex = 20 mT, energi kopling antarmuka ialah σ_int = 0,020 × 1,42×10⁶ × 5×10⁻⁹ ≈ 0,14 mJ/m². Latihan: Hitung σ_int (dalam mJ/m²) jika μ₀H_ex = 10 mT, M_FM = 8,0 × 10⁵ A/m, dan t_FM = 10 nm. (Kunci: 0,08 mJ/m²). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Hanya lapisan AFM di atas ketebalan kritis (~5–15 nm untuk IrMn) yang mampu mengunci spin tanpa terseret balik.</p>
 
   <h4>Keterkaitan</h4>
@@ -1485,7 +1485,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada sensor posisi otomotif yang terpapar suhu mesin 150 °C, bahan AFM dengan T_B = 120 °C (seperti FeMn tipis) langsung gagal karena kehilangan arah penguncian; industri memilih IrMn atau PtMn (T_B lebih dari 250 °C). Latihan: Sebutkan 1 keunggulan utama NiO dibanding IrMn untuk aplikasi tertentu. (Kunci: NiO bersifat isolator listrik sehingga menekan kebocoran arus shunt). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Riset terkini mencari AFM bebas unsur mulia mahal seperti iridium dan platina.</p>
 
   <h4>Keterkaitan</h4>
@@ -1518,7 +1518,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika H_ex pada siklus pertama adalah 25 mT, turun ke 21 mT pada siklus ke-2 dan mendekati 19 mT setelah siklus ke-10, sensor baru dikalibrasi setelah melewati fase training tersebut. Latihan: Apa penyebab fisik terjadinya efek training pada lapisan ganda FM/AFM? (Kunci: rekonfigurasi ireversibel spin/domain AFM yang berada dalam keadaan metastabil di antarmuka). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Efek training jauh lebih lemah pada sampel yang didinginkan perlahan dengan kristalinitas AFM seragam.</p>
 
   <h4>Keterkaitan</h4>
@@ -1551,7 +1551,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Skulskiy &amp; Meiklejohn menemukan efek exchange bias pertama kali justru pada partikel inti–cangkang Co/CoO yang didinginkan ke 77 K dalam medan magnet! Latihan: Mengapa exchange bias pada partikel Co/CoO hilang saat dipanaskan kembali ke suhu ruang 300 K? (Kunci: karena 300 K sudah berada di atas suhu Néel cangkang CoO yaitu 291 K). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Cangkang oksida juga bertindak sebagai pelindung terhadap oksidasi lebih lanjut.</p>
 
   <h4>Keterkaitan</h4>
@@ -1584,7 +1584,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika medan magnet nyasar dari bit disk mencapai ±10 mT, lapisan referensi FM_pinned wajib memiliki exchange bias μ₀H_ex lebih besar dari 50–100 mT agar tetap terkunci kokoh saat membaca. Latihan: Apa fungsi utama lapisan antiferomagnetik (IrMn) di dalam head baca katup spin? (Kunci: mengunci arah magnetisasi lapisan referensi FM_pinned melalui exchange bias). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Detail efek transpor kuantum GMR/TMR di dalam spacer dibahas penuh pada Buku 36.</p>
 
   <h4>Keterkaitan</h4>
@@ -1625,7 +1625,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah head tulis dengan N = 10 lilitan, arus I = 20 mA, dan celah g = 0,25 μm secara ideal menghasilkan medan H_g ≈ (10 × 0,020) / (2,5×10⁻⁷) = 8,0 × 10⁵ A/m (μ₀H_g ≈ 1,0 T — jauh melampaui koersivitas pita!). Latihan: Jika celah g dipersempit setengah kali menjadi 0,125 μm, berapa medan ideal yang dihasilkan arus yang sama? (Kunci: 2× lebih besar, ≈ 2,0 T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada kenyataannya efisiensi sirkuit ferit (η ≈ 0,6–0,8) menurunkan medan celah di bawah rumus ideal.</p>
 
   <h4>Keterkaitan</h4>
@@ -1658,7 +1658,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada perekaman video VHS berkecepatan putar drum sangat tinggi (frekuensi MHz), inti ferit MnZn tunggal menjaga rugi daya inti tetap minimal tanpa perlu laminasi setipis mikrometer. Latihan: Apa keterbatasan utama head ferit polos ketika industri beralih ke media perekaman ber-koersivitas sangat tinggi? (Kunci: rapat fluks jenuh B_s ferit ~0,45–0,5 T terlalu rendah sehingga ujung kutub head mudah jenuh lebih dulu). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Masalah kerentanan retak getas keramik ferit ditangani dengan enkapsulasi kaca pada celah.</p>
 
   <h4>Keterkaitan</h4>
@@ -1692,7 +1692,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Stabilitas kimia oksida BaFe₁₂O₁₉ memungkinkan pita arsip data cold storage di pusat data bertahan lebih dari 30 tahun tanpa oksidasi lanjut, dengan densitas mencapai puluhan terabyte per kartrid! Latihan: Mengapa partikel γ-Fe₂O₃ selalu dibuat berbentuk jarum memanjang pada pita kaset klasik? (Kunci: untuk memanfaatkan anisotropi bentuk guna meningkatkan koersivitas H_c). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Berbeda dengan hard disk, pita arsip masih menjadi solusi berbiaya terendah per TB untuk data jangka panjang.</p>
 
   <h4>Keterkaitan</h4>
@@ -1726,7 +1726,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah cincin ferit ber-jari-jari r = 0,40 mm (keliling 2,5 mm) dengan koersivitas H_c = 120 A/m membutuhkan arus ambang pembalik I_c ≈ H_c × 2πr ≈ 0,30 A (jadi tiap kawat X dan Y membawa setengahnya, 0,15 A!). Latihan: Hitung arus penuh I_c yang diperlukan jika keliling cincin 3,0 mm dan H_c = 100 A/m. (Kunci: 0,30 A). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Proses baca bersifat destruktif sehingga perangkat keras harus segera menulis ulang bit setelah dibaca.</p>
 
   <h4>Keterkaitan</h4>
@@ -1759,7 +1759,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pemisahan fungsi head tulis (kutub magnet kuat induktif) dan head baca (katup spin ber-AFM IrMn) memungkinkan lompatan kapasitas hard disk dari hitungan megabyte menuju lebih dari 20 terabyte per disk! Latihan: Mengapa tegangan keluaran head baca MR/GMR tidak jatuh ke nol bila bit bergerak sangat lambat? (Kunci: karena hambatan listriknya bergantung langsung pada besar medan magnet B bit, bukan turunannya dΦ/dt). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pembahasan mendalam hambatan magnetoresistansi raksasa dan terowongan disajikan pada Buku 36.</p>
 
   <h4>Keterkaitan</h4>
@@ -1799,7 +1799,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena puncak magnetik ferrimagnet berada tepat di atas posisi Bragg nuklir (k_mag = 0), pemisahan kontribusi magnetik dilakukan dengan mengurangkan pola di atas T_C atau memakai neutron terpolarisasi. Latihan: Mengapa puncak magnetik jauh lebih kuat di sudut 2θ rendah dibanding 2θ tinggi? (Kunci: karena faktor bentuk magnetik f(Q) meluruh cepat akibat ukuran awan elektron 3d/4f yang lebih besar daripada inti atom). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Unsur penyerap neutron kuat seperti gadolinium (Gd) atau boron (B) membutuhkan isotop khusus atau geometri sampel sangat tipis.</p>
 
   <h4>Keterkaitan</h4>
@@ -1832,7 +1832,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di atas suhu Verwey (300 K), spektrum Mössbauer Fe₃O₄ menampilkan tepat dua sextet: satu sextet untuk Fe³⁺ situs A (B_hf ≈ 49 T) dan satu sextet bernilai rata-rata valensi Fe²·⁵⁺ situs B (B_hf ≈ 46 T) dengan rasio luas 1:2! Latihan: Berapa kira-kira rasio luas kedua sextet Fe₃O₄ (situs A : situs B) pada 300 K? (Kunci: 1 : 2, sesuai 1 ion Fe di A dan 2 ion Fe di B). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Di bawah T_N/T_C, pola sextet tajam muncul; di atas suhu transisi, ia runtuh menjadi satu garis singlet atau doublet paramagnetik.</p>
 
   <h4>Keterkaitan</h4>
@@ -1864,7 +1864,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan menggabungkan PEEM (mikroskop emisi fotoelektron) dan XMLD di fasilitas sinkrotron, peneliti dapat mencitra sekaligus domain feromagnetik (via XMCD) dan domain antiferomagnetik NiO tepat di bawahnya (via XMLD)! Latihan: Mengapa teknik XMCD gagal membedakan domain pada antiferomagnet sempurna M_net = 0? (Kunci: karena kontribusi subkisi A (+M) dan B (−M) saling meniadakan tepat nol). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Memerlukan akses fasilitas cahaya sinkrotron berpolarisasi variabel.</p>
 
   <h4>Keterkaitan</h4>
@@ -1896,7 +1896,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Puncak tajam pada kurva dM/dH selama pulsa medan menandai posisi eksak H_SF atau transisi spin-flip metamagnetik. Latihan: Hitung energi tersimpan (dalam MJ) pada bank kapasitor C = 20 mF yang diisi hingga tegangan V = 10 kV. (Kunci: 0,5 × 0,020 × 10⁸ = 1,0 MJ). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Sampel logam konduktif dapat mengalami pemanasan arus eddy selama sapuan pulsa medan cepat.</p>
 
   <h4>Keterkaitan</h4>
@@ -1930,7 +1930,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menurut batas Snoek untuk ferit spinel kubik (μ_i × f_r ≈ konstan), jika ferit A memiliki μ_i = 2.000 dengan batas f_r = 2 MHz, maka ferit B ber-μ_i = 200 dapat bekerja hingga ≈ 20 MHz! Latihan: Jika suatu inti ferit pada 500 kHz memiliki μ' = 1.000 dan μ'' = 50, berapa nilai tangen rugi tan δ_m-nya? (Kunci: 50 / 1.000 = 0,05). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Ferit heksagonal planar (Ferroxplana) mampu melampaui batas Snoek spinel kubik untuk aplikasi GHz.</p>
 
   <h4>Keterkaitan</h4>
@@ -1970,7 +1970,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada kristal MnF₂ (T_N = 67,3 K), pengukuran kapasitas panas menampilkan puncak tajam tepat di 67,3 K yang berimpit sempurna dengan hilangnya refleksi neutron magnetik. Latihan: Berapa entropi magnetik maksimum per mol ion Mn²⁺ (S = 5/2) yang harus terintegrasi dari kurva C_m/T melewati T_N? (Kunci: 8,314 × ln 6 ≈ 14,9 J/(mol·K)). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada sistem frustrasi tinggi, sebagian besar entropi dilepas sebagai punuk lebar jauh di atas T_N.</p>
 
   <h4>Keterkaitan</h4>
@@ -2004,7 +2004,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena menaikkan medan mengganggu keteraturan antiparalel spin di bawah T_N, entropi spin justru naik sehingga menyerap panas dari kisi kristal dan menurunkan suhu sampel secara adiabatik. Latihan: Apa tanda ΔS_m saat medan magnet dinaikkan secara isotermal pada antiferomagnet tepat di bawah T_N? (Kunci: positif, karena (∂S/∂H)_T = μ₀(∂M/∂T)_H lebih dari 0). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Di suhu di atas T_N, bahan kembali menunjukkan efek magnetokalorik normal (konvensional).</p>
 
   <h4>Keterkaitan</h4>
@@ -2037,7 +2037,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Magnetostriksi kisi CoO di bawah T_N = 291 K dapat mencapai orde 10⁻³, sehingga tekanan uniaxial sederhana cukup untuk menyelaraskan domain tunggal CoO! Latihan: Mengapa regangan magnetostriksi AFM dapat dideteksi dengan sinar-X biasa padahal spinnya tidak terlihat? (Kunci: karena sinar-X peka terhadap perubahan jarak kisi atom yang disebabkan kopling magnetoelastis). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Panas ekspansi termal kisi di sekitar T_N juga memunculkan anomali koefisien ekspansi termal.</p>
 
   <h4>Keterkaitan</h4>
@@ -2070,7 +2070,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk ferit spinel dengan μ₀M_s = 0,40 T (batas Snoek ~7,5 GHz), bila dirancang ber-μ_i = 1.500, maka frekuensi kerja resonansi maksimumnya hanya f_r ≈ 7.500 / 1.500 = 5,0 MHz! Latihan: Berapa nilai f_r batas Snoek bila μ_i diturunkan menjadi 150? (Kunci: ≈ 50 MHz). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada prakteknya frekuensi operasi aman diambil jauh di bawah f_r (~0,1–0,2 f_r) agar faktor rugi tetap rendah.</p>
 
   <h4>Keterkaitan</h4>
@@ -2104,7 +2104,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kristal antiferomagnet MnF₂ memiliki anisotropi sumbu-c kuat sehingga tergolong kelas universalitas 3D Ising (β ≈ 0,33), sama persis dengan transisi cair–gas biasa! Latihan: Parameter makroskopis apa saja yang menentukan kelas universalitas suatu transisi fase magnetik? (Kunci: dimensi spasial d dan simetri/jumlah komponen parameter orde n). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pengukuran eksponen kritis membutuhkan kendali suhu milikelvin di sekitar T_N.</p>
 
   <h4>Keterkaitan</h4>
@@ -2143,7 +2143,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk membuat 100 gram NiFe₂O₄ murni, diperlukan massa NiO = 100 × (74,69 / 234,38) ≈ 31,9 gram dan massa Fe₂O₃ = 100 × (159,69 / 234,38) ≈ 68,1 gram. Latihan: Hitung massa Fe₂O₃ yang dibutuhkan untuk menyintesis 100 gram CoFe₂O₄ (M_r CoO = 74,93; Fe₂O₃ = 159,69; total = 234,62 g/mol). (Kunci: ≈ 68,1 gram). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pencampuran tidak merata menghasilkan fase sisa Fe₂O₃ atau NiO yang menurunkan μ_i.</p>
 
   <h4>Keterkaitan</h4>
@@ -2176,7 +2176,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada pembuatan YIG (Y₃Fe₅O₁₂), keberadaan hanya ~0,5% ion Fe²⁺ sudah cukup merusak lebar garis FMR dari ~0,05 mT menjadi beberapa mT! Latihan: Mengapa atmosfer nitrogen murni berisiko merusak sifat isolator ferit NiZn saat sintering suhu 1.300 °C? (Kunci: karena mereduksi sebagian Fe³⁺ menjadi Fe²⁺ sehingga membuka konduktivitas hopping). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Sebaliknya, pada ferit MnZn tertentu, sejumlah kecil Fe²⁺ sengaja dijaga untuk meminimalkan anisotropi K₁.</p>
 
   <h4>Keterkaitan</h4>
@@ -2209,7 +2209,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan μ_i = 3.000 dan porositas p = 0,005 (0,5%), rumus memberi μ_eff ≈ 3.000 / [1 + 0,005 × 1.000] = 3.000 / 6 = 500! Inilah sebabnya produsen ferit lunak mengejar densitas lebih dari 98%. Latihan: Hitung μ_eff untuk ferit dengan μ_i = 900 dan fraksi porositas p = 0,01. (Kunci: 900 / [1 + 0,01×300] = 225). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pori yang terletak di batas butir lebih merusak μ_i dibanding pori di dalam butir yang sama besar.</p>
 
   <h4>Keterkaitan</h4>
@@ -2242,7 +2242,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rasio stoikiometris 1 mol Fe²⁺ : 2 mol Fe³⁺ tepat menghasilkan perbandingan ion di dalam Fe₃O₄ (FeO·Fe₂O₃); jika teroksidasi udara tanpa N₂, produk bergeser menjadi maghemit γ-Fe₂O₃. Latihan: Untuk membuat 0,10 mol Fe₃O₄ lewat ko-presipitasi ideal, berapa mol FeCl₂ (Fe²⁺) dan FeCl₃ (Fe³⁺) yang dibutuhkan? (Kunci: 0,10 mol Fe²⁺ dan 0,20 mol Fe³⁺). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Kontrol ukuran partikel di bawah ~20 nm menjaga sifat superparamagnetik bebas aglomerasi.</p>
 
   <h4>Keterkaitan</h4>
@@ -2275,7 +2275,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ferit strontium isotropik memiliki B_r ≈ 0,22 T ((BH)_max ≈ 9 kJ/m³); penyelarasan tekstur magnetik menaikkan B_r menjadi ≈ 0,40 T sehingga (BH)_max melonjak ke ≈ 32 kJ/m³! Latihan: Hitung perkiraan faktor kenaikan (BH)_max jika B_r meningkat dari 0,20 T ke 0,38 T akibat penyelarasan sumbu-c. (Kunci: (0,38/0,20)² = 3,61× lebih besar). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Arah penyelarasan tidak dapat diubah lagi setelah proses sintering keramik selesai.</p>
 
   <h4>Keterkaitan</h4>
@@ -2315,7 +2315,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Indeks frustrasi f = 610 / 118 ≈ 5,17! Rasio intra- ke antar-subkisi ialah λ'/|λ| = (1 − 5,17) / (1 + 5,17) ≈ −0,676 (menandakan interaksi intra-subkisi AFM cukup kuat!). Untuk a_mag = 0,888 nm, d_111 = 0,513 nm → sin θ = 0,180 / (2 × 0,513) ≈ 0,175 → 2θ ≈ 20,2°. Latihan: Hitung λ'/|λ| untuk bahan AFM lain dengan T_N = 100 K dan θ_CW = −300 K (f = 3). (Kunci: (1−3)/(1+3) = −0,50). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pendekatan dua subkisi menyederhanakan 4 subkisi sebenarnya dalam struktur MnO fcc.</p>
 
   <h4>Keterkaitan</h4>
@@ -2347,7 +2347,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada komposisi komersial populer x = 0,30 (Mn₀.₇Zn₀.₃Fe₂O₄), prediksi ideal n_B = 5 + 1,5 = 6,5 μ_B/rumus (kenaikan 30% dibanding MnFe₂O₄ murni!), sambil menurunkan T_C dari ~573 K ke ~480 K. Latihan: Hitung n_B(x) ideal pada x = 0,40 untuk Mn₁₋ₓZnₓFe₂O₄. (Kunci: 7,0 μ_B/rumus). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Penurunan T_C akibat pengenceran Zn membatasi suhu kerja maksimum transformator SMPS sekitar 100–120 °C.</p>
 
   <h4>Keterkaitan</h4>
@@ -2380,7 +2380,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: μ₀ η N I = 4π×10⁻⁷ × 0,75 × 16 × 0,025 ≈ 3,77 × 10⁻⁷ T·m. Membagi dengan B_s = 0,48 T memberi g_min ≈ 7,85 × 10⁻⁷ m = 0,785 μm! Latihan: Jika ujung celah dilapisi logam Sendust/Permalloy ber-B_s = 1,0 T (desain Metal-in-Gap), berapa panjang celah minimum g_min untuk arus yang sama? (Kunci: ≈ 0,377 μm — lebih dari 2× lebih rapat!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Inilah bukti kuantitatif mengapa head ferit polos harus berevolusi menjadi MIM dan akhirnya head tipis logam.</p>
 
   <h4>Keterkaitan</h4>
@@ -2413,7 +2413,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: t_FM,max = 1,8×10⁻⁴ / (1,43×10⁶ × 0,060) ≈ 2,10 × 10⁻⁹ m = 2,1 nm! Latihan: Hitung μ₀H_ex (dalam mT) jika lapisan CoFe dipertebal menjadi t_FM = 4,2 nm dengan σ_int yang sama. (Kunci: 30 mT — gagal menahan gangguan 50 mT!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Jika lapisan FM dibuat terlalu tipis ( kurang dari 1 nm), stabilitas termal dan homogenitas magnetisasinya ikut turun.</p>
 
   <h4>Keterkaitan</h4>
@@ -2445,7 +2445,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk menyapu filter gelombang mikro pita lebar dari f = 2 GHz hingga 18 GHz, medan bias elektromagnet luar cukup disapu linier dari B_min = 2 / 28 ≈ 0,071 T (71 mT) hingga B_max = 18 / 28 ≈ 0,643 T (643 mT)! Latihan: Hitung frekuensi resonansi bola YIG (dalam GHz) saat medan bias tepat B_ext = 0,50 T. (Kunci: 14,0 GHz). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Anisotropi kubik kecil YIG menggeser frekuensi sebesar beberapa belas MHz dan dapat dikompensasi orientasi kristal.</p>
 
   <h4>Keterkaitan</h4>
@@ -2485,7 +2485,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rapat fluks jenuh aktual magnetit (~0,60 T) sekitar 3,4 kali lebih kecil daripada prediksi jika ketiga ion besi berarah paralel (14 μ_B → ~2,05 T). Latihan: Sebutkan 1 uji eksperimen suhu tinggi (di atas T_C = 858 K) yang membedakan ferrimagnet Fe₃O₄ dari feromagnet murni. (Kunci: grafik 1/χ(T) melengkung hiperbolik cekung ke bawah dengan asimtot negatif). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Dalam percakapan awam istilah 'magnet kuat' memang mencakup kedua kelas, namun fisika zat padat wajib membedakannya.</p>
 
   <h4>Keterkaitan</h4>
@@ -2517,7 +2517,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dalam kristal tunggal NiO (T_N = 523 K), domain 90° tampak jelas di bawah mikroskop polarisasi optik karena adanya distorsi kecil kisi (efek magnetoelastis Bab 12C). Latihan: Apa perbedaan utama alasan terbentuknya domain pada feromagnet vs antiferomagnet? (Kunci: pada FM untuk menekan energi magnetostatik demagnetisasi; pada AFM terutama akibat nukleasi termal acak dan minimisasi energi regangan elastis). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Domain AFM jauh lebih sulit dihapus dengan medan magnet luar dibanding domain FM.</p>
 
   <h4>Keterkaitan</h4>
@@ -2550,7 +2550,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Doping 30% Zn²⁺ ke MnFe₂O₄ menaikkan momen teoretis dari 5,0 μ_B menjadi 6,5 μ_B/rumus! Latihan: Apa nama fenomena yang menyebabkan M_s turun kembali saat doping Zn²⁺ melampaui x ≈ 0,5? (Kunci: canting spin Yafet–Kittel akibat melemahnya kopling A–B). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Substitusi ion non-magnetik tetap selalu menurunkan suhu Curie T_C karena memutus ikatan pertukaran A–B.</p>
 
   <h4>Keterkaitan</h4>
@@ -2583,7 +2583,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Garnet GdIG memiliki T_comp ≈ 286 K (sangat dekat suhu ruang!) sedangkan suhu Curie sebenarnya adalah T_C ≈ 560 K. Latihan: Jika suatu ferrimagnet tipe-N memiliki puncak lonjakan koersivitas H_c pada 250 K dan kehilangan puncak Mössbauer sextet pada 550 K, tentukan nilai T_comp dan T_C-nya. (Kunci: T_comp = 250 K; T_C = 550 K). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada difraksi neutron, puncak magnetik tetap kuat tajam di T_comp (tidak hilang seperti di T_C!).</p>
 
   <h4>Keterkaitan</h4>
@@ -2615,7 +2615,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Karena Gd (4f berat) berpasangan antiparalel terhadap Fe (3d), paduan logam GdFeCo menampilkan suhu kompensasi layaknya garnet isolator GdIG, namun mampu dialiri arus listrik untuk memori spintronika! Latihan: Mengapa penambahan disprosium (Dy) menurunkan M_s paduan Nd₂Fe₁₄B (seperti pada Buku 32 Bab 10E)? (Kunci: karena Dy adalah 4f berat yang berkopling ferrimagnetik antiparalel terhadap subkisi Fe). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada tanah jarang ringan (Nd, Pr, Sm), momen total J = L − S justru menyebabkan kopling spin-momen searah dengan Fe (feromagnetik).</p>
 
   <h4>Keterkaitan</h4>
@@ -2656,7 +2656,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada magnetit Fe₃O₄ = Fe²⁺Fe³⁺₂O₄, muatan total ialah +2 + 3 + 3 = +8 (netral terhadap 4 O²⁻). Pada YIG = Y₃Fe₅O₁₂, muatan total ialah 3(+3) + 5(+3) = +24 (netral terhadap 12 O²⁻). Latihan: Periksa apakah rumus CoFe₂O₄ memiliki total muatan kation yang menyeimbangkan O₄²⁻ jika Co bermuatan +2 dan Fe +3. (Kunci: +2 + 2(+3) = +8, tepat seimbang dengan −8). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Adanya kekosongan kation (seperti pada γ-Fe₂O₃ = Fe₈/₃□₁/₃O₄) tetap menjaga total muatan +8 tepat.</p>
 
   <h4>Keterkaitan</h4>
@@ -2689,7 +2689,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika NiFe₂O₄ salah dihitung sebagai spinel normal ([Ni²⁺]_A [Fe³⁺₂]_B), akan diperoleh 10 − 2 = 8 μ_B (salah besar!); sebagai spinel terbalik diperoleh 7 − 5 = 2 μ_B (cocok eksperimen ~2,2 μ_B!). Latihan: Berapa momen bersih ideal spinel terbalik CuFe₂O₄ (Cu²⁺ = 3d⁹, 1 μ_B)? (Kunci: 6 − 5 = 1,0 μ_B). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Beberapa ferit (seperti MnFe₂O₄ dan MgFe₂O₄) bersifat spinel campuran sebagian (partially inverted).</p>
 
   <h4>Keterkaitan</h4>
@@ -2723,7 +2723,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk refleksi magnetik (111) MnO dengan a_mag = 0,888 nm (d = 0,5127 nm) dan λ = 0,154 nm, sin θ = 0,1502 → θ = 8,64° → 2θ = 17,28°. Latihan: Hitung sudut Bragg 2θ untuk bidang (311) magnetit Fe₃O₄ (a = 0,8396 nm) dengan λ = 0,154 nm. (Kunci: d = 0,8396 / √11 ≈ 0,253 nm; sin θ ≈ 0,304 → 2θ ≈ 35,4°). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Pada sudut besar, pelebaran puncak akibat ukuran kristal kecil mengikuti persamaan Scherrer.</p>
 
   <h4>Keterkaitan</h4>
@@ -2757,7 +2757,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika suatu serbuk menunjukkan puncak di 50 K dengan χ(0)/χ(50 K) = 0,67 dan θ_CW = −55 K, bahan hampir pasti merupakan antiferomagnet Néel klasik dengan frustrasi sangat rendah (f = 1,1). Latihan: Bahan X menunjukkan puncak di 15 K dengan θ_CW = −180 K; apa kesimpulan mengenai frustrasinya? (Kunci: f = 12, sangat terfrustrasi). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Puncak χ(T) tajam tidak selalu AFM jika kurva ZFC dan FC terpisah lebar (bisa jadi spin-glass!).</p>
 
   <h4>Keterkaitan</h4>
@@ -2793,7 +2793,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Urutan suhu transisi tertinggi ke terendah: Fe₃O₄ (858 K) lebih tinggi dari BaFe₁₂O₁₉ (723 K) lebih tinggi dari YIG (560 K) lebih tinggi dari NiO (523 K) lebih tinggi dari MnO (118 K). Latihan: Bahan jangkar mana yang memiliki redaman Gilbert terendah α ≈ 10⁻⁴? (Kunci: garnet YIG, Y₃Fe₅O₁₂). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Kualitas stoikiometri memengaruhi T_V magnetit lebih kuat daripada T_C-nya.</p>
 
   <h4>Keterkaitan</h4>
@@ -2833,7 +2833,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: |λ| = 1 / 1,6×10⁻³ = 625. Medan pertukaran μ₀H_E = 4π×10⁻⁷ × 625 × 4,0×10⁵ ≈ 314 T (khas medan pertukaran kuat oksida antiferomagnetik!). Medan anisotropi μ₀H_A = 2 × 8×10⁴ / 4,0×10⁵ = 0,40 T. Maka μ₀H_SF = √(2 × 314 × 0,40) ≈ 15,8 T! Latihan: Jika anisotropi K₁ turun menjadi 2,0 × 10⁴ J/m³ pada H_E tetap 314 T, berapa medan spin-flop barunya? (Kunci: ≈ 7,9 T — turun setengahnya!). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Medan 15,8 T masih dapat diukur dengan magnet superkonduktor laboratorium berdaya tinggi.</p>
 
   <h4>Keterkaitan</h4>
@@ -2866,7 +2866,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: n_B = (3 + 5) − 5 = 3,0 μ_B/rumus. M_0 = (8 × 3,0 × 9,274×10⁻²⁴) / 5,91×10⁻²⁸ ≈ 3,77 × 10⁵ A/m → μ₀M_0 ≈ 0,473 T (nilai eksperimen ~0,53 T karena g_Co sedikit lebih dari 2!). Latihan: Hitung μ₀M_0 ideal untuk NiFe₂O₄ (a = 0,834 nm, n_B = 2,0 μ_B). (Kunci: ≈ 0,32 T). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Anisotropi K₁ CoFe₂O₄ jauh lebih besar dibanding ferit Ni/Mn sehingga CoFe₂O₄ sering dikategorikan ferit semi-keras.</p>
 
   <h4>Keterkaitan</h4>
@@ -2899,7 +2899,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: θ_cant ≈ 0,0044 / 5,0 = 8,8 × 10⁻⁴ rad ≈ 0,050°. Taksiran DMI: D ≈ 2 × 4,0 × 8,8×10⁻⁴ ≈ 0,0070 meV (7,0 μeV!). Latihan: Bila suatu orthoferrite memiliki θ_cant = 0,010 rad dan J_ex = 5,0 meV, berapa nilai D kira-kira (dalam meV)? (Kunci: 0,10 meV). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Nilai kecil rasio D/J (~10⁻³) adalah karakteristik umum oksida transisi 3d karena kopling spin-orbit lemah.</p>
 
   <h4>Keterkaitan</h4>
@@ -2932,7 +2932,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: μ_eff = 1.500 / [1 + 0,002 × 500] = 1.500 / 2,0 = 750 (turun tepat setengah hanya karena 0,2% pori!). Batas frekuensi f_r = 7.500 / 1.500 = 5,0 MHz (sehingga operasi di 2 MHz sudah cukup dekat ambang rugi). Latihan: Berapa batas frekuensi f_r batas Snoek jika digunakan ferit dengan μ_i = 300? (Kunci: 25 MHz — jauh lebih aman untuk 2 MHz!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Di frekuensi di atas 0,2 f_r, lonjakan μ'' mulai memanaskan inti induktor dengan cepat.</p>
 
   <h4>Keterkaitan</h4>
@@ -2965,7 +2965,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: μ₀H_ex = −(−28 + (−4)) / 2 = +16 mT (seluruh loop tergeser ke kiri melewati nol!). Koersivitas μ₀H_c = (−4 − (−28)) / 2 = 12 mT. Energi kopling σ_int = 0,016 × 8,0×10⁵ × 6,0×10⁻⁹ ≈ 0,077 mJ/m². Latihan: Pada H = 0, apakah lapisan FM tersebut terkunci pasti pada arah positif (+M_s) atau negatif (−M_s)? (Kunci: terkunci stabil pada arah +M_s karena kedua switching terjadi di H negatif!). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Loop yang bergeser melewati H = 0 adalah syarat ideal agar arah referensi sensor tetap stabil tanpa medan luar.</p>
 
   <h4>Keterkaitan</h4>
@@ -3006,7 +3006,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di suhu ruang, bismuth (dia, χ = −1,66×10⁻⁴), O₂ (para, +1,7×10⁻⁶), besi (fero, M_s = 2,15 T), NiO (AFM, T_N = 523 K), dan magnetit (ferri, M_s = 0,60 T) memperlihatkan spektrum penuh magnetisme zat padat. Latihan: Sebutkan 2 pembeda utama antara NiO (AFM) dan Fe₃O₄ (ferrimagnet) di suhu ruang. (Kunci: NiO memiliki M_net = 0 dan isolator penuh; Fe₃O₄ memiliki M_net ≈ 0,60 T dan konduktivitas hopping). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tatanan non-kolinier modern (spin-glass, skyrmion, altermagnet) terus memperluas klasifikasi klasik ini.</p>
 
   <h4>Keterkaitan</h4>
@@ -3044,7 +3044,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Uji mandiri butir 4: pada YIG (Y₃Fe₅O₁₂), 3 Fe³⁺ tetrahedral melawan 2 Fe³⁺ oktahedral menghasilkan momen bersih tepat 5 μ_B/rumus. Latihan: Uji mandiri butir 6: mengapa frekuensi AFMR berada di rentang ratusan GHz/THz sedangkan FMR hanya beberapa GHz? (Kunci: karena AFMR merasakan rata-rata geometris √(2 H_E H_A) yang melibatkan medan pertukaran kuat H_E). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Kesiapan ini pula menjadi modal langsung bagi pembaca yang ingin mendalami memori spintronika AFM di Buku 36.</p>
 
   <h4>Keterkaitan</h4>
@@ -3076,7 +3076,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di dalam memori modern, sifat tanpa medan nyasar dan frekuensi resonansi THz pada antiferomagnet/altermagnet membuka jalan bagi chip logika generasi pasca-CMOS. Latihan: Sebutkan 1 keunggulan utama altermagnet dibanding antiferomagnet klasik untuk aplikasi pembacaan sinyal listrik. (Kunci: memiliki pita energi terbelah spin secara alami sehingga mudah menghasilkan arus terpolarisasi spin/efek Hall anomali). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Konsep altermagnetisme masih berkembang pesat dan akan diintegrasikan lebih jauh dalam spintronika Buku 36.</p>
 
   <h4>Keterkaitan</h4>
@@ -3108,7 +3108,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dalam komputer kuantum superkonduktor modern, isolator dan sirkulator YIG (Buku 33 Bab 7D) dipasang tepat di dekat qubit superkonduktor (Buku 34) untuk menyaring derau gelombang mikro! Latihan: Buku mana dalam seri ini yang membahas secara khusus mekanisme GMR/TMR dan memori STT-MRAM? (Kunci: Buku 36 — Spintronika). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Tidak ada pembahasan mendalam teori BCS atau persamaan London di dalam Buku 33.</p>
 
   <h4>Keterkaitan</h4>
@@ -3142,7 +3142,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Konstanta magneton Bohr μ_B = 9,274 010 0657 × 10⁻²⁴ J/T dan permeabilitas vakum μ₀ = 4π × 10⁻⁷ N/A² mengacu resmi pada NIST CODATA 2022. Latihan: Apa langkah verifikasi pertama saat menghitung momen bersih rumus oksida ferrimagnet baru dari literatur? (Kunci: memeriksa netralitas muatan total kation–anion dan distribusi situs tetrahedral A vs oktahedral B). (Sumber: NIST CODATA 2022 (SP 961, Mei 2024), Fundamental Physical Constants).</p>
 
-  <h4>Batas cakupan</h4>
+  <h4>Batas Cakupan</h4>
   <p>Seluruh nilai material mengacu pada data suhu ruang standar kecuali disebutkan khusus pada 0 K.</p>
 
   <h4>Keterkaitan</h4>
