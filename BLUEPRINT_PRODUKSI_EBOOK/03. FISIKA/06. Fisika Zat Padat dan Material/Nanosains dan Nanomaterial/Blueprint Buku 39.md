@@ -16,7 +16,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan dunia kristal setebal satu hingga beberapa atom (graphene, MoS₂, h-BN) beserta prinsip pengelupasan van der Waals tanpa membahas nanotube karbon.</p>
   <details>
   <summary><h3>A. Dari grafit 3D ke kristal satu atom 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan isolasi mekanis graphene pertama (2004) dan konsep kristal 2d terikat van der waals.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan isolasi mekanis graphene pertama (2004) dan konsep kristal 2D terikat van der Waals.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan isolasi mekanis graphene pertama (2004) dan konsep kristal 2D terikat van der Waals.</p>
   <h4>Poin bahasan</h4><ul><li>Ikatan dalam bidang (in-plane): kovalen sangat kuat</li> <li>Ikatan antar lapis (out-of-plane): van der Waals lemah</li> <li>Eksfoliasi mekanis menggunakan pita perekat (Scotch tape)</li></ul>
@@ -28,7 +28,7 @@
   </details>
   <details>
   <summary><h3>B. Tiga keluarga utama dalam buku ini</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memperkenalkan graphene (semimetal), mos₂ fase 2h (semikonduktor), dan h-bn (insulator).</p>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan graphene (semimetal), MoS₂ fase 2H (semikonduktor), dan h-BN (insulator).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan graphene (semimetal), MoS₂ fase 2H (semikonduktor), dan h-BN (insulator).</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: E_g = 0 eV (semimetal Dirac)</li> <li>MoS₂ (2H): monolayer E_g ≈ 1,8-1,9 eV (celah langsung)</li> <li>h-BN: E_g ≈ 5,9-6,0 eV (insulator lebar)</li></ul>
@@ -40,7 +40,7 @@
   </details>
   <details>
   <summary><h3>C. Ketebalan lapisan dan konstanta kisi planar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan tebal satu lapis atom dan parameter kisi heksagonal graphene, h-bn, serta mos₂.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan tebal satu lapis atom dan parameter kisi heksagonal graphene, h-BN, serta MoS₂.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan tebal satu lapis atom dan parameter kisi heksagonal graphene, h-BN, serta MoS₂.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: t ≈ 0,34 nm, a ≈ 0,246 nm</li> <li>h-BN: t ≈ 0,33 nm, a ≈ 0,250 nm (mismatch hanya ~1,7% dengan graphene!)</li> <li>MoS₂ monolayer (S-Mo-S): t ≈ 0,65 nm, a ≈ 0,316 nm</li></ul>
@@ -52,7 +52,7 @@
   </details>
   <details>
   <summary><h3>D. Kontras optik dan identifikasi jumlah lapis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana interferensi cahaya pada wafer si/sio₂ 285-300 nm membuat monolayer graphene terlihat oleh mikroskop optik biasa.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana interferensi cahaya pada wafer Si/SiO₂ 285-300 nm membuat monolayer graphene terlihat oleh mikroskop optik biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana interferensi cahaya pada wafer Si/SiO₂ 285-300 nm membuat monolayer graphene terlihat oleh mikroskop optik biasa.</p>
   <h4>Poin bahasan</h4><ul><li>Satu lapis graphene menyerap hanya ≈ 2,3% cahaya tampak (πα)</li> <li>Interferensi film tipis SiO₂ mengubah warna kontras biru-ungu menjadi terlihat jelas</li> <li>Pergeseran tipis ketebalan SiO₂ menghilangkan kontras optik</li></ul>
@@ -64,7 +64,7 @@
   </details>
   <details>
   <summary><h3>E. Rapat keadaan (DOS) sistem 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membedakan tangga konstan 2d konvensional dari dos linear khas kerucut dirac graphene.</p>
+  <p><strong>Catatan:</strong> Subbab ini membedakan tangga konstan 2D konvensional dari DOS linear khas kerucut Dirac graphene.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan tangga konstan 2D konvensional dari DOS linear khas kerucut Dirac graphene.</p>
   <h4>Poin bahasan</h4><ul><li>Semikonduktor 2D parabolik (MoS₂): g(E) = m* / (π ħ²) (konstan)</li> <li>Graphene Dirac: g(E) = 2|E| / (π ħ² v_F²) (linear, nol di titik Dirac)</li> <li>Perbedaan DOS ini mengubah sifat kapasitansi dan layar elektrostatik</li></ul>
@@ -76,10 +76,10 @@
   </details>
   <details>
   <summary><h3>F. Batas cakupan buku terhadap Buku 38 dan 40</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menegaskan pembagian materi dalam rumpun nanosains: fokus penuh pada lembaran 2d dan heterostruktur van der waals.</p>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan pembagian materi dalam rumpun Nanosains: fokus penuh pada lembaran 2D dan heterostruktur van der Waals.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan pembagian materi dalam rumpun Nanosains: fokus penuh pada lembaran 2D dan heterostruktur van der Waals.</p>
-  <h4>Poin bahasan</h4><ul><li>Bab 2-6: Graphene, kerucut Dirac, dan transport 2D</li> <li>Bab 7-10: MoS₂ (2H), optoelektronika TMD, dan h-BN</li> <li>Bab 11-15: Heterostruktur van der Waals, sudut ajaib, dan fabrikasi</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Bab 2-4: Graphene, kerucut Dirac, dan transport 2D</li> <li>Bab 5-7: MoS₂ (2H), optoelektronika TMD, dan h-BN</li> <li>Bab 8-10: Heterostruktur van der Waals, sudut ajaib, dan sintesis/fabrikasi</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Pembatasan cakupan menjaga koherensi antara Buku 38 (0D/1D), Buku 39 (2D), dan Buku 40 (nanopartikel logam/plasmonik).</p>
   <h4>Rumus &amp; prosedur</h4><p>Struktur total: 19 bab, 96 subbab. Langkah: rujuk Buku 38 untuk SWCNT/MWCNT dan Buku 40 untuk Au/Ag plasmonik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Meskipun graphene dan CNT sama-sama tersusun dari karbon sp², sifat silinder 1D dan indeks (n, m) sepenuhnya diserahkan ke Buku 38. Latihan: Di buku mana resonansi plasmon permukaan koloid emas dibahas? Kunci: Buku 40.</p>
@@ -93,7 +93,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan dispersi pita energi graphene menggunakan model tight-binding tetangga terdekat untuk memperlihatkan asal kerucut Dirac.</p>
   <details>
   <summary><h3>A. Kisi sarang lebah dengan dua subkisi (A dan B)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa kisi graphene bukan kisi bravais tunggal melainkan kisi segitiga dengan basis dua atom karbon.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa kisi graphene bukan kisi Bravais tunggal melainkan kisi segitiga dengan basis dua atom karbon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa kisi graphene bukan kisi Bravais tunggal melainkan kisi segitiga dengan basis dua atom karbon.</p>
   <h4>Poin bahasan</h4><ul><li>Vektor basis kisi: a₁, a₂ dengan panjang a = √3 a_CC ≈ 0,246 nm</li> <li>Setiap atom A dikelilingi 3 atom B pada jarak a_CC = 0,142 nm</li> <li>Basis dua atom (A, B) melahirkan pseudospin 2-komponen</li></ul>
@@ -105,7 +105,7 @@
   </details>
   <details>
   <summary><h3>B. Zona Brillouin heksagonal dan titik K, K&#x27;</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memetakan enam sudut zona brillouin pertama yang terkelompok menjadi dua lembah (valley) tak ekuivalen k dan k&#x27;.</p>
+  <p><strong>Catatan:</strong> Subbab ini memetakan enam sudut zona Brillouin pertama yang terkelompok menjadi dua lembah (valley) tak ekuivalen K dan K&#x27;.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan enam sudut zona Brillouin pertama yang terkelompok menjadi dua lembah (valley) tak ekuivalen K dan K&#x27;.</p>
   <h4>Poin bahasan</h4><ul><li>Titik Γ di pusat zona; titik M di tengah sisi</li> <li>Titik K dan K&#x27; berada di sudut heksagon</li> <li>Elektron di K dan K&#x27; memiliki derajat kebebasan lembah (valley pseudospin)</li></ul>
@@ -117,7 +117,7 @@
   </details>
   <details>
   <summary><h3>C. Dispersi pita π dan π* dari Hamiltonian 2×2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menurunkan energi e(k) = ±γ₀ |f(k)| dengan energi loncatan γ₀ ≈ 2,7-2,9 ev.</p>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan energi E(k) = ±γ₀ |f(k)| dengan energi loncatan γ₀ ≈ 2,7-2,9 eV.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan energi E(k) = ±γ₀ |f(k)| dengan energi loncatan γ₀ ≈ 2,7-2,9 eV.</p>
   <h4>Poin bahasan</h4><ul><li>Suku diagonal bernilai nol (energi atom sama)</li> <li>Elemen luar diagonal γ₀ f(k) mencampur orbital p_z subkisi A dan B</li> <li>Pada titik K dan K&#x27;, f(k) = 0 sehingga pita valensi dan konduksi bersentuhan</li></ul>
@@ -129,7 +129,7 @@
   </details>
   <details>
   <summary><h3>D. Kerucut Dirac dan fermion tak bermassa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan bahwa ekspansi e(k + q) ≈ ±ħ v_f |q| melahirkan dispersi linear mirip persamaan dirac relativistik.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa ekspansi E(K + q) ≈ ±ħ v_F |q| melahirkan dispersi linear mirip persamaan Dirac relativistik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa ekspansi E(K + q) ≈ ±ħ v_F |q| melahirkan dispersi linear mirip persamaan Dirac relativistik.</p>
   <h4>Poin bahasan</h4><ul><li>v_F = (3 a_CC γ₀) / (2 ħ) ≈ 1,0 × 10⁶ m/s</li> <li>Kecepatan pembawa muatan independen terhadap energi (berbeda dari elektron klasik)</li> <li>Celah pita tepat nol (zero bandgap)</li></ul>
@@ -141,7 +141,7 @@
   </details>
   <details>
   <summary><h3>E. Kiralitas, pseudospin, dan penerowongan Klein</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana pseudospin subkisi yang terkunci pada arah momentum menekan hamburan balik 180°.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana pseudospin subkisi yang terkunci pada arah momentum menekan hamburan balik 180°.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana pseudospin subkisi yang terkunci pada arah momentum menekan hamburan balik 180°.</p>
   <h4>Poin bahasan</h4><ul><li>Pada penghalang potensial normal, fermion Dirac menembus dengan transmisi T = 1</li> <li>Hamburan balik langsung (θ = π) dilarang karena pseudospin ortogonal</li> <li>Menghasilkan mobilitas pembawa luar biasa tinggi</li></ul>
@@ -158,7 +158,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas efek medan ambipolar, mobilitas pembawa ultra-tinggi, efek Hall kuantum setengah bulat, serta upaya membuka celah pita graphene.</p>
   <details>
   <summary><h3>A. Efek medan ambipolar dan kurva resistansi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan pergeseran kontinu pembawa muatan dari lubang (v_g &lt; v_d) ke elektron (v_g &gt; v_d) melewati titik netralitas dirac.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan pergeseran kontinu pembawa muatan dari lubang (V_g &lt; V_D) ke elektron (V_g &gt; V_D) melewati titik netralitas Dirac.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pergeseran kontinu pembawa muatan dari lubang (V_g &lt; V_D) ke elektron (V_g &gt; V_D) melewati titik netralitas Dirac.</p>
   <h4>Poin bahasan</h4><ul><li>Rapat pembawa n = C_g |V_g - V_D| / e</li> <li>Konduktivitas mencapai minimum di titik Dirac V_D</li> <li>Puncak resistansi tetap terbatas (~h/4e²) akibat genangan elektron-lubang</li></ul>
@@ -170,7 +170,7 @@
   </details>
   <details>
   <summary><h3>B. Mobilitas pembawa dan hamburan pengotor</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan mobilitas graphene di atas sio₂ (~10.000 cm²/vs) versus terbungkus h-bn (&gt; 100.000 cm²/vs).</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan mobilitas graphene di atas SiO₂ (~10.000 cm²/Vs) versus terbungkus h-BN (&gt; 100.000 cm²/Vs).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan mobilitas graphene di atas SiO₂ (~10.000 cm²/Vs) versus terbungkus h-BN (&gt; 100.000 cm²/Vs).</p>
   <h4>Poin bahasan</h4><ul><li>Kekasaran dan muatan terperangkap SiO₂ menurunkan mobilitas</li> <li>Pengenkapsulasian h-BN memberi lingkungan atomik rata bebas perangkap</li> <li>Mobilitas di graphene terbungkus mendekati batas hamburan fonon intrinsik</li></ul>
@@ -182,7 +182,7 @@
   </details>
   <details>
   <summary><h3>C. Tingkat Landau non-ekuivalen dan Efek Hall Kuantum</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan energi tingkat landau e_n ∝ √(n b) yang menghasilkan tangga hall kuantum setengah bulat khas fermion dirac.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan energi tingkat Landau E_N ∝ √(N B) yang menghasilkan tangga Hall kuantum setengah bulat khas fermion Dirac.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan energi tingkat Landau E_N ∝ √(N B) yang menghasilkan tangga Hall kuantum setengah bulat khas fermion Dirac.</p>
   <h4>Poin bahasan</h4><ul><li>Tingkat N = 0 berada tepat di E = 0 (berbagi elektron dan lubang)</li> <li>Spasi tingkat Landau jauh lebih lebar di sekitar N = 0</li> <li>Teramati bahkan pada suhu ruang (300 K) dalam medan magnet tinggi</li></ul>
@@ -194,7 +194,7 @@
   </details>
   <details>
   <summary><h3>D. Mengapa graphene sulit menggantikan Si dalam logika digital</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membedakan kebutuhan frekuensi tinggi (rf) dari kebutuhan saklar digital on/off tinggi.</p>
+  <p><strong>Catatan:</strong> Subbab ini membedakan kebutuhan frekuensi tinggi (RF) dari kebutuhan saklar digital on/off tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kebutuhan frekuensi tinggi (RF) dari kebutuhan saklar digital on/off tinggi.</p>
   <h4>Poin bahasan</h4><ul><li>Zero bandgap membuat transistor graphene gagal &#x27;dimatikan&#x27; penuh</li> <li>Rasio I_on/I_off tipikal hanya ~2-10 (CMOS butuh &gt; 10⁴-10⁶)</li> <li>Cocok untuk amplifier RF, fotodetektor pita lebar, dan sensor</li></ul>
@@ -206,12 +206,12 @@
   </details>
   <details>
   <summary><h3>E. Strategi membuka celah pita: nanoribbon dan bilayer bias</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau dua pendekatan fisis utama membuka celah pita pada graphene tanpa merusak konduktivitas terlalu parah.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau dua pendekatan fisis utama membuka celah pita pada graphene tanpa merusak konduktivitas terlalu parah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau dua pendekatan fisis utama membuka celah pita pada graphene tanpa merusak konduktivitas terlalu parah.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene nanoribbon (GNR) sempit (&lt; 5 nm): pengurungan lateral membuka E_g ~ 0,2-1,5 eV</li> <li>Bilayer graphene dengan medan listrik tegak lurus (D-field): memecah simetri inversi hingga E_g ~ 0,25 eV</li> <li>Membuka celah pita umumnya ikut menurunkan mobilitas</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Bilayer graphene tumpukan AB (Bernal) adalah dua lapis graphene yang dapat diberi celah pita tertala lewat perbedaan potensial antar lapis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>E_g,GNR ≈ α / W (dengan W lebar pita dalam nm). Langkah: evaluasitrade-off antara besar celah pita dan kesulitan fabrikasi tepi atomik rapi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>E_g,GNR ≈ α / W (dengan W lebar pita dalam nm). Langkah: evaluasi trade-off antara besar celah pita dan kesulitan fabrikasi tepi atomik rapi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mencapai E_g ≈ 0,5 eV pada pita graphene armchair, lebar pita W harus sangat sempit (~2-3 nm). Latihan: Mengapa kekasaran tepi pita GNR sangat merusak mobilitas elektron? Kunci: Karena memicu hamburan pembawa muatan dan melokalisasi keadaan tepi.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas doping kimia oksida graphene rinci.</p>
   <h4>Keterkaitan</h4><p>Menutup segmen graphene murni. Rujukan: Kittel (2005) Bab 6, 7 &amp; 18; Fox (2010) Bab 8.5.</p>
@@ -223,19 +223,19 @@
 <p><strong>Catatan:</strong> Bab ini merangkum keunikan graphene bilayer, kekuatan mekanik membran satu atom, serta spektroskopi Raman untuk membedakan jumlah lapis.</p>
   <details>
   <summary><h3>A. Struktur pita parabolik bilayer graphene (BLG)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan dispersi linear monolayer graphene dengan dispersi kuadratik kiral blg tumpukan ab.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan dispersi linear monolayer graphene dengan dispersi kuadratik kiral BLG tumpukan AB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan dispersi linear monolayer graphene dengan dispersi kuadratik kiral BLG tumpukan AB.</p>
   <h4>Poin bahasan</h4><ul><li>Pada BLG AB, elektron berperilaku seperti fermion bermassa efektif m* ≈ 0,03-0,05 m₀</li> <li>Medan listrik transversal membuka celah pita tertala hingga ~250 meV</li> <li>Konduktansi Hall kuantum BLG memberi tangga kelipatan 4 e²/h tanpa offset 1/2</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Tumpukan AB (Bernal) adalah susunan di mana atom subkisi A lapis atas berada tepat di atas atom B lapis bawah.</p>
   <h4>Rumus &amp; prosedur</h4><p>E_±(k) ≈ ±ħ² k² / (2 m*). Langkah: bedakan tanda tangan Hall kuantum monolayer (±4(N+1/2)) dari bilayer (±4N).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan memutar tegangan dua gerbang (atas dan bawah) berlawanan tanda, fisikawan dapat mengatur rapat muatan dan besar celah pita BLG secara independen! Latihan: Jika E_g dibuka hingga 0,2 eV pada BLG, berapa panjang gelombang foton ambang serapannya? Kunci: 1240 / 0,2 = 6.200 nm (IR menengah).</p>
-  <h4>Batas Cakupan</h4><p>Sudut putar ajaib (magic-angle) dibahas terpisah di Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Sudut putar ajaib (magic-angle) dibahas terpisah di Bab 9.</p>
   <h4>Keterkaitan</h4><p>Dasar perangkat IR tertala. Rujukan: Saito dkk. (1998) Bab 4; Fox (2010) Bab 8.5; Kittel (2005) Bab 18.</p>
   </details>
   <details>
   <summary><h3>B. Kekuatan mekanik dan modulus Young membran graphene</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung kekuatan intrinsik ~130 gpa dan modulus young ~1 tpa dari eksperimen nanoindentasi afm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung kekuatan intrinsik ~130 GPa dan modulus Young ~1 TPa dari eksperimen nanoindentasi AFM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kekuatan intrinsik ~130 GPa dan modulus Young ~1 TPa dari eksperimen nanoindentasi AFM.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene adalah salah satu material terkuat yang pernah diukur</li> <li>Dapat menahan regangan elastis hingga ~20-25% sebelum pecah</li> <li>Kedap gas bahkan bagi atom helium kecil</li></ul>
@@ -247,19 +247,19 @@
   </details>
   <details>
   <summary><h3>C. Spektroskopi Raman graphene: pita G, D, dan 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menggunakan bentuk dan rasio intensitas i_2d / i_g untuk membedakan monolayer, bilayer, dan grafit bulk secara cepat.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan bentuk dan rasio intensitas I_2D / I_G untuk membedakan monolayer, bilayer, dan grafit bulk secara cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan bentuk dan rasio intensitas I_2D / I_G untuk membedakan monolayer, bilayer, dan grafit bulk secara cepat.</p>
   <h4>Poin bahasan</h4><ul><li>Monolayer: puncak 2D (~2.680 cm⁻¹) berupa satu Lorentzian tajam dengan I_2D/I_G &gt; 2</li> <li>Bilayer: puncak 2D melebar asimetris (gabungan 4 Lorentzian) dengan I_2D/I_G ≈ 1</li> <li>Pita D (~1.350 cm⁻¹) nol pada graphene sempurna tanpa cacat</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Pita 2D (juga disebut G&#x27;) adalah proses Raman resonansi ganda dua fonon yang sangat peka terhadap jumlah lapisan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rasio I_2D / I_G: &gt; 2 (1 lapis), ~1 (2 lapis), &lt; 0,5 (multilapis/grafit). Langkah: periksa pula apakah ada puncak D untuk menguji kualitas kristal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel hasil eksfoliasi dengan I_2D/I_G = 2,8 dan I_D/I_G = 0,01 dipastikan berupa graphene monolayer berkualitas sangat tinggi. Latihan: Jika sampel CVD memiliki I_2D/I_G = 2,2 tetapi I_D/I_G = 0,4, apa diagnosisnya? Kunci: Tetap monolayer, tetapi mengandung banyak cacat atau batas butir.</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan mode Raman MoS₂ dibahas di Bab 7.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan mode Raman MoS₂ dibahas di Bab 5 (Subbab D).</p>
   <h4>Keterkaitan</h4><p>Alat karakterisasi wajib 2D. Rujukan: Saito dkk. (1998) Bab 4; Fox (2010) Bab 8.5; Kittel (2005) Bab 18.</p>
   </details>
   <details>
   <summary><h3>D. Konduktivitas termal dan sifat optik IR</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau nilai κ tinggi (~2.000-5.000 w/(m·k) bebas) dan transisi optik pauli blocking untuk laser pulsa ultra-pendek.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau nilai κ tinggi (~2.000-5.000 W/(m·K) bebas) dan transisi optik Pauli blocking untuk laser pulsa ultra-pendek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau nilai κ tinggi (~2.000-5.000 W/(m·K) bebas) dan transisi optik Pauli blocking untuk laser pulsa ultra-pendek.</p>
   <h4>Poin bahasan</h4><ul><li>Menghantarkan panas sangat efisien di dalam bidang (in-plane)</li> <li>Tersusun sebagai penyerap saturable (saturable absorber) dalam laser mode-locked</li> <li>Pauli blocking menghentikan absorpsi bila E_photon &lt; 2 |E_F|</li></ul>
@@ -271,13 +271,13 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan keunggulan dan batas graphene</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menutup segmen graphene (bab 2-4) dengan peta kekuatan versus keterbatasan untuk transisi menuju semikonduktor 2d mos₂.</p>
+  <p><strong>Catatan:</strong> Subbab ini menutup segmen graphene (Bab 2-4) dengan peta kekuatan versus keterbatasan untuk transisi menuju semikonduktor 2D MoS₂.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup segmen graphene (Bab 2-4) dengan peta kekuatan versus keterbatasan untuk transisi menuju semikonduktor 2D MoS₂.</p>
   <h4>Poin bahasan</h4><ul><li>Unggul: mobilitas, kekuatan mekanik, konduktivitas termal, transparansi optik</li> <li>Terbatas: tidak memiliki celah pita intrinsik untuk logika digital</li> <li>Memotivasi kebutuhan material 2D semikonduktor sejati (MoS₂)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Peta kekuatan-kelemahan menghindari penggunaan satu material untuk segala fungsi tanpa dasar fisika.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus baru. Langkah: bandingkan kebutuhan aplikasi terhadap trio graphene-MoS₂-hBN.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk sensor regangan transparan dan elektroda fleksibel, graphene unggul; untuk transistor logika dan LED monolayer, MoS₂ jauh lebih unggul. Latihan: Apa langkah selanjutnya jika kita ingin menggabungkan elektroda graphene dengan kanal semikonduktor? Kunci: Membangun heterostruktur van der Waals dengan MoS₂ (Bab 11).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk sensor regangan transparan dan elektroda fleksibel, graphene unggul; untuk transistor logika dan LED monolayer, MoS₂ jauh lebih unggul. Latihan: Apa langkah selanjutnya jika kita ingin menggabungkan elektroda graphene dengan kanal semikonduktor? Kunci: Membangun heterostruktur van der Waals dengan MoS₂ (Bab 8).</p>
   <h4>Batas Cakupan</h4><p>Transisi menuju Bab 5 (MoS₂).</p>
   <h4>Keterkaitan</h4><p>Penutup segmen graphene. Rujukan: Saito dkk. (1998) Bab 4; Fox (2010) Bab 8.5; Kittel (2005) Bab 18.</p>
   </details>
@@ -288,7 +288,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan dikalkogenida logam transisi (TMD) dengan fokus utama pada molibdenum disulfida (MoS₂) fase semikonduktor 2H.</p>
   <details>
   <summary><h3>A. Arsitektur sandwich S-Mo-S</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan struktur trilapis atomik dalam satu monolayer mos₂ di mana atom mo diapit dua lapisan atom sulfur.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan struktur trilapis atomik dalam satu monolayer MoS₂ di mana atom Mo diapit dua lapisan atom sulfur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan struktur trilapis atomik dalam satu monolayer MoS₂ di mana atom Mo diapit dua lapisan atom sulfur.</p>
   <h4>Poin bahasan</h4><ul><li>Koordinasi trigonal prismatik pada fase 2H (stabil secara termodinamika)</li> <li>Koordinasi oktahedral pada fase 1T (logam, metastabil)</li> <li>Tebal satu monolayer S-Mo-S ≈ 0,65 nm</li></ul>
@@ -300,7 +300,7 @@
   </details>
   <details>
   <summary><h3>B. Transisi celah pita tak langsung ke langsung</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan lonjakan dramatis efisiensi fotoluminesensi (~10³-10⁴×) saat mos₂ ditipiskan dari bulk menjadi monolayer.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan lonjakan dramatis efisiensi fotoluminesensi (~10³-10⁴×) saat MoS₂ ditipiskan dari bulk menjadi monolayer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan lonjakan dramatis efisiensi fotoluminesensi (~10³-10⁴×) saat MoS₂ ditipiskan dari bulk menjadi monolayer.</p>
   <h4>Poin bahasan</h4><ul><li>Bulk MoS₂: celah pita tak langsung E_g ≈ 1,2 eV (emisi lemah)</li> <li>Monolayer MoS₂: celah pita langsung di titik K/K&#x27; dengan E_g ≈ 1,8-1,9 eV</li> <li>Pita Γ bergeser naik/turun akibat hilangnya tumpang tindih orbital p_z sulfur antar lapis</li></ul>
@@ -312,7 +312,7 @@
   </details>
   <details>
   <summary><h3>C. Keluarga TMD semikonduktor terkait (sekilas perbandingan)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan celah pita monolayer mos₂ terhadap ws₂, mose₂, dan wse₂ sebagai referensi konteks.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan celah pita monolayer MoS₂ terhadap WS₂, MoSe₂, dan WSe₂ sebagai referensi konteks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan celah pita monolayer MoS₂ terhadap WS₂, MoSe₂, dan WSe₂ sebagai referensi konteks.</p>
   <h4>Poin bahasan</h4><ul><li>MoS₂ (~1,88 eV, ~660 nm); WS₂ (~2,0 eV, ~620 nm)</li> <li>MoSe₂ (~1,55 eV, ~800 nm); WSe₂ (~1,65 eV, ~750 nm)</li> <li>Semua anggota utama bersifat celah langsung pada batas monolayer</li></ul>
@@ -324,7 +324,7 @@
   </details>
   <details>
   <summary><h3>D. Spektroskopi Raman MoS₂: mode E¹₂g dan A₁g</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menggunakan selisih jarak frekuensi δω = ω(a₁g) - ω(e¹₂g) untuk menentukan jumlah lapisan mos₂ secara eksak.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan selisih jarak frekuensi Δω = ω(A₁g) - ω(E¹₂g) untuk menentukan jumlah lapisan MoS₂ secara eksak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan selisih jarak frekuensi Δω = ω(A₁g) - ω(E¹₂g) untuk menentukan jumlah lapisan MoS₂ secara eksak.</p>
   <h4>Poin bahasan</h4><ul><li>Mode E¹₂g (~384 cm⁻¹): getaran dalam bidang (in-plane)</li> <li>Mode A₁g (~403 cm⁻¹): getaran luar bidang (out-of-plane)</li> <li>Monolayer: Δω ≈ 18-20 cm⁻¹; Bulk: Δω ≈ 25 cm⁻¹</li></ul>
@@ -336,7 +336,7 @@
   </details>
   <details>
   <summary><h3>E. Transisi fase 2H ke 1T melalui interkalasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara mengubah mos₂ semikonduktor menjadi fase logam 1t sementara untuk menurunkan resistansi kontak elektroda.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara mengubah MoS₂ semikonduktor menjadi fase logam 1T sementara untuk menurunkan resistansi kontak elektroda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara mengubah MoS₂ semikonduktor menjadi fase logam 1T sementara untuk menurunkan resistansi kontak elektroda.</p>
   <h4>Poin bahasan</h4><ul><li>Interkalasi ion Li/K atau doping elektron menstabilkan fase logam 1T</li> <li>Fase 1T memiliki konduktivitas listrik jauh lebih tinggi</li> <li>Bermanfaat pada rekayasa kontak transistor dan katalisis HER (hidrogen)</li></ul>
@@ -353,7 +353,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas ikatan eksiton raksasa, trion, serta penguncian spin-lembah yang membuat MoS₂ sangat menarik bagi optoelektronika generasi baru.</p>
   <details>
   <summary><h3>A. Eksiton A dan B serta pemisahan spin-orbit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan dua puncak absorpsi tajam pada monolayer mos₂ akibat pemisahan pita valensi oleh interaksi spin-orbit atom berat mo.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan dua puncak absorpsi tajam pada monolayer MoS₂ akibat pemisahan pita valensi oleh interaksi spin-orbit atom berat Mo.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dua puncak absorpsi tajam pada monolayer MoS₂ akibat pemisahan pita valensi oleh interaksi spin-orbit atom berat Mo.</p>
   <h4>Poin bahasan</h4><ul><li>Eksiton A (~1,88 eV) dan eksiton B (~2,03 eV)</li> <li>Pemisahan energi spin-orbit Δ_SO ≈ 150 meV (jauh lebih besar dari graphene ~μeV!)</li> <li>Menjadikan MoS₂ cocok untuk studi fisika spin pada suhu ruang</li></ul>
@@ -365,7 +365,7 @@
   </details>
   <details>
   <summary><h3>B. Energi ikat eksiton besar dan trion bermuatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan mengapa energi ikat eksiton monolayer mos₂ mencapai 0,3-0,5 ev dan menghasilkan trion bermuatan x⁻.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa energi ikat eksiton monolayer MoS₂ mencapai 0,3-0,5 eV dan menghasilkan trion bermuatan X⁻.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa energi ikat eksiton monolayer MoS₂ mencapai 0,3-0,5 eV dan menghasilkan trion bermuatan X⁻.</p>
   <h4>Poin bahasan</h4><ul><li>Penyaringan listrik lemah di lingkungan 2D menaikkan E_b hingga ratusan meV</li> <li>Eksiton netral X⁰ dan trion bermuatan X⁻ stabil pada suhu ruang</li> <li>Energi ikat trion ≈ 20-30 meV di bawah X⁰</li></ul>
@@ -377,7 +377,7 @@
   </details>
   <details>
   <summary><h3>C. Penguncian spin-lembah (spin-valley locking)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana simetri inversi yang rusak ditambah soc mengunci spin naik di lembah k dan spin turun di lembah k&#x27;.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana simetri inversi yang rusak ditambah SOC mengunci spin naik di lembah K dan spin turun di lembah K&#x27;.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana simetri inversi yang rusak ditambah SOC mengunci spin naik di lembah K dan spin turun di lembah K&#x27;.</p>
   <h4>Poin bahasan</h4><ul><li>Di lembah K puncak valensi hanya memiliki spin ↑</li> <li>Di lembah K&#x27; puncak valensi hanya memiliki spin ↓</li> <li>Membalik lembah menuntut pembalikan spin sekaligus sehingga hamburan tertekan</li></ul>
@@ -389,7 +389,7 @@
   </details>
   <details>
   <summary><h3>D. Transistor efek medan MoS₂ dan rasio on/off &gt; 10⁸</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan keberhasilan demonstrasi transistor monolayer mos₂ pertama dengan ketebalan atomik 0,65 nm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan keberhasilan demonstrasi transistor monolayer MoS₂ pertama dengan ketebalan atomik 0,65 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keberhasilan demonstrasi transistor monolayer MoS₂ pertama dengan ketebalan atomik 0,65 nm.</p>
   <h4>Poin bahasan</h4><ul><li>Rasio arus I_on/I_off mencapai 10⁷-10⁸ pada suhu ruang</li> <li>Subthreshold swing mendekati ~60-75 mV/dekade</li> <li>Mobilitas tipikal 20-200 cm²/(V·s), cukup baik untuk saklar ultra-tipis</li></ul>
@@ -401,7 +401,7 @@
   </details>
   <details>
   <summary><h3>E. Fotodetektor sensitif dan sel surya ultra-tipis MoS₂</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan responsivitas foto tinggi (a/w) dan serapan kuat (~5-10% per satu lapis) pada rentang tampak.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan responsivitas foto tinggi (A/W) dan serapan kuat (~5-10% per satu lapis) pada rentang tampak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan responsivitas foto tinggi (A/W) dan serapan kuat (~5-10% per satu lapis) pada rentang tampak.</p>
   <h4>Poin bahasan</h4><ul><li>Satu monolayer MoS₂ menyerap hingga ~5-10% cahaya tampak (jauh di atas 2,3% graphene)</li> <li>Fotodetektor mencapai responsivitas ratusan A/W lewat efek fotogating</li> <li>Ideal untuk sensor gambar fleksibel dan optoelektronika ringan</li></ul>
@@ -418,7 +418,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas struktur, celah pita lebar, kekonduksian termal, dan peran tak tergantikan h-BN sebagai substrat/dielektrik ultra-halus.</p>
   <details>
   <summary><h3>A. Struktur &#x27;graphene putih&#x27; dan celah pita lebar (~6 eV)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan kisi heksagonal h-bn dengan graphene serta menjelaskan sifat transparan isolatifnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan kisi heksagonal h-BN dengan graphene serta menjelaskan sifat transparan isolatifnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kisi heksagonal h-BN dengan graphene serta menjelaskan sifat transparan isolatifnya.</p>
   <h4>Poin bahasan</h4><ul><li>Atom B dan N berselang-seling membentuk ikatan kovalen polar</li> <li>Perbedaan elektronegativitas B (2,0) dan N (3,0) membuka celah pita ~5,9-6,0 eV</li> <li>Tampak putih/transparan penuh pada seluruh cahaya tampak</li></ul>
@@ -430,7 +430,7 @@
   </details>
   <details>
   <summary><h3>B. Konstanta dielektrik, tegangan tembus, dan kebocoran terowongan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan parameter listrik h-bn sebagai dielektrik gerbang ultra-tipis dan penghalang terowongan kuantum.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan parameter listrik h-BN sebagai dielektrik gerbang ultra-tipis dan penghalang terowongan kuantum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan parameter listrik h-BN sebagai dielektrik gerbang ultra-tipis dan penghalang terowongan kuantum.</p>
   <h4>Poin bahasan</h4><ul><li>ε_r (out-of-plane) ≈ 3,5-4,0 (mirip SiO₂)</li> <li>Medan tembus listrik sangat tinggi: ~0,7-1,0 V/nm (7-10 MV/cm)</li> <li>Bebas muatan perangkap permukaan dan ikatan menggantung</li></ul>
@@ -442,7 +442,7 @@
   </details>
   <details>
   <summary><h3>C. Mengapa h-BN adalah substrat terbaik untuk graphene dan MoS₂</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan permukaan h-bn yang rata atomik bebas dangling bond terhadap permukaan sio₂ yang kasar dan penuh perangkap.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan permukaan h-BN yang rata atomik bebas dangling bond terhadap permukaan SiO₂ yang kasar dan penuh perangkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan permukaan h-BN yang rata atomik bebas dangling bond terhadap permukaan SiO₂ yang kasar dan penuh perangkap.</p>
   <h4>Poin bahasan</h4><ul><li>Kekasaran RMS h-BN &lt; 0,1 nm (SiO₂ ~0,3-0,5 nm)</li> <li>Memangkas variasi genangan muatan di graphene hingga &gt; 10× lipat</li> <li>Mempersempit lebar garis emisi PL MoS₂ mendekati batas intrinsik</li></ul>
@@ -454,7 +454,7 @@
   </details>
   <details>
   <summary><h3>D. Konduktivitas termal tinggi sebagai penyebar panas dielektrik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan kombinasi langka h-bn: isolator listrik sekaligus konduktor panas in-plane sangat baik (~300-400 w/(m·k)).</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan kombinasi langka h-BN: isolator listrik sekaligus konduktor panas in-plane sangat baik (~300-400 W/(m·K)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan kombinasi langka h-BN: isolator listrik sekaligus konduktor panas in-plane sangat baik (~300-400 W/(m·K)).</p>
   <h4>Poin bahasan</h4><ul><li>Atom B dan N ringan dengan ikatan kuat menghasilkan kecepatan fonon tinggi</li> <li>Sangat berguna untuk membuang panas pada perangkat daya tinggi</li> <li>Stabilitas kimia dan termal sangat baik di udara hingga &gt; 800 °C</li></ul>
@@ -466,7 +466,7 @@
   </details>
   <details>
   <summary><h3>E. Pemancar photon tunggal dan polariton fonon hiperbolik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau dua fenomena fisika mutakhir pada h-bn: cacat warna uv/tampak dan gelombang cahaya inframerah terkurung ekstrem.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau dua fenomena fisika mutakhir pada h-BN: cacat warna UV/tampak dan gelombang cahaya inframerah terkurung ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau dua fenomena fisika mutakhir pada h-BN: cacat warna UV/tampak dan gelombang cahaya inframerah terkurung ekstrem.</p>
   <h4>Poin bahasan</h4><ul><li>Cacat titik pada h-BN memancarkan photon tunggal stabil di suhu ruang</li> <li>Polariton fonon hiperbolik (HPhP) mengurung cahaya IR jauh di bawah batas difraksi</li> <li>Membuka aplikasi kriptografi kuantum dan nanofotonika IR</li></ul>
@@ -483,7 +483,7 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan paradigma menyusun berbagai lapisan 2D berbeda tanpa batas mismatch kisi membentuk perangkat multi-fungsi.</p>
   <details>
   <summary><h3>A. Konsep penumpukan Lego atomik tanpa epitaksi kaku</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan keunggulan perakitan van der waals terhadap epitaksi molekular (mbe) konvensional yang menuntut kecocokan kisi.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan keunggulan perakitan van der Waals terhadap epitaksi molekular (MBE) konvensional yang menuntut kecocokan kisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keunggulan perakitan van der Waals terhadap epitaksi molekular (MBE) konvensional yang menuntut kecocokan kisi.</p>
   <h4>Poin bahasan</h4><ul><li>Antarmuka bebas ikatan kovalen dan bebas dislokasi mismatch</li> <li>Dapat menggabungkan graphene, MoS₂, h-BN, bahkan superkonduktor 2D</li> <li>Urutan tumpukan menentukan fungsi perangkat (dioda, transistor, LED)</li></ul>
@@ -495,7 +495,7 @@
   </details>
   <details>
   <summary><h3>B. Penyelarasan pita (Band Alignment) Tipe-I, II, dan III</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mengklasifikasikan perbedaan posisi energi pita valensi dan konduksi di antara dua semikonduktor 2d yang bertumpuk.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengklasifikasikan perbedaan posisi energi pita valensi dan konduksi di antara dua semikonduktor 2D yang bertumpuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengklasifikasikan perbedaan posisi energi pita valensi dan konduksi di antara dua semikonduktor 2D yang bertumpuk.</p>
   <h4>Poin bahasan</h4><ul><li>Tipe-I (straddling): elektron dan lubang terkumpul di satu lapisan</li> <li>Tipe-II (staggered): elektron di satu lapis, lubang di lapis lain (eksiton antarlapis)</li> <li>Tipe-III (broken gap): pita konduksi satu lapis di bawah pita valensi lapis lain</li></ul>
@@ -507,7 +507,7 @@
   </details>
   <details>
   <summary><h3>C. Dioda p-n dan LED atomik dari heterostruktur</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara menyatukan semikonduktor 2d tipe-n (mos₂) dan tipe-p (wse₂) membentuk dioda setebal ~1,3 nm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menyatukan semikonduktor 2D tipe-n (MoS₂) dan tipe-p (WSe₂) membentuk dioda setebal ~1,3 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara menyatukan semikonduktor 2D tipe-n (MoS₂) dan tipe-p (WSe₂) membentuk dioda setebal ~1,3 nm.</p>
   <h4>Poin bahasan</h4><ul><li>Tidak memerlukan difusi dopan termal seperti silikon</li> <li>Menunjukkan penyearahan arus kuat dan emisi elektroluminesensi</li> <li>Dapat dituning dengan tegangan gerbang eksternal</li></ul>
@@ -519,7 +519,7 @@
   </details>
   <details>
   <summary><h3>D. Kontak satu dimensi (1D edge contact) pada graphene terenkapsulasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan teknik jenius menyambungkan logam ke tepi graphene yang terbungkus penuh di dalam h-bn.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan teknik jenius menyambungkan logam ke tepi graphene yang terbungkus penuh di dalam h-BN.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan teknik jenius menyambungkan logam ke tepi graphene yang terbungkus penuh di dalam h-BN.</p>
   <h4>Poin bahasan</h4><ul><li>Seluruh permukaan atas dan bawah graphene tetap bersih terbungkus h-BN</li> <li>Etsa selektif membuka tepi samping graphene lalu diisi logam Cr/Au</li> <li>Menghasilkan resistansi kontak sangat rendah sekaligus mobilitas sangat tinggi</li></ul>
@@ -531,7 +531,7 @@
   </details>
   <details>
   <summary><h3>E. Teknik transfer kering dan pembersihan antarmuka</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan metode pick-up berbasis polimer pc/pdms yang menjaga antarmuka antar lapisan bebas air dan residu.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan metode pick-up berbasis polimer PC/PDMS yang menjaga antarmuka antar lapisan bebas air dan residu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan metode pick-up berbasis polimer PC/PDMS yang menjaga antarmuka antar lapisan bebas air dan residu.</p>
   <h4>Poin bahasan</h4><ul><li>Menggunakan serpihan h-BN paling atas sebagai &#x27;pengambil&#x27; (stamp) alami</li> <li>Memanaskan tumpukan (~150-180 °C) mendorong gelembung udara keluar ke tepi</li> <li>Menghasilkan area bersih skala puluhan mikrometer</li></ul>
@@ -548,7 +548,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan fisika baru yang muncul ketika dua lapis 2D ditumpuk dengan sudut putar relatif θ kecil.</p>
   <details>
   <summary><h3>A. Geometri periode moiré λ_m terhadap sudut putar θ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung panjang gelombang superkisi moiré dari konstanta kisi a, mismatch δ, dan sudut putar θ.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung panjang gelombang superkisi moiré dari konstanta kisi a, mismatch δ, dan sudut putar θ.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung panjang gelombang superkisi moiré dari konstanta kisi a, mismatch δ, dan sudut putar θ.</p>
   <h4>Poin bahasan</h4><ul><li>Dua kisi identik diputar θ: λ_m = a / [2 sin(θ/2)] ≈ a / θ</li> <li>Dua kisi bermismatch δ tanpa putar: λ_m = a / δ</li> <li>Makin kecil sudut θ, makin besar periode superkisi moiré</li></ul>
@@ -560,7 +560,7 @@
   </details>
   <details>
   <summary><h3>B. Pita datar pada sudut ajaib graphene (~1,1°)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana hibridisasi antar lapis di sudut ajaib θ ≈ 1,05°-1,1° meratakan pita energi sehingga kecepatan fermi mendekati nol.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana hibridisasi antar lapis di sudut ajaib θ ≈ 1,05°-1,1° meratakan pita energi sehingga kecepatan Fermi mendekati nol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana hibridisasi antar lapis di sudut ajaib θ ≈ 1,05°-1,1° meratakan pita energi sehingga kecepatan Fermi mendekati nol.</p>
   <h4>Poin bahasan</h4><ul><li>Energi kinetik elektron menjadi sangat kecil dibanding energi interaksi Coulomb</li> <li>Memicu keadaan berkorelasi kuat: isolator Mott dan superkonduktivitas tak konvensional</li> <li>Penemuan tahun 2018 yang melahirkan bidang twistronics</li></ul>
@@ -572,7 +572,7 @@
   </details>
   <details>
   <summary><h3>C. Potensial moiré dan eksiton moiré pada TMD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara superkisi moiré di heterobilayer wse₂/ws₂ atau mose₂/wse₂ menjebak eksiton menjadi susunan titik kuantum periodik.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara superkisi moiré di heterobilayer WSe₂/WS₂ atau MoSe₂/WSe₂ menjebak eksiton menjadi susunan titik kuantum periodik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara superkisi moiré di heterobilayer WSe₂/WS₂ atau MoSe₂/WSe₂ menjebak eksiton menjadi susunan titik kuantum periodik.</p>
   <h4>Poin bahasan</h4><ul><li>Variasi tumpukan atom lokal menciptakan &#x27;lembah&#x27; potensial sedalam ~50-150 meV</li> <li>Setiap sel moiré dapat memerangkap satu eksiton antarlapis</li> <li>Menghasilkan garis spektrum emisi sangat tajam seperti susunan QD alami</li></ul>
@@ -584,7 +584,7 @@
   </details>
   <details>
   <summary><h3>D. Kerapatan pengisian penuh superkisi moiré n_s</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung berapa banyak elektron per cm² yang diperlukan untuk mengisi penuh satu pita datar moiré (4 elektron per sel termasuk spin dan lembah).</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung berapa banyak elektron per cm² yang diperlukan untuk mengisi penuh satu pita datar moiré (4 elektron per sel termasuk spin dan lembah).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung berapa banyak elektron per cm² yang diperlukan untuk mengisi penuh satu pita datar moiré (4 elektron per sel termasuk spin dan lembah).</p>
   <h4>Poin bahasan</h4><ul><li>n_s = 4 / A_moire</li> <li>A_moire = (√3 / 2) λ_m²</li> <li>Keadaan isolator muncul pada faktor pengisian bilangan bulat ν = ±1, ±2, ±3</li></ul>
@@ -596,7 +596,7 @@
   </details>
   <details>
   <summary><h3>E. Tantangan inhomogenitas sudut (twist-angle disorder)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa perubahan kecil ±0,1° di sepanjang sampel dapat menggeser perilaku dari superkonduktor ke logam biasa.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa perubahan kecil ±0,1° di sepanjang sampel dapat menggeser perilaku dari superkonduktor ke logam biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa perubahan kecil ±0,1° di sepanjang sampel dapat menggeser perilaku dari superkonduktor ke logam biasa.</p>
   <h4>Poin bahasan</h4><ul><li>Relaksasi kisi lokal cenderung mengunci sudut di area kecil</li> <li>Variasi regangan antar lapisan mengubah λ_m secara lokal</li> <li>Menjadi kendala utama reproduksibilitas dan skala wafer twistronics</li></ul>
@@ -613,7 +613,7 @@
 <p><strong>Catatan:</strong> Bab ini membandingkan metode top-down (eksfoliasi mekanis dan cair) terhadap metode bottom-up (CVD) untuk produksi graphene, MoS₂, dan h-BN.</p>
   <details>
   <summary><h3>A. Eksfoliasi mekanis (Scotch tape) untuk riset fundamental</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan kelebihan kristalinitas tak tertandingi namun ukuran serpihan terbatas (~10-100 μm).</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan kelebihan kristalinitas tak tertandingi namun ukuran serpihan terbatas (~10-100 μm).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kelebihan kristalinitas tak tertandingi namun ukuran serpihan terbatas (~10-100 μm).</p>
   <h4>Poin bahasan</h4><ul><li>Biaya alat rendah dan kualitas cacat terendah</li> <li>Tidak skalabel untuk produksi industri massal</li> <li>Tetap menjadi standar emas pengujian fisika dasar</li></ul>
@@ -625,7 +625,7 @@
   </details>
   <details>
   <summary><h3>B. Eksfoliasi fasa cair (LPE) untuk tinta dan komposit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan sonikasi grafit/mos₂ dalam pelarut tepat untuk menghasilkan literan suspensi serpihan nano 2d.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan sonikasi grafit/MoS₂ dalam pelarut tepat untuk menghasilkan literan suspensi serpihan nano 2D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan sonikasi grafit/MoS₂ dalam pelarut tepat untuk menghasilkan literan suspensi serpihan nano 2D.</p>
   <h4>Poin bahasan</h4><ul><li>Sangat ekonomis untuk produksi massal tinta konduktif dan pelapis</li> <li>Menghasilkan campuran ketebalan (umumnya 1-10 lapis) dan ukuran lateral kecil</li> <li>Cocok untuk aplikasi elektronik cetak, sensor murah, dan baterai</li></ul>
@@ -637,7 +637,7 @@
   </details>
   <details>
   <summary><h3>C. Chemical Vapor Deposition (CVD) untuk film skala wafer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan pertumbuhan graphene di atas foil tembaga (cu) dan mos₂ dari prekursor moo₃ + s pada substrat sio₂/safir.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan pertumbuhan graphene di atas foil tembaga (Cu) dan MoS₂ dari prekursor MoO₃ + S pada substrat SiO₂/safir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pertumbuhan graphene di atas foil tembaga (Cu) dan MoS₂ dari prekursor MoO₃ + S pada substrat SiO₂/safir.</p>
   <h4>Poin bahasan</h4><ul><li>Foil tembaga membatasi pertumbuhan graphene otomatis berhenti di 1 lapis (self-limiting)</li> <li>CVD menghasilkan film kontinu berskala sentimeter hingga meter</li> <li>Kualitas dibatasi ukuran butir (grain size) dan batas butir (grain boundary)</li></ul>
@@ -649,7 +649,7 @@
   </details>
   <details>
   <summary><h3>D. Epitaksi CVD untuk h-BN dan MOCVD untuk TMD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan teknik pertumbuhan uap logam-organik (mocvd) untuk menghasilkan wafer mos₂ sangat seragam.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan teknik pertumbuhan uap logam-organik (MOCVD) untuk menghasilkan wafer MoS₂ sangat seragam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan teknik pertumbuhan uap logam-organik (MOCVD) untuk menghasilkan wafer MoS₂ sangat seragam.</p>
   <h4>Poin bahasan</h4><ul><li>MOCVD memungkinkan kontrol aliran prekursor gas sangat presisi</li> <li>Mampu menumbuhkan wafer MoS₂ berdiameter 100-300 mm</li> <li>Langkah kunci menuju integrasi material 2D ke pabrik semikonduktor CMOS</li></ul>
@@ -661,7 +661,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan perbandingan metode sintesis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyusun panduan memilih metode sintesis terbaik sesuai target kualitas kristal, ukuran lateral, dan biaya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyusun panduan memilih metode sintesis terbaik sesuai target kualitas kristal, ukuran lateral, dan biaya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun panduan memilih metode sintesis terbaik sesuai target kualitas kristal, ukuran lateral, dan biaya.</p>
   <h4>Poin bahasan</h4><ul><li>Eksfoliasi mekanis: kualitas tertinggi, skala μm, biaya riset</li> <li>CVD/MOCVD: kualitas baik-tinggi, skala wafer, cocok elektronik</li> <li>LPE: kualitas sedang, skala ton, cocok komposit/tinta</li></ul>
@@ -678,7 +678,7 @@
 <p><strong>Catatan:</strong> Bab ini merangkum alat uji baku untuk memverifikasi ketebalan lapisan, kualitas antarmuka, dan jenis cacat atomik pada graphene, MoS₂, dan h-BN.</p>
   <details>
   <summary><h3>A. Peta Raman spasial untuk uji homogenitas film 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menggunakan pemindaian raman 2d untuk memetakan variasi jumlah lapis dan regangan mekanis di area besar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan pemindaian Raman 2D untuk memetakan variasi jumlah lapis dan regangan mekanis di area besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan pemindaian Raman 2D untuk memetakan variasi jumlah lapis dan regangan mekanis di area besar.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: peta rasio I_2D/I_G dan pergeseran puncak G</li> <li>MoS₂: peta selisih Δω = ω(A₁g) - ω(E¹₂g)</li> <li>Pita D menunjukkan lokasi batas butir dan cacat oksidasi</li></ul>
@@ -690,7 +690,7 @@
   </details>
   <details>
   <summary><h3>B. AFM untuk mengukur ketebalan langkah dan kekasaran</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara membaca tinggi tepi serpihan material 2d beserta offset instrumen akibat lapisan air/polimer.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara membaca tinggi tepi serpihan material 2D beserta offset instrumen akibat lapisan air/polimer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara membaca tinggi tepi serpihan material 2D beserta offset instrumen akibat lapisan air/polimer.</p>
   <h4>Poin bahasan</h4><ul><li>Tebal teoretis: graphene 0,34 nm, h-BN 0,33 nm, MoS₂ 0,65 nm</li> <li>Pada AFM mode tapping di udara, monolayer graphene sering terbaca 0,6-0,9 nm</li> <li>Bilayer ke monolayer terbaca akurat ~0,34 nm</li></ul>
@@ -702,7 +702,7 @@
   </details>
   <details>
   <summary><h3>C. Mikroskopi Elektron Transmisi Resolusi Atom (STEM/ADF)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membedakan atom berat (mo) dari atom ringan (s, c, b, n) melalui pencitraan annular dark-field (adf).</p>
+  <p><strong>Catatan:</strong> Subbab ini membedakan atom berat (Mo) dari atom ringan (S, C, B, N) melalui pencitraan Annular Dark-Field (ADF).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan atom berat (Mo) dari atom ringan (S, C, B, N) melalui pencitraan Annular Dark-Field (ADF).</p>
   <h4>Poin bahasan</h4><ul><li>Intensitas piksel ADF sebanding dengan Z^α (α ≈ 1,6-2,0)</li> <li>Kekosongan atom sulfur (sulfur vacancy) pada MoS₂ tampak jelas sebagai titik gelap</li> <li>Memungkinkan pengukuran langsung sudut putar moiré pada batas atomik</li></ul>
@@ -714,7 +714,7 @@
   </details>
   <details>
   <summary><h3>D. XPS untuk komposisi kimia dan stoikiometri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menggunakan spektroskopi fotoelektron sinar-x untuk mengonfirmasi rasio atom mo:s ≈ 1:2 atau b:n ≈ 1:1 dan tingkat oksidasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan spektroskopi fotoelektron sinar-X untuk mengonfirmasi rasio atom Mo:S ≈ 1:2 atau B:N ≈ 1:1 dan tingkat oksidasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan spektroskopi fotoelektron sinar-X untuk mengonfirmasi rasio atom Mo:S ≈ 1:2 atau B:N ≈ 1:1 dan tingkat oksidasi.</p>
   <h4>Poin bahasan</h4><ul><li>Energi ikat puncak Mo 3d dan S 2p menjadi sidik jari fase 2H vs 1T</li> <li>Puncak O 1s mendeteksi oksidasi permukaan MoO₃</li> <li>Bekerja pada permukaan dangkal (~5-10 nm)</li></ul>
@@ -726,7 +726,7 @@
   </details>
   <details>
   <summary><h3>E. Fotoluminesensi (PL) dan spektroskopi SHG</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menggabungkan emisi pl dan pembangkitan harmonik kedua (shg) untuk menentukan orientasi sumbu kristal dan simetri inversi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggabungkan emisi PL dan pembangkitan harmonik kedua (SHG) untuk menentukan orientasi sumbu kristal dan simetri inversi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggabungkan emisi PL dan pembangkitan harmonik kedua (SHG) untuk menentukan orientasi sumbu kristal dan simetri inversi.</p>
   <h4>Poin bahasan</h4><ul><li>SHG (Second-Harmonic Generation) hanya aktif bila simetri inversi rusak</li> <li>Monolayer MoS₂ dan h-BN memancarkan sinyal SHG polar kuat</li> <li>Pola bunga 6-kelopak SHG langsung mengungkap orientasi sumbu kristal untuk perakitan twistronics</li></ul>
@@ -743,7 +743,7 @@
 <p><strong>Catatan:</strong> Bab ini menyajikan lima latihan numerik yang menguji penguasaan kisi, kerucut Dirac, efek medan, Raman, dan superkisi moiré.</p>
   <details>
   <summary><h3>A. Latihan transmisi optik dan serapan berlapis graphene</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung serapan total dan transmisi cahaya tampak pada graphene monolayer, trilayer, serta tumpukan graphene/h-bn.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung serapan total dan transmisi cahaya tampak pada graphene monolayer, trilayer, serta tumpukan graphene/h-BN.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung serapan total dan transmisi cahaya tampak pada graphene monolayer, trilayer, serta tumpukan graphene/h-BN.</p>
   <h4>Poin bahasan</h4><ul><li>T_1 lapis ≈ 1 - πα ≈ 0,9771</li> <li>T_N ≈ (0,9771)^N</li> <li>h-BN hampir 100% transparan pada cahaya tampak</li></ul>
@@ -755,7 +755,7 @@
   </details>
   <details>
   <summary><h3>B. Latihan dispersi Dirac dan rapat keadaan graphene</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung kecepatan fermi v_f, energi eksitasi e(q), dan energi tingkat landau e_n pada medan magnet kuat.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung kecepatan Fermi v_F, energi eksitasi E(q), dan energi tingkat Landau E_N pada medan magnet kuat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kecepatan Fermi v_F, energi eksitasi E(q), dan energi tingkat Landau E_N pada medan magnet kuat.</p>
   <h4>Poin bahasan</h4><ul><li>E(q) = ±ħ v_F |q| ≈ ±0,658 |q| (eV, q dalam nm⁻¹)</li> <li>g_G(E) = 2|E| / (π ħ² v_F²)</li> <li>E_N = ±36,3 √(B(T) N) meV</li></ul>
@@ -767,7 +767,7 @@
   </details>
   <details>
   <summary><h3>C. Latihan efek medan, kapasitansi gerbang, dan mobilitas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung kerapatan pembawa n yang diinduksi pada dielektrik sio₂ maupun h-bn serta mobilitas pembawa μ.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung kerapatan pembawa n yang diinduksi pada dielektrik SiO₂ maupun h-BN serta mobilitas pembawa μ.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kerapatan pembawa n yang diinduksi pada dielektrik SiO₂ maupun h-BN serta mobilitas pembawa μ.</p>
   <h4>Poin bahasan</h4><ul><li>C_g = ε₀ ε_r / d</li> <li>n = C_g |V_g - V_D| / e</li> <li>μ = σ / (n e)</li></ul>
@@ -779,7 +779,7 @@
   </details>
   <details>
   <summary><h3>D. Latihan selisih puncak Raman dan eksiton MoS₂</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menentukan jumlah lapis mos₂ dari spektrum raman serta menghitung energi ikat eksiton dan pemisahan spin-orbit.</p>
+  <p><strong>Catatan:</strong> Subbab ini menentukan jumlah lapis MoS₂ dari spektrum Raman serta menghitung energi ikat eksiton dan pemisahan spin-orbit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan jumlah lapis MoS₂ dari spektrum Raman serta menghitung energi ikat eksiton dan pemisahan spin-orbit.</p>
   <h4>Poin bahasan</h4><ul><li>Δω = ω(A₁g) - ω(E¹₂g)</li> <li>Δ_SO = E_B - E_A</li> <li>E_b = E_qp - E_opt</li></ul>
@@ -791,7 +791,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan periode moiré dan rapat pengisian n_s</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung λ_m dan n_s untuk sudut putar berbeda pada twisted bilayer graphene dan heterobilayer mos₂/wse₂.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung λ_m dan n_s untuk sudut putar berbeda pada twisted bilayer graphene dan heterobilayer MoS₂/WSe₂.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung λ_m dan n_s untuk sudut putar berbeda pada twisted bilayer graphene dan heterobilayer MoS₂/WSe₂.</p>
   <h4>Poin bahasan</h4><ul><li>λ_m ≈ a / √(δ² + θ²)</li> <li>θ (rad) = θ (°) × π / 180</li> <li>n_s = 8 / (√3 λ_m²)</li></ul>
@@ -808,7 +808,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan aplikasi nyata graphene, MoS₂, dan h-BN pada sirkuit logika ultra-tipis, sensor fleksibel, serta komunikasi optik.</p>
   <details>
   <summary><h3>A. Arsitektur CMOS berbasis kanal TMD (MoS₂/WSe₂)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan upaya membangun gerbang logika inverter cmos 2d murni untuk melanjutkan penskalaan di bawah 1 nm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan upaya membangun gerbang logika inverter CMOS 2D murni untuk melanjutkan penskalaan di bawah 1 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan upaya membangun gerbang logika inverter CMOS 2D murni untuk melanjutkan penskalaan di bawah 1 nm.</p>
   <h4>Poin bahasan</h4><ul><li>NMOS: kanal MoS₂ (tipe-n alami)</li> <li>PMOS: kanal WSe₂ (tipe-p)</li> <li>Mengatasi efek kanal pendek tanpa menipiskan silikon hingga batas atomik</li></ul>
@@ -820,7 +820,7 @@
   </details>
   <details>
   <summary><h3>B. Fotodetektor dan modulator elektro-optik pita lebar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memanfaatkan respons cepat graphene dari uv hingga thz serta modulasi transmisi berbasis pauli blocking.</p>
+  <p><strong>Catatan:</strong> Subbab ini memanfaatkan respons cepat graphene dari UV hingga THz serta modulasi transmisi berbasis Pauli blocking.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan respons cepat graphene dari UV hingga THz serta modulasi transmisi berbasis Pauli blocking.</p>
   <h4>Poin bahasan</h4><ul><li>Mobilitas tinggi graphene memberi bandwidth deteksi &gt; 40-100 GHz</li> <li>Modulator optik graphene kompak di atas pandu gelombang silikon</li> <li>MoS₂ melengkapi sensitivitas cahaya tampak tinggi</li></ul>
@@ -832,7 +832,7 @@
   </details>
   <details>
   <summary><h3>C. Sensor kimia, gas, dan biologi fleksibel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana rasio permukaan ekstrem (100% atom berada di permukaan) menghasilkan sensitivitas tinggi terhadap molekul target.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana rasio permukaan ekstrem (100% atom berada di permukaan) menghasilkan sensitivitas tinggi terhadap molekul target.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana rasio permukaan ekstrem (100% atom berada di permukaan) menghasilkan sensitivitas tinggi terhadap molekul target.</p>
   <h4>Poin bahasan</h4><ul><li>Adsorpsi gas (NH₃, NO₂) menggeser konduktivitas graphene/MoS₂</li> <li>Substrat plastik fleksibel (PI, PET) cocok bagi perangkat wearable</li> <li>Tantangan utama: selektivitas antar gas dan stabilitas kelembapan</li></ul>
@@ -844,7 +844,7 @@
   </details>
   <details>
   <summary><h3>D. Membran pemisahan gas, desalinasi, dan penghalang korosi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan sifat kedap total graphene sempurna terhadap molekul dan perannya sebagai pelapis anti-korosi tipis.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan sifat kedap total graphene sempurna terhadap molekul dan perannya sebagai pelapis anti-korosi tipis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan sifat kedap total graphene sempurna terhadap molekul dan perannya sebagai pelapis anti-korosi tipis.</p>
   <h4>Poin bahasan</h4><ul><li>Lembar graphene murni tanpa cacat kedap terhadap semua atom dan gas</li> <li>Lubang nano terukur pada graphene/MoS₂ memungkinkan filtrasi selektif air-garam</li> <li>Lapisan h-BN sangat tahan oksidasi hingga suhu tinggi</li></ul>
@@ -856,7 +856,7 @@
   </details>
   <details>
   <summary><h3>E. Elektronik spintronik dan valleytronik berbasis 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau singkat peran kombinasi graphene (jarak difusi spin panjang) dengan mos₂ (soc kuat) dan h-bn (penghalang terowongan).</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau singkat peran kombinasi graphene (jarak difusi spin panjang) dengan MoS₂ (SOC kuat) dan h-BN (penghalang terowongan).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau singkat peran kombinasi graphene (jarak difusi spin panjang) dengan MoS₂ (SOC kuat) dan h-BN (penghalang terowongan).</p>
   <h4>Poin bahasan</h4><ul><li>Graphene memiliki SOC sangat lemah sehingga panjang difusi spin mencapai puluhan μm</li> <li>MoS₂ menyuntikkan interaksi spin-orbit kuat ke graphene lewat efek proximitas</li> <li>Heterostruktur membuka jalan memori dan logika spin non-volatil</li></ul>
@@ -873,7 +873,7 @@
 <p><strong>Catatan:</strong> Bab ini meluruskan kesalahpahaman populer di media mengenai sifat dan kesiapan komersial material 2D.</p>
   <details>
   <summary><h3>A. Miskonsepsi 1: Graphene langsung menggantikan semua chip silikon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meluruskan bahwa zero bandgap membuat graphene tidak cocok untuk saklar logika digital cmos standar.</p>
+  <p><strong>Catatan:</strong> Subbab ini meluruskan bahwa zero bandgap membuat graphene tidak cocok untuk saklar logika digital CMOS standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meluruskan bahwa zero bandgap membuat graphene tidak cocok untuk saklar logika digital CMOS standar.</p>
   <h4>Poin bahasan</h4><ul><li>Silikon memiliki celah pita ideal 1,12 eV untuk mematikan arus</li> <li>Graphene tetap bersinar di RF, sensor, fotodetektor, dan komposit</li> <li>Semikonduktor 2D seperti MoS₂ jauh lebih realistis sebagai penerus CMOS</li></ul>
@@ -885,7 +885,7 @@
   </details>
   <details>
   <summary><h3>B. Miskonsepsi 2: &#x27;Satu sendok graphene bisa menahan mobil&#x27; berlaku untuk lembaran cacat biasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membedakan kekuatan intrinsik serpihan kristal tunggal nano dari kekuatan lembar cvd skala makro yang penuh batas butir.</p>
+  <p><strong>Catatan:</strong> Subbab ini membedakan kekuatan intrinsik serpihan kristal tunggal nano dari kekuatan lembar CVD skala makro yang penuh batas butir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kekuatan intrinsik serpihan kristal tunggal nano dari kekuatan lembar CVD skala makro yang penuh batas butir.</p>
   <h4>Poin bahasan</h4><ul><li>Kekuatan 130 GPa hanya berlaku pada area mikroskopik bebas cacat</li> <li>Batas butir, kerutan, dan retak tepi menurunkan kekuatan makroskopis drastis</li> <li>Seperti halnya CNT (BB38), graphene paling unggul sebagai aditif komposit</li></ul>
@@ -897,7 +897,7 @@
   </details>
   <details>
   <summary><h3>C. Miskonsepsi 3: &#x27;Graphene&#x27; di produk pasaran selalu berupa 1 lapis murni</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan perbedaan besar antara monolayer graphene murni, few-layer graphene (flg), dan graphene nanoplatelets (gnp) atau rgo.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan perbedaan besar antara monolayer graphene murni, few-layer graphene (FLG), dan graphene nanoplatelets (GNP) atau rGO.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perbedaan besar antara monolayer graphene murni, few-layer graphene (FLG), dan graphene nanoplatelets (GNP) atau rGO.</p>
   <h4>Poin bahasan</h4><ul><li>Monolayer CVD murni: ~1 lapis, sangat mahal untuk area luas</li> <li>GNP/FLG komersial: 5-50 lapis serpihan grafit tipis</li> <li>rGO (reduced graphene oxide): mengandung banyak oksigen dan cacat sp³</li></ul>
@@ -909,7 +909,7 @@
   </details>
   <details>
   <summary><h3>D. Miskonsepsi 4: Semua material 2D stabil selamanya di udara terbuka</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan stabilitas luar biasa graphene, mos₂, dan h-bn terhadap oksidasi cepat material 2d lain seperti fosfor hitam (black phosphorus).</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan stabilitas luar biasa graphene, MoS₂, dan h-BN terhadap oksidasi cepat material 2D lain seperti fosfor hitam (black phosphorus).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan stabilitas luar biasa graphene, MoS₂, dan h-BN terhadap oksidasi cepat material 2D lain seperti fosfor hitam (black phosphorus).</p>
   <h4>Poin bahasan</h4><ul><li>Graphene dan h-BN stabil di udara suhu ruang (bahkan suhu tinggi)</li> <li>MoS₂ relatif stabil namun perlahan teroksidasi di tepi dalam kelembapan jangka panjang</li> <li>Fosfor hitam/phosphorene terdegradasi dalam hitungan jam jika tak dienkapsulasi</li></ul>
@@ -921,7 +921,7 @@
   </details>
   <details>
   <summary><h3>E. Miskonsepsi 5: Penumpukan heterostruktur tidak sensitif terhadap kotoran antarmuka</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menegaskan bahwa satu lapisan molekul air atau hidrokarbon di antara dua lembar 2d sudah cukup mematikan efek kuantum moiré.</p>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan bahwa satu lapisan molekul air atau hidrokarbon di antara dua lembar 2D sudah cukup mematikan efek kuantum moiré.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan bahwa satu lapisan molekul air atau hidrokarbon di antara dua lembar 2D sudah cukup mematikan efek kuantum moiré.</p>
   <h4>Poin bahasan</h4><ul><li>Gaya van der Waals turun sangat cepat terhadap jarak antar lapis (∝ r⁻⁶)</li> <li>Celah kecil ~0,5 nm saja sudah memutus hibridisasi antar pita</li> <li>Pembuatan antarmuka ultra-bersih adalah seni tersulit dalam riset 2D</li></ul>
@@ -938,7 +938,7 @@
 <p><strong>Catatan:</strong> Bab ini merinci tiga hambatan rekayasa terbesar yang menghalangi chip 2D komersial: proses transfer bersih, resistansi kontak rendah, dan doping stabil.</p>
   <details>
   <summary><h3>A. Proses transfer bebas kerutan dan bebas residu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan transfer basah (pmma) terhadap transfer kering dan penumbuhan langsung pada wafer target.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan transfer basah (PMMA) terhadap transfer kering dan penumbuhan langsung pada wafer target.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan transfer basah (PMMA) terhadap transfer kering dan penumbuhan langsung pada wafer target.</p>
   <h4>Poin bahasan</h4><ul><li>Transfer basah memakai etsa logam (mis. FeCl₃) sering menyisakan ion logam dan residu PMMA</li> <li>Kerutan (wrinkles) dan robekan menurunkan hasil (yield) perangkat</li> <li>Target industri: pertumbuhan langsung suhu rendah tanpa tahap transfer</li></ul>
@@ -950,7 +950,7 @@
   </details>
   <details>
   <summary><h3>B. Penghalang Schottky dan resistansi kontak R_c</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa menempelkan logam langsung ke mos₂ sering menghasilkan kontak buruk akibat fermi level pinning.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa menempelkan logam langsung ke MoS₂ sering menghasilkan kontak buruk akibat Fermi level pinning.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa menempelkan logam langsung ke MoS₂ sering menghasilkan kontak buruk akibat Fermi level pinning.</p>
   <h4>Poin bahasan</h4><ul><li>Interaksi logam-semikonduktor menciptakan cacat antarmuka yang mengunci tingkat Fermi</li> <li>Menghasilkan penghalang Schottky tinggi sehingga arus terhambat</li> <li>Solusi modern: kontak semimetal (Bi, Sb) atau kontak van der Waals tanpa kerusakan</li></ul>
@@ -962,7 +962,7 @@
   </details>
   <details>
   <summary><h3>C. Doping terkendali dan stabil pada ketebalan atomik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan tantangan menyisipkan atom dopan tipe-n dan tipe-p ke dalam kristal setebal 0,65 nm tanpa merusak kisi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan tantangan menyisipkan atom dopan tipe-n dan tipe-p ke dalam kristal setebal 0,65 nm tanpa merusak kisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan tantangan menyisipkan atom dopan tipe-n dan tipe-p ke dalam kristal setebal 0,65 nm tanpa merusak kisi.</p>
   <h4>Poin bahasan</h4><ul><li>Implantasi ion standar menghancurkan monolayer 2D</li> <li>Solusi: doping transfer muatan permukaan, lapisan dielektrik oksida non-stoikiometrik, atau doping substitusional saat CVD</li> <li>Doping permukaan harus terlindungi enkapsulasi agar tidak menguap</li></ul>
@@ -974,7 +974,7 @@
   </details>
   <details>
   <summary><h3>D. Deposisi dielektrik high-κ di atas permukaan inert 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan kesulitan menumbuhkan lapisan oksida ultra-tipis (hfo₂, al₂o₃) dengan ald di atas permukaan bebas ikatan menggantung.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan kesulitan menumbuhkan lapisan oksida ultra-tipis (HfO₂, Al₂O₃) dengan ALD di atas permukaan bebas ikatan menggantung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kesulitan menumbuhkan lapisan oksida ultra-tipis (HfO₂, Al₂O₃) dengan ALD di atas permukaan bebas ikatan menggantung.</p>
   <h4>Poin bahasan</h4><ul><li>ALD standar membutuhkan gugus OH/dangling bond untuk menempel</li> <li>Permukaan graphene, MoS₂, dan h-BN yang mulus menolak nukleasi awal sehingga tumbuh berlubang (pinholes)</li> <li>Solusi: lapisan penyemaian (seeding layer) oksida tipis atau polimer/h-BN</li></ul>
@@ -986,7 +986,7 @@
   </details>
   <details>
   <summary><h3>E. Peta jalan industri semikonduktor 2D (IRDS)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau singkat posisi material 2d sebagai kandidat kanal transistor sub-1 nm setelah era finfet dan gaa silikon.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau singkat posisi material 2D sebagai kandidat kanal transistor sub-1 nm setelah era FinFET dan GAA silikon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau singkat posisi material 2D sebagai kandidat kanal transistor sub-1 nm setelah era FinFET dan GAA silikon.</p>
   <h4>Poin bahasan</h4><ul><li>Target: demonstrasi pilot line MoS₂ 200/300 mm bebas cacat</li> <li>Tiga syarat masuk produksi massal: R_c &lt; 150 Ω·μm, mobilitas tinggi, variasi ambang rendah</li> <li>Integrasi bertahap dimulai dari sensor, fotonik, lalu logika BEOL</li></ul>
@@ -1003,7 +1003,7 @@
 <p><strong>Catatan:</strong> Bab ini memberi peta singkat keluarga material 2D di luar graphene, MoS₂, dan h-BN agar pembaca memahami luasnya cakrawala riset.</p>
   <details>
   <summary><h3>A. Fosfor hitam (Phosphorene) dan celah pita anisotropik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyebut singkat sifat unik semikonduktor 2d berstruktur bergelombang (puckered) dengan celah pita tertala 0,3-2,0 ev.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyebut singkat sifat unik semikonduktor 2D berstruktur bergelombang (puckered) dengan celah pita tertala 0,3-2,0 eV.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyebut singkat sifat unik semikonduktor 2D berstruktur bergelombang (puckered) dengan celah pita tertala 0,3-2,0 eV.</p>
   <h4>Poin bahasan</h4><ul><li>Mengisi celah energi antara graphene (0 eV) dan TMD (1,5-2,0 eV)</li> <li>Mobilitas dan optik sangat anisotropik (berbeda arah zigzag vs armchair)</li> <li>Kelemahan besar: sangat reaktif terhadap udara dan air</li></ul>
@@ -1015,7 +1015,7 @@
   </details>
   <details>
   <summary><h3>B. MXene (karbida/nitrida logam transisi)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memperkenalkan singkat keluarga material 2d hidrofilik berkonduktivitas logam tinggi yang populer untuk baterai dan pelindung emi.</p>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan singkat keluarga material 2D hidrofilik berkonduktivitas logam tinggi yang populer untuk baterai dan pelindung EMI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan singkat keluarga material 2D hidrofilik berkonduktivitas logam tinggi yang populer untuk baterai dan pelindung EMI.</p>
   <h4>Poin bahasan</h4><ul><li>Rumus umum M_{n+1}X_n T_x (mis. Ti₃C₂T_x)</li> <li>Diproduksi melalui etsa kimia selektif dari fase MAX</li> <li>Konduktivitas logam sangat tinggi ditambah permukaan hidrofilik</li></ul>
@@ -1027,7 +1027,7 @@
   </details>
   <details>
   <summary><h3>C. Magnet 2D (CrI₃, Fe₃GeTe₂) dan superkonduktor 2D (NbSe₂)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau singkat bukti eksperimen terbaru bahwa magnetisme dan superkonduktivitas dapat bertahan pada ketebalan 1-2 atom.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau singkat bukti eksperimen terbaru bahwa magnetisme dan superkonduktivitas dapat bertahan pada ketebalan 1-2 atom.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau singkat bukti eksperimen terbaru bahwa magnetisme dan superkonduktivitas dapat bertahan pada ketebalan 1-2 atom.</p>
   <h4>Poin bahasan</h4><ul><li>CrI₃ menunjukkan feromagnetisme monolayer dan antiferomagnetisme bilayer</li> <li>NbSe₂ tetap bersifat superkonduktor hingga batas monolayer</li> <li>Dapat digabung dalam heterostruktur van der Waals bersama h-BN/graphene</li></ul>
@@ -1039,7 +1039,7 @@
   </details>
   <details>
   <summary><h3>D. Ruang kombinasi heterostruktur yang nyaris tak terbatas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan bagaimana perpustakaan puluhan kristal 2d melahirkan ribuan kemungkinan perangkat baru.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana perpustakaan puluhan kristal 2D melahirkan ribuan kemungkinan perangkat baru.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana perpustakaan puluhan kristal 2D melahirkan ribuan kemungkinan perangkat baru.</p>
   <h4>Poin bahasan</h4><ul><li>Klasifikasi berdasarkan sifat: logam, semimetal, semikonduktor, isolator, magnet, superkonduktor</li> <li>Setiap kombinasi menciptakan antarmuka kuantum baru</li> <li>Tantangan masa depan: otomatisasi perancangan dengan machine learning dan DFT</li></ul>
@@ -1051,7 +1051,7 @@
   </details>
   <details>
   <summary><h3>E. Transisi menuju sintesis akhir</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum alasan mengapa graphene, mos₂, dan h-bn tetap menjadi trio fondasi utama meskipun puluhan material 2d baru terus ditemukan.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum alasan mengapa graphene, MoS₂, dan h-BN tetap menjadi trio fondasi utama meskipun puluhan material 2D baru terus ditemukan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum alasan mengapa graphene, MoS₂, dan h-BN tetap menjadi trio fondasi utama meskipun puluhan material 2D baru terus ditemukan.</p>
   <h4>Poin bahasan</h4><ul><li>Ketiganya mewakili tiga tiang utama elektronik: konduktor, semikonduktor, insulator</li> <li>Stabilitas lingkungan tinggi dan kesiapan wafer CVD/MOCVD paling matang</li> <li>Memahami ketiganya sudah membuka pintu memahami seluruh keluarga material 2D</li></ul>
@@ -1068,7 +1068,7 @@
 <p><strong>Catatan:</strong> Bab ini menyatukan sifat struktural, elektronik, optik, termal, dan aplikasi ketiga pilar utama material 2D dalam satu peta perbandingan utuh.</p>
   <details>
   <summary><h3>A. Tabel komparatif lengkap graphene, MoS₂ (2H), dan h-BN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan celah pita, struktur kisi, ketebalan, mobilitas, dan fungsi utama ketiga material.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan celah pita, struktur kisi, ketebalan, mobilitas, dan fungsi utama ketiga material.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan celah pita, struktur kisi, ketebalan, mobilitas, dan fungsi utama ketiga material.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: a=0,246 nm, t=0,34 nm, E_g=0 eV, mobilitas &gt;10⁵ cm²/Vs → elektroda/RF/sensor</li> <li>MoS₂ (1L): a=0,316 nm, t=0,65 nm, E_g≈1,88 eV langsung, I_on/I_off &gt;10⁷ → kanal logika/LED</li> <li>h-BN: a=0,250 nm, t=0,33 nm, E_g≈5,9 eV, κ ~350 W/mK → substrat/dielektrik/enkapsulasi</li></ul>
@@ -1080,7 +1080,7 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan ciri khas spektroskopi Raman trio 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum sidik jari raman penentu jumlah lapis untuk ketiga material dalam satu checklist praktis.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum sidik jari Raman penentu jumlah lapis untuk ketiga material dalam satu checklist praktis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum sidik jari Raman penentu jumlah lapis untuk ketiga material dalam satu checklist praktis.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: I_2D/I_G &gt; 2 dan 2D Lorentzian tunggal = 1 lapis</li> <li>MoS₂: Δω = A₁g - E¹₂g ≈ 19 cm⁻¹ = 1 lapis (25 cm⁻¹ = bulk)</li> <li>h-BN: puncak E₂g tunggal di sekitar ~1.366 cm⁻¹</li></ul>
@@ -1092,7 +1092,7 @@
   </details>
   <details>
   <summary><h3>C. Hubungan dengan Buku 38 dan Buku 40</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menegaskan integrasi menyeluruh trilogi nanosains dan nanomaterial.</p>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan integrasi menyeluruh trilogi Nanosains dan Nanomaterial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan integrasi menyeluruh trilogi Nanosains dan Nanomaterial.</p>
   <h4>Poin bahasan</h4><ul><li>BB38: 0D (QD) dan 1D (NW, CNT)</li> <li>BB39: 2D (graphene, MoS₂, h-BN) dan heterostruktur van der Waals</li> <li>BB40: nanopartikel logam (Au, Ag) dan resonansi plasmon permukaan (SPR)</li></ul>
@@ -1104,7 +1104,7 @@
   </details>
   <details>
   <summary><h3>D. Daftar cek konsep kuantitatif wajib dikuasai</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum lima persamaan jangkar utama material 2d untuk pengecekan mandiri.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum lima persamaan jangkar utama material 2D untuk pengecekan mandiri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum lima persamaan jangkar utama material 2D untuk pengecekan mandiri.</p>
   <h4>Poin bahasan</h4><ul><li>Serapan universal graphene: A = πα ≈ 2,3%</li> <li>Dispersi Dirac E(q) = ±ħ v_F |q| dan E_N = ±36,3 √(BN) meV</li> <li>Periode moiré λ_m = a / √(δ² + θ²) dan rapat n_s = 8/(√3 λ_m²)</li></ul>
@@ -1116,7 +1116,7 @@
   </details>
   <details>
   <summary><h3>E. Arah bacaan lanjutan terverifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mengarahkan pembaca ke bagian spesifik ketiga buku teks acuan resmi.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca ke bagian spesifik ketiga buku teks acuan resmi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengarahkan pembaca ke bagian spesifik ketiga buku teks acuan resmi.</p>
   <h4>Poin bahasan</h4><ul><li>Kittel (2005) Bab 7, 15, dan 18: pita energi, eksiton, dan nanostruktur</li> <li>Saito dkk. (1998) Bab 2-4: model tight-binding lembaran grafitik 2D</li> <li>Fox (2010) Bab 4 &amp; 8.5: sifat optik eksiton dan struktur karbon 2D</li></ul>
@@ -1133,7 +1133,7 @@
 <p><strong>Catatan:</strong> Bab ini menghimpun seluruh angka jangkar, tabel parameter, dan glosarium baku material 2D untuk rujukan cepat.</p>
   <details>
   <summary><h3>A. Tabel parameter kisi dan elektronik graphene, MoS₂, h-BN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghimpun nilai a, t, e_g, ε_r, dan konstanta kunci untuk konsistensi perhitungan lintas bab.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghimpun nilai a, t, E_g, ε_r, dan konstanta kunci untuk konsistensi perhitungan lintas bab.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghimpun nilai a, t, E_g, ε_r, dan konstanta kunci untuk konsistensi perhitungan lintas bab.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: a = 0,246 nm, t = 0,34 nm, E_g = 0 eV, v_F ≈ 10⁶ m/s</li> <li>MoS₂ (1L): a = 0,316 nm, t = 0,65 nm, E_g ≈ 1,88 eV, Δ_SO ≈ 150 meV</li> <li>h-BN: a = 0,250 nm, t = 0,33 nm, E_g ≈ 5,9 eV, ε_r ≈ 3,5-4,0</li></ul>
@@ -1145,7 +1145,7 @@
   </details>
   <details>
   <summary><h3>B. Tabel acuan energi ikat dan kekuatan mekanik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum energi kovalen dalam bidang, energi van der waals, modulus young, dan konduktivitas termal.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum energi kovalen dalam bidang, energi van der Waals, modulus Young, dan konduktivitas termal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum energi kovalen dalam bidang, energi van der Waals, modulus Young, dan konduktivitas termal.</p>
   <h4>Poin bahasan</h4><ul><li>Graphene: E_3D ≈ 1 TPa, σ_patah ≈ 130 GPa, κ ≈ 2.000-5.000 W/(m·K)</li> <li>h-BN: κ ≈ 300-400 W/(m·K), E_BD ≈ 0,8 V/nm</li> <li>MoS₂ (1L): E_3D ≈ 270 GPa, serapan tampak ~5-10%</li></ul>
@@ -1157,7 +1157,7 @@
   </details>
   <details>
   <summary><h3>C. Glosarium istilah inti material 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mendefinisikan ulang istilah esensial: kerucut dirac, penerowongan klein, valleytronics, trion, twistronics, moiré, eot, dan kontak tepi 1d.</p>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan ulang istilah esensial: kerucut Dirac, penerowongan Klein, valleytronics, trion, twistronics, moiré, EOT, dan kontak tepi 1D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan ulang istilah esensial: kerucut Dirac, penerowongan Klein, valleytronics, trion, twistronics, moiré, EOT, dan kontak tepi 1D.</p>
   <h4>Poin bahasan</h4><ul><li>Kerucut Dirac: dispersi energi linear tanpa massa di titik K/K&#x27;</li> <li>Valleytronics: pemanfaatan derajat kebebasan lembah K/K&#x27;</li> <li>Twistronics: penyetelan sifat elektronik memakai sudut putar antar lapis</li></ul>
@@ -1169,7 +1169,7 @@
   </details>
   <details>
   <summary><h3>D. Panduan membaca grafik Raman dan PL material 2D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memberi alur 4 langkah untuk memeriksa kualitas sampel dari plot publikasi atau data lab.</p>
+  <p><strong>Catatan:</strong> Subbab ini memberi alur 4 langkah untuk memeriksa kualitas sampel dari plot publikasi atau data lab.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memberi alur 4 langkah untuk memeriksa kualitas sampel dari plot publikasi atau data lab.</p>
   <h4>Poin bahasan</h4><ul><li>1. Periksa rasio I_2D/I_G (graphene) atau Δω (MoS₂) untuk jumlah lapis</li> <li>2. Cek intensitas pita D untuk menilai cacat/batas butir</li> <li>3. Nilai FWHM puncak PL untuk mengecek kualitas antarmuka</li> <li>4. Pastikan tidak ada pergeseran regangan/doping tak disengaja</li></ul>
@@ -1181,7 +1181,7 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa bibliografi resmi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memastikan seluruh sumber utama buku teks memiliki isbn dan rujukan bab yang akurat.</p>
+  <p><strong>Catatan:</strong> Subbab ini memastikan seluruh sumber utama buku teks memiliki ISBN dan rujukan bab yang akurat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan seluruh sumber utama buku teks memiliki ISBN dan rujukan bab yang akurat.</p>
   <h4>Poin bahasan</h4><ul><li>Kittel (2005) ISBN 978-0-471-41526-8</li> <li>Saito, Dresselhaus &amp; Dresselhaus (1998) ISBN 978-1-86094-093-4</li> <li>Fox (2010) ISBN 978-0-19-957337-0</li></ul>
@@ -1198,7 +1198,7 @@
 <p><strong>Catatan:</strong> Bab penutup ini merangkum alur kerja editorial, pengecekan batas cakupan terhadap Buku 38, serta verifikasi audit struktur 19 bab dan 96 subbab.</p>
   <details>
   <summary><h3>A. Daftar periksa batas cakupan terhadap Buku 38</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memastikan seluruh materi nanotube karbon tetap di buku 38 dan buku 39 fokus penuh pada lembaran 2d.</p>
+  <p><strong>Catatan:</strong> Subbab ini memastikan seluruh materi nanotube karbon tetap di Buku 38 dan Buku 39 fokus penuh pada lembaran 2D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan seluruh materi nanotube karbon tetap di Buku 38 dan Buku 39 fokus penuh pada lembaran 2D.</p>
   <h4>Poin bahasan</h4><ul><li>Tidak ada bab indeks kiral (n, m) SWCNT atau MWCNT</li> <li>Tidak ada pembahasan RBM Raman nanotube</li> <li>Fokus penuh: graphene, MoS₂ (2H), h-BN, dan heterostruktur vdW</li></ul>
@@ -1210,7 +1210,7 @@
   </details>
   <details>
   <summary><h3>B. Daftar periksa konsistensi notasi dan satuan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyeragamkan penulisan e_g (ev), v_f (m/s), λ_m (nm), δω (cm⁻¹), dan ε_r sepanjang naskah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyeragamkan penulisan E_g (eV), v_F (m/s), λ_m (nm), Δω (cm⁻¹), dan ε_r sepanjang naskah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyeragamkan penulisan E_g (eV), v_F (m/s), λ_m (nm), Δω (cm⁻¹), dan ε_r sepanjang naskah.</p>
   <h4>Poin bahasan</h4><ul><li>Gunakan koma desimal Indonesia (mis. 0,246 nm, 1,88 eV)</li> <li>Pastikan seluruh sudut θ dikonversi ke radian sebelum masuk rumus moiré</li> <li>Gunakan istilah &#x27;penerowongan&#x27; atau &#x27;tunneling&#x27; secara konsisten</li></ul>
@@ -1222,7 +1222,7 @@
   </details>
   <details>
   <summary><h3>C. Ringkasan arsitektur buku (19 bab, 96 subbab)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memverifikasi kelengkapan variasi jumlah subbab dan tujuh label wajib brief.</p>
+  <p><strong>Catatan:</strong> Subbab ini memverifikasi kelengkapan variasi jumlah subbab dan tujuh label wajib Brief.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi kelengkapan variasi jumlah subbab dan tujuh label wajib Brief.</p>
   <h4>Poin bahasan</h4><ul><li>Bab 1 memiliki 6 subbab (A-F)</li> <li>Bab 2 hingga 19 masing-masing memiliki 5 subbab (A-E)</li> <li>Total 96 subbab dengan 7 label Brief lengkap dan rujukan terverifikasi</li></ul>
@@ -1234,7 +1234,7 @@
   </details>
   <details>
   <summary><h3>D. Strategi ilustrasi dan skema pendukung saat produksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mendaftar skema visual penting yang sebaiknya dibuat pada tahap penulisan naskah penuh.</p>
+  <p><strong>Catatan:</strong> Subbab ini mendaftar skema visual penting yang sebaiknya dibuat pada tahap penulisan naskah penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendaftar skema visual penting yang sebaiknya dibuat pada tahap penulisan naskah penuh.</p>
   <h4>Poin bahasan</h4><ul><li>Kisi sarang lebah A/B dan zona Brillouin K/K&#x27; graphene</li> <li>Skema transisi celah pita bulk → monolayer MoS₂</li> <li>Tumpukan Lego atomik h-BN/graphene/MoS₂ dan pola superkisi moiré</li></ul>
@@ -1246,7 +1246,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan akhir kesiapan produksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menutup blueprint buku 39 dengan pernyataan kesiapan masuk ke tahap audit dan penulisan naskah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menutup Blueprint Buku 39 dengan pernyataan kesiapan masuk ke tahap audit dan penulisan naskah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup Blueprint Buku 39 dengan pernyataan kesiapan masuk ke tahap audit dan penulisan naskah.</p>
   <h4>Poin bahasan</h4><ul><li>Seluruh tiga material inti (graphene, MoS₂, h-BN) telah terulas seimbang</li> <li>Aspek teori, eksperimen, karakterisasi, soal hitungan, dan tantangan industri lengkap</li> <li>Rujukan pustaka primer 100% terverifikasi</li></ul>
