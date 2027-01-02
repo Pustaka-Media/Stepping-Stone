@@ -193,10 +193,10 @@
   <p><strong>Catatan:</strong> Mengkaji keunggulan grafit untuk operasi suhu tinggi serta bahaya kerusakan radiasi yang wajib dikelola.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan syarat kemurnian grafit nuklir dan mekanisme penumpukan energi Wigner pada suhu rendah.</p>
-  <h4>Poin bahasan</h4><p>Serapan neutron rendah ($\sigma_a \approx 3{,}5$ mb bila murni bebas boron); stabilitas struktural hingga $>1000^\circ$C (tidak meleleh di tekanan atmosfer); pemakaian sebagai moderator padat pada reaktor berpendingin gas (AGR/HTGR) dan RBMK; efek Wigner (pergeseran atom karbon dari kisi kristal akibat neutron cepat) yang melepaskan panas mendadak saat dianil (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Serapan neutron rendah ($\sigma_a \approx 3{,}5$ mb bila murni bebas boron); stabilitas struktural hingga $&gt;1000^\circ$C (tidak meleleh di tekanan atmosfer); pemakaian sebagai moderator padat pada reaktor berpendingin gas (AGR/HTGR) dan RBMK; efek Wigner (pergeseran atom karbon dari kisi kristal akibat neutron cepat) yang melepaskan panas mendadak saat dianil (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Massa jenis grafit nuklir $\rho \approx 1{,}6–1{,}8\text{ g/cm}^3$; batas pengotor boron $\le 1$ ppm; suhu anil Wigner $\sim 200^\circ$C.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis pengotor: hitung kontribusi $\Sigma_a$ dari $1$ ppm boron ($\sigma_{a,\text{B}} \approx 767$ b) terhadap $\Sigma_a$ grafit murni ($\sigma_{a,\text{C}} \approx 0{,}0035$ b) (Shultis &amp; Faw, 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Rasionya sebesar $10^{-6} \times (767 / 0{,}0035) \approx 0{,}22$, artinya **1 ppm boron saja menaikkan serapan neutron grafit sebesar 22%**. Oleh karena itu grafit komersial biasa tak boleh langsung dipakai tanpa pemurnian tingkat nuklir. Latihan: Hitung persentase kenaikan $\Sigma_a$ grafit jika mengandung $2{,}5$ ppm boron.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Rasionya sebesar $10^{-6} \times (767 / 0{,}0035) \approx 0{,}22$, artinya <strong>1 ppm boron saja menaikkan serapan neutron grafit sebesar 22%</strong>. Oleh karena itu grafit komersial biasa tak boleh langsung dipakai tanpa pemurnian tingkat nuklir. Latihan: Hitung persentase kenaikan $\Sigma_a$ grafit jika mengandung $2{,}5$ ppm boron.</p>
   <h4>Batas Cakupan</h4><p>Diskusi historis terbakarnya grafit Windscale atau Chernobyl tidak dirinci mendalam (fokus pada mekanisme fisis bahannya).</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan pemahaman desain RBMK (Bab 11) dan reaktor suhu tinggi HTGR (Bab 12).</p>
   <h4>Kesalahan umum</h4><p>Menganggap grafit yang sama dengan grafit pensil atau elektroda industri sudah cukup murni untuk moderator reaktor nuklir.</p>
@@ -292,7 +292,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan satu grup vs dua grup (cepat dan termal); definisi umur Fermi $\tau$ (kuadrat panjang perlambatan rata-rata); faktor tak bocor termal $P_{\text{TNL}} = (1 + L^2 B_g^2)^{-1}$ dan cepat $P_{\text{FNL}} = e^{-B_g^2\tau}$ atau $(1+\tau B_g^2)^{-1}$ (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Umur neutron Fermi $\tau$ ($\text{cm}^2$); luas migrasi $M^2 = \tau + L^2$ ($\text{cm}^2$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi dua grup yang dimodifikasi: $k_{\text{eff}} = \frac{k_\infty}{(1 + L^2 B_g^2)(1 + \tau B_g^2)}$ (Shultis &amp; Faw, 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor air ringan memiliki $\tau = 27\text{ cm}^2$, $L^2 = 8\text{ cm}^2$, dan $B_g^2 = 0{,}001\text{ cm}^{-2}$. Maka $P_{\text{FNL}} = 1/1{,}027 \approx 0{,}9737$ dan $P_{\text{TNL}} = 1/1{,}008 \approx 0{,}9921$, sehingga $P_{\text{NL}} \approx 0{,}9660$. Perhatikan bahwa kebocoran neutron **cepat** ($2{,}63\%$) jauh lebih besar daripada neutron termal ($0{,}79\%$). Latihan: Hitung ulang $P_{\text{FNL}}$ dan $P_{\text{TNL}}$ jika $B_g^2$ naik dua kali lipat akibat teras diperkecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor air ringan memiliki $\tau = 27\text{ cm}^2$, $L^2 = 8\text{ cm}^2$, dan $B_g^2 = 0{,}001\text{ cm}^{-2}$. Maka $P_{\text{FNL}} = 1/1{,}027 \approx 0{,}9737$ dan $P_{\text{TNL}} = 1/1{,}008 \approx 0{,}9921$, sehingga $P_{\text{NL}} \approx 0{,}9660$. Perhatikan bahwa kebocoran neutron <strong>cepat</strong> ($2{,}63\%$) jauh lebih besar daripada neutron termal ($0{,}79\%$). Latihan: Hitung ulang $P_{\text{FNL}}$ dan $P_{\text{TNL}}$ jika $B_g^2$ naik dua kali lipat akibat teras diperkecil.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan numerik difusi multi-grup 3D (misalnya dengan metode elemen hingga) berada di luar cakupan Buku 18.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 4 sebelum berpindah ke aspek perpindahan panas dan pendingin pada Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kebocoran utama pada reaktor air ringan adalah kebocoran neutron termal, padahal kebocoran neutron cepat jauh lebih dominan.</p>
@@ -330,7 +330,7 @@
   </details>
   <details>
   <summary><h3>C. Perpindahan panas konveksi dan batas fluks panas kritis (CHF/DNB)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan fenomena pendidihan nukleat, penyimpangan dari pendidihan nukleat (DNB), dan bahaya *burnout* kelongsong.</p>
+  <p><strong>Catatan:</strong> Menjelaskan fenomena pendidihan nukleat, penyimpangan dari pendidihan nukleat (DNB), dan bahaya <em>burnout</em> kelongsong.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung fluks panas permukaan $q''$ dan menjelaskan mengapa rasio DNBR harus dijaga jauh di atas $1{,}0$.</p>
   <h4>Poin bahasan</h4><p>Regim perpindahan panas: konveksi satu fasa, pendidihan nukleat (amat efisien), DNB (departure from nucleate boiling pada PWR), dryout (pada BWR), dan pendidihan film (isolator uap yang memicu pelelehan kelongsong); definisi DNBR $= q''_{\text{CHF}} / q''_{\text{aktual}}$ (Shultis &amp; Faw, 2016).</p>
@@ -402,14 +402,14 @@
   <summary><h3>C. Koefisien suhu moderator dan koefisien rongga uap (void coefficient)</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan dampak pendidihan atau pemuaian air terhadap reaktivitas pada desain PWR/BWR (negatif) versus RBMK (bisa positif).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa reaktor bermoderator-air yang *under-moderated* memiliki koefisien void negatif.</p>
-  <h4>Poin bahasan</h4><p>Ketika air memanas atau mendidih, rapat massanya turun: di satu sisi serapan air berkurang ($f$ naik, efek positif), di sisi lain kemampuan moderasi merosot ($p$ turun, efek negatif). Desain PWR/BWR sengaja dibuat *under-moderated* agar efek turunnya $p$ selalu menang ($\alpha_v &lt; 0$). Bahaya RBMK: grafit tetap memoderasi sementara air hanya menyerap, sehingga kehilangan air justru menaikkan reaktivitas ($\alpha_v &gt; 0$) (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa reaktor bermoderator-air yang <em>under-moderated</em> memiliki koefisien void negatif.</p>
+  <h4>Poin bahasan</h4><p>Ketika air memanas atau mendidih, rapat massanya turun: di satu sisi serapan air berkurang ($f$ naik, efek positif), di sisi lain kemampuan moderasi merosot ($p$ turun, efek negatif). Desain PWR/BWR sengaja dibuat <em>under-moderated</em> agar efek turunnya $p$ selalu menang ($\alpha_v &lt; 0$). Bahaya RBMK: grafit tetap memoderasi sementara air hanya menyerap, sehingga kehilangan air justru menaikkan reaktivitas ($\alpha_v &gt; 0$) (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien suhu moderator $\alpha_m$ (pcm/K); koefisien void $\alpha_v$ (pcm/\% void).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi stabilitas: cek rasio moderator-terhadap-bahan-bakar ($N_M/N_F$). Jika di bawah titik puncak $k_\infty$, reaktor bersifat *under-moderated* sehingga stabil secara inheren (Shultis &amp; Faw, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi stabilitas: cek rasio moderator-terhadap-bahan-bakar ($N_M/N_F$). Jika di bawah titik puncak $k_\infty$, reaktor bersifat <em>under-moderated</em> sehingga stabil secara inheren (Shultis &amp; Faw, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah PWR memiliki $\alpha_m = -30$ pcm/K. Jika suhu moderator naik $10$ K (dari $300^\circ$C ke $310^\circ$C), reaktivitas turun sebesar $-300$ pcm sehingga daya otomatis menyusut kembali. Sebaliknya, pada BWR, peningkatan fraksi void $10\%$ dengan $\alpha_v = -150$ pcm/\% void memberi umpan balik negatif $-1500$ pcm. Latihan: Jelaskan bagaimana operator BWR memanfaatkan perubahan laju pompa resirkulasi untuk mengontrol daya tanpa menggerakkan batang kendali.</p>
   <h4>Batas Cakupan</h4><p>Analisis ketidakstabilan termohidraulik terkopel (density wave oscillation) berada di ranah lanjut.</p>
   <h4>Keterkaitan</h4><p>menjadi pembeda utama pembeda keselamatan PWR/BWR (Bab 8–9) dengan RBMK (Bab 11).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semakin banyak air di antara batang bahan bakar selalu semakin aman; desain *over-moderated* justru membuat koefisien suhu moderator menjadi positif dan tak stabil.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semakin banyak air di antara batang bahan bakar selalu semakin aman; desain <em>over-moderated</em> justru membuat koefisien suhu moderator menjadi positif dan tak stabil.</p>
   </details>
   <details>
   <summary><h3>D. Peracunan Xenon-135 dan fenomena *xenon pit*</h3></summary>
@@ -418,7 +418,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu menghitung mengapa $^{135}\text{Xe}$ memuncak sekitar $8–11$ jam pasca-scram dan menghalangi penghidupan ulang reaktor.</p>
   <h4>Poin bahasan</h4><p>Rantai peluruhan $^{135}\text{I}$ ($T_{1/2} = 6{,}6$ jam) $\to$ $^{135}\text{Xe}$ ($T_{1/2} = 9{,}2$ jam) $\to$ $^{135}\text{Cs}$; saat operasi penuh $^{135}\text{Xe}$ musnah oleh pembakaran neutron (burnout); pasca-scram fluks nol sehingga $^{135}\text{I}$ terus memproduksi $^{135}\text{Xe}$ hingga memuncak (iodine/xenon pit) sebelum meluruh selama $\sim 48–72$ jam (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Penampang lintang $\sigma_{a,\text{Xe}} \approx 2{,}6 \times 10^6$ barn; reaktivitas negatif tunak tipikal $\approx -2500$ hingga $-3000$ pcm; puncak pasca-scram bisa mencapai $-5000$ pcm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur operasional: (1) pantau kadar xenon saat menurunkan daya; (2) bila terjadi scram, nyalakan ulang dalam jendela singkat atau tunggu melewati puncak *xenon pit* (Shultis &amp; Faw, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur operasional: (1) pantau kadar xenon saat menurunkan daya; (2) bila terjadi scram, nyalakan ulang dalam jendela singkat atau tunggu melewati puncak <em>xenon pit</em> (Shultis &amp; Faw, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada reaktor berfluks termal $\phi = 3 \times 10^{13}\text{ cm}^{-2}\text{s}^{-1}$, laju pemusnahan neutron $\sigma_a\phi = (2{,}6\times 10^{-18})(3\times 10^{13}) = 7{,}8 \times 10^{-5}\text{ s}^{-1}$, jauh lebih cepat dari konstanta peluruhan alami $\lambda_{\text{Xe}} = 2{,}1 \times 10^{-5}\text{ s}^{-1}$. Saat fluks jatuh ke $0$, pemusnahan ini berhenti mendadak sehingga xenon menumpuk tajam. Latihan: Tentukan rasio laju burnout terhadap laju peluruhan alami bila fluks naik ke $10^{14}\text{ cm}^{-2}\text{s}^{-1}$.</p>
   <h4>Batas Cakupan</h4><p>Osilasi xenon spasial aksial pada teras besar hanya dibahas secara ringkas.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas reaktivitas berlebih bahan bakar dengan operasi kontrol Bab 7.</p>
@@ -472,7 +472,7 @@
   <summary><h3>C. Pengendalian kimia shim (asam borat) pada PWR</h3></summary>
   <p><strong>Catatan:</strong> Menerangkan alasan PWR melarutkan asam borat ($\text{H}_3\text{BO}_3$) di dalam pendingin primer untuk mengendalikan reaktivitas jangka panjang tanpa mendistorsi profil fluks.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung perubahan reaktivitas akibat perubahan konsentrasi boron terlarut (ppm) menggunakan *boron worth*.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung perubahan reaktivitas akibat perubahan konsentrasi boron terlarut (ppm) menggunakan <em>boron worth</em>.</p>
   <h4>Poin bahasan</h4><p>Keunggulan kontrol kimia: penyerapan seragam di seluruh volume teras (profil daya tetap rata); mengimbangi burnup bahan bakar dan transien xenon selama siklus 18–24 bulan; keterbatasan: respon lambat (menit–jam) dan membatasi kadar maksimum agar koefisien suhu moderator tidak menjadi positif (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Konsentrasi boron $C_B$ (ppm massa); nilai boron worth tipikal $-8$ hingga $-12$ pcm/ppm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung: $\Delta\rho_B = \alpha_B \Delta C_B$. Pada awal siklus (BOC), $C_B$ tinggi ($\sim 1200–1500$ ppm); di akhir siklus (EOC), $C_B$ diturunkan mendekati $0$ ppm (Shultis &amp; Faw, 2016).</p>
@@ -499,7 +499,7 @@
   <p><strong>Catatan:</strong> Menerangkan syarat desain fail-safe yang wajib menjamin teras tetap subkritis meskipun satu batang kendali terkuat macet di luar teras.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung margin shutdown (SDM) dari data reaktivitas berlebih dan nilai total seluruh batang kendali dikurangi satu batang terkuat.</p>
-  <h4>Poin bahasan</h4><p>Definisi scram (penyisipan cepat seluruh batang kendali dalam $1–3$ detik oleh gravitasi di PWR atau hidrolik dari bawah di BWR); kriteria N-1 (*stuck rod criterion*); definisi Shutdown Margin (SDM) minimal sekitar $1000–2000$ pcm di bawah kritis (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Definisi scram (penyisipan cepat seluruh batang kendali dalam $1–3$ detik oleh gravitasi di PWR atau hidrolik dari bawah di BWR); kriteria N-1 (<em>stuck rod criterion</em>); definisi Shutdown Margin (SDM) minimal sekitar $1000–2000$ pcm di bawah kritis (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Waktu jatuh scram ($1–3$ s); Shutdown Margin (SDM, pcm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rumus SDM: $\text{SDM} = (W_{\text{total}} - W_{\text{maks}}) - \rho_{\text{berlebih}} - \Delta\rho_{\text{dingin}}$ (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Total nilai seluruh batang kendali $W_{\text{total}} = 9500$ pcm, batang terkuat $W_{\text{maks}} = 1200$ pcm, reaktivitas berlebih teras $\rho_{\text{berlebih}} = 5000$ pcm, dan efek pendinginan suhu $\Delta\rho_{\text{dingin}} = 1500$ pcm. Maka $\text{SDM} = (9500 - 1200) - 5000 - 1500 = 1800$ pcm (aman). Latihan: Tentukan apakah kriteria SDM minimum $1000$ pcm masih terpenuhi jika $W_{\text{maks}}$ naik menjadi $2200$ pcm.</p>
@@ -555,8 +555,8 @@
   <summary><h3>D. Profil daya teras dan strategi pengisian ulang bahan bakar</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan bagaimana PWR meratakan fluks daya secara radial dan aksial selama siklus operasi 18 bulan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan manfaat pola muat *low-leakage* dan penukaran lokasi bahan bakar (*fuel shuffling*).</p>
-  <h4>Poin bahasan</h4><p>Satu pertiga teras diganti tiap $12–18$ bulan; strategi *low-leakage* meletakkan rakitan lama (burnup tinggi) di tepi teras untuk memangkas kebocoran neutron dan mengurangi iradiasi dinding baja RPV; rakitan baru dengan burnable poison ditempatkan berselang-seling di dalam (Shultis &amp; Faw, 2016).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan manfaat pola muat <em>low-leakage</em> dan penukaran lokasi bahan bakar (<em>fuel shuffling</em>).</p>
+  <h4>Poin bahasan</h4><p>Satu pertiga teras diganti tiap $12–18$ bulan; strategi <em>low-leakage</em> meletakkan rakitan lama (burnup tinggi) di tepi teras untuk memangkas kebocoran neutron dan mengurangi iradiasi dinding baja RPV; rakitan baru dengan burnable poison ditempatkan berselang-seling di dalam (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Panjang siklus $12–18$ bulan; fraksi penggantian $1/3$; burnup buangan tipikal $45–55$ GWd/MTU.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah estimasi massa uranium teras: hitung $\text{MTU} = P_{\text{th}} \times t_{\text{siklus}} \times CF / (B_u \times f_{\text{ganti}})$, dengan $CF$ faktor kapasitas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor $3000$ MWt beroperasi dengan $CF = 0{,}92$ selama $540$ hari ($18$ bulan) menghasilkan energi $\approx 1490$ GWd. Jika $1/3$ teras diganti dan target burnup rata-rata $45$ GWd/MTU, massa uranium baru yang dimuat sekitar $1490 / 45 \approx 33{,}1$ ton uranium (total muatan teras $\sim 99$ ton U). Latihan: Hitung massa muatan ulang jika burnup ditingkatkan menjadi $55$ GWd/MTU.</p>
@@ -569,10 +569,10 @@
   <p><strong>Catatan:</strong> Membandingkan inovasi keselamatan pasif pada AP1000 dengan pendekatan redundansi aktif tinggi pada EPR.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan mekanisme pendinginan pasif gravitasi AP1000 dari sistem redundan empat-jalur aktif EPR.</p>
-  <h4>Poin bahasan</h4><p>AP1000 (Westinghouse): memanfaatkan gravitasi, konveksi alami, dan penguapan tangki air di atas pengungkung untuk menjaga pendinginan $\ge 72$ jam tanpa daya listrik AC; EPR (Framatome): $4$ jalur sistem keselamatan aktif independen dan *core catcher* penampung lelehan teras (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>AP1000 (Westinghouse): memanfaatkan gravitasi, konveksi alami, dan penguapan tangki air di atas pengungkung untuk menjaga pendinginan $\ge 72$ jam tanpa daya listrik AC; EPR (Framatome): $4$ jalur sistem keselamatan aktif independen dan <em>core catcher</em> penampung lelehan teras (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Target frekuensi kerusakan teras (CDF) Gen III+: $&lt; 10^{-6}$ per reaktor-tahun (10–100 kali lebih aman daripada Gen II).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: uji kedua desain terhadap skenario *station blackout* (hilangnya seluruh daya listrik AC) dan ketersediaan operator selama $72$ jam pertama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tangki penyimpanan air pengisian ulang dalam pengungkung (IRWST) pada AP1000 berisi sekitar $2000\text{ m}^3$ air berboron di elevasi tinggi sehingga tetap mengalir masuk membanjiri teras oleh gravitasi begitu tekanan primer diturunkan. Latihan: Sebutkan satu keuntungan dan satu tantangan rekayasa dari penggunaan *core catcher* pada EPR dibandingkan retensi dalam bejana (IVR) pada AP1000.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: uji kedua desain terhadap skenario <em>station blackout</em> (hilangnya seluruh daya listrik AC) dan ketersediaan operator selama $72$ jam pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tangki penyimpanan air pengisian ulang dalam pengungkung (IRWST) pada AP1000 berisi sekitar $2000\text{ m}^3$ air berboron di elevasi tinggi sehingga tetap mengalir masuk membanjiri teras oleh gravitasi begitu tekanan primer diturunkan. Latihan: Sebutkan satu keuntungan dan satu tantangan rekayasa dari penggunaan <em>core catcher</em> pada EPR dibandingkan retensi dalam bejana (IVR) pada AP1000.</p>
   <h4>Batas Cakupan</h4><p>Rincian analisis kecelakaan parah terpadu dikaji khusus pada Bab 15.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 8 sebelum beralih ke desain pembanding satu-siklus BWR di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap keselamatan pasif berarti tidak ada pompa atau katup sama sekali; desain pasif tetap memakai katup fail-safe satu kali pemicu untuk menginisiasi aliran gravitasi.</p>
@@ -587,7 +587,7 @@
   <p><strong>Catatan:</strong> Menjelaskan keuntungan penyederhanaan mekanis BWR (tanpa steam generator dan pressurizer) beserta konsekuensi radiologis turbin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan tekanan operasi ($7{,}2$ MPa), suhu jenuh ($288^\circ$C), dan komponen dalam bejana BWR terhadap PWR.</p>
-  <h4>Poin bahasan</h4><p>Air mendidih langsung di teras pada $7{,}2$ MPa menghasilkan uap jenuh ($\sim 13\%–14\%$ kualitas uap di puncak teras); pemisah uap (*steam separator*) dan pengering (*steam dryer*) di atas teras; efisiensi siklus termal sedikit lebih baik ($\sim 33\%–34\%$); ketiadaan pressurizer dan steam generator menurunkan biaya modal loop primer (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Air mendidih langsung di teras pada $7{,}2$ MPa menghasilkan uap jenuh ($\sim 13\%–14\%$ kualitas uap di puncak teras); pemisah uap (<em>steam separator</em>) dan pengering (<em>steam dryer</em>) di atas teras; efisiensi siklus termal sedikit lebih baik ($\sim 33\%–34\%$); ketiadaan pressurizer dan steam generator menurunkan biaya modal loop primer (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan operasi $7{,}2$ MPa; suhu jenuh $288^\circ$C; kualitas uap keluaran teras $x \approx 0{,}14$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung aliran uap: dari daya termal $P_{\text{th}}$ dan entalpi penguapan $h_{fg}(7{,}2\text{ MPa}) \approx 1480$ kJ/kg (plus subcooling masuk), estimasi laju massa uap kering $\dot{m}_v = P_{\text{th}} / (h_g - h_{\text{in}})$ (Shultis &amp; Faw, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: BWR berdaya $3000$ MWt dengan $h_g - h_{\text{in}} \approx 1560$ kJ/kg menghasilkan uap ke turbin sekitar $\dot{m}_v = 3{,}0\times 10^9 / 1{,}56\times 10^6 \approx 1923$ kg/s. Dengan kualitas $14\%$, laju aliran cairan-uap total melintasi teras mencapai $\sim 13.700$ kg/s. Latihan: Jelaskan mengapa ukuran bejana tekan BWR lebih besar (tinggi $\sim 22$ m) daripada PWR berdaya sama.</p>
@@ -613,7 +613,7 @@
   <p><strong>Catatan:</strong> Memperlihatkan fitur operasional unik BWR yang memungkinkan penyesuaian daya cepat hanya dengan mengubah kecepatan pompa resirkulasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan rantai sebab-akibat peningkatan laju aliran air terhadap fraksi void, moderasi, dan keluaran daya BWR.</p>
-  <h4>Poin bahasan</h4><p>Peningkatan kecepatan pompa resirkulasi $\to$ gelembung uap tersapu lebih cepat ke atas $\to$ fraksi void rata-rata turun $\to$ rapat massa moderator naik $\to$ reaktivitas naik sementara $\to$ daya meningkat hingga void kembali seimbang; kemampuan *load following* halus tanpa mengubah posisi batang kendali maupun asam borat (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Peningkatan kecepatan pompa resirkulasi $\to$ gelembung uap tersapu lebih cepat ke atas $\to$ fraksi void rata-rata turun $\to$ rapat massa moderator naik $\to$ reaktivitas naik sementara $\to$ daya meningkat hingga void kembali seimbang; kemampuan <em>load following</em> halus tanpa mengubah posisi batang kendali maupun asam borat (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang kendali aliran: umumnya mampu mengatur daya $65\%–100\%$ secara otomatis tanpa menyentuh batang kendali.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur penalaran umpan balik: $\dot{m} \uparrow \implies \alpha \downarrow \implies \rho_m \uparrow \implies k_{\text{eff}} &gt; 1 \implies P \uparrow \implies \alpha \uparrow$ hingga kondisi kritis baru tercapai.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Operator meningkatkan laju aliran inti dari $80\%$ ke $100\%$ untuk menaikkan daya listrik dari $850$ MWe ke $1000$ MWe saat beban puncak sore hari. Karena tidak ada asam borat di BWR, responsnya jauh lebih cepat dan tidak memproduksi limbah cair encer. Latihan: Jelaskan apa yang terjadi bila pompa resirkulasi tiba-tiba padam (recirculation pump trip) pada daya penuh.</p>
@@ -626,7 +626,7 @@
   <p><strong>Catatan:</strong> Menjelaskan konsep kolam peredam tekanan uap (suppression pool / torus) yang menjadi ciri khas keselamatan BWR.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung kapasitas serapan panas kolam suppression pool jika terjadi pelepasan uap akibat kebocoran pipa primer.</p>
-  <h4>Poin bahasan</h4><p>Bejana pengungkung BWR umumnya lebih kecil dari PWR karena dilengkapi kolam air dingin raksasa (*wetwell*) untuk mengembunkan uap yang terlepas saat LOCA sehingga lonjakan tekanan tetap rendah; evolusi desain Mark I (torus), Mark II, Mark III; catatan pelajaran sistem pendingin pasif dan ventilasi pengungkung pasca-Fukushima (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Bejana pengungkung BWR umumnya lebih kecil dari PWR karena dilengkapi kolam air dingin raksasa (<em>wetwell</em>) untuk mengembunkan uap yang terlepas saat LOCA sehingga lonjakan tekanan tetap rendah; evolusi desain Mark I (torus), Mark II, Mark III; catatan pelajaran sistem pendingin pasif dan ventilasi pengungkung pasca-Fukushima (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Volume air suppression pool tipikal $V_{\text{pool}} \approx 3500–4000\text{ m}^3$; kalor jenis air $4186$ J kg$^{-1}$ K$^{-1}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah estimasi kenaikan suhu kolam: $Q_{\text{serap}} = m_{\text{uap}} h_{fg} = m_{\text{pool}} c_p \Delta T_{\text{pool}}$ (Shultis &amp; Faw, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kolam berisi $3800\text{ m}^3$ air ($3{,}8\times 10^6$ kg) pada $30^\circ$C menyerap uap $100$ ton ($10^5$ kg) dengan entalpi pengembunan $2200$ kJ/kg ($Q = 2{,}2\times 10^{11}$ J). Kenaikan suhu kolam $\Delta T = \frac{2{,}2\times 10^{11}}{(3{,}8\times 10^6)(4186)} \approx 13{,}8$ K (menjadi $43{,}8^\circ$C). Latihan: Hitung massa uap maksimum yang dapat diembunkan jika batas kenaikan suhu kolam adalah $50$ K.</p>
@@ -657,9 +657,9 @@
   <p><strong>Catatan:</strong> Menjelaskan keuntungan teknis memisahkan moderator air berat dingin bertekanan rendah dari pendingin air berat panas bertekanan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan tekanan dan suhu antara sistem moderator calandria dengan saluran pendingin tabung tekan pada CANDU.</p>
-  <h4>Poin bahasan</h4><p>Tangki silinder horizontal *calandria* berisi $\text{D}_2\text{O}$ dingin ($\sim 70^\circ$C, tekanan atmosfer); ratusan tabung tekan (*pressure tubes*) bertekanan $\sim 10$ MPa menembus calandria berisi pendingin $\text{D}_2\text{O}$ ($267^\circ\text{C} \to 310^\circ$C) dan bundel bahan bakar; ketiadaan bejana tekan baja raksasa tunggal (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Tangki silinder horizontal <em>calandria</em> berisi $\text{D}_2\text{O}$ dingin ($\sim 70^\circ$C, tekanan atmosfer); ratusan tabung tekan (<em>pressure tubes</em>) bertekanan $\sim 10$ MPa menembus calandria berisi pendingin $\text{D}_2\text{O}$ ($267^\circ\text{C} \to 310^\circ$C) dan bundel bahan bakar; ketiadaan bejana tekan baja raksasa tunggal (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan moderator $\sim 0{,}1$ MPa; tekanan saluran pendingin $\sim 10$ MPa; jumlah saluran tipikal CANDU-6: $380$ saluran.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan arsitektur: identifikasi beban mekanik (tabung kecil berdiameter $\sim 10$ cm jauh lebih mudah dibuat dibanding bejana RPV berdinding baja tebal $>20$ cm) (Shultis &amp; Faw, 2016).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan arsitektur: identifikasi beban mekanik (tabung kecil berdiameter $\sim 10$ cm jauh lebih mudah dibuat dibanding bejana RPV berdinding baja tebal $&gt;20$ cm) (Shultis &amp; Faw, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tabung tekan zirkonium-niobium ($\text{Zr}-2{,}5\%\text{Nb}$) berdiameter dalam $10{,}3$ cm dan tebal dinding $4{,}2$ mm mampu menahan tekanan $10$ MPa sesuai rumus tegangan hoop $\sigma = Pr/t \approx \frac{10(51{,}5)}{4{,}2} \approx 123$ MPa. Latihan: Hitung tebal dinding minimum jika tegangan izin material dibatasi $150$ MPa pada tekanan yang sama.</p>
   <h4>Batas Cakupan</h4><p>Aspek manufaktur pengelasan tabung zirkonium-niobium berada di ranah Teknik Mesin/Material.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan sifat neutronik unggul air berat dari Subbab 3.B ke dalam desain pembangkit nyata.</p>
@@ -670,7 +670,7 @@
   <p><strong>Catatan:</strong> Menjelaskan bagaimana CANDU mampu mengganti bahan bakar setiap hari pada daya penuh $100\%$ tanpa mematikan reaktor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung rata-rata jumlah bundel uranium alam yang diganti per hari dan menjelaskan mengapa CANDU mampu beroperasi dengan reaktivitas berlebih sangat kecil.</p>
-  <h4>Poin bahasan</h4><p>Bundel pendek ($50$ cm) terdiri atas $37$ elemen $\text{UO}_2$ alam ($0{,}72\%$ $^{235}\text{U}$); dua mesin pengisi (*fueling machine*) mengapit ujung saluran berlawanan pada tekanan kerja penuh; keuntungan besar: faktor kapasitas amat tinggi dan cadangan reaktivitas berlebih sangat kecil (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Bundel pendek ($50$ cm) terdiri atas $37$ elemen $\text{UO}_2$ alam ($0{,}72\%$ $^{235}\text{U}$); dua mesin pengisi (<em>fueling machine</em>) mengapit ujung saluran berlawanan pada tekanan kerja penuh; keuntungan besar: faktor kapasitas amat tinggi dan cadangan reaktivitas berlebih sangat kecil (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Massa uranium per bundel $\sim 19$ kg U; burnup buangan uranium alam tipikal $\sim 7{,}5$ GWd/MTU.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung penggantian harian: bagi daya termal $P_{\text{th}}$ (GWt) dengan burnup buangan ($7{,}5$ GWd/MTU) untuk memperoleh massa uranium harian, lalu bagi dengan massa uranium per bundel (Shultis &amp; Faw, 2016).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: CANDU-6 berdaya $2{,}06$ GWt ($700$ MWe) dengan burnup $7{,}5$ GWd/MTU membutuhkan $\dot{m} = 2{,}06 / 7{,}5 \approx 0{,}275$ ton U/hari ($275$ kg/hari). Karena tiap bundel memuat $\sim 19$ kg U, maka sekitar $14–15$ bundel diganti setiap hari pada operasi penuh. Latihan: Hitung jumlah bundel harian untuk unit CANDU berdaya $2{,}65$ GWt dengan burnup $8{,}0$ GWd/MTU.</p>
@@ -683,10 +683,10 @@
   <p><strong>Catatan:</strong> Menguraikan mengapa seluruh batang kendali dan injeksi racun CANDU dapat bekerja di dalam calandria bertekanan atmosfer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan dua sistem shutdown independen pada CANDU (SDS1 dan SDS2) beserta keunggulannya.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan moderator dingin bertekanan rendah memudahkan penyisipan perangkat kendali tanpa segel tekanan tinggi; SDS1: batang penyerap kadmium yang jatuh oleh gravitasi ke calandria; SDS2: injeksi cepat larutan gadolinium nitrat bertekanan helium langsung ke moderator; kendali daya halus dengan kompartemen air ringan cair (*liquid zone controllers*) (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Pemisahan moderator dingin bertekanan rendah memudahkan penyisipan perangkat kendali tanpa segel tekanan tinggi; SDS1: batang penyerap kadmium yang jatuh oleh gravitasi ke calandria; SDS2: injeksi cepat larutan gadolinium nitrat bertekanan helium langsung ke moderator; kendali daya halus dengan kompartemen air ringan cair (<em>liquid zone controllers</em>) (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Dua sistem pemadaman cepat independen: SDS1 (Cd drop) dan SDS2 (injeksi $\text{Gd(NO}_3)_3$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi keselamatan: pastikan masing-masing sistem SDS1 maupun SDS2 secara mandiri mampu memadamkan teras ke kondisi subkritis penuh dalam waktu $&lt; 2$ detik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Keberadaan SDS2 (injeksi gadolinium cair) memberi diversitas mekanisme total: apabila seluruh mekanisme mekanis SDS1 gagal akibat gempa hebat, injeksi fluida pasif bertekanan helium tetap dapat menghentikan reaksi berantai. Latihan: Jelaskan mengapa desain *liquid zone controller* memakai air ringan ($\text{H}_2\text{O}$) sebagai absorber di dalam moderator air berat ($\text{D}_2\text{O}$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Keberadaan SDS2 (injeksi gadolinium cair) memberi diversitas mekanisme total: apabila seluruh mekanisme mekanis SDS1 gagal akibat gempa hebat, injeksi fluida pasif bertekanan helium tetap dapat menghentikan reaksi berantai. Latihan: Jelaskan mengapa desain <em>liquid zone controller</em> memakai air ringan ($\text{H}_2\text{O}$) sebagai absorber di dalam moderator air berat ($\text{D}_2\text{O}$).</p>
   <h4>Batas Cakupan</h4><p>Rincian jaringan pipa solenoid SDS2 tidak dirinci secara mekanis.</p>
   <h4>Keterkaitan</h4><p>Melengkapi prinsip pertahanan berlapis dan sistem scram dari Subbab 7.E.</p>
   <h4>Kesalahan umum</h4><p>Mengira reaktor CANDU tidak memiliki sistem kendali cepat karena memakai moderator air berat bervolume besar.</p>
@@ -696,7 +696,7 @@
   <p><strong>Catatan:</strong> Membahas secara objektif mengapa hilangnya pendingin di dalam saluran tekan CANDU memberi sedikit efek reaktivitas positif dan bagaimana desain mengatasinya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan fisis koefisien void positif CANDU serta faktor peredam yang membuatnya jauh lebih mudah ditangani dibandingkan RBMK.</p>
-  <h4>Poin bahasan</h4><p>Karena moderator utama berada di calandria (terpisah dari pendingin di dalam saluran), pendidihan pendingin tidak menghentikan moderasi tetapi sedikit mengurangi serapan parasit di dalam saluran sehingga $\alpha_v &gt; 0$ (tipikal $+10$ hingga $+15$ pcm/\% void); mitigasi: pemisahan dua loop hidrolik terpisah (*figure-of-eight*), waktu hidup neutron lebih panjang ($\sim 1$ ms berkat $\text{D}_2\text{O}$), dan dua sistem shutdown cepat SDS1/SDS2 (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Karena moderator utama berada di calandria (terpisah dari pendingin di dalam saluran), pendidihan pendingin tidak menghentikan moderasi tetapi sedikit mengurangi serapan parasit di dalam saluran sehingga $\alpha_v &gt; 0$ (tipikal $+10$ hingga $+15$ pcm/\% void); mitigasi: pemisahan dua loop hidrolik terpisah (<em>figure-of-eight</em>), waktu hidup neutron lebih panjang ($\sim 1$ ms berkat $\text{D}_2\text{O}$), dan dua sistem shutdown cepat SDS1/SDS2 (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Waktu hidup neutron segera $\text{D}_2\text{O}$: $l_p \sim 10^{-3}$ s ($10$ kali lebih lambat daripada PWR).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah bandingkan keselamatan transien: evaluasi konstanta waktu lonjakan daya saat terjadi void lokal dengan mempertimbangkan $l_p$ panjang dan respons cepat SDS1/SDS2.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika separuh saluran pendingin kehilangan air secara cepat, dua loop terpisah pada CANDU membatasi separuh teras yang terpengaruh, sementara sistem SDS1/SDS2 menyuntikkan ribuan pcm reaktivitas negatif dalam waktu kurang dari $2$ detik: jauh lebih cepat dibandingkan konstanta waktu pemanasan parah. Latihan: Sebutkan dua perbedaan kritis antara koefisien void CANDU dan koefisien void RBMK (Bab 11).</p>
@@ -709,7 +709,7 @@
   <p><strong>Catatan:</strong> Mengkaji keunggulan neutronik CANDU dalam membakar bahan bakar alternatif (DU, thorium, bahan bakar bekas PWR) serta tantangan tritium.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep siklus DUPIC (daur ulang langsung bahan bakar bekas PWR ke CANDU) dan alasan terbentuknya tritium di $\text{D}_2\text{O}$.</p>
-  <h4>Poin bahasan</h4><p>Ekonomi neutron $\text{D}_2\text{O}$ memungkinkan pemanfaatan bahan bakar bekas PWR yang masih menyimpan $\sim 1{,}5\%$ isotop fisil ($^{235}\text{U} + ^{239}\text{Pu}$) tanpa reprocessing kimia penuh (siklus DUPIC); pembentukan tritium $^{2}\text{H}(n,\gamma)^{3}\text{H}$ membutuhkan fasilitas penyingkiran tritium (*Tritium Removal Facility*) (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Ekonomi neutron $\text{D}_2\text{O}$ memungkinkan pemanfaatan bahan bakar bekas PWR yang masih menyimpan $\sim 1{,}5\%$ isotop fisil ($^{235}\text{U} + ^{239}\text{Pu}$) tanpa reprocessing kimia penuh (siklus DUPIC); pembentukan tritium $^{2}\text{H}(n,\gamma)^{3}\text{H}$ membutuhkan fasilitas penyingkiran tritium (<em>Tritium Removal Facility</em>) (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Kandungan fisil bahan bakar bekas PWR $\sim 1{,}4\%–1{,}6\%$; waktu paruh $^{3}\text{H}$: $12{,}32$ tahun.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung penghematan: bandingkan konsumsi uranium alam baru pada siklus terbuka PWR vs pemanfaatan lanjutan sisa fisil PWR di CANDU.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu ton bahan bakar bekas PWR yang diturunkan burnupnya di reaktor air ringan masih memiliki energi potensial cukup untuk menghasilkan tambahan $\sim 15$ GWd/MTU bila difabrikasi ulang menjadi bundel CANDU. Latihan: Jelaskan mengapa produksi tritium di CANDU jauh lebih tinggi dibandingkan di PWR biasa.</p>
@@ -721,7 +721,7 @@
 
 <details>
 <summary><h2>Bab 11: Reaktor Kanal Berpendingin Air dan Moderator Grafit (RBMK)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkaji secara objektif fisika teras reaktor RBMK (*Reaktor Bolshoy Moshchnosti Kanalny*), menjelaskan penyebab teknis ketidakstabilannya pada daya rendah, serta reformasi desain yang diterapkan pasca-1986.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji secara objektif fisika teras reaktor RBMK (<em>Reaktor Bolshoy Moshchnosti Kanalny</em>), menjelaskan penyebab teknis ketidakstabilannya pada daya rendah, serta reformasi desain yang diterapkan pasca-1986.</p>
   <details>
   <summary><h3>A. Tata letak blok grafit besar dan saluran tekan vertikal</h3></summary>
   <p><strong>Catatan:</strong> Memahami alasan rekayasa awal pemilihan teras grafit besar dengan lebih dari 1600 saluran bahan bakar vertikal.</p>
@@ -740,7 +740,7 @@
   <p><strong>Catatan:</strong> Menerangkan secara jernih mengapa penguapan air pendingin di dalam saluran RBMK langsung memicu lonjakan reaktivitas positif tajam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung efek hilangnya air terhadap neraca enam faktor ($f$ naik drastis sementara $p$ tetap tinggi karena grafit).</p>
-  <h4>Poin bahasan</h4><p>Pada RBMK, $90\%$ moderasi berasal dari grafit padat; air ringan di dalam saluran terutama berperan sebagai pendingin dan *penyerap* neutron parasit. Saat air berubah menjadi uap (void), serapan parasit lenyap ($f$ melonjak tajam) sementara moderasi grafit tetap utuh ($p$ nyaris tak turun) $\implies$ koefisien void positif sangat besar (awal desain mencapai $+4{,}7\,\$$ saat seluruh air hilang!) (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Pada RBMK, $90\%$ moderasi berasal dari grafit padat; air ringan di dalam saluran terutama berperan sebagai pendingin dan <em>penyerap</em> neutron parasit. Saat air berubah menjadi uap (void), serapan parasit lenyap ($f$ melonjak tajam) sementara moderasi grafit tetap utuh ($p$ nyaris tak turun) $\implies$ koefisien void positif sangat besar (awal desain mencapai $+4{,}7\,\$$ saat seluruh air hilang!) (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien void awal desain RBMK: $\alpha_v \approx +20$ hingga $+30$ pcm/\% void (diperbaiki pasca-1986 menjadi $&lt; 1\,\$$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah bandingkan: periksa kontribusi perubahan faktor $f$ vs $p$ saat kerapatan air turun $50\%$ pada RBMK dibandingkan pada PWR.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah saluran RBMK mengalami pendidihan cepat dari $0\%$ ke $50\%$ void saat koefisien void bernilai $+25$ pcm/\% void, reaktivitas lokal melonjak $+1250$ pcm (hampir $+2\,\$$ untuk bahan bakar terbakar rendah!). Kondisi ini mendorong teras menuju lonjakan prompt-critical bila tak tertahan. Latihan: Jelaskan mengapa kenaikan pengayaan uranium pada RBMK pasca-1986 berhasil menurunkan koefisien void positif.</p>
@@ -750,13 +750,13 @@
   </details>
   <details>
   <summary><h3>C. Cacat desain ujung grafit (displacer) pada batang kendali awal</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan fenomena *positive scram effect* ketika ujung batang kendali berbahan grafit justru menambah reaktivitas saat pertama kali dimasukkan.</p>
+  <p><strong>Catatan:</strong> Menjelaskan fenomena <em>positive scram effect</em> ketika ujung batang kendali berbahan grafit justru menambah reaktivitas saat pertama kali dimasukkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggambar sketsa urutan penggantian kolom air oleh ujung grafit saat batang kendali ditarik penuh lalu ditekan masuk.</p>
-  <h4>Poin bahasan</h4><p>Pada desain awal RBMK, bagian bawah batang kendali memiliki perpanjangan grafit (*displacer*) sepanjang $4{,}5$ m untuk mencegah air mengisi lubang saluran saat batang ditarik penuh; akibatnya, saat batang ditarik penuh, bagian terbawah $1{,}25$ m tetap terisi air; detik pertama tombol scram ditekan, grafit turun mengusir air penyerap itu dan justru menyisipkan reaktivitas **positif** sesaat di dasar teras (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Pada desain awal RBMK, bagian bawah batang kendali memiliki perpanjangan grafit (<em>displacer</em>) sepanjang $4{,}5$ m untuk mencegah air mengisi lubang saluran saat batang ditarik penuh; akibatnya, saat batang ditarik penuh, bagian terbawah $1{,}25$ m tetap terisi air; detik pertama tombol scram ditekan, grafit turun mengusir air penyerap itu dan justru menyisipkan reaktivitas <strong>positif</strong> sesaat di dasar teras (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Kecepatan jatuh batang kendali awal RBMK: $\sim 18–20$ detik (sangat lambat dibanding PWR $1–2$ detik!).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur sebab-akibat *positive scram*: batang ditarik penuh $\to$ kolom air $1{,}25$ m di dasar $\to$ scram ditekan $\to$ grafit mengusir air $\to$ lonjakan daya lokal di bawah teras.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bandingkan waktu penyisipan penuh batang kendali awal RBMK ($\sim 18$ s) dengan PWR ($\sim 2$ s). Pada transien daya yang berlipat setiap $<1$ detik, keterlambatan $18$ detik membuat sistem proteksi terlambat meredam lonjakan. Latihan: Jelaskan dua perubahan mekanis pada batang kendali RBMK pasca-1986 yang menghilangkan efek *positive scram*.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur sebab-akibat <em>positive scram</em>: batang ditarik penuh $\to$ kolom air $1{,}25$ m di dasar $\to$ scram ditekan $\to$ grafit mengusir air $\to$ lonjakan daya lokal di bawah teras.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bandingkan waktu penyisipan penuh batang kendali awal RBMK ($\sim 18$ s) dengan PWR ($\sim 2$ s). Pada transien daya yang berlipat setiap $&lt;1$ detik, keterlambatan $18$ detik membuat sistem proteksi terlambat meredam lonjakan. Latihan: Jelaskan dua perubahan mekanis pada batang kendali RBMK pasca-1986 yang menghilangkan efek <em>positive scram</em>.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau aspek desain mekanis batang kendali dan dinamika neutroniknya.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan kecepatan scram Subbab 7.E dengan cacat desain nyata.</p>
   <h4>Kesalahan umum</h4><p>Menganggap penambahan grafit di ujung batang kendali selalu menghemat neutron tanpa risiko keselamatan pada kondisi transient tertentu.</p>
@@ -765,7 +765,7 @@
   <summary><h3>D. Ketidakstabilan daya rendah dan cadangan reaktivitas operasional (ORM)</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan mengapa operasi RBMK pada daya di bawah $20\%$ menjadi sangat rentan terhadap osilasi xenon dan lonjakan daya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi *Operating Reactivity Margin* (ORM) dan bahaya menarik terlalu banyak batang kendali untuk melawan racun xenon.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi <em>Operating Reactivity Margin</em> (ORM) dan bahaya menarik terlalu banyak batang kendali untuk melawan racun xenon.</p>
   <h4>Poin bahasan</h4><p>Pada daya rendah, koefisien void positif menjadi paling besar sementara koefisien Doppler melemah; penumpukan $^{135}\text{Xe}$ mendorong operator menarik hampir seluruh batang kendali keluar teras (melanggar batas minimum ORM $\ge 30$ batang efektif); begitu batang ditarik melewati ambang, tidak tersisa lagi reaktivitas negatif cepat untuk menahan transien (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Batas minimum ORM RBMK-1000: minimal $30$ batang kendali efektif (diubah menjadi lebih ketat pasca-1986).</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist stabilitas operasi: (1) pastikan daya di atas batas stabilitas minimum; (2) periksa ORM selalu di atas batas teknis; (3) pastikan margin pendidihan saluran masuk aman.</p>
@@ -779,10 +779,10 @@
   <p><strong>Catatan:</strong> Merangkum perbaikan rekayasa utama yang membuat unit RBMK yang masih beroperasi dapat dijalankan dengan margin keselamatan jauh lebih baik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merinci empat perbaikan fisik utama RBMK pasca-1986 beserta dampak masing-masing pada koefisien void dan waktu scram.</p>
-  <h4>Poin bahasan</h4><p>Empat perbaikan utama: (1) penambahan absorber tetap ($80$ batang) dan penaikan pengayaan bahan bakar dari $2{,}0\%$ ke $2{,}4\%$–$2{,}8\%$ (menekan $\alpha_v$ turun drastis); (2) pemangkasan waktu scram dari $18$ s menjadi $12$ s plus sistem *fast scram* $2{,}5$ s; (3) eliminasi kolom air di bawah ujung grafit (memperpanjang batang absorber); (4) pembatasan ketat ORM dan larangan operasi stabil di bawah $700$ MWt (Lamarsh &amp; Baratta, 2018).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pengayaan baru: $2{,}4\%–2{,}8\%$ $^{235}\text{U}$; waktu *fast scram*: $2{,}5$ s; batas minimum ORM dinaikkan ke $43–45$ batang.</p>
+  <h4>Poin bahasan</h4><p>Empat perbaikan utama: (1) penambahan absorber tetap ($80$ batang) dan penaikan pengayaan bahan bakar dari $2{,}0\%$ ke $2{,}4\%$–$2{,}8\%$ (menekan $\alpha_v$ turun drastis); (2) pemangkasan waktu scram dari $18$ s menjadi $12$ s plus sistem <em>fast scram</em> $2{,}5$ s; (3) eliminasi kolom air di bawah ujung grafit (memperpanjang batang absorber); (4) pembatasan ketat ORM dan larangan operasi stabil di bawah $700$ MWt (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengayaan baru: $2{,}4\%–2{,}8\%$ $^{235}\text{U}$; waktu <em>fast scram</em>: $2{,}5$ s; batas minimum ORM dinaikkan ke $43–45$ batang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi modifikasi: petakan setiap kelemahan (Subbab 11.B–11.D) ke modifikasi yang secara langsung menutup akar fisiknya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan menaikkan pengayaan bahan bakar ke $2{,}8\%$ dan menambah $80$ absorber tetap, fraksi neutron yang terserap oleh air pendingin relatif terhadap bahan bakar turun tajam, sehingga kehilangan air tidak lagi memicu lonjakan reaktivitas besar. Latihan: Pilih modifikasi mana yang paling efektif mengatasi *positive scram* dan jelaskan alasannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan menaikkan pengayaan bahan bakar ke $2{,}8\%$ dan menambah $80$ absorber tetap, fraksi neutron yang terserap oleh air pendingin relatif terhadap bahan bakar turun tajam, sehingga kehilangan air tidak lagi memicu lonjakan reaktivitas besar. Latihan: Pilih modifikasi mana yang paling efektif mengatasi <em>positive scram</em> dan jelaskan alasannya.</p>
   <h4>Batas Cakupan</h4><p>Status penutupan/jadwal decommissioning unit RBMK modern diringkas pada Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11 sebelum beralih ke desain pendingin gas dan logam cair di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menyangka perbaikan RBMK pasca-1986 hanya berupa prosedur administratif; faktanya perbaikan meliputi modifikasi fisik teras, pengayaan, dan sistem scram.</p>
@@ -794,7 +794,7 @@
 <p><strong>Catatan:</strong> Bab ini memperluas wawasan melampaui reaktor berpendingin air dengan memperkenalkan reaktor suhu tinggi berpendingin helium (HTGR) dan reaktor cepat berpendingin natrium cair (SFR).</p>
   <details>
   <summary><h3>A. Reaktor suhu tinggi berpendingin gas (HTGR) dan bahan bakar TRISO</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana partikel bahan bakar mikro TRISO berlapis keramik tahan suhu hingga $>1600^\circ$C tanpa meleleh.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana partikel bahan bakar mikro TRISO berlapis keramik tahan suhu hingga $&gt;1600^\circ$C tanpa meleleh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menguraikan fungsi keempat lapisan penyalut partikel TRISO dan keunggulan helium sebagai pendingin inert.</p>
   <h4>Poin bahasan</h4><p>Partikel TRISO (diameter $\sim 1$ mm): kernel bahan bakar $\text{UCO/UO}_2$, buffer karbon berpori, lapisan PyC dalam, lapisan penghalang SiC keras, dan PyC luar; pendingin helium (inert kimiawi, $\sigma_a \approx 0$, tidak berubah fasa); suhu keluaran $750^\circ–950^\circ$C cocok untuk kogenerasi hidrogen dan panas industri (Shultis &amp; Faw, 2016).</p>
@@ -809,11 +809,11 @@
   <summary><h3>B. Reaktor tipe *pebble bed* vs *prismatic block*</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan dua konfigurasi geometri teras HTGR dalam hal pengisian bahan bakar dan manajemen aliran pendingin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan keunggulan pengisian kontinu *pebble bed* dari keseragaman distribusi aliran *prismatic block*.</p>
-  <h4>Poin bahasan</h4><p>*Pebble Bed* (PMR/HTR-PM): ratusan ribu bola grafit berdiameter $6$ cm berisi ribuan TRISO yang bersirkulasi kontinu dari atas ke bawah; *Prismatic Block*: balok grafit heksagonal stasioner dengan kanal bahan bakar dan kanal gas terpisah (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan keunggulan pengisian kontinu <em>pebble bed</em> dari keseragaman distribusi aliran <em>prismatic block</em>.</p>
+  <h4>Poin bahasan</h4><p><em>Pebble Bed</em> (PMR/HTR-PM): ratusan ribu bola grafit berdiameter $6$ cm berisi ribuan TRISO yang bersirkulasi kontinu dari atas ke bawah; <em>Prismatic Block</em>: balok grafit heksagonal stasioner dengan kanal bahan bakar dan kanal gas terpisah (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Diameter bola pebble: $6$ cm; kapasitas satu pebble: $\sim 10.000–15.000$ partikel TRISO.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: uji kemudahan pengisian daring (*pebble bed* unggul), kendali prediksi hot-spot (*prismatic* unggul), dan potensi gesekan debu grafit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah reaktor *pebble bed* $250$ MWt memuat sekitar $420.000$ bola grafit di dalam bejana vertikal tinggi. Setiap hari beberapa ribu bola dikeluarkan dari bawah, diperiksa burnupnya, lalu dimasukkan kembali atau diganti bola baru tanpa memadamkan reaktor. Latihan: Sebutkan satu tantangan mekanis khusus dari sirkulasi bola grafit pada suhu tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: uji kemudahan pengisian daring (<em>pebble bed</em> unggul), kendali prediksi hot-spot (<em>prismatic</em> unggul), dan potensi gesekan debu grafit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah reaktor <em>pebble bed</em> $250$ MWt memuat sekitar $420.000$ bola grafit di dalam bejana vertikal tinggi. Setiap hari beberapa ribu bola dikeluarkan dari bawah, diperiksa burnupnya, lalu dimasukkan kembali atau diganti bola baru tanpa memadamkan reaktor. Latihan: Sebutkan satu tantangan mekanis khusus dari sirkulasi bola grafit pada suhu tinggi.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain turbin gas helium secara mekanis.</p>
   <h4>Keterkaitan</h4><p>Melengkapi studi kasus HTGR Subbab 12.A.</p>
   <h4>Kesalahan umum</h4><p>Menganggap bola pebble bed seluruhnya terbuat dari uranium padat; lebih dari 95% volumenya adalah grafit pelindung dan moderator.</p>
@@ -823,10 +823,10 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa meniadakan moderator memungkinkan pemanfaatan lebih dari $99\%$ energi uranium alam melalui reaksi pembiakan (breeding).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung rasio pembiakan (conversion/breeding ratio) dan menjelaskan mengapa $\eta$ untuk $^{239}\text{Pu}$ melampaui $2{,}5$ pada energi neutron cepat.</p>
-  <h4>Poin bahasan</h4><p>Pada energi cepat ($\sim 0{,}1–1$ MeV), faktor reproduksi $\eta$ untuk $^{239}\text{Pu}$ naik drastis ke $\sim 2{,}4–2{,}7$ (jauh di atas $2{,}0$ yang dibutuhkan agar satu neutron meneruskan reaksi dan $>1$ neutron mengubah $^{238}\text{U}$ menjadi $^{239}\text{Pu}$ baru); tanpa moderator; membutuhkan pengayaan fisil tinggi ($15\%–20\%$) karena $\sigma_f$ cepat jauh lebih kecil dari termal (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Pada energi cepat ($\sim 0{,}1–1$ MeV), faktor reproduksi $\eta$ untuk $^{239}\text{Pu}$ naik drastis ke $\sim 2{,}4–2{,}7$ (jauh di atas $2{,}0$ yang dibutuhkan agar satu neutron meneruskan reaksi dan $&gt;1$ neutron mengubah $^{238}\text{U}$ menjadi $^{239}\text{Pu}$ baru); tanpa moderator; membutuhkan pengayaan fisil tinggi ($15\%–20\%$) karena $\sigma_f$ cepat jauh lebih kecil dari termal (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor reproduksi cepat $^{239}\text{Pu}$: $\eta \approx 2{,}5$; rasio pembiakan $BR = \frac{\text{laju produksi fisil}}{\text{laju konsumsi fisil}} &gt; 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah cek pembiakan: syarat minimum pembiakan adalah $\eta &gt; 2 + L_{\text{bocor}} + A_{\text{parasit}}$ (sekitar $\eta &gt; 2{,}2$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor cepat menghasilkan $1{,}2$ atom $^{239}\text{Pu}$ baru di selimut fertil $^{238}\text{U}$ untuk setiap $1{,}0$ atom fisil yang dikonsumsi di teras inti, sehingga $BR = 1{,}2$. Dengan daur ulang tertutup, pemanfaatan sumber daya uranium alam melompat dari $<1\%$ menjadi $>60\%$. Latihan: Mengapa $^{235}\text{U}$ kurang ideal dibandingkan $^{239}\text{Pu}$ untuk reaktor pembiak cepat?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor cepat menghasilkan $1{,}2$ atom $^{239}\text{Pu}$ baru di selimut fertil $^{238}\text{U}$ untuk setiap $1{,}0$ atom fisil yang dikonsumsi di teras inti, sehingga $BR = 1{,}2$. Dengan daur ulang tertutup, pemanfaatan sumber daya uranium alam melompat dari $&lt;1\%$ menjadi $&gt;60\%$. Latihan: Mengapa $^{235}\text{U}$ kurang ideal dibandingkan $^{239}\text{Pu}$ untuk reaktor pembiak cepat?</p>
   <h4>Batas Cakupan</h4><p>Pemrosesan ulang kimia pirometalurgi bahan bakar cepat dibahas di Buku 19.</p>
   <h4>Keterkaitan</h4><p>Mengontraskan spektrum cepat terhadap seluruh reaktor termal Bab 8–11.</p>
   <h4>Kesalahan umum</h4><p>Mengira reaktor cepat berjalan jauh lebih 'berbahaya dan cepat meledak'; waktu hidup neutron segera memang pendek, namun laju kendali operasi normal tetap dikendalikan oleh neutron kasip.</p>
@@ -836,10 +836,10 @@
   <p><strong>Catatan:</strong> Mengkaji sifat luar biasa natrium cair dalam memindahkan panas berdensitas tinggi pada tekanan atmosfer serta kewaspadaan reaksi air-natrium.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa SFR beroperasi pada tekanan mendekati atmosfer dan mengapa ia wajib memiliki tiga sirkuit (loop primer-sekunder-uap).</p>
-  <h4>Poin bahasan</h4><p>Sifat natrium: titik didih amat tinggi ($883^\circ$C pada $1$ atm!), konduktivitas termal $\sim 100$ kali air, kapasitas moderasi sangat rendah ($A=23$); risiko kimia: bereaksi eksotermik hebat dengan air dan terbakar di udara; solusi: loop natrium antara (*intermediate sodium loop*) yang memisahkan natrium primer radioaktif ($^{24}\text{Na}$, $T_{1/2}=15$ jam) dari uap air turbin (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Sifat natrium: titik didih amat tinggi ($883^\circ$C pada $1$ atm!), konduktivitas termal $\sim 100$ kali air, kapasitas moderasi sangat rendah ($A=23$); risiko kimia: bereaksi eksotermik hebat dengan air dan terbakar di udara; solusi: loop natrium antara (<em>intermediate sodium loop</em>) yang memisahkan natrium primer radioaktif ($^{24}\text{Na}$, $T_{1/2}=15$ jam) dari uap air turbin (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Titik leleh Na: $98^\circ$C; titik didih Na: $883^\circ$C; waktu paruh $^{24}\text{Na}$: $15$ jam.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah bandingkan keselamatan tekanan: karena beroperasi pada $\sim 550^\circ$C dan tekanan atmosfer ($0{,}1$ MPa), margin ke titik didih mencapai $>330$ K tanpa risiko semburan uap flash-boiling seperti LOCA PWR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dibandingkan PWR yang membutuhkan bejana tekan tebal bertekanan $15{,}5$ MPa untuk mencegah air mendidih pada $325^\circ$C, SFR tipe kolam (*pool-type*) menampung seluruh teras dan penukar panas primer di dalam tangki natrium cair bertekanan atmosfer pada suhu $550^\circ$C. Latihan: Mengapa sistem pemanas jejak listrik (*trace heating*) diperlukan di pipa natrium SFR saat reaktor padam lama?</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah bandingkan keselamatan tekanan: karena beroperasi pada $\sim 550^\circ$C dan tekanan atmosfer ($0{,}1$ MPa), margin ke titik didih mencapai $&gt;330$ K tanpa risiko semburan uap flash-boiling seperti LOCA PWR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dibandingkan PWR yang membutuhkan bejana tekan tebal bertekanan $15{,}5$ MPa untuk mencegah air mendidih pada $325^\circ$C, SFR tipe kolam (<em>pool-type</em>) menampung seluruh teras dan penukar panas primer di dalam tangki natrium cair bertekanan atmosfer pada suhu $550^\circ$C. Latihan: Mengapa sistem pemanas jejak listrik (<em>trace heating</em>) diperlukan di pipa natrium SFR saat reaktor padam lama?</p>
   <h4>Batas Cakupan</h4><p>Desain pompa elektromagnetik natrium dibahas pada bidang Teknik Kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi spektrum fluida pendingin Bab 5 dengan logam cair.</p>
   <h4>Kesalahan umum</h4><p>Mengira kebocoran pipa natrium primer langsung menyebabkan peledakan nuklir; bahaya utamanya adalah kebakaran kimia natrium dan kehilangan fungsi perpindahan panas.</p>
@@ -849,10 +849,10 @@
   <p><strong>Catatan:</strong> Memberikan pengenalan ringkas dua konsep pendingin non-air canggih lain dalam keluarga Generasi IV.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi perbedaan mendasar antara bahan bakar padat tradisional dengan bahan bakar cair terlarut pada MSR.</p>
-  <h4>Poin bahasan</h4><p>MSR (Molten Salt Reactor): bahan bakar uranium/thorium dilarutkan dalam garam fluorida cair ($\text{LiF-BeF}_2$, *FLiBe*) pada tekanan atmosfer dan $650^\circ$C, dilengkapi tangki pembuangan pasif (*freeze plug*); LFR (Lead-cooled Fast Reactor): memakai timbal cair atau eutektik timbal-bismut yang inert terhadap air dan udara namun berat dan korosif (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>MSR (Molten Salt Reactor): bahan bakar uranium/thorium dilarutkan dalam garam fluorida cair ($\text{LiF-BeF}_2$, <em>FLiBe</em>) pada tekanan atmosfer dan $650^\circ$C, dilengkapi tangki pembuangan pasif (<em>freeze plug</em>); LFR (Lead-cooled Fast Reactor): memakai timbal cair atau eutektik timbal-bismut yang inert terhadap air dan udara namun berat dan korosif (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu kerja MSR $\sim 650–700^\circ$C; titik didih timbal $\sim 1749^\circ$C.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: catat tekanan kerja, kompatibilitas terhadap air/udara, serta tantangan korosi material pipa pada suhu tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Fitur *freeze plug* di dasar tangki garam MSR adalah sumbat garam beku yang dijaga dingin oleh kipas listrik; jika listrik padam total, sumbat mencair secara pasif dan seluruh bahan bakar cair mengalir oleh gravitasi ke tangki pembuangan bawah tanah yang dirancang subkritis secara geometris. Latihan: Sebutkan satu keunggulan utama timbal cair dibanding natrium cair dari sisi keselamatan kimia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Fitur <em>freeze plug</em> di dasar tangki garam MSR adalah sumbat garam beku yang dijaga dingin oleh kipas listrik; jika listrik padam total, sumbat mencair secara pasif dan seluruh bahan bakar cair mengalir oleh gravitasi ke tangki pembuangan bawah tanah yang dirancang subkritis secara geometris. Latihan: Sebutkan satu keunggulan utama timbal cair dibanding natrium cair dari sisi keselamatan kimia.</p>
   <h4>Batas Cakupan</h4><p>Kinetika presisi bahan bakar cair yang bersirkulasi (prekursor neutron kasip ikut mengalir keluar teras) berada di ranah lanjut.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi jembatan alami menuju bahasan SMR di Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua desain Generasi IV memakai bahan bakar pelet padat $\text{UO}_2$ berlapis zirkaloi.</p>
@@ -879,7 +879,7 @@
   <summary><h3>B. Reaktor air ringan integral (iPWR): menghilangkan pipa primer besar</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan inovasi penyatuan steam generator, pressurizer, dan teras ke dalam satu bejana tekan tunggal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa desain integral secara drastis menghilangkan risiko kecelakaan *large-break LOCA*.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa desain integral secara drastis menghilangkan risiko kecelakaan <em>large-break LOCA</em>.</p>
   <h4>Poin bahasan</h4><p>Pada iPWR (contoh: NuScale, BWRX-300 versi mendidih), tidak ada pipa hot leg/cold leg berdiameter besar yang keluar dari bejana tekan; seluruh pendinginan primer berlangsung secara sirkulasi alami internal di dalam bejana baja tunggal (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Ukuran diameter bejana iPWR tipikal $\sim 3–4{,}5$ m; tinggi $\sim 18–23$ m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit kecelakaan: periksa semua penetrasi pipa berdiameter besar di bawah elevasi puncak teras: semakin sedikit dan semakin kecil, semakin rendah laju kebocoran LOCA maksimum.</p>
@@ -893,7 +893,7 @@
   <p><strong>Catatan:</strong> Menjelaskan alasan sebagian desain SMR berupaya menghilangkan asam borat terlarut dari pendingin primer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyebutkan manfaat keselamatan dan kesederhanaan operasi dari desain PWR tanpa boron terlarut.</p>
-  <h4>Poin bahasan</h4><p>Dengan menghilangkan asam borat: koefisien suhu moderator $\alpha_m$ dijamin selalu sangat negatif sejak hari pertama siklus (BOC), risiko kecelakaan pengenceran boron (*boron dilution transient*) hilang total, korosi dan volume limbah cair berkurang; reaktivitas berlebih ditahan oleh burnable poison padat yang lebih tinggi serta batang kendali (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Dengan menghilangkan asam borat: koefisien suhu moderator $\alpha_m$ dijamin selalu sangat negatif sejak hari pertama siklus (BOC), risiko kecelakaan pengenceran boron (<em>boron dilution transient</em>) hilang total, korosi dan volume limbah cair berkurang; reaktivitas berlebih ditahan oleh burnable poison padat yang lebih tinggi serta batang kendali (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Pengayaan SMR kerap sedikit lebih tinggi ($\sim 4{,}5\%–4{,}95\%$ LEU atau HALEU $5\%–20\%$) untuk memperpanjang siklus tanpa bongkar muat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi trade-off: bandingkan penyederhanaan sistem kimia CVCS terhadap tantangan perataan profil daya memakai batang kendali.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tanpa asam borat, seorang operator SMR dapat memantau koefisien $\alpha_m$ yang tetap negatif kuat di kisaran $-40$ pcm/K sejak awal hingga akhir siklus, memperbesar margin stabilitas terhadap lonjakan daya. Latihan: Mengapa beberapa desain SMR canggih mengincar bahan bakar HALEU ($5\%–20\%$ $^{235}\text{U}$)?</p>
@@ -906,7 +906,7 @@
   <p><strong>Catatan:</strong> Memperkenalkan kelas reaktor terkecil ($\sim 1–10$ MWe) untuk lokasi terpencil, pertambangan, atau misi antariksa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan prinsip perpindahan panas pasif berbasis perubahan fasa logam cair di dalam pipa panas tertutup.</p>
-  <h4>Poin bahasan</h4><p>Pipa panas (*heat pipe*) adalah tabung tertutup berisi natrium atau kalium cair yang menguap di ujung teras panas, mengalir ke penukar panas dingin, mengembun, lalu kembali lewat gaya kapiler sumbu (*wick*) tanpa pompa bergerak; pengoperasian otonom bertahun-tahun tanpa pengisian ulang (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Pipa panas (<em>heat pipe</em>) adalah tabung tertutup berisi natrium atau kalium cair yang menguap di ujung teras panas, mengalir ke penukar panas dingin, mengembun, lalu kembali lewat gaya kapiler sumbu (<em>wick</em>) tanpa pompa bergerak; pengoperasian otonom bertahun-tahun tanpa pengisian ulang (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Daya mikroreaktor: $1–20$ MWe; ukuran dapat masuk kontainer kargo standar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah bandingkan: periksa ketiadaan bagian bergerak mekanis di sistem ekstraksi panas utama terhadap batas densitas fluks panas pipa kapiler.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu modul mikroreaktor $5$ MWt menggunakan ratusan pipa panas logam cair secara paralel sehingga kegagalan $1–2$ pipa panas tidak memaksa pemadaman darurat reaktor. Latihan: Sebutkan dua keunggulan utama mikroreaktor bagi kepulauan terpencil dibandingkan pembangkit diesel.</p>
@@ -936,26 +936,26 @@
   <summary><h3>A. Tiga fungsi keselamatan fundamental (3C) dan *defense-in-depth*</h3></summary>
   <p><strong>Catatan:</strong> Merumuskan tiga fungsi wajib yang tak boleh gagal pada seluruh reaktor fisi di setiap skenario operasional maupun kecelakaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memetakan sistem mekanis dan fisik di PWR/BWR ke dalam tiga fungsi: *Control, Cool, Contain*.</p>
-  <h4>Poin bahasan</h4><p>Tiga fungsi fundamental IAEA: (1) **Mengendalikan reaktivitas** (memadamkan reaksi berantai); (2) **Mendinginkan bahan bakar** (membuang panas peluruhan tanpa henti); (3) **Mengungkung zat radioaktif** (mencegah pelepasan ke lingkungan). Filosofi *defense-in-depth* lima tingkat dari pencegahan hingga mitigasi (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan sistem mekanis dan fisik di PWR/BWR ke dalam tiga fungsi: <em>Control, Cool, Contain</em>.</p>
+  <h4>Poin bahasan</h4><p>Tiga fungsi fundamental IAEA: (1) <strong>Mengendalikan reaktivitas</strong> (memadamkan reaksi berantai); (2) <strong>Mendinginkan bahan bakar</strong> (membuang panas peluruhan tanpa henti); (3) <strong>Mengungkung zat radioaktif</strong> (mencegah pelepasan ke lingkungan). Filosofi <em>defense-in-depth</em> lima tingkat dari pencegahan hingga mitigasi (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Lima lapis pertahanan: pencegahan deviasi, kendali transien, mitigasi kecelakaan desain, pencegahan kecelakaan parah, manajemen darurat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit keselamatan: untuk setiap skenario kegagalan, verifikasi bahwa minimal satu sistem independen tetap menjalankan masing-masing dari tiga fungsi 3C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skenario hilangnya daya listrik total (*station blackout*), batang kendali jatuh menjalankan fungsi *Control*, tangki gravitasi/generator diesel menjalankan fungsi *Cool*, dan bangunan pengungkung menjalankan fungsi *Contain*. Latihan: Identifikasi fungsi 3C mana yang gagal terlebih dahulu pada kecelakaan Three Mile Island Unit 2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada skenario hilangnya daya listrik total (<em>station blackout</em>), batang kendali jatuh menjalankan fungsi <em>Control</em>, tangki gravitasi/generator diesel menjalankan fungsi <em>Cool</em>, dan bangunan pengungkung menjalankan fungsi <em>Contain</em>. Latihan: Identifikasi fungsi 3C mana yang gagal terlebih dahulu pada kecelakaan Three Mile Island Unit 2.</p>
   <h4>Batas Cakupan</h4><p>Prosedur evakuasi publik tingkat kota dan batas dosis ICRP berada di Buku 23.</p>
   <h4>Keterkaitan</h4><p>Menjadi kerangka payung untuk analisis transien spesifik di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap keberhasilan fungsi *Control* (scram sukses) sudah otomatis menjamin teras aman tanpa perlu mempertahankan fungsi *Cool*.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap keberhasilan fungsi <em>Control</em> (scram sukses) sudah otomatis menjamin teras aman tanpa perlu mempertahankan fungsi <em>Cool</em>.</p>
   </details>
   <details>
   <summary><h3>B. Empat penghalang fisik berurutan (multiple barriers)</h3></summary>
   <p><strong>Catatan:</strong> Mengidentifikasi penghalang material yang secara fisik menahan produk fisi agar tidak lepas ke biosfer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengurutkan keempat penghalang fisik pada PWR beserta mekanisme kegagalannya pada suhu ekstrem.</p>
-  <h4>Poin bahasan</h4><p>Penghalang 1: matriks keramik pelet $\text{UO}_2$ (menahan sebagian besar produk fisi padat); Penghalang 2: kelongsong paduan Zircaloy (menahan gas fisi mulia seperti Kr dan Xe); Penghalang 3: batas tekan primer (bejana RPV dan pipa); Penghalang 4: bangunan pengungkung beton prategang (*containment*) (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Penghalang 1: matriks keramik pelet $\text{UO}_2$ (menahan sebagian besar produk fisi padat); Penghalang 2: kelongsong paduan Zircaloy (menahan gas fisi mulia seperti Kr dan Xe); Penghalang 3: batas tekan primer (bejana RPV dan pipa); Penghalang 4: bangunan pengungkung beton prategang (<em>containment</em>) (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Tebal dinding baja RPV $\sim 20–25$ cm; tebal dinding beton pengungkung $\sim 1{,}0–1{,}5$ m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pelacakan kebocoran: periksa integritas dari dalam ke luar untuk menentukan apakah rilis bersifat insiden minor (hanya kebocoran kelongsong) atau kecelakaan parah (gagal semua penghalang).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Meskipun $1\%$ batang bahan bakar mengalami retak mikro kelongsong (*pinhole leak*), penghalang 3 (pipa primer tertutup) dan penghalang 4 (pengungkung) tetap menahan seluruh zat radioaktif di dalam instalasi tanpa pelepasan ke udara luar. Latihan: Mengapa RBMK generasi awal dianggap memiliki kelemahan struktural pada penghalang ke-4?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Meskipun $1\%$ batang bahan bakar mengalami retak mikro kelongsong (<em>pinhole leak</em>), penghalang 3 (pipa primer tertutup) dan penghalang 4 (pengungkung) tetap menahan seluruh zat radioaktif di dalam instalasi tanpa pelepasan ke udara luar. Latihan: Mengapa RBMK generasi awal dianggap memiliki kelemahan struktural pada penghalang ke-4?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup uji tekan mekanik beton prategang (ranah Teknik Sipil).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi filosofi *defense-in-depth* Subbab 14.A.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi filosofi <em>defense-in-depth</em> Subbab 14.A.</p>
   <h4>Kesalahan umum</h4><p>Menganggap satu kebocoran kecil pada kelongsong bahan bakar otomatis sama dengan kebocoran radiasi ke lingkungan umum.</p>
   </details>
   <details>
@@ -963,11 +963,11 @@
   <p><strong>Catatan:</strong> Menjelaskan urutan aktivasi bertahap pompa dan akumulator air berboron untuk membanjiri kembali teras saat pipa primer pecah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengurutkan tiga tahap ECCS (injeksi tekanan tinggi, akumulator nitrogen, injeksi tekanan rendah) pada PWR.</p>
-  <h4>Poin bahasan</h4><p>Tahap 1: *High-Pressure Injection (HPI)* untuk kebocoran kecil saat tekanan primer masih tinggi; Tahap 2: *Accumulators/Core Flood Tanks* berisi air berboron terdorong gas nitrogen pasif saat tekanan turun ke $\sim 4$ MPa; Tahap 3: *Low-Pressure Injection (LPI)* / RHR untuk pembanjiran besar dan pendinginan jangka panjang dari sump pengungkung (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: <em>High-Pressure Injection (HPI)</em> untuk kebocoran kecil saat tekanan primer masih tinggi; Tahap 2: <em>Accumulators/Core Flood Tanks</em> berisi air berboron terdorong gas nitrogen pasif saat tekanan turun ke $\sim 4$ MPa; Tahap 3: <em>Low-Pressure Injection (LPI)</em> / RHR untuk pembanjiran besar dan pendinginan jangka panjang dari sump pengungkung (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan pemicu akumulator PWR tipikal $\sim 4{,}1–4{,}5$ MPa; konsentrasi boron air ECCS $\sim 2000–2500$ ppm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis respons: sesuaikan tekanan primer dengan jenis sistem ECCS yang aktif; bila pompa HPI mampu mengimbangi laju bocor, teras tetap terendam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat terjadi pecahnya pipa besar (*large-break LOCA*), tekanan primer jatuh drastis dari $15{,}5$ MPa ke bawah $4{,}2$ MPa dalam beberapa detik, membuka katup searah akumulator sehingga ribuan liter air berboron menyembur masuk secara pasif tanpa menunggu listrik generator darurat. Latihan: Mengapa air ECCS selalu diberi konsentrasi boron yang sangat tinggi?</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan hidrolik kecepatan pembanjiran ulang (*reflood*) dua fasa berada di ranah lanjut kode RELAP5/TRACE.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat terjadi pecahnya pipa besar (<em>large-break LOCA</em>), tekanan primer jatuh drastis dari $15{,}5$ MPa ke bawah $4{,}2$ MPa dalam beberapa detik, membuka katup searah akumulator sehingga ribuan liter air berboron menyembur masuk secara pasif tanpa menunggu listrik generator darurat. Latihan: Mengapa air ECCS selalu diberi konsentrasi boron yang sangat tinggi?</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan hidrolik kecepatan pembanjiran ulang (<em>reflood</em>) dua fasa berada di ranah lanjut kode RELAP5/TRACE.</p>
   <h4>Keterkaitan</h4><p>Menerapkan kebutuhan pembuangan panas peluruhan Subbab 5.D.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh sistem ECCS hanya bekerja setelah listrik darurat diesel menyala; akumulator nitrogen bekerja secara pasif tanpa daya listrik.</p>
   </details>
@@ -976,10 +976,10 @@
   <p><strong>Catatan:</strong> Menjelaskan mekanisme kimia eksotermik berbahaya ketika kelongsong zirkaloi terbuka tanpa air di atas suhu $1000^\circ$C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menulis persamaan reaksi oksidasi zirkonium-uap dan menghitung massa $\text{H}_2$ yang terbentuk per kg zirkonium teroksidasi.</p>
-  <h4>Poin bahasan</h4><p>Persamaan $\text{Zr} + 2\text{H}_2\text{O} \to \text{ZrO}_2 + 2\text{H}_2 + Q$; reaksi mulai signifikan di atas $\sim 900–1000^\circ$C dan bersifat eksotermik hebat ($\sim 6{,}5$ MJ/kg Zr) sehingga mempercepat pemanasan teras sekaligus memproduksi gas $\text{H}_2$ yang berisiko meledak; mitigasi: *Passive Autocatalytic Recombiner* (PAR) dan *igniter* (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Persamaan $\text{Zr} + 2\text{H}_2\text{O} \to \text{ZrO}_2 + 2\text{H}_2 + Q$; reaksi mulai signifikan di atas $\sim 900–1000^\circ$C dan bersifat eksotermik hebat ($\sim 6{,}5$ MJ/kg Zr) sehingga mempercepat pemanasan teras sekaligus memproduksi gas $\text{H}_2$ yang berisiko meledak; mitigasi: <em>Passive Autocatalytic Recombiner</em> (PAR) dan <em>igniter</em> (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Massa molar Zr: $91{,}22$ g/mol; $\text{H}_2$: $2{,}016$ g/mol; panas reaksi $\approx 6{,}5$ MJ/kg Zr; batas nyala $\text{H}_2$ di udara $\sim 4\%$ volume.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah stoikiometri: tiap $1$ mol Zr ($91{,}22$ g) menghasilkan $2$ mol $\text{H}_2$ ($4{,}032$ g), setara sekitar $0{,}0442$ kg $\text{H}_2$ per kg Zr teroksidasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $1000$ kg zirkaloi teroksidasi sempurna oleh uap panas, terbentuk sekitar $44{,}2$ kg gas $\text{H}_2$ ($pprox 492\text{ m}^3$ pada STP) sekaligus dilepaskan panas kimia tambahan sebesar $6{,}5\times 10^9$ J ($6{,}5$ GJ!). Latihan: Hitung volume gas $\text{H}_2$ (STP) yang dihasilkan apabila $5000$ kg zirkaloi teroksidasi setengahnya ($50\%$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $1000$ kg zirkaloi teroksidasi sempurna oleh uap panas, terbentuk sekitar $44{,}2$ kg gas $\text{H}_2$ ($\approx 492\text{ m}^3$ pada STP) sekaligus dilepaskan panas kimia tambahan sebesar $6{,}5\times 10^9$ J ($6{,}5$ GJ!). Latihan: Hitung volume gas $\text{H}_2$ (STP) yang dihasilkan apabila $5000$ kg zirkaloi teroksidasi setengahnya ($50\%$).</p>
   <h4>Batas Cakupan</h4><p>Mekanisme kimia lapisan oksida $\text{ZrO}_2$ yang menghambat difusi oksigen (hukum parabolik) tidak dirinci lebih jauh.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan akar fenomena ledakan gedung reaktor Fukushima (Bab 15) secara objektif dan ilmiah.</p>
   <h4>Kesalahan umum</h4><p>Mengira ledakan gedung reaktor pada kecelakaan pendinginan air adalah ledakan nuklir fisi; ledakan tersebut adalah pembakaran/ledakan gas hidrogen kimia biasa.</p>
@@ -989,13 +989,13 @@
   <p><strong>Catatan:</strong> Memperkenalkan cara industri nuklir mengukur risiko kuantitatif menggunakan pohon kejadian dan pohon kesalahan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung peluang kegagalan dua pompa redundan independen dari peluang gagal masing-masing pompa.</p>
-  <h4>Poin bahasan</h4><p>Metrik utama: *Core Damage Frequency* (CDF, peluang pelelehan teras per reaktor-tahun) dan *Large Release Frequency* (LRF); penggunaan *fault tree* (gerbang AND/OR) dan *event tree* untuk menguji ketangguhan redundansi serta mengidentifikasi *common-cause failure* (CCF) (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Metrik utama: <em>Core Damage Frequency</em> (CDF, peluang pelelehan teras per reaktor-tahun) dan <em>Large Release Frequency</em> (LRF); penggunaan <em>fault tree</em> (gerbang AND/OR) dan <em>event tree</em> untuk menguji ketangguhan redundansi serta mengidentifikasi <em>common-cause failure</em> (CCF) (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Target desain Gen III/III+: CDF $&lt; 10^{-6}$/reaktor-tahun, LRF $&lt; 10^{-7}$/reaktor-tahun.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung sederhana: untuk dua jalur independen paralel dengan peluang gagal masing-masing $p_1$ dan $p_2$, peluang gagal bersama adalah $P_{\text{gagal}} = p_1 p_2$ (gerbang AND), sedangkan pada kegagalan penyebab bersama (CCF) peluangnya jauh lebih tinggi dari $p_1 p_2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika satu pompa darurat memiliki peluang gagal start $p = 10^{-2}$, dua pompa independen memberi peluang gagal bersama $(10^{-2})^2 = 10^{-4}$. Namun jika keduanya terpasang di satu ruang bawah tanah yang sama tanpa dinding kedap banjir, satu banjir besar dapat melumpuhkan keduanya sekaligus (CCF!). Latihan: Hitung peluang gagal tiga pompa independen bila masing-masing memiliki $p = 2 \times 10^{-2}$.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan perangkat lunak PSA penuh (SAPHIRE/CAFTA) berada di ranah keandalan sistem teknik.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 dan langsung dipakai untuk membedah tiga studi kasus kecelakaan besar di Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung redundansi sistem seolah-olah semua kegagalan 100% independen tanpa memperhitungkan potensi *common-cause failure* seperti banjir atau gempa.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung redundansi sistem seolah-olah semua kegagalan 100% independen tanpa memperhitungkan potensi <em>common-cause failure</em> seperti banjir atau gempa.</p>
   </details>
 </details>
 
@@ -1007,8 +1007,8 @@
   <p><strong>Catatan:</strong> Menganalisis bagaimana katup pelepas tekan (PORV) macet terbuka dan salah tafsir level air pressurizer menyebabkan pelelehan sebagian teras PWR.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memetakan rantai kegagalan teknis pada TMI-2 serta menjelaskan peran bangunan pengungkung yang berhasil menahan hampir seluruh radiasi.</p>
-  <h4>Poin bahasan</h4><p>Urutan inti: pompa air umpan berhenti $\to$ scram berhasil (*Control* sukses) $\to$ tekanan naik $\to$ PORV terbuka namun macet terbuka (*LOCA kecil*) $\to$ indikator menunjukkan katup sudah menerima perintah tutup (bukan posisi fisik aktual!) $\to$ operator mematikan HPI akibat salah baca level pressurizer $\to$ teras terbuka dan meleleh sebagian; pengungkung PWR menahan rilis masif ke lingkungan (Lamarsh &amp; Baratta, 2018).</p>
-  <h4>Definisi &amp; notasi</h4><p>Klasifikasi skala INES: Level 5 (*accident with wider consequences*).</p>
+  <h4>Poin bahasan</h4><p>Urutan inti: pompa air umpan berhenti $\to$ scram berhasil (<em>Control</em> sukses) $\to$ tekanan naik $\to$ PORV terbuka namun macet terbuka (<em>LOCA kecil</em>) $\to$ indikator menunjukkan katup sudah menerima perintah tutup (bukan posisi fisik aktual!) $\to$ operator mematikan HPI akibat salah baca level pressurizer $\to$ teras terbuka dan meleleh sebagian; pengungkung PWR menahan rilis masif ke lingkungan (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi skala INES: Level 5 (<em>accident with wider consequences</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah analisis akar masalah: pisahkan kegagalan perangkat keras (PORV macet), kegagalan instrumentasi (indikator perintah vs posisi aktual), dan kegagalan prosedur (mematikan HPI).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh pelajaran utama: setelah 1979, seluruh PWR dunia memasang indikator posisi aktual katup PORV, pengukur suhu subcooling margin di atas teras, dan kewajiban pelatihan simulator intensif serta pendirian INPO. Latihan: Mengapa level air di dalam pressurizer sempat tetap tampak tinggi meskipun air di dalam bejana reaktor sendiri mulai berkurang parah?</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup dampak sosial atau liputan media terhadap industri nuklir Amerika Serikat.</p>
@@ -1020,10 +1020,10 @@
   <p><strong>Catatan:</strong> Merangkum keterkaitan fisik antara cacat desain RBMK (koefisien void positif, ujung grafit) dengan kondisi uji daya rendah yang melanggar batas stabilitas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengurutkan empat faktor fisika-rekayasa yang memicu lonjakan daya ratusan kali lipat dalam beberapa detik pada Chernobyl Unit 4.</p>
-  <h4>Poin bahasan</h4><p>Sinergi fatal: (1) koefisien void positif besar pada RBMK; (2) keracunan xenon pasca-penundaan uji memicu penarikan batang kendali melebihi batas ORM; (3) tekanan tombol AZ-5 (*scram*) mengaktifkan *positive scram effect* ujung grafit; (4) ketiadaan bangunan pengungkung tekan penuh mengakibatkan ledakan uap-hidrogen merusak atap dan membakar grafit (Shultis &amp; Faw, 2016).</p>
-  <h4>Definisi &amp; notasi</h4><p>Klasifikasi skala INES: Level 7 (*major accident*).</p>
+  <h4>Poin bahasan</h4><p>Sinergi fatal: (1) koefisien void positif besar pada RBMK; (2) keracunan xenon pasca-penundaan uji memicu penarikan batang kendali melebihi batas ORM; (3) tekanan tombol AZ-5 (<em>scram</em>) mengaktifkan <em>positive scram effect</em> ujung grafit; (4) ketiadaan bangunan pengungkung tekan penuh mengakibatkan ledakan uap-hidrogen merusak atap dan membakar grafit (Shultis &amp; Faw, 2016).</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi skala INES: Level 7 (<em>major accident</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perbandingan teknis: cocokkan masing-masing dari empat faktor tersebut terhadap modifikasi pasca-1986 di Subbab 11.E.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sesaat setelah lonjakan prompt-critical, daya termal melonjak dari $200$ MWt ke sekitar $30.000$ MWt dalam beberapa detik, menguapkan pendingin seketika dan meretakkan seluruh bahan bakar sebelum batang lambat sempat masuk separuh jalan. Latihan: Jelaskan mengapa insiden serupa dengan *positive scram effect* mustahil terjadi pada reaktor PWR modern.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sesaat setelah lonjakan prompt-critical, daya termal melonjak dari $200$ MWt ke sekitar $30.000$ MWt dalam beberapa detik, menguapkan pendingin seketika dan meretakkan seluruh bahan bakar sebelum batang lambat sempat masuk separuh jalan. Latihan: Jelaskan mengapa insiden serupa dengan <em>positive scram effect</em> mustahil terjadi pada reaktor PWR modern.</p>
   <h4>Batas Cakupan</h4><p>Detail penyebaran atmosferik isotop $^{137}\text{Cs}$ dan dampak ekosistem dibahas pada bidang Ilmu Lingkungan dan Buku 23.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan secara langsung uraian teknis Bab 11 ke dalam ringkasan keselamatan terpadu.</p>
   <h4>Kesalahan umum</h4><p>Menyalahkan faktor manusia semata-mata tanpa mencatat adanya cacat desain fisika mendasar (koefisien void positif dan ujung grafit) yang disembunyikan dari operator.</p>
@@ -1032,11 +1032,11 @@
   <summary><h3>C. Fukushima Daiichi (2011): hilangnya pembuang panas akhir akibat tsunami</h3></summary>
   <p><strong>Catatan:</strong> Menganalisis bagaimana pembangkit BWR yang berhasil scram saat gempa justru mengalami pelelehan teras akibat terendamnya generator diesel darurat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan keberhasilan fungsi *Control* saat gempa dari kegagalan fungsi *Cool* akibat *extended station blackout*.</p>
-  <h4>Poin bahasan</h4><p>Gempa magnitudo 9,0 memadamkan jaringan listrik luar $\to$ seluruh unit BWR yang beroperasi **berhasil scram otomatis** $\to$ generator diesel darurat hidup sesuai desain $\to$ tsunami $\sim 14$ m melampaui tanggul laut $5{,}7$ m, membanjiri ruang bawah tanah generator diesel dan panel baterai DC $\to$ pendinginan panas peluruhan terhenti $\to$ oksidasi zirkonium-uap menghasilkan ledakan $\text{H}_2$ (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan keberhasilan fungsi <em>Control</em> saat gempa dari kegagalan fungsi <em>Cool</em> akibat <em>extended station blackout</em>.</p>
+  <h4>Poin bahasan</h4><p>Gempa magnitudo 9,0 memadamkan jaringan listrik luar $\to$ seluruh unit BWR yang beroperasi <strong>berhasil scram otomatis</strong> $\to$ generator diesel darurat hidup sesuai desain $\to$ tsunami $\sim 14$ m melampaui tanggul laut $5{,}7$ m, membanjiri ruang bawah tanah generator diesel dan panel baterai DC $\to$ pendinginan panas peluruhan terhenti $\to$ oksidasi zirkonium-uap menghasilkan ledakan $\text{H}_2$ (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Klasifikasi skala INES: Level 7; tinggi gelombang tsunami lokal $\sim 14$ m vs desain tanggul awal $\sim 5{,}7$ m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis sistemik: petakan ketergantungan *common-cause failure* (tsunami melumpuhkan listrik AC luar, generator diesel, sekaligus baterai DC secara serentak).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh perbaikan global pasca-2011: penambahan generator cadangan kedap air di elevasi tinggi, penyediaan peralatan mobile *FLEX*, pemasangan rekombinator hidrogen pasif (PAR), serta filter ventilasi pengungkung (FCVS). Latihan: Mengapa ledakan hidrogen di Fukushima terjadi 1 hingga 3 hari setelah gempa, bukan seketika saat gempa terjadi?</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah analisis sistemik: petakan ketergantungan <em>common-cause failure</em> (tsunami melumpuhkan listrik AC luar, generator diesel, sekaligus baterai DC secara serentak).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh perbaikan global pasca-2011: penambahan generator cadangan kedap air di elevasi tinggi, penyediaan peralatan mobile <em>FLEX</em>, pemasangan rekombinator hidrogen pasif (PAR), serta filter ventilasi pengungkung (FCVS). Latihan: Mengapa ledakan hidrogen di Fukushima terjadi 1 hingga 3 hari setelah gempa, bukan seketika saat gempa terjadi?</p>
   <h4>Batas Cakupan</h4><p>Detail evakuasi penduduk dan pemantauan laut Pasifik berada di ranah Ilmu Lingkungan dan Buku 23.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung mekanisme oksidasi zirkonium Subbab 14.D dan pengungkung BWR Subbab 9.D.</p>
   <h4>Kesalahan umum</h4><p>Mengira gempa bumi meruntuhkan bangunan reaktor sehingga reaksi berantai lepas kendali; seluruh reaktor justru berhasil dipadamkan secara neutronik saat gempa terjadi.</p>
@@ -1047,9 +1047,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan ketiga kecelakaan berdasarkan jenis reaktor, status scram, keberadaan pengungkung, dan sumber utama energi perusak.</p>
   <h4>Poin bahasan</h4><p>TMI-2 (PWR, scram sukses, pengungkung utuh, kegagalan panas peluruhan + indikator); Chernobyl (RBMK, lonjakan reaktivitas gagal tertahan, tanpa pengungkung penuh); Fukushima (BWR, scram sukses, pengungkung gagal akibat tekanan dan ledakan hidrogen pasca-hilang listrik total).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga sumbu perbandingan: *Control* (sukses/gagal), *Cool* (sukses/gagal), *Contain* (utuh/rusak).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah uji pemahaman: isi matriks 3C untuk masing-masing kecelakaan guna membedakan kecelakaan *reactivity-initiated* dari kecelakaan *loss-of-cooling* (Shultis &amp; Faw, 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh klasifikasi cepat: Chernobyl adalah kecelakaan *reactivity-initiated* (gagal *Control* + *Contain*), sedangkan TMI-2 dan Fukushima adalah kecelakaan *loss-of-cooling* (sukses *Control*, gagal *Cool*). Latihan: Kaitkan masing-masing kecelakaan dengan satu fitur keselamatan baru pada generasi III+ (AP1000/ESBWR).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga sumbu perbandingan: <em>Control</em> (sukses/gagal), <em>Cool</em> (sukses/gagal), <em>Contain</em> (utuh/rusak).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah uji pemahaman: isi matriks 3C untuk masing-masing kecelakaan guna membedakan kecelakaan <em>reactivity-initiated</em> dari kecelakaan <em>loss-of-cooling</em> (Shultis &amp; Faw, 2016).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh klasifikasi cepat: Chernobyl adalah kecelakaan <em>reactivity-initiated</em> (gagal <em>Control</em> + <em>Contain</em>), sedangkan TMI-2 dan Fukushima adalah kecelakaan <em>loss-of-cooling</em> (sukses <em>Control</em>, gagal <em>Cool</em>). Latihan: Kaitkan masing-masing kecelakaan dengan satu fitur keselamatan baru pada generasi III+ (AP1000/ESBWR).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup insiden fasilitas siklus bahan bakar seperti Tokaimura (lebih relevan ke Buku 19/23).</p>
   <h4>Keterkaitan</h4><p>Menyatukan Subbab 15.A–15.C ke dalam kerangka fungsi 3C Subbab 14.A.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan penyebab ledakan Chernobyl (lonjakan energi fisi + uap) dengan penyebab ledakan Fukushima (oksidasi zirkonium menghasilkan gas hidrogen kimia).</p>
@@ -1059,10 +1059,10 @@
   <p><strong>Catatan:</strong> Menyimpulkan bagaimana setiap pelajaran teknis diubah menjadi standar rekayasa, audit independen, dan budaya organisasi keselamatan global.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyebutkan minimal tiga prinsip rekayasa operasional untuk mencegah kesalahan serupa pada pembangkit baru.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan tegas badan pengawas independen dari operator; kewajiban tinjauan desain berkala (*periodic safety review*); keutamaan keselamatan pasif yang tidak bergantung pada listrik AC selama $72$ jam pertama; mekanisme pelaporan terbuka tanpa menyalahkan individu (Shultis &amp; Faw, 2016).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep standar IAEA SSG dan kerangka *safety culture*.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi keselamatan fasilitas baru: periksa apakah desain sanggup bertahan dari *station blackout* dan kehilangan pendingin eksternal secara mandiri tanpa intervensi operator dalam $72$ jam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh penerapan: Standar baru pasca-2011 menuntut setiap pembangkit memiliki skenario *extended loss of AC power* dengan pasokan pompa portabel teruji serta akses ke sumber air alternatif. Latihan: Jelaskan mengapa badan pengawas nuklir wajib independen secara struktur dan pendanaan dari perusahaan listrik pemilik reaktor.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan tegas badan pengawas independen dari operator; kewajiban tinjauan desain berkala (<em>periodic safety review</em>); keutamaan keselamatan pasif yang tidak bergantung pada listrik AC selama $72$ jam pertama; mekanisme pelaporan terbuka tanpa menyalahkan individu (Shultis &amp; Faw, 2016).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep standar IAEA SSG dan kerangka <em>safety culture</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi keselamatan fasilitas baru: periksa apakah desain sanggup bertahan dari <em>station blackout</em> dan kehilangan pendingin eksternal secara mandiri tanpa intervensi operator dalam $72$ jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh penerapan: Standar baru pasca-2011 menuntut setiap pembangkit memiliki skenario <em>extended loss of AC power</em> dengan pasokan pompa portabel teruji serta akses ke sumber air alternatif. Latihan: Jelaskan mengapa badan pengawas nuklir wajib independen secara struktur dan pendanaan dari perusahaan listrik pemilik reaktor.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pasal hukum undang-undang ketenaganukliran spesifik negara tertentu.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 15 dan menjadi dasar komparatif utuh pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menganggap kemajuan teknologi semata sudah meniadakan perlunya pengawasan independen dan pemeliharaan disiplin.</p>
@@ -1116,10 +1116,10 @@
   <p><strong>Catatan:</strong> Menilai fleksibilitas pembangkit nuklir dalam mengikuti perubahan permintaan jaringan listrik harian (siang vs malam).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa BWR dan PWR modern dapat menyesuaikan daya listrik harian dan bagaimana karakteristik racun xenon membatasinya.</p>
-  <h4>Poin bahasan</h4><p>BWR: pengaturan laju aliran resirkulasi amat cepat; PWR modern (misalnya armada Prancis): mampu turun dari $100\%$ ke $20\%$ daya dalam $30$ menit memakai batang kendali abu-abu (*gray rods*); CANDU dan HTGR juga fleksibel; tantangan utama semua reaktor termal adalah dinamika *xenon pit* saat manuver daya berulang (Shultis &amp; Faw, 2016).</p>
-  <h4>Definisi &amp; notasi</h4><p>Laju ramp daya tipikal *load following*: $1\%–5\%$ daya penuh per menit.</p>
+  <h4>Poin bahasan</h4><p>BWR: pengaturan laju aliran resirkulasi amat cepat; PWR modern (misalnya armada Prancis): mampu turun dari $100\%$ ke $20\%$ daya dalam $30$ menit memakai batang kendali abu-abu (<em>gray rods</em>); CANDU dan HTGR juga fleksibel; tantangan utama semua reaktor termal adalah dinamika <em>xenon pit</em> saat manuver daya berulang (Shultis &amp; Faw, 2016).</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju ramp daya tipikal <em>load following</em>: $1\%–5\%$ daya penuh per menit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi jaringan: cocokkan kemampuan ramp daya reaktor dengan variasi beban puncak dan penetrasi energi surya/angin intermiten.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah PWR $1000$ MWe menurunkan daya pada laju $3\%$/menit dari $100\%$ ke $40\%$ untuk memberi ruang bagi listrik tenaga surya siang hari, manuver tersebut tuntas dalam waktu $20$ menit. Latihan: Mengapa di akhir siklus bahan bakar (EOC) kemampuan *load following* PWR menjadi lebih terbatas dibanding awal siklus (BOC)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika sebuah PWR $1000$ MWe menurunkan daya pada laju $3\%$/menit dari $100\%$ ke $40\%$ untuk memberi ruang bagi listrik tenaga surya siang hari, manuver tersebut tuntas dalam waktu $20$ menit. Latihan: Mengapa di akhir siklus bahan bakar (EOC) kemampuan <em>load following</em> PWR menjadi lebih terbatas dibanding awal siklus (BOC)?</p>
   <h4>Batas Cakupan</h4><p>Model tarif pasar listrik bervariasi per negara dan tidak dihitung secara finansial rinci di sini.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan dinamika xenon Subbab 6.D dengan kebutuhan jaringan energi modern.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh pembangkit nuklir mutlak hanya bisa beroperasi kaku pada beban dasar $100\%$ sepanjang tahun.</p>
@@ -1147,10 +1147,10 @@
   <p><strong>Catatan:</strong> Menjelaskan bagaimana tumbukan neutron cepat ($E &gt; 1$ MeV) menggeser atom besi dari kisi kristal dan menaikkan suhu transisi ulet-ke-getas baja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menafsirkan pergeseran suhu transisi DBTT dan mengapa laju fluks neutron cepat di dinding RPV wajib ditekan.</p>
-  <h4>Poin bahasan</h4><p>Satuan kerusakan atom *displacement per atom* (dpa); penggetasan baja feritik RPV akibat fluks neutron cepat (terutama sensitif terhadap pengotor tembaga Cu dan nikel Ni); pemantauan melalui spesimen uji (*surveillance capsules*) yang diletakkan di dekat dinding RPV (Shultis &amp; Faw, 2016).</p>
+  <h4>Poin bahasan</h4><p>Satuan kerusakan atom <em>displacement per atom</em> (dpa); penggetasan baja feritik RPV akibat fluks neutron cepat (terutama sensitif terhadap pengotor tembaga Cu dan nikel Ni); pemantauan melalui spesimen uji (<em>surveillance capsules</em>) yang diletakkan di dekat dinding RPV (Shultis &amp; Faw, 2016).</p>
   <h4>Definisi &amp; notasi</h4><p>Fluens neutron cepat $\Phi_f t$ ($\text{n/cm}^2$, $E &gt; 1$ MeV); pergeseran suhu transisi getas $\Delta RT_{\text{NDT}}$ ($^\circ$C).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah pencegahan: gunakan pola muat *low-leakage* (Subbab 8.D) dan selubung air tebal sebagai pelindung dinding RPV agar fluens kumulatif selama 60–80 tahun tetap aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah RPV yang dioperasikan dengan pola muat *low-leakage* dapat memangkas fluens neutron cepat di garis las kritis hingga $40\%$, menurunkan laju kenaikan suhu transisi getas sehingga memungkinkan perpanjangan izin operasi dari $40$ menjadi $60$ bahkan $80$ tahun. Latihan: Jelaskan mengapa risiko patah getas RPV paling tinggi saat injeksi air dingin mendadak (*pressurized thermal shock*), bukan saat operasi normal panas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pencegahan: gunakan pola muat <em>low-leakage</em> (Subbab 8.D) dan selubung air tebal sebagai pelindung dinding RPV agar fluens kumulatif selama 60–80 tahun tetap aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah RPV yang dioperasikan dengan pola muat <em>low-leakage</em> dapat memangkas fluens neutron cepat di garis las kritis hingga $40\%$, menurunkan laju kenaikan suhu transisi getas sehingga memungkinkan perpanjangan izin operasi dari $40$ menjadi $60$ bahkan $80$ tahun. Latihan: Jelaskan mengapa risiko patah getas RPV paling tinggi saat injeksi air dingin mendadak (<em>pressurized thermal shock</em>), bukan saat operasi normal panas.</p>
   <h4>Batas Cakupan</h4><p>Detail metalurgi mikroskopis kekosongan-interstisial (Frenkel pair) dibahas pada bidang Fisika Zat Padat / Teknik Material.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan keputusan manajemen bahan bakar Bab 8 dengan umur fisik infrastruktur utama.</p>
   <h4>Kesalahan umum</h4><p>Menganggap baja bejana tekan RPV hanya menua akibat korosi kimia air, padahal pemboman neutron cepatlah yang menentukan batas umur strukturnya.</p>
@@ -1159,12 +1159,12 @@
   <summary><h3>B. Korosi, retak korosi tegangan (SCC), dan pertumbuhan tabung tekan</h3></summary>
   <p><strong>Catatan:</strong> Mengulas mekanisme degradasi kimia-mekanik utama pada pipa stainless steel, tabung steam generator, dan tabung tekan CANDU.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan *stress corrosion cracking* (SCC) dari penggetasan radiasi dan menjelaskan metode pencegahan kimia airnya.</p>
-  <h4>Poin bahasan</h4><p>Tiga syarat kemunculan SCC: material rentan, tegangan tarik mekanik, dan lingkungan air agresif (oksigen terlarut tinggi); pencegahan dengan kontrol kimia hidrogen dan pemilihan paduan tahan korosi (misalnya Inconel 690 menggantikan Inconel 600); pemanjangan aksial (*irradiation creep*) tabung tekan CANDU akibat neutron cepat (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan <em>stress corrosion cracking</em> (SCC) dari penggetasan radiasi dan menjelaskan metode pencegahan kimia airnya.</p>
+  <h4>Poin bahasan</h4><p>Tiga syarat kemunculan SCC: material rentan, tegangan tarik mekanik, dan lingkungan air agresif (oksigen terlarut tinggi); pencegahan dengan kontrol kimia hidrogen dan pemilihan paduan tahan korosi (misalnya Inconel 690 menggantikan Inconel 600); pemanjangan aksial (<em>irradiation creep</em>) tabung tekan CANDU akibat neutron cepat (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Paduan pengganti modern: Inconel 690 (kadar Cr $\sim 30\%$) untuk tabung steam generator.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah mitigasi: hilangkan salah satu dari tiga syarat SCC (kurangi oksigen terlarut, perbaiki perlakuan panas untuk menurunkan tegangan sisa, atau ganti paduan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Banyak PWR generasi awal harus mengganti steam generator mereka setelah $20–30$ tahun akibat retak SCC pada tabung Inconel 600. Generasi modern memakai Inconel 690 yang dirancang tahan melampaui $60$ tahun operasi. Latihan: Mengapa jadwal pemeliharaan pertengahan umur (*mid-life refurbishment*) pada CANDU mencakup penggantian seluruh tabung tekan?</p>
-  <h4>Batas Cakupan</h4><p>Metode inspeksi arus eddy (*eddy current testing*) berada pada bidang pengujian tak merusak (NDT).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Banyak PWR generasi awal harus mengganti steam generator mereka setelah $20–30$ tahun akibat retak SCC pada tabung Inconel 600. Generasi modern memakai Inconel 690 yang dirancang tahan melampaui $60$ tahun operasi. Latihan: Mengapa jadwal pemeliharaan pertengahan umur (<em>mid-life refurbishment</em>) pada CANDU mencakup penggantian seluruh tabung tekan?</p>
+  <h4>Batas Cakupan</h4><p>Metode inspeksi arus eddy (<em>eddy current testing</em>) berada pada bidang pengujian tak merusak (NDT).</p>
   <h4>Keterkaitan</h4><p>Melengkapi analisis degradasi material Subbab 17.A.</p>
   <h4>Kesalahan umum</h4><p>Mengira seluruh komponen pembangkit nuklir harus bertahan utuh tanpa penggantian satu pun selama 80 tahun; komponen selain RPV seperti steam generator dan pompa dapat diganti.</p>
   </details>
@@ -1174,9 +1174,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan komponen yang dapat diganti (turbin, pompa, steam generator) dari komponen yang menentukan batas umur (RPV dan pengungkung beton).</p>
   <h4>Poin bahasan</h4><p>Angka awal $40$ tahun dahulu banyak ditetapkan karena pertimbangan amortisasi ekonomi bank, bukan batas fisik material; evaluasi ulang umur berfokus pada RPV, kabel listrik penuaan, dan integritas struktur beton pengungkung (Shultis &amp; Faw, 2016).</p>
-  <h4>Definisi &amp; notasi</h4><p>Izin awal: $40$ tahun; perpanjangan tahap 1 (*LR*): $60$ tahun; tahap 2 (*SLR*): $80$ tahun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Izin awal: $40$ tahun; perpanjangan tahap 1 (<em>LR</em>): $60$ tahun; tahap 2 (<em>SLR</em>): $80$ tahun.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit perpanjangan umur: (1) uji spesimen baja RPV; (2) periksa seluruh pengukur retak las; (3) uji kekuatan tekan dan retak beton pengungkung; (4) perbarui analisis keselamatan terhadap standar terkini.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika RPV masih memiliki margin ketangguhan retak yang memadai setelah $40$ tahun dan steam generator sudah diganti, pembangkit dapat menghasilkan listrik berkarbon rendah selama tambahan $20–40$ tahun dengan biaya investasi jauh lebih murah daripada membangun pembangkit baru. Latihan: Sebutkan dua komponen tak tergantikan (*non-replaceable*) yang paling menentukan batas maksimum umur sebuah PWR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika RPV masih memiliki margin ketangguhan retak yang memadai setelah $40$ tahun dan steam generator sudah diganti, pembangkit dapat menghasilkan listrik berkarbon rendah selama tambahan $20–40$ tahun dengan biaya investasi jauh lebih murah daripada membangun pembangkit baru. Latihan: Sebutkan dua komponen tak tergantikan (<em>non-replaceable</em>) yang paling menentukan batas maksimum umur sebuah PWR.</p>
   <h4>Batas Cakupan</h4><p>Aspek perizinan administratif badan pengawas berbeda antar negara dan tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pemantauan degradasi Subbab 17.A–17.B dengan keputusan strategis akhir umur.</p>
   <h4>Kesalahan umum</h4><p>Menganggap perpanjangan izin operasi otomatis melonggarkan standar keselamatan; justru syarat inspeksi dan perbaikan wajib dinaikkan mengikuti standar terbaru.</p>
@@ -1186,13 +1186,13 @@
   <p><strong>Catatan:</strong> Mengenalkan tiga strategi utama untuk membongkar dan mengembalikan lahan pembangkit nuklir ke penggunaan umum setelah operasi berakhir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membandingkan keuntungan serta konsekuensi radiologis antara pembongkaran segera (DECON) dan pembongkaran tertunda (SAFSTOR).</p>
-  <h4>Poin bahasan</h4><p>DECON (*Immediate Dismantling*): dekontaminasi dan pembongkaran segera dalam $5–15$ tahun (memakai tenaga kerja ahli yang masih ada); SAFSTOR (*Deferred Dismantling*): menutup fasilitas selama $30–60$ tahun agar isotop berwaktu paruh pendek seperti $^{60}\text{Co}$ ($T_{1/2} = 5{,}27$ tahun) meluruh jauh terlebih dahulu; ENTOMB: mengubur struktur dalam beton permanen (jarang dipakai untuk reaktor daya besar) (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>DECON (<em>Immediate Dismantling</em>): dekontaminasi dan pembongkaran segera dalam $5–15$ tahun (memakai tenaga kerja ahli yang masih ada); SAFSTOR (<em>Deferred Dismantling</em>): menutup fasilitas selama $30–60$ tahun agar isotop berwaktu paruh pendek seperti $^{60}\text{Co}$ ($T_{1/2} = 5{,}27$ tahun) meluruh jauh terlebih dahulu; ENTOMB: mengubur struktur dalam beton permanen (jarang dipakai untuk reaktor daya besar) (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Isotop aktivasi utama baja teras: $^{60}\text{Co}$ ($T_{1/2} = 5{,}27$ tahun); $^{63}\text{Ni}$ ($T_{1/2} = 100$ tahun).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah hitung peluruhan dosis aktivasi: gunakan $A(t)/A_0 = (1/2)^{t/T_{1/2}}$ untuk menghitung penurunan aktivitas $^{60}\text{Co}$ selama periode tunda SAFSTOR.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika pengelola memilih SAFSTOR selama $52{,}7$ tahun ($10$ kali waktu paruh $^{60}\text{Co}$), aktivitas radiasi gamma $^{60}\text{Co}$ di sekitar baja bejana merosot hingga $(1/2)^{10} = 1/1024$ ($\lt 0{,}1\%$ nilai awal!), secara drastis mempermudah pekerjaan pembongkaran manusia. Latihan: Hitung fraksi $^{60}\text{Co}$ yang tersisa setelah menunggu selama $26{,}35$ tahun.</p>
   <h4>Batas Cakupan</h4><p>Pengelolaan limbah akhir di repositori geologi dalam dibahas secara lengkap di Buku 19.</p>
   <h4>Keterkaitan</h4><p>Menutup siklus hidup fisik bangunan reaktor secara bertanggung jawab.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap lahan bekas pembangkit nuklir otomatis tak dapat digunakan kembali selamanya; banyak lokasi pasca-DECON telah kembali status *greenfield*.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap lahan bekas pembangkit nuklir otomatis tak dapat digunakan kembali selamanya; banyak lokasi pasca-DECON telah kembali status <em>greenfield</em>.</p>
   </details>
   <details>
   <summary><h3>E. Aktivasi neutron pada beton perisai biologis</h3></summary>
@@ -1217,17 +1217,17 @@
   <p><strong>Catatan:</strong> Menyatukan tiga pilar utama rekayasa reaktor fisi ke dalam satu peta konseptual terpadu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keterkaitan timbal balik antara faktor enam rumus, suhu bahan bakar/pendingin, dan mekanisme umpan balik keselamatan.</p>
-  <h4>Poin bahasan</h4><p>Tiga pilar terpadu: (1) **Neutronik** ($k_{\text{eff}}$, moderator, $p$, $f$, $P_{\text{NL}}$, racun xenon); (2) **Termohidraulik** ($q'$, suhu pusat $\text{UO}_2$, CHF/DNBR, panas peluruhan); (3) **Keselamatan &amp; Kontrol** ($\beta$, efek Doppler, koefisien void, batang kendali, 3C, *defense-in-depth*) (Lamarsh &amp; Baratta, 2018).</p>
+  <h4>Poin bahasan</h4><p>Tiga pilar terpadu: (1) <strong>Neutronik</strong> ($k_{\text{eff}}$, moderator, $p$, $f$, $P_{\text{NL}}$, racun xenon); (2) <strong>Termohidraulik</strong> ($q'$, suhu pusat $\text{UO}_2$, CHF/DNBR, panas peluruhan); (3) <strong>Keselamatan &amp; Kontrol</strong> ($\beta$, efek Doppler, koefisien void, batang kendali, 3C, <em>defense-in-depth</em>) (Lamarsh &amp; Baratta, 2018).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter jangkar: $k_{\text{eff}} = 1$, $\alpha_f &lt; 0$, $\text{DNBR} \ge 1{,}3$, $\text{SDM} \ge 1000$ pcm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur evaluasi terpadu: apabila satu parameter berubah (misalnya kenaikan daya $10\%$), lacak dampaknya sekaligus pada fluks neutron, suhu pusat pelet, fraksi void, produksi xenon, dan margin DNBR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh sintesis: Pada PWR, kenaikan daya mendadak menaikkan suhu pelet $\to$ efek Doppler negatif ($lpha_f &lt; 0$) langsung menekan fisi dalam milidetik; suhu air naik $\to$ $lpha_m &lt; 0$ menambah rem negatif dalam detik; sehingga daya kembali terkunci stabil. Latihan: Gambarkan diagram umpan balik tertutup (*feedback loop*) serupa untuk desain BWR saat terjadi penutupan sebagian katup uap turbin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh sintesis: Pada PWR, kenaikan daya mendadak menaikkan suhu pelet $\to$ efek Doppler negatif ($\alpha_f &lt; 0$) langsung menekan fisi dalam milidetik; suhu air naik $\to$ $\alpha_m &lt; 0$ menambah rem negatif dalam detik; sehingga daya kembali terkunci stabil. Latihan: Gambarkan diagram umpan balik tertutup (<em>feedback loop</em>) serupa untuk desain BWR saat terjadi penutupan sebagian katup uap turbin.</p>
   <h4>Batas Cakupan</h4><p>Tidak memperkenalkan rumus baru; berfungsi merangkum keterhubungan seluruh Bab 1–17.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh alur isi inti Buku 18.</p>
   <h4>Kesalahan umum</h4><p>Menganalisis satu desain reaktor hanya dari sisi neutroniknya (misalnya $k_\infty$ tertinggi) tanpa memeriksa apakah panasnya dapat diekstrak secara aman di bawah batas DNBR.</p>
   </details>
   <details>
   <summary><h3>B. Daftar periksa verifikasi angka dan kewarasan fisis teras</h3></summary>
-  <p><strong>Catatan:</strong> Menyediakan *sanity check* cepat untuk mendeteksi kekeliruan urutan besaran pada perhitungan reaktor fisi.</p>
+  <p><strong>Catatan:</strong> Menyediakan <em>sanity check</em> cepat untuk mendeteksi kekeliruan urutan besaran pada perhitungan reaktor fisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengaudit sekumpulan angka parameter teras dan menangkap nilai yang tidak realistis secara fisik.</p>
   <h4>Poin bahasan</h4><p>Lima uji kewarasan: (1) reaktivitas operasi normal dekat nol pcm dan selalu di bawah $\beta$ ($650$ pcm untuk $^{235}\text{U}$); (2) suhu pusat pelet jauh di bawah $2865^\circ$C; (3) efisiensi termal bersih reaktor air ringan sekitar $31\%–35\%$; (4) panas peluruhan 1 jam pasca-scram sekitar $1\%$ daya penuh; (5) dimensi teras PWR jauh lebih kompak dibanding CANDU/RBMK (Shultis &amp; Faw, 2016).</p>
@@ -1257,7 +1257,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memetakan kebutuhan pasokan bahan bakar (hulu) dan pengelolaan limbah serta dosis (hilir) ke Buku 19 dan Buku 23.</p>
   <h4>Poin bahasan</h4><p>Ke hulu (Buku 19): penambangan, konversi $\text{UF}_6$, pengayaan sentrifugal untuk memasok LEU $3\%–5\%$ atau HALEU, serta fabrikasi pelet. Ke hilir (Buku 19): penyimpanan kolam/kering, pengolahan ulang, repositori geologi. Keselamatan radiasi pekerja/publik (Buku 23): ALARA, dosis ICRP, perisai beton/air (Shultis &amp; Faw, 2016).</p>
-  <h4>Definisi &amp; notasi</h4><p>Peta estafet: Buku 17 (fisi mikro) $\to$ **Buku 18 (reaktor fisi)** $\to$ Buku 19 (siklus bahan bakar) &amp; Buku 23 (proteksi radiasi).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peta estafet: Buku 17 (fisi mikro) $\to$ <strong>Buku 18 (reaktor fisi)</strong> $\to$ Buku 19 (siklus bahan bakar) &amp; Buku 23 (proteksi radiasi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah navigasi baca: bila pertanyaan berfokus pada 'bagaimana membuat uranium terpakai/disimpan?', buka Buku 19; bila pertanyaan berfokus pada 'berapa mSv batas dosis dan tebal beton?', buka Buku 23.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Reaktor PWR $1000$ MWe Buku 18 membakar $\sim 20–25$ ton LEU per tahun; bagaimana menambang dan memperkaya uranium alam $\sim 180$ ton menjadi $22$ ton LEU tersebut dijelaskan tuntas di Buku 19. Latihan: Tentukan tiga parameter keluaran teras Buku 18 yang langsung menjadi masukan desain kolam penyimpanan bahan bakar bekas di Buku 19.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang penjelasan proses kimia pengayaan atau perhitungan dosis ekuivalen Sievert.</p>
