@@ -1575,7 +1575,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung energi tersimpan E_stored = 0,5 G b^2 Delta rho_d; (2) bandingkan energi ini terhadap energi batas baru; (3) plot fraksi rekristalisasi menggunakan persamaan Avrami X(t) = 1 - exp(-k t^n).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk baja (G = 80 GPa, b = 0,248 nm) dengan rho_d = 10^(16) m^(-2), energi regangan tersimpan sekitar 0,5 * 80e9 * (0,248e-9)^2 * 10^(16) = 24,6 MJ/m^3 (~3,5 J/cm^3). Latihan: Mengapa tahap recovery hampir tidak mengubah ukuran butir tetapi sudah menurunkan tegangan sisa? Jawaban: Karena recovery hanya menata ulang dan menganihilasi sebagian dislokasi di dalam butir lama.</p>
+  <p>Contoh: Untuk baja (G = 80 GPa, b = 0,248 nm) dengan rho_d = 10^(16) m^(-2), energi regangan tersimpan sekitar 0,5 * 80e9 * (0,248e-9)^2 * 10^(16) = 24,6 MJ/m^3 (= 24,6 J/cm^3 atau ~3,15 J/g untuk massa jenis baja 7,8 g/cm^3). Latihan: Mengapa tahap recovery hampir tidak mengubah ukuran butir tetapi sudah menurunkan tegangan sisa? Jawaban: Karena recovery hanya menata ulang dan menganihilasi sebagian dislokasi di dalam butir lama.</p>
   <h4>Batas Cakupan</h4>
   <p>Tekstur rekristalisasi spesifik logam industri dirujuk ke buku metalurgi fisik.</p>
   <h4>Keterkaitan</h4>
@@ -1923,7 +1923,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Hitung cos(phi) dan cos(lambda) dari perkalian titik vektor satuan; (2) pilih nilai m maksimum; (3) evaluasi tegangan luluh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk sumbu tarik [1 2 3] pada FCC, sistem slip primer adalah (1 -1 1)[1 0 1] dengan m = 0,467. Jika tau_CRSS = 3 MPa, tegangan luluh aksial adalah 3 / 0,467 = 6,42 MPa. Latihan: Periksa apakah reaksi (1/2)[1 0 -1] + (1/2)[0 1 1] -&gt; (1/2)[1 1 0] menguntungkan menurut Frank! Jawaban: Kiri = 1/2 + 1/2 = 1; kanan = 1/2 &lt; 1 (menguntungkan!).</p>
+  <p>Contoh: Untuk sumbu tarik [1 2 3] pada FCC, sistem slip primer adalah (-1 1 1)[1 0 1] dengan m = 0,467. Jika tau_CRSS = 3 MPa, tegangan luluh aksial adalah 3 / 0,467 = 6,42 MPa. Latihan: Periksa apakah reaksi (1/2)[1 0 -1] + (1/2)[0 1 1] -&gt; (1/2)[1 1 0] menguntungkan menurut Frank! Jawaban: Kiri = 1/2 + 1/2 = 1; kanan = 1/2 &lt; 1 (menguntungkan!).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas elastisitas kristal anisotropik.</p>
   <h4>Keterkaitan</h4>
