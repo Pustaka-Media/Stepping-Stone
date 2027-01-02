@@ -1388,7 +1388,7 @@
 <p>Hitung sudut dispersi λ/Λ masing-masing warna; tempatkan ketiga celah di tinggi yang bertemu di posisi mata standar.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada pelat H2 berjarak D = 500 mm dengan sudut referensi 45° (f_c = 1.286 garis/mm untuk λ = 550 nm), sudut difraksi untuk biru (450 nm) dan merah (650 nm) berbeda sebesar Δθ ≈ (0,200×10⁻³ × 1286)/cos(0°) ≈ 14,9°. Jadi celah merah dan biru dipisahkan secara vertikal sejauh ~128,6 mm di H1. Latihan: hitung selisih sudut untuk hijau (532 nm) ke merah (633 nm). Kunci jawaban: 7,5°.</p>
+<p>Pada pelat H2 berjarak D = 500 mm dengan sudut referensi 45° (f_c = 1.286 garis/mm untuk λ = 550 nm), sudut difraksi untuk biru (450 nm) dan merah (650 nm) berbeda sebesar Δθ ≈ (0,200×10⁻³ × 1286)/cos(0°) ≈ 14,7° (0,257 rad). Jadi celah merah dan biru dipisahkan secara vertikal sejauh ~128,6 mm di H1. Latihan: hitung selisih sudut untuk hijau (532 nm) ke merah (633 nm). Kunci jawaban: 7,5°.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pengamat yang bergerak terlalu jauh ke atas atau bawah tetap akan melihat pergeseran warna ringan.</p>
