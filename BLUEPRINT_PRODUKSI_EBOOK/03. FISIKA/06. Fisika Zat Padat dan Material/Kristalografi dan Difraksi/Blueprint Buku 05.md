@@ -83,7 +83,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan definisi klasik (berbasis periodisitas kisi) dari definisi modern (berbasis diagram difraksi diskret).</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi IUCr 1992: setiap padatan yang pada dasarnya memiliki diagram difraksi diskret.</p>
+  <p>Definisi IUCr 1992: setiap padatan yang secara esensial memiliki diagram difraksi diskret.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Klasifikasi kristal: (1) periodik 3D biasa; (2) termodulasi inkomen-surabel; (3) komposit; (4) kuasikristal.</p>
   <h4>Rumus &amp; prosedur</h4>
