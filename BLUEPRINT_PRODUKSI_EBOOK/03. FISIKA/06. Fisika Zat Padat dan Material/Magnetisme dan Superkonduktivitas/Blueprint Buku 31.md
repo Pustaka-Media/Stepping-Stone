@@ -1522,7 +1522,7 @@
   <p>Ion d³ (Cr³⁺): g sedikit di bawah 2 (~1,98); ion d⁹ (Cu²⁺): g di atas 2 (~2,1–2,4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk ion Cu²⁺ (3d⁹, λ ≈ −830 cm⁻¹, Δ ≈ 12.000 cm⁻¹) dengan α = 4 (arah z): g_∥ ≈ 2(1 − 4×(−830)/12.000) ≈ 2,28! Latihan: Perkirakan g_eff untuk ion Cr³⁺ (λ = +90 cm⁻¹, Δ = 17.000 cm⁻¹, α = 4). (Kunci: ≈ 2(1 − 0,021) ≈ 1,958). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
+  <p>Contoh: Untuk ion Cu²⁺ (3d⁹, λ ≈ −830 cm⁻¹, Δ ≈ 12.000 cm⁻¹) dengan α = 4 (arah z): g_∥ ≈ 2(1 − 4×(−830)/12.000) ≈ 2,55! Latihan: Perkirakan g_eff untuk ion Cr³⁺ (λ = +90 cm⁻¹, Δ = 17.000 cm⁻¹, α = 4). (Kunci: ≈ 2(1 − 0,021) ≈ 1,958). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
   <h4>Batas cakupan</h4>
   <p>Nilai g bergantung pada arah kristal (tensor g dengan komponen g_∥ dan g_⊥).</p>
@@ -1622,7 +1622,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Hierarki energi 3d: Δ_CF more than λ_SO; hierarki 4f: λ_SO more than Δ_CF.</p>
+  <p>Hierarki energi 3d: Δ_CF lebih besar dari λ_SO; hierarki 4f: λ_SO lebih besar dari Δ_CF.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Momen efektif 4f dihitung dari g_J √[J(J+1)], bukan rumus spin-only.</p>
@@ -2321,7 +2321,7 @@
   <p>Bandingkan dengan nilai spin-only √[n(n+2)].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: C_mol = 1 / 3,66×10⁴ ≈ 2,73 × 10⁻⁵ m³·K/mol → p_eff = √(2,73×10⁻⁵ / 1,571×10⁻⁶) = √17,4 ≈ 4,17 μ_B. Nilai ini berada tepat di kisaran d³ spin-only 3,87 (sedikit naik? tidak, Cr³⁺ biasa ~3,8) atau lebih khas bagi d⁷ spin-tinggi Co²⁺ (spin-only 3,87 + kontribusi orbital). Latihan: Bila suatu sampel lain memiliki C_mol = 5,50 × 10⁻⁵ m³·K/mol, berapa p_eff-nya dan ion 3d mana yang cocok? (Kunci: 5,92 μ_B; d⁵ spin-tinggi Mn²⁺ atau Fe³⁺). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
+  <p>Contoh: C_mol = 1 / 3,66×10⁴ ≈ 2,73 × 10⁻⁵ m³·K/mol → p_eff = √(2,73×10⁻⁵ / 1,571×10⁻⁶) = √17,4 ≈ 4,17 μ_B. Nilai ini berada di atas nilai spin-only d³ (3,87 μ_B) sehingga lebih khas untuk ion d⁷ spin-tinggi Co²⁺ (spin-only 3,87 μ_B ditambah kontribusi orbital). Latihan: Bila suatu sampel lain memiliki C_mol = 5,50 × 10⁻⁵ m³·K/mol, berapa p_eff-nya dan ion 3d mana yang cocok? (Kunci: 5,92 μ_B; d⁵ spin-tinggi Mn²⁺ atau Fe³⁺). (Sumber: S. Blundell (2001), Magnetism in Condensed Matter, Oxford Univ. Press).</p>
 
   <h4>Batas cakupan</h4>
   <p>Uji tambahan (seperti EPR atau spektroskopi UV-Vis) dianjurkan untuk membedakan konfigurasi yang memiliki n sama (misal d⁴ vs d⁶).</p>
@@ -2946,7 +2946,7 @@
   <p>Selesaikan Δ = −8λ / (g_∥ − 2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: g_∥ = 0,0714 × 9,40 / 0,295 ≈ 2,275; g_⊥ = 0,0714 × 9,40 / 0,328 ≈ 2,046. Dari g_∥: Δ = −8×(−830) / 0,275 ≈ 24.145 cm⁻¹ (≈ 3,0 eV, masuk akal!). Latihan: Bila sebuah ion Cr³⁺ (λ = +90 cm⁻¹) menunjukkan g = 1,978, berapa taksiran celah Δ = −8λ / (g − 2)? (Kunci: ≈ 32.700 cm⁻¹ — lebih besar? cek tanda: g−2 = −0,022 → +720/0,022 ≈ 32.700 cm⁻¹ atau 16.360 cm⁻¹ jika α=2). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
+  <p>Contoh: g_∥ = 0,0714 × 9,40 / 0,295 ≈ 2,275; g_⊥ = 0,0714 × 9,40 / 0,328 ≈ 2,046. Dari g_∥: Δ = −8×(−830) / 0,275 ≈ 24.145 cm⁻¹ (≈ 3,0 eV, masuk akal!). Latihan: Bila sebuah ion Cr³⁺ (λ = +90 cm⁻¹) menunjukkan g = 1,978, berapa taksiran celah Δ = −8λ / (g − 2)? (Kunci: ≈ 32.700 cm⁻¹ untuk α = 4, atau ≈ 16.360 cm⁻¹ untuk α = 2). (Sumber: J. M. D. Coey (2026), Magnetism and Magnetic Materials, Cambridge Univ. Press).</p>
 
   <h4>Batas cakupan</h4>
   <p>Nilai koefisien α bergantung pada orbital eksitasi spesifik (α = 4 untuk d_x²−y² → d_xy, α = 1 untuk d_xz/d_yz).</p>
