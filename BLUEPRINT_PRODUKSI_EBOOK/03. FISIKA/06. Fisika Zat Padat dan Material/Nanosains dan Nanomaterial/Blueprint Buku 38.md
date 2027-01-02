@@ -16,7 +16,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan klasifikasi sistem 0D, 1D, 2D, dan 3D serta skala panjang kritis munculnya sifat bergantung ukuran pada titik kuantum, kawat nano, dan nanotube karbon.</p>
   <details>
   <summary><h3>A. Klasifikasi material 3D, 2D, 1D, dan 0D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mengelompokkan struktur nano berdasarkan jumlah arah gerak elektron yang terkurung.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengelompokkan struktur nano berdasarkan jumlah arah gerak elektron yang terkurung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelompokkan struktur nano berdasarkan jumlah arah gerak elektron yang terkurung.</p>
   <h4>Poin bahasan</h4><ul><li>Bulk (3D): bebas bergerak di 3 sumbu</li> <li>Sumur kuantum (2D): terkurung di 1 sumbu</li> <li>Kawat nano/CNT (1D) terkurung di 2 sumbu; titik kuantum (0D) terkurung di 3 sumbu</li></ul>
@@ -28,7 +28,7 @@
   </details>
   <details>
   <summary><h3>B. Rasio luas permukaan terhadap volume</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung lonjakan fraksi atom permukaan saat ukuran partikel menyusut ke rentang nanometer.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung lonjakan fraksi atom permukaan saat ukuran partikel menyusut ke rentang nanometer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung lonjakan fraksi atom permukaan saat ukuran partikel menyusut ke rentang nanometer.</p>
   <h4>Poin bahasan</h4><ul><li>Bola: A/V = 3/R</li> <li>Silinder panjang: A/V = 2/R</li> <li>Memengaruhi titik leleh, energi permukaan, dan reaktivitas</li></ul>
@@ -40,7 +40,7 @@
   </details>
   <details>
   <summary><h3>C. Panjang gelombang de Broglie dan jari-jari Bohr eksiton</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan ukuran fisik material terhadap jari-jari bohr eksiton a_b untuk menentukan rezim pengurungan kuantum.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan ukuran fisik material terhadap jari-jari Bohr eksiton a_B untuk menentukan rezim pengurungan kuantum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan ukuran fisik material terhadap jari-jari Bohr eksiton a_B untuk menentukan rezim pengurungan kuantum.</p>
   <h4>Poin bahasan</h4><ul><li>a_B = (4π ε₀ ε_r ħ²) / (μ_ex e²)</li> <li>CdSe: a_B ≈ 5,6 nm; Si: a_B ≈ 4,3 nm; GaAs: a_B ≈ 12 nm</li> <li>Rezim kuat: R &lt; a_B; rezim lemah: R &gt; a_B</li></ul>
@@ -52,7 +52,7 @@
   </details>
   <details>
   <summary><h3>D. Energi pengurungan partikel dalam kotak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan bagaimana energi celah pita efektif meningkat sebanding 1/l² saat ukuran menyusut.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana energi celah pita efektif meningkat sebanding 1/L² saat ukuran menyusut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana energi celah pita efektif meningkat sebanding 1/L² saat ukuran menyusut.</p>
   <h4>Poin bahasan</h4><ul><li>E_n = (ħ² π² n²) / (2 m* L²)</li> <li>Kelebihan energi dasar naik tajam ketika L mengecil</li> <li>Membuka jalan penyetelan warna emisi dengan ukuran</li></ul>
@@ -64,7 +64,7 @@
   </details>
   <details>
   <summary><h3>E. Rapat keadaan (DOS) untuk sistem 3D, 2D, 1D, dan 0D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan bentuk kurva g(e) sebagai fungsi energi di setiap dimensi.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan bentuk kurva g(E) sebagai fungsi energi di setiap dimensi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan bentuk kurva g(E) sebagai fungsi energi di setiap dimensi.</p>
   <h4>Poin bahasan</h4><ul><li>3D: g(E) ∝ √E (mulus)</li> <li>2D: tangga konstan; 1D: g(E) ∝ 1/√E (singularitas van Hove)</li> <li>0D: deret fungsi delta diskrit seperti atom</li></ul>
@@ -76,10 +76,10 @@
   </details>
   <details>
   <summary><h3>F. Peta jalan buku dan batas cakupan terhadap Buku 39</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan urutan bahasan dari qd (0d), kawat nano (1d), nanotube karbon (1d), serta memisahkan graphene (2d).</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan urutan bahasan dari QD (0D), kawat nano (1D), nanotube karbon (1D), serta memisahkan graphene (2D).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan urutan bahasan dari QD (0D), kawat nano (1D), nanotube karbon (1D), serta memisahkan graphene (2D).</p>
-  <h4>Poin bahasan</h4><ul><li>Bab 2-6: Titik kuantum semikonduktor (CdSe, PbS, core-shell)</li> <li>Bab 7-9: Kawat nano Si dan III-V</li> <li>Bab 10-15: Nanotube karbon SWCNT/MWCNT</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Bab 2-4: Titik kuantum semikonduktor (CdSe, core-shell, transport 0D)</li> <li>Bab 5-6: Kawat nano Si dan III-V (pertumbuhan VLS, termal, dan optik 1D)</li> <li>Bab 7-9: Nanotube karbon SWCNT/MWCNT (geometri kiral, elektronik, mekanik, Raman)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Batas cakupan adalah pemisahan topik agar tidak tumpang tindih dengan buku tetangga dalam rumpun Nanosains.</p>
   <h4>Rumus &amp; prosedur</h4><p>Struktur total: 18 bab, 91 subbab. Langkah: rujuk Buku 39 untuk kerucut Dirac graphene, MoS2, dan h-BN.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sifat elektronik CNT dihitung dari pelipatan pita graphene sebagai alat bantu geometris saja tanpa mengulas divais graphene 2D. Latihan: Berapa perbandingan diameter khas QD (~2-10 nm) terhadap CNT berdinding tunggal (~0,7-2 nm)? Kunci: QD umumnya 2-5 kali lebih lebar daripada diameter SWCNT.</p>
@@ -93,7 +93,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan persamaan Brus, spektrum celah pita bergantung ukuran, serta struktur elektronik diskrit titik kuantum.</p>
   <details>
   <summary><h3>A. Persamaan Brus untuk celah pita efektif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung pergeseran celah pita e_g(r) titik kuantum semikonduktor dari energi bulk, pengurungan kinetik, dan tarik-menarik coulomb.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung pergeseran celah pita E_g(R) titik kuantum semikonduktor dari energi bulk, pengurungan kinetik, dan tarik-menarik Coulomb.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung pergeseran celah pita E_g(R) titik kuantum semikonduktor dari energi bulk, pengurungan kinetik, dan tarik-menarik Coulomb.</p>
   <h4>Poin bahasan</h4><ul><li>Suku kinetik: +ħ²π² / (2R²) (1/m_e* + 1/m_h*)</li> <li>Suku Coulomb: -1,8 e² / (4π ε₀ ε_r R)</li> <li>Suku kinetik (∝ 1/R²) mengalahkan Coulomb (∝ 1/R) pada R kecil</li></ul>
@@ -105,7 +105,7 @@
   </details>
   <details>
   <summary><h3>B. Penyetelan warna emisi dari biru hingga merah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghubungkan panjang gelombang emisi λ = hc/e_g dengan diameter titik kuantum cdse.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan panjang gelombang emisi λ = hc/E_g dengan diameter titik kuantum CdSe.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan panjang gelombang emisi λ = hc/E_g dengan diameter titik kuantum CdSe.</p>
   <h4>Poin bahasan</h4><ul><li>QD kecil (d ~ 2 nm) memancarkan cahaya biru (~470-490 nm)</li> <li>QD sedang (d ~ 4 nm) memancarkan hijau (~530-550 nm)</li> <li>QD besar (d ~ 6 nm) memancarkan merah (~610-630 nm)</li></ul>
@@ -117,7 +117,7 @@
   </details>
   <details>
   <summary><h3>C. Keadaan diskrit mirip atom (1S, 1P, 1D)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan tingkat energi elektron dan lubang di dalam potensial bola menggunakan bilangan kuantum radial dan orbital.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan tingkat energi elektron dan lubang di dalam potensial bola menggunakan bilangan kuantum radial dan orbital.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan tingkat energi elektron dan lubang di dalam potensial bola menggunakan bilangan kuantum radial dan orbital.</p>
   <h4>Poin bahasan</h4><ul><li>Tingkat terendah: 1S_e (elektron) dan 1S_h (lubang)</li> <li>Transisi optik terkuat: 1S_h → 1S_e (puncak eksiton pertama)</li> <li>Aturan seleksi: Δl = 0 pada model parabolik sederhana</li></ul>
@@ -129,7 +129,7 @@
   </details>
   <details>
   <summary><h3>D. Pergeseran Stokes dan pelebaran garis spektrum</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan selisih energi antara puncak absorpsi pertama dan puncak emisi fotoluminesensi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan selisih energi antara puncak absorpsi pertama dan puncak emisi fotoluminesensi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan selisih energi antara puncak absorpsi pertama dan puncak emisi fotoluminesensi.</p>
   <h4>Poin bahasan</h4><ul><li>Pergeseran Stokes intrinsik muncul dari struktur halus keadaan gelap/terang</li> <li>Lebar garis tunggal (homogen) sangat sempit</li> <li>Lebar garis koloid (inhomogen, FWHM ~25-35 nm) didominasi distribusi ukuran</li></ul>
@@ -141,7 +141,7 @@
   </details>
   <details>
   <summary><h3>E. Keterbatasan aproksimasi massa efektif (EMA)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan mengapa persamaan brus cenderung melebih-lebihkan e_g untuk qd sangat kecil (r &lt; 1,5 nm).</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa Persamaan Brus cenderung melebih-lebihkan E_g untuk QD sangat kecil (R &lt; 1,5 nm).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa Persamaan Brus cenderung melebih-lebihkan E_g untuk QD sangat kecil (R &lt; 1,5 nm).</p>
   <h4>Poin bahasan</h4><ul><li>Pada R sangat kecil, asumsi penghalang tak hingga dan pita parabolik gagal</li> <li>Model tight-binding dan pseudopotensial lebih akurat</li> <li>Atom permukaan menjadi dominan terhadap volume inti</li></ul>
@@ -158,7 +158,7 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan mengapa titik kuantum inti murni memiliki efisiensi rendah dan bagaimana lapisan kulit (shell) meningkatkannya drastis.</p>
   <details>
   <summary><h3>A. Cacat permukaan dan perangkap pembawa muatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan bagaimana ikatan menggantung (dangling bonds) memicu rekombinasi non-radiatif.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan bagaimana ikatan menggantung (dangling bonds) memicu rekombinasi non-radiatif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan bagaimana ikatan menggantung (dangling bonds) memicu rekombinasi non-radiatif.</p>
   <h4>Poin bahasan</h4><ul><li>Rasio atom permukaan tinggi pada diameter &lt; 5 nm</li> <li>Cacat membentuk tingkat energi di dalam celah pita</li> <li>Elektron/lubang terjebak sebelum sempat memancarkan photon</li></ul>
@@ -170,7 +170,7 @@
   </details>
   <details>
   <summary><h3>B. Arsitektur Core-Shell Tipe-I (CdSe/ZnS)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana kulit ber-celah pita lebar mengurung elektron dan lubang di dalam inti cdse.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana kulit ber-celah pita lebar mengurung elektron dan lubang di dalam inti CdSe.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana kulit ber-celah pita lebar mengurung elektron dan lubang di dalam inti CdSe.</p>
   <h4>Poin bahasan</h4><ul><li>ZnS memiliki E_g ≈ 3,6 eV jauh di atas CdSe (1,74 eV)</li> <li>Elektron dan lubang sama-sama terlokalisasi di inti (straddling gap)</li> <li>PLQY melonjak hingga 70-95% dengan fotostabilitas jauh lebih tinggi</li></ul>
@@ -182,7 +182,7 @@
   </details>
   <details>
   <summary><h3>C. Arsitektur Tipe-II dan quasi-Tipe-II</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan pemisahan spasial elektron dan lubang untuk memperpanjang waktu hidup eksiton.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan pemisahan spasial elektron dan lubang untuk memperpanjang waktu hidup eksiton.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan pemisahan spasial elektron dan lubang untuk memperpanjang waktu hidup eksiton.</p>
   <h4>Poin bahasan</h4><ul><li>Pada Tipe-II, elektron berada di satu lapisan dan lubang di lapisan lain</li> <li>Energi emisi efektif bisa lebih kecil dari celah pita masing-masing bahan</li> <li>Waktu hidup radiatif memanjang (cocok untuk sel surya/fotodetektor)</li></ul>
@@ -194,7 +194,7 @@
   </details>
   <details>
   <summary><h3>D. Fenomena blinking (kedipan fotoluminesensi)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan fluktuasi nyala-mati pada satu titik kuantum akibat rekombinasi auger saat bermuatan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan fluktuasi nyala-mati pada satu titik kuantum akibat rekombinasi Auger saat bermuatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fluktuasi nyala-mati pada satu titik kuantum akibat rekombinasi Auger saat bermuatan.</p>
   <h4>Poin bahasan</h4><ul><li>Saat QD netral: eksiton memancarkan photon (status &#x27;ON&#x27;)</li> <li>Saat QD terionisasi: energi eksiton kedua dibuang ke pembawa ketiga lewat Auger (status &#x27;OFF&#x27;)</li> <li>Kulit tebal (giant shell CdSe/CdS) menekan blinking drastis</li></ul>
@@ -206,7 +206,7 @@
   </details>
   <details>
   <summary><h3>E. Transfer energi resonansi Förster (FRET) antar QD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan pemindahan energi tak-radiatif jarak dekat dari qd donor kecil ke qd akseptor lebih besar.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pemindahan energi tak-radiatif jarak dekat dari QD donor kecil ke QD akseptor lebih besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan pemindahan energi tak-radiatif jarak dekat dari QD donor kecil ke QD akseptor lebih besar.</p>
   <h4>Poin bahasan</h4><ul><li>Efisiensi FRET bergantung tajam pada jarak r⁻⁶</li> <li>Jangkauan efektif tipikal 1-10 nm</li> <li>Digunakan dalam biosensor dan panel pemanen cahaya</li></ul>
@@ -223,7 +223,7 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan transisi transport elektron melalui satu titik kuantum sebagai transistor elektron tunggal (SET).</p>
   <details>
   <summary><h3>A. Energi pengisian kapasitif E_C</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung energi yang dibutuhkan untuk menambahkan satu elektron ekstra ke dalam pulau titik kuantum.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung energi yang dibutuhkan untuk menambahkan satu elektron ekstra ke dalam pulau titik kuantum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung energi yang dibutuhkan untuk menambahkan satu elektron ekstra ke dalam pulau titik kuantum.</p>
   <h4>Poin bahasan</h4><ul><li>E_C = e² / (2 C_Σ)</li> <li>C_Σ = C_g + C_s + C_d (kapasitansi total pulau)</li> <li>Agar teramati jelas, harus berlaku E_C &gt;&gt; k_B T</li></ul>
@@ -235,7 +235,7 @@
   </details>
   <details>
   <summary><h3>B. Syarat pengamatan Coulomb blockade</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan dua syarat wajib: energi pengisian &gt; termal dan resistansi terowongan &gt; resistansi kuantum r_q.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan dua syarat wajib: energi pengisian &gt; termal dan resistansi terowongan &gt; resistansi kuantum R_Q.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dua syarat wajib: energi pengisian &gt; termal dan resistansi terowongan &gt; resistansi kuantum R_Q.</p>
   <h4>Poin bahasan</h4><ul><li>Syarat energi: E_C &gt;&gt; k_B T</li> <li>Syarat kuantisasi muatan: R_T &gt;&gt; h/e² ≈ 25,8 kΩ</li> <li>Mencegah fluktuasi termal maupun kuantum mengaburkan jumlah elektron N</li></ul>
@@ -247,7 +247,7 @@
   </details>
   <details>
   <summary><h3>C. Osilasi konduktansi dan Coulomb diamond</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan bagaimana tegangan gerbang v_g membuka jendela konduksi berkala untuk tepat satu elektron tambahan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan bagaimana tegangan gerbang V_g membuka jendela konduksi berkala untuk tepat satu elektron tambahan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan bagaimana tegangan gerbang V_g membuka jendela konduksi berkala untuk tepat satu elektron tambahan.</p>
   <h4>Poin bahasan</h4><ul><li>Puncak konduktansi berjarak ΔV_g = e / C_g</li> <li>Di antara puncak, arus terblokir (jumlah elektron N terkunci bulat)</li> <li>Plot 2D konduktansi terhadap (V_g, V_sd) membentuk pola belah ketupat</li></ul>
@@ -259,7 +259,7 @@
   </details>
   <details>
   <summary><h3>D. Energi penambahan Δμ_N (spektrum elektronik)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana level energi diskrit δe ikut muncul di samping energi pengisian e_c pada qd kecil.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana level energi diskrit ΔE ikut muncul di samping energi pengisian E_C pada QD kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana level energi diskrit ΔE ikut muncul di samping energi pengisian E_C pada QD kecil.</p>
   <h4>Poin bahasan</h4><ul><li>μ(N+1) - μ(N) = e²/C_Σ + ΔE_N</li> <li>Pada N genap (kulit penuh), ΔE_N &gt; 0 sehingga jarak puncak lebih lebar</li> <li>Pada N ganjil (spin berpasangan), ΔE_N = 0</li></ul>
@@ -271,7 +271,7 @@
   </details>
   <details>
   <summary><h3>E. Aplikasi titik kuantum sebagai sensor dan qubit spin</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau singkat peran qd dalam layar qled, pencitraan biomedis, dan qubit spin semikonduktor.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau singkat peran QD dalam layar QLED, pencitraan biomedis, dan qubit spin semikonduktor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau singkat peran QD dalam layar QLED, pencitraan biomedis, dan qubit spin semikonduktor.</p>
   <h4>Poin bahasan</h4><ul><li>QLED: efisiensi warna murni (FWHM sempit)</li> <li>Biomedis: tahan fotobleaching dibanding pewarna organik</li> <li>Qubit spin: mengurung tepat 1 spin elektron pada suhu mK</li></ul>
@@ -288,7 +288,7 @@
 <p><strong>Catatan:</strong> Bab ini beralih ke struktur 1D berbasis semikonduktor silikon dan golongan III-V (InAs, GaAs, GaN) beserta mekanisme pertumbuhannya.</p>
   <details>
   <summary><h3>A. Mekanisme pertumbuhan Vapor-Liquid-Solid (VLS)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara katalis nanopartikel logam (mis. au) memandu pertumbuhan kawat nano searah sumbu kristal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara katalis nanopartikel logam (mis. Au) memandu pertumbuhan kawat nano searah sumbu kristal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara katalis nanopartikel logam (mis. Au) memandu pertumbuhan kawat nano searah sumbu kristal.</p>
   <h4>Poin bahasan</h4><ul><li>Gas prekursor (mis. SiH₄) terurai pada tetes katalis cair</li> <li>Katalis lewat jenuh lalu mengendapkan lapisan kristal Si di bawahnya</li> <li>Diameter kawat nano dikendalikan oleh diameter partikel katalis</li></ul>
@@ -300,7 +300,7 @@
   </details>
   <details>
   <summary><h3>B. Arah pertumbuhan kristal dan relaksasi regangan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan mengapa kawat nano berdiameter kecil mampu menumbuhkan heterostruktur iii-v di atas si tanpa dislokasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan mengapa kawat nano berdiameter kecil mampu menumbuhkan heterostruktur III-V di atas Si tanpa dislokasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan mengapa kawat nano berdiameter kecil mampu menumbuhkan heterostruktur III-V di atas Si tanpa dislokasi.</p>
   <h4>Poin bahasan</h4><ul><li>Dinding samping bebas memungkinkan regangan kisi mengembang secara radial</li> <li>Jari-jari kritis relaksasi regangan jauh lebih longgar dibanding film tipis 2D</li> <li>Membuka jalan integrasi optoelektronika III-V langsung pada wafer Si</li></ul>
@@ -312,7 +312,7 @@
   </details>
   <details>
   <summary><h3>C. Modifikasi struktur pita akibat pengurungan 2D pada NW</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan pergeseran celah pita silikon dari tak langsung (1,12 ev) menjadi lebih besar dan semi-langsung saat diameter &lt; 3 nm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan pergeseran celah pita silikon dari tak langsung (1,12 eV) menjadi lebih besar dan semi-langsung saat diameter &lt; 3 nm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pergeseran celah pita silikon dari tak langsung (1,12 eV) menjadi lebih besar dan semi-langsung saat diameter &lt; 3 nm.</p>
   <h4>Poin bahasan</h4><ul><li>Pengurungan terjadi di dua sumbu melintang (x, y)</li> <li>Transpor pembawa tetap bebas sepanjang sumbu aksial z</li> <li>E_g naik ∝ 1/d² akibat kenaikan energi titik nol melintang</li></ul>
@@ -324,7 +324,7 @@
   </details>
   <details>
   <summary><h3>D. Konduktansi terkuantisasi dalam saluran balistik 1D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menurunkan tangga konduktansi kelipatan g₀ = 2e²/h ketika panjang kawat lebih kecil daripada panjang lintasan bebas rata-rata.</p>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan tangga konduktansi kelipatan G₀ = 2e²/h ketika panjang kawat lebih kecil daripada panjang lintasan bebas rata-rata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan tangga konduktansi kelipatan G₀ = 2e²/h ketika panjang kawat lebih kecil daripada panjang lintasan bebas rata-rata.</p>
   <h4>Poin bahasan</h4><ul><li>Setiap subpita 1D menyumbang tepat G₀ = 2e²/h ≈ 77,5 μS</li> <li>Faktor 2 berasal dari degenerasi spin elektron</li> <li>Teramati sebagai tangga datar saat jumlah mode N bertambah</li></ul>
@@ -336,7 +336,7 @@
   </details>
   <details>
   <summary><h3>E. Transistor Gate-All-Around (GAA) dan sensor kawat nano</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan keunggulan kontrol elektrostatik 360° pada kawat nano si sebagai evolusi lanjutan finfet.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan keunggulan kontrol elektrostatik 360° pada kawat nano Si sebagai evolusi lanjutan FinFET.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan keunggulan kontrol elektrostatik 360° pada kawat nano Si sebagai evolusi lanjutan FinFET.</p>
   <h4>Poin bahasan</h4><ul><li>Gerbang membungkus penuh kanal kawat nano (mengurangi arus bocor)</li> <li>Rasio A/V besar memaksimalkan sensitivitas sensor kimia/bio FET</li> <li>Aplikasi laser nanokawat InP/GaAs dan sel surya susunan vertikal</li></ul>
@@ -353,19 +353,19 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan penurunan drastis konduktivitas termal serta efek antena/pandu gelombang optik pada kawat nano.</p>
   <details>
   <summary><h3>A. Hamburan batas fonon dan konduktivitas termal rendah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa konduktivitas termal kawat nano si bisa turun 50-100× lebih rendah dibanding silikon ruah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa konduktivitas termal kawat nano Si bisa turun 50-100× lebih rendah dibanding silikon ruah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa konduktivitas termal kawat nano Si bisa turun 50-100× lebih rendah dibanding silikon ruah.</p>
   <h4>Poin bahasan</h4><ul><li>Silikon ruah: κ ≈ 148 W/(m·K) pada 300 K</li> <li>Batas diameter kecil (20-50 nm) menghamburkan fonon akustik</li> <li>Kawat nano Si kasar menjadi kandidat kuat material termoelektrik</li></ul>
   <h4>Definisi &amp; notasi</h4><p>λ_eff adalah panjang lintasan bebas rata-rata efektif fonon yang dibatasi oleh hamburan dinding samping: 1/λ_eff = 1/λ_bulk + 1/d.</p>
   <h4>Rumus &amp; prosedur</h4><p>κ = (1/3) C_v v_s λ_eff (aturan Matthiessen). Langkah: taksir penurunan κ saat d &lt;&lt; λ_bulk.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika λ_bulk ≈ 300 nm dan d = 30 nm, maka λ_eff ≈ (1/300 + 1/30)⁻¹ ≈ 27,3 nm (turun ~11× lipat!). Latihan: Hitung angka kelayakan termoelektrik ZT = S² σ T / κ jika κ turun 10× sementara S²σ tetap. Kunci: ZT meningkat 10× lipat.</p>
-  <h4>Batas Cakupan</h4><p>Pendekatan kinetika gas fonon sederhana.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan kinetika gas fonon sederhana. Optimasi faktor daya listrik dan perhitungan ZT diserahkan ke Bab 13D.</p>
   <h4>Keterkaitan</h4><p>Penerapan termoelektrik kawat nano. Rujukan: Kittel (2005) Bab 5 &amp; 18; Fox (2010) Bab 6.</p>
   </details>
   <details>
   <summary><h3>B. Anisotropi polarisasi serapan optik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan mengapa kawat nano menyerap dan memancarkan cahaya paling kuat saat polarisasi sejajar sumbu kawat.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa kawat nano menyerap dan memancarkan cahaya paling kuat saat polarisasi sejajar sumbu kawat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa kawat nano menyerap dan memancarkan cahaya paling kuat saat polarisasi sejajar sumbu kawat.</p>
   <h4>Poin bahasan</h4><ul><li>Medan listrik tegak lurus sumbu (E_⊥) terdepolarisasi oleh konstanta dielektrik tinggi</li> <li>Medan listrik sejajar sumbu (E_∥) menembus tanpa penyaringan kuat</li> <li>Rasio polarisasi P = (I_∥ - I_⊥)/(I_∥ + I_⊥) bisa melampaui 0,8</li></ul>
@@ -377,7 +377,7 @@
   </details>
   <details>
   <summary><h3>C. Kawat nano sebagai rongga resonansi Fabry-Pérot</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana kedua ujung rata kawat nano berfungsi sebagai cermin pembuat laser skala nano.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana kedua ujung rata kawat nano berfungsi sebagai cermin pembuat laser skala nano.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana kedua ujung rata kawat nano berfungsi sebagai cermin pembuat laser skala nano.</p>
   <h4>Poin bahasan</h4><ul><li>Indeks bias tinggi terhadap udara menghasilkan pantulan ujung Fresnel</li> <li>Jarak mode longitudinal Δλ = λ² / (2 n_g L)</li> <li>Dapat menghasilkan emisi laser ultraviolet (ZnO) hingga inframerah (InP)</li></ul>
@@ -389,7 +389,7 @@
   </details>
   <details>
   <summary><h3>D. Peningkatan serapan cahaya pada susunan (array) NW vertikal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan efek penangkapan cahaya (light trapping) yang membuat hutan kawat nano tampak hitam pekat.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan efek penangkapan cahaya (light trapping) yang membuat hutan kawat nano tampak hitam pekat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan efek penangkapan cahaya (light trapping) yang membuat hutan kawat nano tampak hitam pekat.</p>
   <h4>Poin bahasan</h4><ul><li>Hamburan berganda antar kawat nano memperpanjang lintasan optik</li> <li>Gradien indeks bias efektif menekan pantulan permukaan</li> <li>Sangat efektif bagi sel surya bervolume semikonduktor rendah</li></ul>
@@ -401,10 +401,10 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan perbandingan QD vs NW</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan dimensi, kerapatan keadaan, efek termal, dan aplikasi utama sistem 0d terhadap 1d.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan dimensi, kerapatan keadaan, efek termal, dan aplikasi utama sistem 0D terhadap 1D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan dimensi, kerapatan keadaan, efek termal, dan aplikasi utama sistem 0D terhadap 1D.</p>
-  <h4>Poin bahasan</h4><ul><li>QD (0D): kurungan 3 sumbu, garis spektrum diskrit, optimal untuk emitter</li> <li>NW (1D): kurungan 2 sumbu, transpor aksial kontinyu, optimal untuk transistor/sensor</li> <li>Keduanya melengkapi CNT pada Bab 7-15</li></ul>
+  <h4>Poin bahasan</h4><ul><li>QD (0D): kurungan 3 sumbu, garis spektrum diskrit, optimal untuk emitter</li> <li>NW (1D): kurungan 2 sumbu, transpor aksial kontinyu, optimal untuk transistor/sensor</li> <li>Keduanya melengkapi pembahasan CNT pada Bab 7-9</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Perbandingan lintas dimensi membantu memilih geometri optimal bagi kebutuhan optik atau elektronik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tiga metrik penentu: d_efektif, A/V, dan l_mfp. Langkah: sesuaikan arsitektur dengan fungsi transpor atau lokalisasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika target adalah sumber cahaya monokromatik terlarut, QD jauh lebih unggul daripada NW; jika target adalah saluran transistor, NW unggul karena menyambung sumber-drain kontinu. Latihan: Mengapa kawat nano unggul dalam sel termoelektrik dibanding wafer Si datar? Kunci: Karena hamburan dinding samping menekan κ jauh lebih kuat daripada menekan σ.</p>
@@ -418,7 +418,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan geometri silinder berongga nanotube karbon berdasarkan indeks kiral (n, m) dari penggulungan lembaran heksagonal tanpa membahas graphene sebagai topik terpisah.</p>
   <details>
   <summary><h3>A. Indeks kiral (n, m) dan vektor kiral C_h</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyusun rumus diameter dan sudut kiral nanotube karbon berdinding tunggal (swcnt).</p>
+  <p><strong>Catatan:</strong> Subbab ini menyusun rumus diameter dan sudut kiral nanotube karbon berdinding tunggal (SWCNT).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun rumus diameter dan sudut kiral nanotube karbon berdinding tunggal (SWCNT).</p>
   <h4>Poin bahasan</h4><ul><li>Vektor kiral: C_h = n a₁ + m a₂ dengan panjang kisi a = √3 a_CC ≈ 0,246 nm</li> <li>Jenis nanotube: Armchair (n, n), Zigzag (n, 0), Chiral (n ≠ m ≠ 0)</li> <li>Indeks (n, m) sepenuhnya menentukan apakah CNT bersifat logam atau semikonduktor</li></ul>
@@ -430,7 +430,7 @@
   </details>
   <details>
   <summary><h3>B. Sudut kiral θ_c dan simetri translasi T</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung sudut kiral dan mengidentifikasi struktur sel satuan 1d sepanjang sumbu tabung.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung sudut kiral dan mengidentifikasi struktur sel satuan 1D sepanjang sumbu tabung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung sudut kiral dan mengidentifikasi struktur sel satuan 1D sepanjang sumbu tabung.</p>
   <h4>Poin bahasan</h4><ul><li>Armchair (n, n) memiliki θ_c = 30°</li> <li>Zigzag (n, 0) memiliki θ_c = 0°</li> <li>Chiral memiliki 0° &lt; θ_c &lt; 30°</li></ul>
@@ -442,7 +442,7 @@
   </details>
   <details>
   <summary><h3>C. Perbandingan SWCNT versus MWCNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membedakan nanotube berdinding tunggal (swcnt) dan berdinding jamak (mwcnt) dalam ukuran, jarak antar lapis, dan sifat.</p>
+  <p><strong>Catatan:</strong> Subbab ini membedakan nanotube berdinding tunggal (SWCNT) dan berdinding jamak (MWCNT) dalam ukuran, jarak antar lapis, dan sifat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan nanotube berdinding tunggal (SWCNT) dan berdinding jamak (MWCNT) dalam ukuran, jarak antar lapis, dan sifat.</p>
   <h4>Poin bahasan</h4><ul><li>SWCNT: 1 dinding, diameter 0,7-2 nm, bisa logam atau semikonduktor</li> <li>MWCNT: konsentris 2-50 dinding, diameter 5-100 nm, hampir selalu logam</li> <li>Jarak antar dinding konsentris MWCNT ≈ 0,34 nm (mirip ikatan van der Waals)</li></ul>
@@ -454,7 +454,7 @@
   </details>
   <details>
   <summary><h3>D. Aturan (n - m) kelipatan 3: logam vs semikonduktor</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menerapkan kriteria sederhana penentuan karakter elektronik swcnt dari indeks kiralnya.</p>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan kriteria sederhana penentuan karakter elektronik SWCNT dari indeks kiralnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan kriteria sederhana penentuan karakter elektronik SWCNT dari indeks kiralnya.</p>
   <h4>Poin bahasan</h4><ul><li>Jika (n - m) mod 3 = 0 → bersifat logam (1/3 dari semua kombinasi)</li> <li>Jika (n - m) mod 3 ≠ 0 → bersifat semikonduktor (2/3 dari semua kombinasi)</li> <li>Seluruh nanotube armchair (n, n) adalah logam</li></ul>
@@ -466,7 +466,7 @@
   </details>
   <details>
   <summary><h3>E. Hibridisasi sp² dan efek kelengkungan dinding</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana melengkungkan lembaran datar menjadi silinder mencampur sedikit orbital σ ke dalam π.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana melengkungkan lembaran datar menjadi silinder mencampur sedikit orbital σ ke dalam π.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana melengkungkan lembaran datar menjadi silinder mencampur sedikit orbital σ ke dalam π.</p>
   <h4>Poin bahasan</h4><ul><li>Pada diameter sangat kecil (d_t &lt; 0,7 nm), regangan kelengkungan membesar</li> <li>Memicu sedikit re-hibridisasi sp²-sp³</li> <li>Membuka celah pita mini (~10-50 meV) pada nanotube zigzag/kiral logam</li></ul>
@@ -483,7 +483,7 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan pita energi 1D SWCNT, ketergantungan celah pita E_g ∝ 1/d_t, dan puncak optik Kataura plot.</p>
   <details>
   <summary><h3>A. Pita energi 1D dan celah pita E_g ∝ 1/d_t</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung besarnya celah pita optik/elektronik pertama s₁₁ untuk swcnt semikonduktor.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung besarnya celah pita optik/elektronik pertama S₁₁ untuk SWCNT semikonduktor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung besarnya celah pita optik/elektronik pertama S₁₁ untuk SWCNT semikonduktor.</p>
   <h4>Poin bahasan</h4><ul><li>E_g (semikonduktor) = 2 a_CC γ₀ / d_t</li> <li>γ₀ ≈ 2,9 eV adalah energi loncatan ikatan terdekat π</li> <li>Celah pita turun sebanding 1/d_t (berbeda dari QD yang 1/R²)</li></ul>
@@ -495,7 +495,7 @@
   </details>
   <details>
   <summary><h3>B. Singularitas van Hove dan notasi S₁₁, S₂₂, M₁₁</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan puncak tajam absorpsi dan emisi akibat rapat keadaan g(e) ∝ 1/√e pada subpita 1d.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan puncak tajam absorpsi dan emisi akibat rapat keadaan g(E) ∝ 1/√E pada subpita 1D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan puncak tajam absorpsi dan emisi akibat rapat keadaan g(E) ∝ 1/√E pada subpita 1D.</p>
   <h4>Poin bahasan</h4><ul><li>Transisi S₁₁ (semikonduktor pertama), S₂₂ (kedua), M₁₁ (logam pertama)</li> <li>Rasio S₂₂ / S₁₁ ≈ 2 (pendekatan partikel bebas)</li> <li>Sangat berguna untuk identifikasi campuran indeks (n, m)</li></ul>
@@ -507,7 +507,7 @@
   </details>
   <details>
   <summary><h3>C. Eksiton kuat dalam sistem 1D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa energi ikat eksiton di swcnt bisa mencapai 0,3-0,5 ev (jauh melampaui k_b t suhu ruang).</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa energi ikat eksiton di SWCNT bisa mencapai 0,3-0,5 eV (jauh melampaui k_B T suhu ruang).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa energi ikat eksiton di SWCNT bisa mencapai 0,3-0,5 eV (jauh melampaui k_B T suhu ruang).</p>
   <h4>Poin bahasan</h4><ul><li>Penyaringan listrik (dielectric screening) lemah di lingkungan udara 1D</li> <li>Eksiton stabil kuat bahkan pada suhu ruang 300 K</li> <li>Memengaruhi ketepatan posisi puncak absorpsi dan fotoluminesensi</li></ul>
@@ -519,7 +519,7 @@
   </details>
   <details>
   <summary><h3>D. Transpor balistik dan rapat arus ekstrem pada CNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan mengapa swcnt logam mampu membawa kerapatan arus ~10⁹ a/cm² tanpa elektromigrasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa SWCNT logam mampu membawa kerapatan arus ~10⁹ A/cm² tanpa elektromigrasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa SWCNT logam mampu membawa kerapatan arus ~10⁹ A/cm² tanpa elektromigrasi.</p>
   <h4>Poin bahasan</h4><ul><li>Konduktansi balistik ideal 2 saluran orbital: G_0 = 4e²/h ≈ 155 μS</li> <li>Resistansi kontak minimum teoretis ≈ 6,45 kΩ</li> <li>Ikatan kovalen C-C kuat menahan pemanasan Joule tinggi</li></ul>
@@ -531,7 +531,7 @@
   </details>
   <details>
   <summary><h3>E. Transistor efek medan CNT (CNTFET)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan arsitektur cntfet schottky-barrier dan potensinya sebagai alternatif silikon ultra-kecil.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan arsitektur CNTFET Schottky-barrier dan potensinya sebagai alternatif silikon ultra-kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan arsitektur CNTFET Schottky-barrier dan potensinya sebagai alternatif silikon ultra-kecil.</p>
   <h4>Poin bahasan</h4><ul><li>SWCNT semikonduktor bertindak sebagai kanal 1D ultra-tipis</li> <li>Rasio arus on/off bisa melampaui 10⁵-10⁶</li> <li>Tantangan utama: pemisahan murni SWCNT semikonduktor dari logam (&gt; 99,99%)</li></ul>
@@ -548,7 +548,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas kekuatan mekanik luar biasa, konduktivitas termal aksial, dan mode getaran Raman khas CNT.</p>
   <details>
   <summary><h3>A. Modulus Young dan kekuatan tarik ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghubungkan kekakuan ikatan sp² dengan modulus young ~1 tpa dan kekuatan tarik puluhan gpa.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan kekakuan ikatan sp² dengan modulus Young ~1 TPa dan kekuatan tarik puluhan GPa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan kekakuan ikatan sp² dengan modulus Young ~1 TPa dan kekuatan tarik puluhan GPa.</p>
   <h4>Poin bahasan</h4><ul><li>Modulus Young SWCNT: ~1,0 TPa (~5× baja)</li> <li>Kekuatan tarik: ~30-60 GPa (teori &gt; 100 GPa)</li> <li>Massa jenis rendah (~1,3-1,4 g/cm³) memberi kekuatan spesifik sangat tinggi</li></ul>
@@ -560,7 +560,7 @@
   </details>
   <details>
   <summary><h3>B. Konduktivitas termal aksial sangat tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan perambatan fonon cepat sepanjang sumbu tabung dengan nilai κ teoretis/ukur ~2.000-3.500 w/(m·k).</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan perambatan fonon cepat sepanjang sumbu tabung dengan nilai κ teoretis/ukur ~2.000-3.500 W/(m·K).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perambatan fonon cepat sepanjang sumbu tabung dengan nilai κ teoretis/ukur ~2.000-3.500 W/(m·K).</p>
   <h4>Poin bahasan</h4><ul><li>Getaran akustik ikatan C-C kaku menghasilkan kecepatan suara ~20 km/s</li> <li>κ aksial SWCNT jauh melampaui tembaga (~400 W/(m·K))</li> <li>Sangat anisotropik: lemah pada arah radial antar tabung</li></ul>
@@ -572,7 +572,7 @@
   </details>
   <details>
   <summary><h3>C. Spektroskopi Raman: Radial Breathing Mode (RBM)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung diameter swcnt langsung dari posisi puncak frekuensi rendah ω_rbm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung diameter SWCNT langsung dari posisi puncak frekuensi rendah ω_RBM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung diameter SWCNT langsung dari posisi puncak frekuensi rendah ω_RBM.</p>
   <h4>Poin bahasan</h4><ul><li>Mode RBM: seluruh atom karbon bergetar serentak mengembang-mengempis secara radial</li> <li>ω_RBM (cm⁻¹) = A / d_t (nm) + B</li> <li>Biasanya A ≈ 224-248 cm⁻¹·nm dan B ≈ 0-12 cm⁻¹ (tergantung interaksi bundel)</li></ul>
@@ -584,7 +584,7 @@
   </details>
   <details>
   <summary><h3>D. Pita G, pita D, dan penilaian kemurnian CNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menggunakan rasio intensitas i_d / i_g untuk mengukur tingkat cacat kristal dalam sampel nanotube.</p>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan rasio intensitas I_D / I_G untuk mengukur tingkat cacat kristal dalam sampel nanotube.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan rasio intensitas I_D / I_G untuk mengukur tingkat cacat kristal dalam sampel nanotube.</p>
   <h4>Poin bahasan</h4><ul><li>Pita G (~1.580 cm⁻¹): getaran tangensial ikatan sp² teratur</li> <li>Pita D (~1.350 cm⁻¹): diaktifkan oleh cacat atau tepi sp³</li> <li>Rasio I_D / I_G rendah menandakan kristalinitas tinggi</li></ul>
@@ -596,7 +596,7 @@
   </details>
   <details>
   <summary><h3>E. Sintesis CNT: Arc Discharge, Laser Ablation, dan CVD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan secara ringkas ketiga metode utama produksi swcnt/mwcnt dari sisi suhu, kemurnian, dan skalabilitas.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan secara ringkas ketiga metode utama produksi SWCNT/MWCNT dari sisi suhu, kemurnian, dan skalabilitas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan secara ringkas ketiga metode utama produksi SWCNT/MWCNT dari sisi suhu, kemurnian, dan skalabilitas.</p>
   <h4>Poin bahasan</h4><ul><li>Arc discharge &amp; laser ablation: suhu sangat tinggi (~3.000 °C), kualitas kristal tinggi</li> <li>CVD (Chemical Vapor Deposition): suhu sedang (600-1.000 °C), sangat skalabel untuk industri</li> <li>Purifikasi dibutuhkan untuk menghilangkan katalis logam dan karbon amorf</li></ul>
@@ -613,7 +613,7 @@
 <p><strong>Catatan:</strong> Bab ini menjelaskan instrumen kunci (TEM, SEM, AFM, UV-Vis, PL) yang digunakan untuk memastikan ukuran, morfologi, dan sifat optik QD, NW, serta CNT.</p>
   <details>
   <summary><h3>A. Mikroskopi Elektron Transmisi (TEM dan HRTEM)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan kemampuan tem melihat kisi atom individual, jumlah dinding mwcnt, dan distribusi diameter qd.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan kemampuan TEM melihat kisi atom individual, jumlah dinding MWCNT, dan distribusi diameter QD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan kemampuan TEM melihat kisi atom individual, jumlah dinding MWCNT, dan distribusi diameter QD.</p>
   <h4>Poin bahasan</h4><ul><li>Energi elektron tinggi (80-300 kV) menghasilkan resolusi sub-angstrom</li> <li>HRTEM mengukur jarak antar bidang kisi d_hkl</li> <li>SAED (Selected Area Electron Diffraction) mengidentifikasi fase kristal</li></ul>
@@ -625,7 +625,7 @@
   </details>
   <details>
   <summary><h3>B. SEM dan AFM untuk topografi kawat nano serta CNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan citra 2d cepat sem dengan peta ketinggian 3d akurat sub-nanometer afm.</p>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan citra 2D cepat SEM dengan peta ketinggian 3D akurat sub-nanometer AFM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan citra 2D cepat SEM dengan peta ketinggian 3D akurat sub-nanometer AFM.</p>
   <h4>Poin bahasan</h4><ul><li>SEM: elektron sekunder memetakan morfologi susunan kawat nano</li> <li>AFM mode tapping: jarum kantilever mengukur tinggi nyata CNT (~1-2 nm) dan diameter NW</li> <li>Lebar lateral AFM melebar akibat konvolusi ujung jarum</li></ul>
@@ -637,7 +637,7 @@
   </details>
   <details>
   <summary><h3>C. Spektroskopi UV-Vis dan penentuan ukuran empiris QD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghubungkan posisi puncak absorpsi eksiton pertama λ_1 dengan estimasi diameter dan konsentrasi koloid qd.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan posisi puncak absorpsi eksiton pertama λ_1 dengan estimasi diameter dan konsentrasi koloid QD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan posisi puncak absorpsi eksiton pertama λ_1 dengan estimasi diameter dan konsentrasi koloid QD.</p>
   <h4>Poin bahasan</h4><ul><li>Hukum Beer-Lambert: A = ε_ext × c × l</li> <li>Koefisien ekstingsi molar QD bergantung pada diameter</li> <li>Pergeseran biru (blue shift) menandai penurunan diameter QD</li></ul>
@@ -649,7 +649,7 @@
   </details>
   <details>
   <summary><h3>D. Fotoluminesensi (PL) dan waktu hidup fluoresensi (TRPL)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mengukur efisiensi radiatif, kemurnian spektrum, dan peluruhan eksponensial waktu hidup eksiton.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengukur efisiensi radiatif, kemurnian spektrum, dan peluruhan eksponensial waktu hidup eksiton.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur efisiensi radiatif, kemurnian spektrum, dan peluruhan eksponensial waktu hidup eksiton.</p>
   <h4>Poin bahasan</h4><ul><li>PL steady-state mengukur puncak emisi dan FWHM</li> <li>TRPL mengukur peluruhan intensitas I(t) = I₀ e^(-t/τ)</li> <li>Waktu hidup pendek non-radiatif menandai cacat permukaan</li></ul>
@@ -661,7 +661,7 @@
   </details>
   <details>
   <summary><h3>E. Difraksi sinar-X (XRD) dan persamaan Scherrer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menaksir ukuran rata-rata kristalit nanopartikel/qd dari pelebaran puncak difraksi bragg.</p>
+  <p><strong>Catatan:</strong> Subbab ini menaksir ukuran rata-rata kristalit nanopartikel/QD dari pelebaran puncak difraksi Bragg.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menaksir ukuran rata-rata kristalit nanopartikel/QD dari pelebaran puncak difraksi Bragg.</p>
   <h4>Poin bahasan</h4><ul><li>Semakin kecil ukuran kristalit, semakin lebar puncak XRD (β)</li> <li>Persamaan Scherrer berlaku untuk kristalit ~3-100 nm</li> <li>Pelebaran juga dapat berasal dari regangan mikro (microstrain)</li></ul>
@@ -678,7 +678,7 @@
 <p><strong>Catatan:</strong> Bab ini menyajikan lima latihan numerik terpadu yang mencakup persamaan Brus, Coulomb blockade, konduktansi balistik, diameter CNT, dan Raman.</p>
   <details>
   <summary><h3>A. Latihan Persamaan Brus dan warna emisi QD</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung celah pita efektif dan panjang gelombang emisi titik kuantum pbs atau cdse pada dua ukuran berbeda.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung celah pita efektif dan panjang gelombang emisi titik kuantum PbS atau CdSe pada dua ukuran berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung celah pita efektif dan panjang gelombang emisi titik kuantum PbS atau CdSe pada dua ukuran berbeda.</p>
   <h4>Poin bahasan</h4><ul><li>E_g(R) = E_g,bulk + 0,376/(μ_ex/m₀ R²) - 2,592/(ε_r R)</li> <li>λ = 1240 / E_g</li> <li>Bandingkan suku kinetik vs suku Coulomb</li></ul>
@@ -690,7 +690,7 @@
   </details>
   <details>
   <summary><h3>B. Latihan Coulomb blockade dan transistor elektron tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung energi pengisian e_c, suhu maksimum operasi, dan periode tegangan gerbang δv_g.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung energi pengisian E_C, suhu maksimum operasi, dan periode tegangan gerbang ΔV_g.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung energi pengisian E_C, suhu maksimum operasi, dan periode tegangan gerbang ΔV_g.</p>
   <h4>Poin bahasan</h4><ul><li>E_C (meV) ≈ 80,1 / C_Σ (aF)</li> <li>Syarat operasi: E_C &gt; 3 k_B T</li> <li>ΔV_g = e / C_g</li></ul>
@@ -702,7 +702,7 @@
   </details>
   <details>
   <summary><h3>C. Latihan diameter, sudut kiral, dan E_g SWCNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menentukan jenis (logam/semikonduktor), diameter d_t, dan celah pita s₁₁ untuk beberapa pasangan (n, m).</p>
+  <p><strong>Catatan:</strong> Subbab ini menentukan jenis (logam/semikonduktor), diameter d_t, dan celah pita S₁₁ untuk beberapa pasangan (n, m).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan jenis (logam/semikonduktor), diameter d_t, dan celah pita S₁₁ untuk beberapa pasangan (n, m).</p>
   <h4>Poin bahasan</h4><ul><li>d_t = 0,0783 √(n² + nm + m²) nm</li> <li>Syarat logam: (n - m) mod 3 = 0</li> <li>E_g ≈ 0,824 / d_t (eV)</li></ul>
@@ -714,7 +714,7 @@
   </details>
   <details>
   <summary><h3>D. Latihan spektroskopi Raman RBM dan XRD Scherrer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mengekstrak ukuran struktur nano langsung dari data posisi puncak raman dan lebar puncak xrd.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengekstrak ukuran struktur nano langsung dari data posisi puncak Raman dan lebar puncak XRD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengekstrak ukuran struktur nano langsung dari data posisi puncak Raman dan lebar puncak XRD.</p>
   <h4>Poin bahasan</h4><ul><li>ω_RBM = 224/d_t + 10 (cm⁻¹)</li> <li>D = K λ / (β cos θ)</li> <li>Konversi derajat ke radian: rad = deg × π / 180</li></ul>
@@ -726,7 +726,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan transpor balistik dan konduktivitas termal NW</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghitung resistansi minimum saluran balistik dan penurunan panjang bebas fonon pada kawat nano si.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghitung resistansi minimum saluran balistik dan penurunan panjang bebas fonon pada kawat nano Si.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung resistansi minimum saluran balistik dan penurunan panjang bebas fonon pada kawat nano Si.</p>
   <h4>Poin bahasan</h4><ul><li>G = N × (2e²/h) untuk NW / N × (4e²/h) untuk SWCNT logam</li> <li>1/λ_eff = 1/λ_bulk + 1/d</li> <li>κ_NW / κ_bulk ≈ λ_eff / λ_bulk</li></ul>
@@ -743,7 +743,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas tantangan praktis menjaga dispersi koloid QD/CNT, oksidasi kawat nano, serta aspek keselamatan kerja nanomaterial.</p>
   <details>
   <summary><h3>A. Gaya van der Waals versus tolakan elektrostatik/sterik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan keseimbangan teori dlvo yang mencegah nanopartikel dan bundel cnt menggumpal.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan keseimbangan teori DLVO yang mencegah nanopartikel dan bundel CNT menggumpal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keseimbangan teori DLVO yang mencegah nanopartikel dan bundel CNT menggumpal.</p>
   <h4>Poin bahasan</h4><ul><li>Gaya tarik van der Waals memicu agregasi pada jarak sangat dekat</li> <li>Tolakan elektrostatik (potensial zeta tinggi) dan sterik (ligan polimer) menjaga stabilitas</li> <li>Agregasi merusak emisi QD dan menurunkan luas permukaan aktif</li></ul>
@@ -755,7 +755,7 @@
   </details>
   <details>
   <summary><h3>B. Oksidasi permukaan dan degradasi foto-termal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana pembentukan lapisan tipis sio₂ atau oksida permukaan mengubah diameter efektif nw dan efisiensi qd.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana pembentukan lapisan tipis SiO₂ atau oksida permukaan mengubah diameter efektif NW dan efisiensi QD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana pembentukan lapisan tipis SiO₂ atau oksida permukaan mengubah diameter efektif NW dan efisiensi QD.</p>
   <h4>Poin bahasan</h4><ul><li>Kawat nano Si segar membentuk lapisan oksida alami SiO₂ (~1-2 nm) di udara</li> <li>Oksidasi dapat memakan habis inti konduktif kawat nano ultra-tipis (&lt; 5 nm)</li> <li>Enkapsulasi melindungi QD dan NW dari uap air serta oksigen</li></ul>
@@ -767,7 +767,7 @@
   </details>
   <details>
   <summary><h3>C. Ketergantungan titik leleh terhadap ukuran (Gibbs-Thomson)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menunjukkan mengapa nanopartikel/ujung kawat nano meleleh pada suhu jauh lebih rendah dibanding material ruah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan mengapa nanopartikel/ujung kawat nano meleleh pada suhu jauh lebih rendah dibanding material ruah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa nanopartikel/ujung kawat nano meleleh pada suhu jauh lebih rendah dibanding material ruah.</p>
   <h4>Poin bahasan</h4><ul><li>Energi permukaan berlebih memperlemah stabilitas kisi padat</li> <li>ΔT_m / T_m,bulk ∝ -1 / R</li> <li>Berpengaruh pada proses sintering dan stabilitas termal katalis</li></ul>
@@ -779,7 +779,7 @@
   </details>
   <details>
   <summary><h3>D. Keselamatan kerja dan toksisitas nanomaterial (K3)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum prinsip dasar penanganan aman partikel aerosol nano, mwcnt berserat tinggi, dan logam berat seperti cd.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum prinsip dasar penanganan aman partikel aerosol nano, MWCNT berserat tinggi, dan logam berat seperti Cd.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum prinsip dasar penanganan aman partikel aerosol nano, MWCNT berserat tinggi, dan logam berat seperti Cd.</p>
   <h4>Poin bahasan</h4><ul><li>Risiko inhalasi tertinggi terjadi pada bentuk bubuk kering/aerosol</li> <li>Gunakan lemari asam/glovebox terfiltrasi HEPA saat menimbang nanopowder</li> <li>Substitusi bahan toksik (Cd → InP/ZnSe) untuk produk konsumen</li></ul>
@@ -791,7 +791,7 @@
   </details>
   <details>
   <summary><h3>E. Daftar periksa reproduksibilitas fabrikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyusun parameter minimum yang wajib dicatat dalam pelaporan eksperimen qd, nw, dan cnt.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyusun parameter minimum yang wajib dicatat dalam pelaporan eksperimen QD, NW, dan CNT.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun parameter minimum yang wajib dicatat dalam pelaporan eksperimen QD, NW, dan CNT.</p>
   <h4>Poin bahasan</h4><ul><li>Distribusi ukuran (rata-rata ± simpangan baku, bukan hanya satu angka)</li> <li>Kondisi permukaan/ligan, media dispersi, dan suhu karakterisasi</li> <li>Untuk CNT: indeks (n, m) atau rasio I_D/I_G serta kemurnian logam/semikonduktor</li></ul>
@@ -808,7 +808,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan penggunaan nyata titik kuantum, kawat nano, dan nanotube karbon dalam teknologi energi terbarukan.</p>
   <details>
   <summary><h3>A. Sel surya titik kuantum dan multi-exciton generation (MEG)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana celah pita tertala (terutama pbs di ir dekat) dan efek meg memaksimalkan serapan spektrum matahari.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana celah pita tertala (terutama PbS di IR dekat) dan efek MEG memaksimalkan serapan spektrum matahari.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana celah pita tertala (terutama PbS di IR dekat) dan efek MEG memaksimalkan serapan spektrum matahari.</p>
   <h4>Poin bahasan</h4><ul><li>Penyetelan E_g ~ 1,1-1,4 eV sesuai batas Shockley-Queisser</li> <li>Satu photon berenergi &gt; 2 E_g berpotensi menciptakan ≥ 2 eksiton (MEG)</li> <li>Sel surya QD koloid dapat dicetak di substrat fleksibel</li></ul>
@@ -820,7 +820,7 @@
   </details>
   <details>
   <summary><h3>B. Kawat nano Si sebagai anoda baterai litium-ion</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara kawat nano si mengakomodasi ekspansi volume ~300% selama litiasi tanpa retak hancur.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara kawat nano Si mengakomodasi ekspansi volume ~300% selama litiasi tanpa retak hancur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara kawat nano Si mengakomodasi ekspansi volume ~300% selama litiasi tanpa retak hancur.</p>
   <h4>Poin bahasan</h4><ul><li>Kapasitas teoretis Si (~3.579 mAh/g pada suhu ruang) hampir 10× grafit (372 mAh/g)</li> <li>Silikon ruah cepat retak akibat tegangan mekanis ekspansi</li> <li>Struktur kawat nano &lt; 150 nm memberi ruang ekspansi radial bebas retak</li></ul>
@@ -832,7 +832,7 @@
   </details>
   <details>
   <summary><h3>C. Aditif konduktif CNT dalam elektroda baterai modern</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa fraksi kecil mwcnt/swcnt membentuk jaringan perkolasi listrik yang jauh lebih efisien dibanding karbon hitam.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa fraksi kecil MWCNT/SWCNT membentuk jaringan perkolasi listrik yang jauh lebih efisien dibanding karbon hitam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa fraksi kecil MWCNT/SWCNT membentuk jaringan perkolasi listrik yang jauh lebih efisien dibanding karbon hitam.</p>
   <h4>Poin bahasan</h4><ul><li>Rasio aspek tinggi menurunkan ambang perkolasi hingga &lt; 0,1-0,5% berat</li> <li>Menjaga jalur elektron tetap terhubung saat elektroda memuai-menyusut</li> <li>Menurunkan resistansi internal sel sehingga pengisian daya lebih cepat</li></ul>
@@ -844,19 +844,19 @@
   </details>
   <details>
   <summary><h3>D. Termoelektrik berbasis kawat nano Si kasar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menguraikan optimasi angka kelayakan zt melalui pemisahan jalur elektron dari hamburan batas fonon.</p>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan optimasi angka kelayakan ZT melalui pemisahan jalur elektron dari hamburan batas fonon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan optimasi angka kelayakan ZT melalui pemisahan jalur elektron dari hamburan batas fonon.</p>
   <h4>Poin bahasan</h4><ul><li>ZT = (S² σ T) / κ</li> <li>Kawat nano kasar menekan κ mendekati batas kaca amorf (~1-2 W/(m·K))</li> <li>Faktor daya S² σ tetap mendekati nilai bulk pada doping optimal</li></ul>
   <h4>Definisi &amp; notasi</h4><p>S adalah koefisien Seebeck (V/K); σ adalah konduktivitas listrik (S/m); κ adalah konduktivitas termal (W/(m·K)); T adalah suhu absolut (K).</p>
   <h4>Rumus &amp; prosedur</h4><p>ZT = S² σ T / κ. Langkah: bandingkan ZT silikon bulk (~0,01 pada 300 K) terhadap array kawat nano Si kasar (~0,5-0,6).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika S = 200 μV/K, σ = 10⁵ S/m, T = 300 K, dan κ = 2,0 W/(m·K), maka ZT = (4×10⁻⁸ × 10⁵ × 300) / 2,0 = 0,60. Latihan: Berapa nilai κ yang dibutuhkan agar ZT mencapai 1,2 pada S²σT sama? Kunci: κ = 1,0 W/(m·K).</p>
-  <h4>Batas Cakupan</h4><p>Tanpa rincian struktur antarmuka logam termoelektrik.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa rincian struktur antarmuka logam termoelektrik. Penurunan hamburan batas fonon dan aturan Matthiessen merujuk ke Bab 6A.</p>
   <h4>Keterkaitan</h4><p>Pemanfaatan panas buang suhu sedang. Rujukan: Kittel (2005) Bab 18; Fox (2010) Bab 6; Saito dkk. (1998) Bab 11.</p>
   </details>
   <details>
   <summary><h3>E. Superkapasitor dan membran filtrasi berbasis CNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyinggung singkat pemanfaatan luas permukaan spesifik tinggi cnt untuk penyimpanan muatan edlc dan pemurnian air.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyinggung singkat pemanfaatan luas permukaan spesifik tinggi CNT untuk penyimpanan muatan EDLC dan pemurnian air.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyinggung singkat pemanfaatan luas permukaan spesifik tinggi CNT untuk penyimpanan muatan EDLC dan pemurnian air.</p>
   <h4>Poin bahasan</h4><ul><li>Luas permukaan spesifik SWCNT mencapai ~1.300 m²/g</li> <li>Kapasitansi lapis ganda listrik: C = ε A / d</li> <li>Jarak lapis ganda d sangat kecil (~0,5-1 nm) menghasilkan kapasitansi ratusan F/g</li></ul>
@@ -873,7 +873,7 @@
 <p><strong>Catatan:</strong> Bab ini merangkum pemanfaatan sifat optik diskrit 0D dan antena 1D dalam layar, laser, biomedis, dan sumber cahaya kuantum.</p>
   <details>
   <summary><h3>A. Teknologi layar QLED dan film konversi warna</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana qd merah dan hijau yang dipicu led biru menghasilkan gamut warna sangat luas (rec. 2020).</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana QD merah dan hijau yang dipicu LED biru menghasilkan gamut warna sangat luas (Rec. 2020).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana QD merah dan hijau yang dipicu LED biru menghasilkan gamut warna sangat luas (Rec. 2020).</p>
   <h4>Poin bahasan</h4><ul><li>LED biru memompa QD hijau (~530 nm) dan merah (~630 nm)</li> <li>FWHM sempit (~20-30 nm) mencegah kebocoran warna antar saluran RGB</li> <li>Efisiensi foton lebih tinggi dibanding filter warna pasif LCD</li></ul>
@@ -885,7 +885,7 @@
   </details>
   <details>
   <summary><h3>B. Sumber photon tunggal dari titik kuantum epitaksial</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan cara satu qd inas/gaas memancarkan tepat satu photon setiap kali dipicu pulsa laser (g⁽²⁾(0) → 0).</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara satu QD InAs/GaAs memancarkan tepat satu photon setiap kali dipicu pulsa laser (g⁽²⁾(0) → 0).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara satu QD InAs/GaAs memancarkan tepat satu photon setiap kali dipicu pulsa laser (g⁽²⁾(0) → 0).</p>
   <h4>Poin bahasan</h4><ul><li>Spektrum diskrit mencegah emisi dua photon bersamaan</li> <li>Antibunching diukur lewat interferometer Hanbury Brown-Twiss</li> <li>Kriteria sumber photon tunggal sejati: g⁽²⁾(0) &lt; 0,5 (terbaik &lt; 0,01)</li></ul>
@@ -897,7 +897,7 @@
   </details>
   <details>
   <summary><h3>C. Pelabelan fluoresensi dan pencitraan biomedis IR dekat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memanfaatkan emisi qd yang tahan lama dan jendela transparansi jaringan biologis (650-950 nm dan 1.000-1.350 nm).</p>
+  <p><strong>Catatan:</strong> Subbab ini memanfaatkan emisi QD yang tahan lama dan jendela transparansi jaringan biologis (650-950 nm dan 1.000-1.350 nm).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan emisi QD yang tahan lama dan jendela transparansi jaringan biologis (650-950 nm dan 1.000-1.350 nm).</p>
   <h4>Poin bahasan</h4><ul><li>Jaringan biologis paling sedikit menyerap cahaya di IR dekat (NIR)</li> <li>QD PbS/Ag₂S/SWCNT semikonduktor memancarkan emisi tepat di jendela NIR</li> <li>Satu sumber laser UV/biru dapat memicu banyak warna QD sekaligus</li></ul>
@@ -909,7 +909,7 @@
   </details>
   <details>
   <summary><h3>D. Detektor gas dan biosensor berbasis CNT/NW FET</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana adsorpsi satu lapisan molekul gas atau protein mengubah konduktansi kanal 1d secara drastis.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana adsorpsi satu lapisan molekul gas atau protein mengubah konduktansi kanal 1D secara drastis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana adsorpsi satu lapisan molekul gas atau protein mengubah konduktansi kanal 1D secara drastis.</p>
   <h4>Poin bahasan</h4><ul><li>Seluruh arus mengalir sangat dekat atau di permukaan kanal</li> <li>Transfer muatan molekul (mis. NO₂ akseptor, NH₃ donor) menggeser tegangan ambang V_th</li> <li>Waktu respons cepat dan konsumsi daya sangat rendah</li></ul>
@@ -921,7 +921,7 @@
   </details>
   <details>
   <summary><h3>E. Laser nanokawat dan pandu gelombang sub-panjang gelombang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau singkat peran kawat nano sebagai sumber cahaya koheren kompak yang dapat terintegrasi di cip fotonik.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau singkat peran kawat nano sebagai sumber cahaya koheren kompak yang dapat terintegrasi di cip fotonik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau singkat peran kawat nano sebagai sumber cahaya koheren kompak yang dapat terintegrasi di cip fotonik.</p>
   <h4>Poin bahasan</h4><ul><li>Diameter &lt; λ tetapi tetap memandu cahaya berkat indeks bias tinggi</li> <li>Ambang pemompaan daya rendah karena volume aktif sangat kecil</li> <li>Menjembatani elektronika silikon dan interkoneksi optik on-chip</li></ul>
@@ -938,7 +938,7 @@
 <p><strong>Catatan:</strong> Bab ini meluruskan kesalahpahaman populer agar pembaca menjaga ketepatan fisika di antara riset dan promosi industri.</p>
   <details>
   <summary><h3>A. Miskonsepsi 1: Semua titik kuantum berubah warna karena cat pewarna</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meluruskan bahwa perubahan warna qd murni akibat fisika pengurungan kuantum (1/r²) pada komposisi kimia yang sama.</p>
+  <p><strong>Catatan:</strong> Subbab ini meluruskan bahwa perubahan warna QD murni akibat fisika pengurungan kuantum (1/R²) pada komposisi kimia yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meluruskan bahwa perubahan warna QD murni akibat fisika pengurungan kuantum (1/R²) pada komposisi kimia yang sama.</p>
   <h4>Poin bahasan</h4><ul><li>CdSe 2 nm (biru) dan CdSe 6 nm (merah) memiliki rumus kimia identik</li> <li>Tidak ada pigmen pewarna organik yang ditambahkan</li> <li>Celah pita berubah karena energi kinetik elektron terkurung berubah</li></ul>
@@ -950,7 +950,7 @@
   </details>
   <details>
   <summary><h3>B. Miskonsepsi 2: Semua nanotube karbon bersifat konduktor listrik seperti kawat tembaga</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meluruskan bahwa sekitar 2/3 kombinasi swcnt bersifat semikonduktor dan hanya 1/3 bersifat logam.</p>
+  <p><strong>Catatan:</strong> Subbab ini meluruskan bahwa sekitar 2/3 kombinasi SWCNT bersifat semikonduktor dan hanya 1/3 bersifat logam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meluruskan bahwa sekitar 2/3 kombinasi SWCNT bersifat semikonduktor dan hanya 1/3 bersifat logam.</p>
   <h4>Poin bahasan</h4><ul><li>Sifat listrik sangat bergantung indeks kiral (n, m)</li> <li>Aturan (n - m) mod 3 = 0 menentukan karakter logam</li> <li>SWCNT logam masih memiliki resistansi kontak kuantum minimum ~6,45 kΩ per tabung</li></ul>
@@ -962,7 +962,7 @@
   </details>
   <details>
   <summary><h3>C. Miskonsepsi 3: Efek ukuran nano hanya muncul karena luas permukaan besar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membedakan efek klasik (luas permukaan a/v, titik leleh) dari efek kuantum sejati (diskritisasi energi, singularitas van hove).</p>
+  <p><strong>Catatan:</strong> Subbab ini membedakan efek klasik (luas permukaan A/V, titik leleh) dari efek kuantum sejati (diskritisasi energi, singularitas van Hove).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan efek klasik (luas permukaan A/V, titik leleh) dari efek kuantum sejati (diskritisasi energi, singularitas van Hove).</p>
   <h4>Poin bahasan</h4><ul><li>Efek permukaan (A/V = 3/R) berlaku bahkan pada fisika klasik</li> <li>Efek kuantum hanya muncul bila ukuran L mendekati panjang gelombang de Broglie / a_B</li> <li>Keduanya sering bekerja serentak pada skala 1-10 nm</li></ul>
@@ -974,7 +974,7 @@
   </details>
   <details>
   <summary><h3>D. Miskonsepsi 4: Kawat nano silikon pasti rapuh dan mudah patah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bahwa struktur nano hampir bebas cacat internal sehingga jauh lebih lentur dan kuat dibanding wafer silikon ruah.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa struktur nano hampir bebas cacat internal sehingga jauh lebih lentur dan kuat dibanding wafer silikon ruah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa struktur nano hampir bebas cacat internal sehingga jauh lebih lentur dan kuat dibanding wafer silikon ruah.</p>
   <h4>Poin bahasan</h4><ul><li>Pada silikon bulk, retak mikro menginisiasi patah getas</li> <li>Pada kawat nano, peluang adanya cacat dislokasi sangat kecil</li> <li>Kawat nano Si dapat ditekuk hingga regangan beberapa persen tanpa patah</li></ul>
@@ -986,7 +986,7 @@
   </details>
   <details>
   <summary><h3>E. Miskonsepsi 5: CNT sudah pasti menggantikan seluruh baja dan tembaga dalam waktu dekat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyajikan perspektif rekayasa realistis tentang kesenjangan sifat satu tabung ideal versus sifat komposit/kabel makro.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyajikan perspektif rekayasa realistis tentang kesenjangan sifat satu tabung ideal versus sifat komposit/kabel makro.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan perspektif rekayasa realistis tentang kesenjangan sifat satu tabung ideal versus sifat komposit/kabel makro.</p>
   <h4>Poin bahasan</h4><ul><li>Pada skala makro, sambungan antar tabung (junction) mendominasi hambatan listrik dan panas</li> <li>Cacat struktur dan ketidakmurnian kiralitas menurunkan kekuatan riil</li> <li>CNT paling unggul saat dipakai sebagai aditif fungsional berfraksi kecil</li></ul>
@@ -1003,7 +1003,7 @@
 <p><strong>Catatan:</strong> Bab ini merangkum hambatan manufaktur yang dihadapi teknologi QD, NW, dan CNT dalam transisi dari laboratorium ke industri.</p>
   <details>
   <summary><h3>A. Pemisahan kiralitas tunggal SWCNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas meninjau metode modern (ultracentrifugation, kromatografi dna/polimer, atp) untuk memisahkan satu jenis indeks (n, m) murni.</p>
+  <p><strong>Catatan:</strong> Subbab ini meninjau metode modern (ultracentrifugation, kromatografi DNA/polimer, ATP) untuk memisahkan satu jenis indeks (n, m) murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Meninjau metode modern (ultracentrifugation, kromatografi DNA/polimer, ATP) untuk memisahkan satu jenis indeks (n, m) murni.</p>
   <h4>Poin bahasan</h4><ul><li>Sintesis CVD selalu menghasilkan campuran berbagai (n, m)</li> <li>Pemisahan polimer terkonjugasi dapat mencapai kemurnian semikonduktor &gt; 99,99%</li> <li>Kunci utama menuju mikroprosesor CNTFET komersial</li></ul>
@@ -1015,7 +1015,7 @@
   </details>
   <details>
   <summary><h3>B. Penjajaran terarah (alignment) dan penempatan presisi NW/CNT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan kesulitan menata jutaan struktur 1d secara paralel rapi di atas wafer berdiameter 300 mm.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan kesulitan menata jutaan struktur 1D secara paralel rapi di atas wafer berdiameter 300 mm.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kesulitan menata jutaan struktur 1D secara paralel rapi di atas wafer berdiameter 300 mm.</p>
   <h4>Poin bahasan</h4><ul><li>Metode dielektroforesis, Langmuir-Blodgett, dan pertumbuhan terarah di substrat kristal</li> <li>Kerapatan ideal CNTFET: ~100-200 tabung per mikrometer</li> <li>Ketidakseragaman kerapatan langsung menciptakan variasi arus antar transistor</li></ul>
@@ -1027,7 +1027,7 @@
   </details>
   <details>
   <summary><h3>C. Substitusi material bebas logam berat (bebas Cd/Pb)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas membahas transisi industri layar dan biomedis dari qd cdse/pbs menuju alternatif ramah lingkungan seperti inp, znse, dan cuins₂.</p>
+  <p><strong>Catatan:</strong> Subbab ini membahas transisi industri layar dan biomedis dari QD CdSe/PbS menuju alternatif ramah lingkungan seperti InP, ZnSe, dan CuInS₂.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membahas transisi industri layar dan biomedis dari QD CdSe/PbS menuju alternatif ramah lingkungan seperti InP, ZnSe, dan CuInS₂.</p>
   <h4>Poin bahasan</h4><ul><li>Regulasi RoHS membatasi kandungan kadmium pada elektronik konsumen</li> <li>QD InP membutuhkan kontrol inti-kulit lebih rumit agar FWHM menyamai CdSe</li> <li>QD karbon (CQD) muncul sebagai opsi bio-kompatibel murah</li></ul>
@@ -1039,7 +1039,7 @@
   </details>
   <details>
   <summary><h3>D. Integrasi kompatibel CMOS (batas anggaran termal)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan mengapa pertumbuhan langsung cnt/nw pada bagian atas chip silikon (beol) harus berlangsung di bawah ~400-450 °c.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa pertumbuhan langsung CNT/NW pada bagian atas chip silikon (BEOL) harus berlangsung di bawah ~400-450 °C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa pertumbuhan langsung CNT/NW pada bagian atas chip silikon (BEOL) harus berlangsung di bawah ~400-450 °C.</p>
   <h4>Poin bahasan</h4><ul><li>Lapisan logam tembaga di wafer CMOS rusak jika dipanaskan &gt; 450 °C</li> <li>CVD CNT standar butuh 700-900 °C sehingga sering memakai teknik transfer</li> <li>Solusi: deposisi larutan pasca-sintesis pada suhu ruang</li></ul>
@@ -1051,7 +1051,7 @@
   </details>
   <details>
   <summary><h3>E. Standar karakterisasi internasional (ISO/TS)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyebut secara singkat pentingnya terminologi dan protokol uji baku agar kualitas nanomaterial komersial dapat diperbandingkan.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyebut secara singkat pentingnya terminologi dan protokol uji baku agar kualitas nanomaterial komersial dapat diperbandingkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyebut secara singkat pentingnya terminologi dan protokol uji baku agar kualitas nanomaterial komersial dapat diperbandingkan.</p>
   <h4>Poin bahasan</h4><ul><li>Standar membedakan SWCNT, MWCNT, dan nanofibers secara tegas</li> <li>Protokol uji keseragaman Raman, TGA (analisis termogravimetri), dan TEM</li> <li>Mendukung kepercayaan pasar dan keselamatan regulasi</li></ul>
@@ -1068,7 +1068,7 @@
 <p><strong>Catatan:</strong> Bab ini menyatukan seluruh prinsip fisika titik kuantum, kawat nano, dan nanotube karbon dalam satu kerangka perbandingan terpadu.</p>
   <details>
   <summary><h3>A. Matriks perbandingan QD (0D), NW (1D), dan CNT (1D)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyajikan ringkasan perbandingan pengurungan, hukum skala e_g, bentuk dos, konduktansi, dan aplikasi utama.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyajikan ringkasan perbandingan pengurungan, hukum skala E_g, bentuk DOS, konduktansi, dan aplikasi utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan ringkasan perbandingan pengurungan, hukum skala E_g, bentuk DOS, konduktansi, dan aplikasi utama.</p>
   <h4>Poin bahasan</h4><ul><li>QD: 0D, E_g ∝ 1/R², DOS delta diskrit → QLED, qubit, bio-label</li> <li>NW: 1D, E_g ∝ 1/d², DOS 1/√E, G₀ = 2e²/h → GAA FET, baterai, termoelektrik</li> <li>CNT: 1D, E_g ∝ 1/d_t, DOS 1/√E, G₀ = 4e²/h → aditif baterai, sensor, CNTFET</li></ul>
@@ -1080,7 +1080,7 @@
   </details>
   <details>
   <summary><h3>B. Hubungan dengan Buku 39 (Graphene &amp; Material 2D)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menjelaskan bagaimana ilmu struktur 0d/1d ini menjadi fondasi sempurna sebelum memasuki fisika material 2d sejati.</p>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana ilmu struktur 0D/1D ini menjadi fondasi sempurna sebelum memasuki fisika material 2D sejati.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana ilmu struktur 0D/1D ini menjadi fondasi sempurna sebelum memasuki fisika material 2D sejati.</p>
   <h4>Poin bahasan</h4><ul><li>Buku 38: 0D (QD) dan 1D (NW, CNT)</li> <li>Buku 39: 2D (graphene, MoS₂, h-BN) dan heterostruktur van der Waals</li> <li>Buku 40: nanopartikel logam dan resonansi plasmon permukaan (SPR)</li></ul>
@@ -1092,7 +1092,7 @@
   </details>
   <details>
   <summary><h3>C. Daftar cek konsep kuantitatif wajib dikuasai</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum lima rumus jangkar utama yang mempermudah pembaca memeriksa ulang seluruh isi buku.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum lima rumus jangkar utama yang mempermudah pembaca memeriksa ulang seluruh isi buku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum lima rumus jangkar utama yang mempermudah pembaca memeriksa ulang seluruh isi buku.</p>
   <h4>Poin bahasan</h4><ul><li>Persamaan Brus untuk celah pita QD</li> <li>Energi pengisian Coulomb E_C = e²/(2C_Σ)</li> <li>Diameter SWCNT d_t = 0,0783√(n²+nm+m²) dan aturan (n-m) mod 3</li></ul>
@@ -1104,7 +1104,7 @@
   </details>
   <details>
   <summary><h3>D. Pola pikir memilih nanomaterial untuk suatu proyek</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menyusun alur keputusan 4 langkah dari spesifikasi target hingga uji karakterisasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menyusun alur keputusan 4 langkah dari spesifikasi target hingga uji karakterisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun alur keputusan 4 langkah dari spesifikasi target hingga uji karakterisasi.</p>
   <h4>Poin bahasan</h4><ul><li>1. Tentukan fungsi utama (emisi, transpor, mekanik, atau termal)</li> <li>2. Pilih dimensi optimal (0D vs 1D) dan material nontoksik yang sesuai</li> <li>3. Verifikasi batas termal, stabilitas lingkungan, serta alat uji (TEM/Raman/PL)</li></ul>
@@ -1116,7 +1116,7 @@
   </details>
   <details>
   <summary><h3>E. Arah bacaan lanjutan terverifikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mengarahkan pembaca ke bab rinci ketiga buku teks acuan untuk pendalaman matematis.</p>
+  <p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca ke bab rinci ketiga buku teks acuan untuk pendalaman matematis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengarahkan pembaca ke bab rinci ketiga buku teks acuan untuk pendalaman matematis.</p>
   <h4>Poin bahasan</h4><ul><li>Kittel (2005) Bab 18: fondasi nanostruktur dan pengurungan kuantum</li> <li>Saito, Dresselhaus &amp; Dresselhaus (1998): referensi klasik penuh fisika CNT</li> <li>Fox (2010) Bab 4, 6, dan 8.5: eksiton dan sifat optik struktur nano</li></ul>
@@ -1133,7 +1133,7 @@
 <p><strong>Catatan:</strong> Bab penutup ini menghimpun tabel acuan parameter QD, NW, dan CNT serta daftar periksa editorial akhir sebelum tahap penulisan ebook.</p>
   <details>
   <summary><h3>A. Tabel parameter fisis jangkar QD dan NW</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas merangkum e_g,bulk, a_b, ε_r, dan massa efektif tereduksi untuk cdse, pbs, si, gaas, dan zns.</p>
+  <p><strong>Catatan:</strong> Subbab ini merangkum E_g,bulk, a_B, ε_r, dan massa efektif tereduksi untuk CdSe, PbS, Si, GaAs, dan ZnS.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum E_g,bulk, a_B, ε_r, dan massa efektif tereduksi untuk CdSe, PbS, Si, GaAs, dan ZnS.</p>
   <h4>Poin bahasan</h4><ul><li>CdSe: E_g = 1,74 eV, a_B ≈ 5,6 nm, ε_r ≈ 9,5</li> <li>PbS: E_g = 0,41 eV, a_B ≈ 18-20 nm, ε_r ≈ 17,2</li> <li>Si: E_g = 1,12 eV, a_B ≈ 4,3 nm; ZnS: E_g = 3,6 eV</li></ul>
@@ -1145,7 +1145,7 @@
   </details>
   <details>
   <summary><h3>B. Tabel ringkas indeks kiral SWCNT pilihan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menghimpun contoh pasangan (n, m) beserta diameter, sudut kiral, dan klasifikasi logam/semikonduktor.</p>
+  <p><strong>Catatan:</strong> Subbab ini menghimpun contoh pasangan (n, m) beserta diameter, sudut kiral, dan klasifikasi logam/semikonduktor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghimpun contoh pasangan (n, m) beserta diameter, sudut kiral, dan klasifikasi logam/semikonduktor.</p>
   <h4>Poin bahasan</h4><ul><li>Armchair: (5,5) d=0,68 nm, (10,10) d=1,36 nm → logam</li> <li>Zigzag: (9,0) d=0,70 nm → logam*, (10,0) d=0,78 nm → semikonduktor</li> <li>Chiral: (6,5) d=0,75 nm, (7,5) d=0,82 nm → semikonduktor</li></ul>
@@ -1157,7 +1157,7 @@
   </details>
   <details>
   <summary><h3>C. Glosarium istilah inti 0D dan 1D</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas mendefinisikan ulang istilah baku seperti eksiton, pengurungan kuantum, plqy, fret, coulomb blockade, vls, dan rbm.</p>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan ulang istilah baku seperti eksiton, pengurungan kuantum, PLQY, FRET, Coulomb blockade, VLS, dan RBM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan ulang istilah baku seperti eksiton, pengurungan kuantum, PLQY, FRET, Coulomb blockade, VLS, dan RBM.</p>
   <h4>Poin bahasan</h4><ul><li>PLQY: efisiensi kuantum fotoluminesensi</li> <li>VLS: pertumbuhan uap-cair-padat kawat nano</li> <li>RBM: mode napas radial khas Raman SWCNT</li></ul>
@@ -1169,7 +1169,7 @@
   </details>
   <details>
   <summary><h3>D. Daftar periksa bibliografi dan rujukan resmi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas memastikan seluruh rujukan pada buku teks menggunakan edisi, isbn, dan cakupan bab yang benar-benar terverifikasi.</p>
+  <p><strong>Catatan:</strong> Subbab ini memastikan seluruh rujukan pada buku teks menggunakan edisi, ISBN, dan cakupan bab yang benar-benar terverifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan seluruh rujukan pada buku teks menggunakan edisi, ISBN, dan cakupan bab yang benar-benar terverifikasi.</p>
   <h4>Poin bahasan</h4><ul><li>Kittel (2005) ISBN 978-0-471-41526-8 (Bab 6, 7, 8, 15, 17, 18)</li> <li>Saito, Dresselhaus &amp; Dresselhaus (1998) ISBN 978-1-86094-093-4</li> <li>Fox (2010) ISBN 978-0-19-957337-0 (Bab 4, 5, 6, 8.5)</li></ul>
@@ -1181,12 +1181,12 @@
   </details>
   <details>
   <summary><h3>E. Alur kerja penulisan dan verifikasi akhir BB38</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas menutup blueprint dengan daftar periksa konsistensi struktur, satuan, dan batas cakupan terhadap buku 39 sebelum produksi.</p>
+  <p><strong>Catatan:</strong> Subbab ini menutup blueprint dengan daftar periksa konsistensi struktur, satuan, dan batas cakupan terhadap Buku 39 sebelum produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menutup blueprint dengan daftar periksa konsistensi struktur, satuan, dan batas cakupan terhadap Buku 39 sebelum produksi.</p>
   <h4>Poin bahasan</h4><ul><li>Total struktur: 18 bab, 91 subbab (Bab 1: 6 subbab; Bab 2-18: 5 subbab)</li> <li>Pastikan seluruh contoh numerik konsisten dengan satuan SI/eV-nm</li> <li>Pastikan tidak ada bab khusus graphene 2D (milik Buku 39)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi akhir memastikan berkas lulus audit mesin maupun tinjauan substansi sebelum tahap penulisan penuh.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit lokal: 0 ERROR, 0 WARN. Langkah: commit langsung ke main dan tunggu verifikasi Auditor AI.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Audit lokal: 0 ERROR, 0 WARN. Langkah: periksa konsistensi satuan SI/eV-nm, keselarasan notasi antar-bab, serta kelengkapan rujukan silang sebelum naskah masuk tahap penyuntingan akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika seorang penulis menambahkan subbab penuh tentang kerucut Dirac graphene, editor wajib memindahkannya ke Buku 39. Latihan: Berapa variasi jumlah bab antar BB38, BB39, dan BB40? Kunci: BB38 = 18 bab (91 subbab), BB39 = 19 bab (96 subbab), BB40 = 20 bab (101 subbab).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas graphene (Buku 39).</p>
   <h4>Keterkaitan</h4><p>Penutup produksi BB38. Rujukan: Kittel (2005) Bab 18; Saito dkk. (1998); Fox (2010) Bab 4-6 &amp; 8.5.</p>
